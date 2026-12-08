@@ -23,6 +23,11 @@ Sub-commands
   lint            report glosses that are missing, repeat the headword, are too
                   long, or are proper names without context
   status          22-letter status table (markdown), optionally to a file
+  review-sheet    reviews/<letter>.md: one Markdown row per entry for the editor,
+                  with an empty "הכרעה" column (docs/EDITORIAL_REVIEW.md)
+  decisions-from-sheet  the filled "הכרעה" column -> reviews/<letter>-decisions.txt
+  approve         apply reviews/<letter>-decisions.txt (strong|lexId|approve|edit|
+                  reject|uncertain): the only command that sets editoriallyApproved
   export-app      data/alphabet -> build/app/{entries.json,occurrences.bin}, the small
                   offline files the "הראשון בחידון" app ships, in the app text's own
                   coordinates (see docs/APP_EXPORT.md)
@@ -632,6 +637,7 @@ def cmd_enrich(args):
             rep["withoutDraft"].append(f"{key[0]}|{key[1]}|{e['headword']}")
             continue
         strong, bdb = src.strong(e["strongNumber"]), src.bdb(e["lexiconEntryId"])
+        kept = editorial_state(e, drafts[key])
         note = None
         if strong is None or bdb is None:
             exc = exceptions.get("H" + e["strongNumber"])
@@ -644,6 +650,7 @@ def cmd_enrich(args):
         for k in [k for k in e if k.startswith("definition")]:
             del e[k]
         e.update(build_definition(e, drafts[key], strong, bdb, occ_checked, note))
+        restore_editorial_state(e, kept)
         rep["enriched"] += 1
     assert len(d["entries"]) == n_entries, "entry count changed"
     assert sum(len(e["occurrences"]) for e in d["entries"]) == n_occ, "occurrence count changed"
@@ -709,6 +716,209 @@ def cmd_lint(args):
         log(f"{e['strongNumber']}|{e['lexiconEntryId']}|{e['headword']}: {','.join(issues)} :: {e.get('definitionHe', '')}")
     log(f"{args.letter}: {len(bad)} of {len(d['entries'])} entries with lint violations")
     return 1 if bad else 0
+
+# --------------------------------------------------------- editorial review
+# The editor's decisions are the only way an entry becomes editoriallyApproved.
+# No command approves in bulk: every approval is one explicit line naming one entry.
+
+EDITORIAL_NOTE = "Editorial review"
+DECISIONS = ("approve", "edit", "reject", "uncertain")
+SHEET_WORDS = {"approve": "approve", "אשר": "approve", "מאושר": "approve", "✓": "approve",
+               "edit": "edit", "ערוך": "edit", "תקן": "edit",
+               "reject": "reject", "דחה": "reject", "נדחה": "reject",
+               "uncertain": "uncertain", "ספק": "uncertain", "מסופק": "uncertain"}
+SHEET_HEADERS = ["Strong", "מזהה", "ערך", "חלק דיבר", "היקרויות", "Strong (אנגלית)", "BDB (פתיחה)",
+                 "פירוש עברי", "ודאות", "דגלי lint", "דוגמה", "הכרעה"]
+
+def editorial_state(e, new_gloss):
+    """What enrich must keep: an approval while the gloss is unchanged, and the editor's note."""
+    v = e.get("definitionVerification") or {}
+    note = e.get("definitionNote") or ""
+    state = {"note": note if note.startswith(EDITORIAL_NOTE) else None}
+    if v.get("editoriallyApproved") and e.get("definitionHe") == new_gloss:
+        state.update(approved=True, reviewedBy=v.get("reviewedBy"), reviewedAt=v.get("reviewedAt"))
+    return state
+
+def restore_editorial_state(e, state):
+    if state.get("note"):
+        e["definitionNote"] = state["note"]
+    if state.get("approved"):
+        mark_approved(e, state["reviewedBy"], state["reviewedAt"])
+
+def mark_approved(e, reviewer, when):
+    e["definitionReviewStatus"] = "approved"
+    v = e["definitionVerification"]
+    v.update(editoriallyApproved=True, reviewedBy=reviewer, reviewedAt=when)
+
+def md_cell(s, limit=None):
+    return tsv_cell(s, limit).replace("|", "\\|")
+
+def cmd_review_sheet(args):
+    d = read_json(letter_path(args.letter))
+    out = Path(args.out or ROOT / "reviews" / f"{args.letter}.md")
+    rows = []
+    for e in d["entries"]:
+        strong = (e.get("definitionOriginalEnglish") or {}).get("strong") or {}
+        bdb = (e.get("definitionOriginalEnglish") or {}).get("bdb") or {}
+        occ = e.get("occurrences") or []
+        approved = (e.get("definitionVerification") or {}).get("editoriallyApproved")
+        rows.append([e["strongNumber"], e["lexiconEntryId"], e["headword"], entry_pos(e), str(len(occ)),
+                     md_cell(strong.get("meaning"), 80), md_cell(xml_plain(bdb.get("entryBodyXml", "")), 120),
+                     md_cell(e.get("definitionHe")), e.get("definitionConfidence", ""),
+                     ",".join(lint_entry(e)), occ[0]["verseId"] if occ else "", "approve" if approved else ""])
+    head = (f"# {args.letter} — גיליון הכרעה עריכתית\n\n"
+            f"נוצר על ידי `python3 scripts/concordance.py review-sheet --letter {args.letter}`. "
+            f"ממלאים רק את עמודת ״הכרעה״, לפי `docs/EDITORIAL_REVIEW.md`: `approve`, `edit: <פירוש חדש>`, "
+            f"`reject: <סיבה>`, `uncertain: <הערה>`, או ריק לדילוג.\n\n"
+            f"{len(rows)} ערכים.\n\n")
+    table = ["| " + " | ".join(SHEET_HEADERS) + " |", "|" + "---|" * len(SHEET_HEADERS)]
+    table += ["| " + " | ".join(r) + " |" for r in rows]
+    out.parent.mkdir(parents=True, exist_ok=True)
+    changed = write_text_if_changed(out, head + "\n".join(table) + "\n")
+    log(f"{args.letter}: {len(rows)} rows -> {out} ({'written' if changed else 'unchanged'})")
+
+def write_text_if_changed(path, text):
+    path = Path(path)
+    if path.exists() and path.read_text(encoding="utf-8") == text:
+        return False
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text, encoding="utf-8")
+    return True
+
+def split_md_row(line):
+    cells = re.split(r"(?<!\\)\|", line.strip())[1:-1]
+    return [c.strip().replace("\\|", "|") for c in cells]
+
+def parse_sheet_decision(cell):
+    """'approve' / 'edit: גלוס' / 'דחה: סיבה' ... -> (decision, text) or None for an empty cell."""
+    cell = cell.strip()
+    if not cell:
+        return None
+    word, _, text = cell.partition(":")
+    kind = SHEET_WORDS.get(word.strip().lower())
+    if kind is None:
+        raise ValueError(f"unknown decision {cell!r}")
+    if kind != "approve" and not text.strip():
+        raise ValueError(f"{kind} needs text after ':'")
+    return kind, text.strip()
+
+def cmd_decisions_from_sheet(args):
+    sheet = Path(args.sheet or ROOT / "reviews" / f"{args.letter}.md")
+    out = Path(args.out or ROOT / "reviews" / f"{args.letter}-decisions.txt")
+    lines, errors = [], []
+    rows = [split_md_row(l) for l in sheet.read_text(encoding="utf-8").splitlines() if l.startswith("|")]
+    if not rows or rows[0] != SHEET_HEADERS:
+        raise SystemExit(f"{sheet}: header row differs from review-sheet's")
+    for n, r in enumerate(rows[2:], 1):
+        try:
+            dec = parse_sheet_decision(r[-1])
+        except ValueError as ex:
+            errors.append(f"row {n} ({r[0]}|{r[1]}): {ex}"); continue
+        if dec:
+            lines.append("|".join([r[0], r[1], dec[0]] + ([dec[1]] if dec[1] else [])))
+    for err in errors[:10]:
+        log("ERROR " + err)
+    if errors:
+        raise SystemExit(f"{len(errors)} sheet errors; nothing written")
+    write_text_if_changed(out, "".join(l + "\n" for l in lines))
+    log(f"{args.letter}: {len(lines)} decisions -> {out}")
+
+def parse_decisions(path):
+    """'strong|lexId|approve', '…|edit|<gloss>', '…|reject|<reason>', '…|uncertain|<note>'."""
+    out, errors = {}, []
+    for n, line in enumerate(Path(path).read_text(encoding="utf-8").splitlines(), 1):
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        parts = [x.strip() for x in line.split("|", 3)]
+        if len(parts) < 3 or not parts[0].isdigit() or not parts[1] or parts[2] not in DECISIONS:
+            errors.append(f"line {n}: malformed"); continue
+        text = parts[3] if len(parts) == 4 else ""
+        if parts[2] != "approve" and not text:
+            errors.append(f"line {n}: {parts[2]} needs text"); continue
+        key = (str(int(parts[0])), parts[1])
+        if key in out:
+            errors.append(f"line {n}: duplicate {key}")
+        out[key] = (parts[2], text)
+    return out, errors
+
+def update_draft_line(drafts_path, key, gloss):
+    path = Path(drafts_path)
+    lines = path.read_text(encoding="utf-8").splitlines()
+    for i, line in enumerate(lines):
+        parts = [x.strip() for x in line.split("|", 2)]
+        if len(parts) == 3 and parts[0].isdigit() and (str(int(parts[0])), parts[1]) == key:
+            lines[i] = f"{parts[0]}|{parts[1]}|{gloss}"
+            break
+    else:
+        lines.append(f"{key[0]}|{key[1]}|{gloss}")
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+def cmd_approve(args):
+    from datetime import date
+    p = paths(args.build)
+    path = letter_path(args.letter)
+    d = read_json(path)
+    decisions, errors = parse_decisions(args.decisions)
+    by_key = {(e["strongNumber"], e["lexiconEntryId"]): e for e in d["entries"]}
+    errors += [f"decision for unknown entry {k}" for k in sorted(set(decisions) - set(by_key))]
+    if errors:
+        for err in errors[:10]:
+            log("ERROR " + err)
+        raise SystemExit(f"{len(errors)} decision errors; nothing written")
+    when = args.date or date.today().isoformat()
+    drafts_path = Path(args.drafts or ROOT / "data" / "drafts" / f"{args.letter}.txt")
+    counts, refused, edits = Counter(), [], {}
+    for key, (kind, text) in decisions.items():
+        e = by_key[key]
+        v = e.get("definitionVerification") or {}
+        if kind in ("approve", "edit"):
+            if not v.get("strongSourceChecked"):
+                refused.append(f"{key[0]}|{key[1]}: strongSourceChecked is false"); continue
+            if kind == "edit" and e.get("definitionHe") != text:
+                trial = dict(e, definitionHe=text)
+                if lint_entry(trial):
+                    refused.append(f"{key[0]}|{key[1]}: edit has lint flags {','.join(lint_entry(trial))}"); continue
+                e["definitionHe"] = text
+                e["definitionConfidence"] = "uncertain" if any(h in text for h in HEDGES) else "source-based"
+                edits[key] = text
+                v["editoriallyApproved"] = False
+            if v.get("editoriallyApproved"):
+                counts["unchanged"] += 1; continue
+            flags = lint_entry(e)
+            if flags:
+                refused.append(f"{key[0]}|{key[1]}: open lint flags {','.join(flags)}"); continue
+            mark_approved(e, args.reviewer, when)
+            counts["edited" if kind == "edit" else "approved"] += 1
+        else:
+            note = f"{EDITORIAL_NOTE} ({kind}, {when}, {args.reviewer}): {text}"
+            if e.get("definitionNote") == note and not v.get("editoriallyApproved"):
+                counts["unchanged"] += 1; continue
+            if v.get("editoriallyApproved"):
+                v.update(editoriallyApproved=False)
+                v.pop("reviewedBy", None); v.pop("reviewedAt", None)
+                e["definitionReviewStatus"] = ("source-checked-pending-editorial-review"
+                                               if v.get("strongSourceChecked") and v.get("bdbSourceChecked") else "draft")
+            e["definitionNote"] = note
+            counts[kind] += 1
+    summary = letter_summary(d["entries"])
+    d["summary"], d["status"] = summary, letter_status(summary)
+    if refused and args.strict:
+        for r in refused[:10]:
+            log("REFUSED " + r)
+        raise SystemExit(f"{len(refused)} refused with --strict; nothing written")
+    changed = write_json_if_changed(path, d)
+    for key, gloss in edits.items():
+        update_draft_line(drafts_path, key, gloss)
+    p["reports"].mkdir(parents=True, exist_ok=True)
+    write_json_if_changed(p["reports"] / f"approve-{args.letter}.json",
+                          {"letter": args.letter, "reviewer": args.reviewer, "date": when,
+                           "counts": dict(counts), "refused": refused})
+    log(f"{args.letter}: " + ", ".join(f"{k} {counts[k]}" for k in ("approved", "edited", "reject", "uncertain", "unchanged"))
+        + f", refused {len(refused)}; {'written' if changed else 'unchanged'}; "
+        f"approved in letter {summary['editoriallyApproved']}/{summary['entries']}")
+    for r in refused[:10]:
+        log("  refused " + r)
+    return 1 if refused else 0
 
 # ------------------------------------------------------------------ status
 
@@ -794,6 +1004,18 @@ def main(argv=None):
     s = sub.add_parser("lint", help="report missing/circular/too-long glosses")
     s.add_argument("--letter", required=True); s.add_argument("--max", type=int, default=40); s.set_defaults(fn=cmd_lint)
     s = sub.add_parser("status"); s.add_argument("--write", metavar="PATH"); s.set_defaults(fn=cmd_status)
+    s = sub.add_parser("review-sheet", help="reviews/<letter>.md: the editor's decision sheet")
+    s.add_argument("--letter", required=True); s.add_argument("--out"); s.set_defaults(fn=cmd_review_sheet)
+    s = sub.add_parser("decisions-from-sheet", help="filled review sheet -> reviews/<letter>-decisions.txt")
+    s.add_argument("--letter", required=True); s.add_argument("--sheet"); s.add_argument("--out")
+    s.set_defaults(fn=cmd_decisions_from_sheet)
+    s = sub.add_parser("approve", help="apply an editor's decisions file (the only way to approve)")
+    s.add_argument("--letter", required=True); s.add_argument("--decisions", required=True)
+    s.add_argument("--reviewer", required=True, help="name of the editor who made the decisions")
+    s.add_argument("--date", help="ISO date of the review (default today)")
+    s.add_argument("--drafts", help="drafts file to keep in step with edits (default data/drafts/<letter>.txt)")
+    s.add_argument("--strict", action="store_true", help="write nothing if any decision is refused")
+    s.set_defaults(fn=cmd_approve)
     s = sub.add_parser("export-app", help="write entries.json + occurrences.bin for the app")
     s.add_argument("--out", default=str(ROOT / "build" / "app"), help="output directory")
     s.add_argument("--app-text", default=str(DEFAULT_APP_TEXT), help="the app's allChapters directory")
