@@ -11,7 +11,7 @@
   "limitations": [
     "Attested MorphHB Strong references only; not a complete dictionary of unattested lexemes",
     "Unmapped or genuinely ambiguous Strong references cannot be assigned to an initial letter",
-    "Qere alternatives excluded pending explicit Ketiv-Qere alignment",
+    "Qere alternatives are stored as qereVariants under the entry of their lemma (with the Ketiv tokenIds they replace when the alignment is 1:1); they are not occurrences and take no tokenPosition",
     "Machine lexicon joins and headwords are not independently scholarly reviewed"
   ],
   "entryCount": 106,
@@ -3279,6 +3279,29 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Exod.28.28",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "02Kuy",
+              "form": "מִֽ/טַּבְּעֹתָ֞י/ו",
+              "lemmaRaw": "m/2885",
+              "morphRaw": "HR/Ncfpc/Sp3ms"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "024Ca"
+          ],
+          "ketivAlignment": [
+            "024Ca"
+          ]
+        }
+      ],
       "definitionHe": "חישוק עגול, לעיתים ממתכת, המשמש לענידה, לאחיזה או לחיבור.",
       "definitionEn": "properly, a seal (as sunk into the wax), i.e. signet (for sealing); hence (generally) a ring of any kind",
       "definitionSource": {
@@ -4865,6 +4888,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "38JB6"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Prov.22.11",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "20CAN",
+              "form": "טְהָר",
+              "lemmaRaw": "2889",
+              "morphRaw": "HAamsc"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "20yQh"
+          ],
+          "ketivAlignment": [
+            "20yQh"
+          ]
         }
       ],
       "definitionHe": "נקי מלכלוך או מזיהום; גם מי שאינו פסול מבחינה פולחנית או מוסרית.",
@@ -14273,6 +14319,28 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Judg.16.25",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "07URH",
+              "form": "כְּ/ט֣וֹב",
+              "lemmaRaw": "k/2896 a",
+              "morphRaw": "HR/Vqc"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "07rb5",
+            "07saF"
+          ],
+          "ketivAlignment": null
+        }
+      ],
       "definitionHe": "תואר: נעים, מועיל, יפה או ראוי; גם מעולה באיכותו וישר מבחינה מוסרית.",
       "definitionEn": "good (as an adjective) in the widest sense; used likewise as a noun, both in the masculine and the feminine, the singular and the plural (good, a good or good thing, a good man or woman; the good, goods or good things, good men or women), also as an adverb (well)",
       "definitionSource": {
@@ -18235,6 +18303,134 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "09uxn"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "1Sam.5.6",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "09J1i",
+              "form": "בַּ/טְּחֹרִ֔ים",
+              "lemmaRaw": "b/2914",
+              "morphRaw": "HRd/Ncmpa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "092Mh"
+          ],
+          "ketivAlignment": [
+            "092Mh"
+          ]
+        },
+        {
+          "verseId": "1Sam.5.9",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "09Ypk",
+              "form": "טְחֹרִֽים",
+              "lemmaRaw": "2914",
+              "morphRaw": "HNcmpa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "09YiJ"
+          ],
+          "ketivAlignment": [
+            "09YiJ"
+          ]
+        },
+        {
+          "verseId": "1Sam.5.12",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "09GVi",
+              "form": "בַּ/טְּחֹרִ֑ים",
+              "lemmaRaw": "b/2914",
+              "morphRaw": "HRd/Ncmpa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "09Bav"
+          ],
+          "ketivAlignment": [
+            "09Bav"
+          ]
+        },
+        {
+          "verseId": "1Sam.6.4",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "09Fc9",
+              "form": "טְחֹרֵ֣י",
+              "lemmaRaw": "2914",
+              "morphRaw": "HNcmpc"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "09mYa"
+          ],
+          "ketivAlignment": [
+            "09mYa"
+          ]
+        },
+        {
+          "verseId": "1Sam.6.5",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "092xG",
+              "form": "טְחֹרֵי/כֶ֜ם",
+              "lemmaRaw": "2914",
+              "morphRaw": "HNcmpc/Sp2mp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "09Rpd"
+          ],
+          "ketivAlignment": [
+            "09Rpd"
+          ]
+        },
+        {
+          "verseId": "Deut.28.27",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "056qu",
+              "form": "וּ/בַ/טְּחֹרִ֔ים",
+              "lemmaRaw": "c/b/2914",
+              "morphRaw": "HC/Rd/Ncmpa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "05Y63"
+          ],
+          "ketivAlignment": [
+            "05Y63"
+          ]
         }
       ],
       "definitionHe": "נפיחות או פצע מכאיב, כנראה באזור פי הטבעת.",
@@ -29568,6 +29764,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "36yDv"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Ruth.3.14",
+          "variantOrdinal": 2,
+          "words": [
+            {
+              "tokenId": "08vSy",
+              "form": "בְּ/טֶ֛רֶם",
+              "lemmaRaw": "b/2962",
+              "morphRaw": "HR/D"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "087Vm"
+          ],
+          "ketivAlignment": [
+            "087Vm"
+          ]
         }
       ],
       "definitionHe": "לפני התרחשות דבר מסוים, או כאשר הוא עדיין לא התרחש.",

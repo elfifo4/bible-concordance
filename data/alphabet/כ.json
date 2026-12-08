@@ -11,7 +11,7 @@
   "limitations": [
     "Attested MorphHB Strong references only; not a complete dictionary of unattested lexemes",
     "Unmapped or genuinely ambiguous Strong references cannot be assigned to an initial letter",
-    "Qere alternatives excluded pending explicit Ketiv-Qere alignment",
+    "Qere alternatives are stored as qereVariants under the entry of their lemma (with the Ketiv tokenIds they replace when the alignment is 1:1); they are not occurrences and take no tokenPosition",
     "Machine lexicon joins and headwords are not independently scholarly reviewed"
   ],
   "entryCount": 323,
@@ -9294,6 +9294,29 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Hag.1.8",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "37iy2",
+              "form": "וְ/אֶכָּבְדָ֖ה",
+              "lemmaRaw": "c/3513",
+              "morphRaw": "HC/VNh1cs"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "37BU7"
+          ],
+          "ketivAlignment": [
+            "37BU7"
+          ]
+        }
+      ],
       "definitionHe": "להיות בעל משקל, מעיק וקשה; גם להיות נכבד ומוערך; בפיעל – לחלוק יקר והוקרה.",
       "definitionEn": "to be heavy, i.e. in a bad sense (burdensome, severe, dull) or in a good sense (numerous, rich, honorable); causatively, to make weighty (in the same two senses)",
       "definitionSource": {
@@ -17517,6 +17540,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "38QzN"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Jer.34.11",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "249Ga",
+              "form": "וַֽ/יִּכְבְּשׁ֔וּ/ם",
+              "lemmaRaw": "c/3533",
+              "morphRaw": "HC/Vqw3mp/Sp3mp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "24a1E"
+          ],
+          "ketivAlignment": [
+            "24a1E"
+          ]
         }
       ],
       "definitionHe": "לשעבד ולהכניע, להשתלט על ארץ; גם לאנוס אישה.",
@@ -26690,6 +26736,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "38JhN"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "2Sam.16.10",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "10Qq5",
+              "form": "כֹּ֣ה",
+              "lemmaRaw": "3541",
+              "morphRaw": "HD"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "10J4L"
+          ],
+          "ketivAlignment": [
+            "10J4L"
+          ]
         }
       ],
       "definitionHe": "באופן זה; גם במובן ״פה״ ו״עד עתה״; פותח את דברי הנביאים בשם האל.",
@@ -43854,6 +43923,71 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "2Chr.31.12",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "14YHd",
+              "form": "כָּֽנַנְיָ֣הוּ",
+              "lemmaRaw": "3562",
+              "morphRaw": "HNp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "14N79"
+          ],
+          "ketivAlignment": [
+            "14N79"
+          ]
+        },
+        {
+          "verseId": "2Chr.31.13",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "14kR1",
+              "form": "כָּֽנַנְיָ֨הוּ֙",
+              "lemmaRaw": "3562",
+              "morphRaw": "HNp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "14KAk"
+          ],
+          "ketivAlignment": [
+            "14KAk"
+          ]
+        },
+        {
+          "verseId": "2Chr.35.9",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "141sn",
+              "form": "וְ֠/כָֽנַנְיָהוּ",
+              "lemmaRaw": "c/3562",
+              "morphRaw": "HC/Np"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "14iKq"
+          ],
+          "ketivAlignment": [
+            "14iKq"
+          ]
+        }
+      ],
       "definitionHe": "לוי שהיה ממונה על התרומות והמעשרות בימי חזקיהו (דברי הימים ב׳ ל״א, י״ב).",
       "definitionEn": "Conanjah, the name of two Israelites",
       "definitionSource": {
@@ -44436,6 +44570,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "19tBF"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Prov.23.31",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "20GXn",
+              "form": "בַּ/כּ֣וֹס",
+              "lemmaRaw": "b/3563 a",
+              "morphRaw": "HRd/Ncfsa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "20Dbh"
+          ],
+          "ketivAlignment": [
+            "20Dbh"
+          ]
         }
       ],
       "definitionHe": "כלי שתייה; בהשאלה – מנת גורלו של אדם, לטוב או לרע.",
@@ -49637,6 +49794,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "38XPV"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Ps.102.24",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "19tAh",
+              "form": "כֹּחִ֗/י",
+              "lemmaRaw": "3581 b",
+              "morphRaw": "HNcmsc/Sp1cs"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "19XiL"
+          ],
+          "ketivAlignment": [
+            "19XiL"
+          ]
         }
       ],
       "definitionHe": "עוצמה, חוזק ויכולת של הגוף או הנפש; גם עושר ויבול האדמה.",
@@ -111554,6 +111734,48 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "2Sam.16.10",
+          "variantOrdinal": 2,
+          "words": [
+            {
+              "tokenId": "10Cyg",
+              "form": "כִּ֤י",
+              "lemmaRaw": "3588 a",
+              "morphRaw": "HC"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "10nHM"
+          ],
+          "ketivAlignment": [
+            "10nHM"
+          ]
+        },
+        {
+          "verseId": "2Kgs.4.2",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "12WRL",
+              "form": "לָ֖/ךְ",
+              "lemmaRaw": "l",
+              "morphRaw": "HR/Sp2fs"
+            }
+          ],
+          "matchedWords": [],
+          "ketivSpan": [
+            "12jWU"
+          ],
+          "ketivAlignment": [
+            "12jWU"
+          ]
+        }
+      ],
       "definitionHe": "מילת חיבור רבת שימושים: ש־, משום ש־, בשעה ש־, אם; גם מילת הדגשה \"אכן\".",
       "definitionEn": "(by implication) very widely used as a relative conjunction or adverb (as below); often largely modified by other particles annexed",
       "definitionSource": {
@@ -117182,6 +117404,33 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "2Sam.18.20",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "10HX9",
+              "form": "עַל",
+              "lemmaRaw": "5921 b",
+              "morphRaw": "HR"
+            },
+            {
+              "tokenId": "10SHe",
+              "form": "כֵּ֥ן",
+              "lemmaRaw": "3651 b",
+              "morphRaw": "HTm"
+            }
+          ],
+          "matchedWords": [
+            1
+          ],
+          "ketivSpan": [
+            "10vJw"
+          ],
+          "ketivAlignment": null
+        }
+      ],
       "definitionHe": "בצירוף שפירושו \"מאחר ש־\", \"שהרי\"; רכיב ההצבעה (כך, לפיכך).",
       "definitionEn": "properly, set upright; hence (figuratively as adjective) just; but usually (as adverb or conjunction) rightly or so (in various applications to manner, time and relation; often with other particles)",
       "definitionSource": {
@@ -117381,6 +117630,33 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "04Snb"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "2Sam.18.20",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "10HX9",
+              "form": "עַל",
+              "lemmaRaw": "5921 b",
+              "morphRaw": "HR"
+            },
+            {
+              "tokenId": "10SHe",
+              "form": "כֵּ֥ן",
+              "lemmaRaw": "3651 b",
+              "morphRaw": "HTm"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "10vJw"
+          ],
+          "ketivAlignment": null
         }
       ],
       "definitionHe": "בצירוף שפירושו \"מאחר ש־\", \"שהרי\"; רכיב היחס (על, בגלל).",
@@ -195426,6 +195702,96 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Dan.7.19",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "27SNT",
+              "form": "כָּלְּ/הֵ֑ין",
+              "lemmaRaw": "3605",
+              "morphRaw": "ANcmsc/Sp3fs"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "27YWJ"
+          ],
+          "ketivAlignment": [
+            "27YWJ"
+          ]
+        },
+        {
+          "verseId": "Ezek.9.11",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "265hm",
+              "form": "כְּ/כֹ֖ל",
+              "lemmaRaw": "k/3605",
+              "morphRaw": "HR/Ncmsa"
+            },
+            {
+              "tokenId": "26a8a",
+              "form": "אֲשֶׁ֥ר",
+              "lemmaRaw": "834 a",
+              "morphRaw": "HTr"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "26zuk"
+          ],
+          "ketivAlignment": null
+        },
+        {
+          "verseId": "Jer.33.8",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "24HJr",
+              "form": "לְ/כָל",
+              "lemmaRaw": "l/3605",
+              "morphRaw": "HR/Ncmsc"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "24RdP"
+          ],
+          "ketivAlignment": [
+            "24RdP"
+          ]
+        },
+        {
+          "verseId": "Lam.4.12",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "25tkY",
+              "form": "כֹּ֖ל",
+              "lemmaRaw": "3605",
+              "morphRaw": "HNcmsc"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "25Vfr"
+          ],
+          "ketivAlignment": [
+            "25Vfr"
+          ]
+        }
+      ],
       "definitionHe": "שם עצם: השלם והמכלול, הדבר במלואו; בסמיכות – כולו, הכול, ובשלילה – שום דבר.",
       "definitionEn": "properly, the whole; hence, all, any or every (in the singular only, but often in a plural sense)",
       "definitionSource": {
@@ -201701,6 +202067,29 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Job.21.13",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "18Kmu",
+              "form": "יְכַלּ֣וּ",
+              "lemmaRaw": "3615",
+              "morphRaw": "HVpi3mp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "181Ae"
+          ],
+          "ketivAlignment": [
+            "181Ae"
+          ]
+        }
+      ],
       "definitionHe": "להגיע לסיום ולהשלים; גם להתבלות, לאפוס או להשמיד.",
       "definitionEn": "to end, whether intransitive (to cease, be finished, perish) or transitive (to complete, prepare, consume)",
       "definitionSource": {
@@ -203008,6 +203397,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "15uo8"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Ezra.10.35",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "15wi3",
+              "form": "כְּלֽוּהוּ",
+              "lemmaRaw": "3622",
+              "morphRaw": "HNp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "15uo8"
+          ],
+          "ketivAlignment": [
+            "15uo8"
+          ]
         }
       ],
       "definitionHe": "אחד מבני ישראל שנשא אישה נוכרייה בימי עזרא (עזרא י׳, ל״ה); הכתיב והקרי שונים.",
@@ -208080,6 +208492,50 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Jer.37.4",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "24fJr",
+              "form": "הַ/כְּלֽוּא",
+              "lemmaRaw": "d/3628",
+              "morphRaw": "HTd/Ncmsa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "242Kx"
+          ],
+          "ketivAlignment": [
+            "242Kx"
+          ]
+        },
+        {
+          "verseId": "Jer.52.31",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "24Bxf",
+              "form": "הַ/כְּלֽוּא",
+              "lemmaRaw": "d/3628",
+              "morphRaw": "HTd/Ncmsa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "24ph4"
+          ],
+          "ketivAlignment": [
+            "24ph4"
+          ]
+        }
+      ],
       "definitionHe": "מקום מעצר ומאסר, צינוק (ירמיהו ל״ז, ד׳); הכתיב והקרי שונים.",
       "definitionEn": "a prison",
       "definitionSource": {
@@ -209345,6 +209801,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "15WPN"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Ezra.4.12",
+          "variantOrdinal": 3,
+          "words": [
+            {
+              "tokenId": "15Q2N",
+              "form": "שַׁכְלִ֔ילוּ",
+              "lemmaRaw": "3635 a",
+              "morphRaw": "AVep3mp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "15k3m"
+          ],
+          "ketivAlignment": [
+            "15k3m"
+          ]
         }
       ],
       "definitionHe": "בארמית: להשלים בנייה; בהתפעל – להיגמר (עזרא).",
@@ -211000,6 +211479,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "24hJ4"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Jer.41.17",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "24aMS",
+              "form": "כִּמְהָ֔ם",
+              "lemmaRaw": "3643",
+              "morphRaw": "HNp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "24hJ4"
+          ],
+          "ketivAlignment": [
+            "24hJ4"
+          ]
         }
       ],
       "definitionHe": "בנו של ברזילי הגלעדי, שליווה את דוד לירושלים; על שמו נקרא מקום ליד בית לחם.",
@@ -213222,6 +213724,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "04qSq"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Jer.48.7",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "24snw",
+              "form": "כְמוֹשׁ֙",
+              "lemmaRaw": "3645",
+              "morphRaw": "HNp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "24bWA"
+          ],
+          "ketivAlignment": [
+            "24bWA"
+          ]
         }
       ],
       "definitionHe": "אל המואבים, ששלמה בנה לו במה ליד ירושלים.",
@@ -231648,6 +232173,50 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Eccl.10.20",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "21ckn",
+              "form": "כְּנָפַ֖יִם",
+              "lemmaRaw": "3671",
+              "morphRaw": "HNcfda"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "21yr6"
+          ],
+          "ketivAlignment": [
+            "21yr6"
+          ]
+        },
+        {
+          "verseId": "Job.39.26",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "18upQ",
+              "form": "כְּנָפָ֣י/ו",
+              "lemmaRaw": "3671",
+              "morphRaw": "HNcfpc/Sp3ms"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "18FZr"
+          ],
+          "ketivAlignment": [
+            "18FZr"
+          ]
+        }
+      ],
       "definitionHe": "איבר התעופה של עוף; ובהשאלה קצה של בגד או של הארץ.",
       "definitionEn": "an edge or extremity; specifically (of a bird or army) a wing, (of a garment or bedclothing) a flap, (of the earth) a quarter, (of a building) a pinnacle",
       "definitionSource": {
@@ -231983,6 +232552,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "15rnW"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Ezra.4.7",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "15to2",
+              "form": "כְּנָוֺתָ֔י/ו",
+              "lemmaRaw": "3674",
+              "morphRaw": "HNcmpc/Sp3ms"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "15rnW"
+          ],
+          "ketivAlignment": [
+            "15rnW"
+          ]
         }
       ],
       "definitionHe": "חבר ועמית בתפקיד; רק בעזרא ד׳, ז׳.",
@@ -236448,6 +237040,29 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Ps.140.10",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "19RZH",
+              "form": "יְכַסֵּֽ/מוֹ",
+              "lemmaRaw": "3680",
+              "morphRaw": "HVpj3ms/Sp3mp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "19ftV"
+          ],
+          "ketivAlignment": [
+            "19ftV"
+          ]
+        }
+      ],
       "definitionHe": "לפרוש מעטה על דבר ולהסתירו; גם לסלוח על חטא.",
       "definitionEn": "properly, to plump, i.e. fill up hollows; by implication, to cover (for clothing or secrecy)",
       "definitionSource": {
@@ -236708,6 +237323,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "185vz"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Exod.22.26",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "02CvC",
+              "form": "כְסוּת/וֹ֙",
+              "lemmaRaw": "3682",
+              "morphRaw": "HNcfsc/Sp3ms"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "02EYu"
+          ],
+          "ketivAlignment": [
+            "02EYu"
+          ]
         }
       ],
       "definitionHe": "בגד ולבוש; גם הסתרה וכיסוי עיניים בבראשית כ׳, ט״ז.",
@@ -238601,6 +239239,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "387YX"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Neh.1.1",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "16LN3",
+              "form": "כִּסְלֵיו֙",
+              "lemmaRaw": "3691",
+              "morphRaw": "HNp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "16nPh"
+          ],
+          "ketivAlignment": [
+            "16nPh"
+          ]
         }
       ],
       "definitionHe": "החודש התשיעי בלוח העברי (בסביבות נובמבר–דצמבר), נזכר בספרים שאחרי הגלות.",
@@ -246719,6 +247380,29 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Jer.25.7",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "24nu8",
+              "form": "הַכְעִיסֵ֛/נִי",
+              "lemmaRaw": "3707",
+              "morphRaw": "HVhc/Sp1cs"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "24L7y"
+          ],
+          "ketivAlignment": [
+            "24L7y"
+          ]
+        }
+      ],
       "definitionHe": "להתרגז ולהתמרמר; בפיעל ובהפעיל – לגרום רוגז, לעורר את חמת ה׳.",
       "definitionEn": "to trouble; by implication, to grieve, rage, be indignant",
       "definitionSource": {
@@ -249952,6 +250636,50 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "2231Z"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "2Kgs.4.34",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "12J1i",
+              "form": "כַּפָּ֔י/ו",
+              "lemmaRaw": "3709",
+              "morphRaw": "HNcfdc/Sp3ms"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "122Mh"
+          ],
+          "ketivAlignment": [
+            "122Mh"
+          ]
+        },
+        {
+          "verseId": "Ezek.29.7",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "26W3R",
+              "form": "בַ/כַּף֙",
+              "lemmaRaw": "b/3709",
+              "morphRaw": "HRd/Ncfsa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "26by8"
+          ],
+          "ketivAlignment": [
+            "26by8"
+          ]
         }
       ],
       "definitionHe": "החלק השטוח והשקוע של היד, וכן תחתית הרגל; גם כלי שקוע, כגון מחתה קטנה.",
@@ -254024,6 +254752,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "06RTB"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Josh.18.24",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "06rDJ",
+              "form": "הָֽעַמֹּנָ֛ה",
+              "lemmaRaw": "3726",
+              "morphRaw": "HNp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "06RTB"
+          ],
+          "ketivAlignment": [
+            "06RTB"
+          ]
         }
       ],
       "definitionHe": "עיר בנחלת בנימין (יהושע י״ח, כ״ד).",
@@ -261141,6 +261892,29 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Isa.32.15",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "23N8o",
+              "form": "וְ/הַ/כַּרְמֶ֖ל",
+              "lemmaRaw": "c/d/3759",
+              "morphRaw": "HC/Td/Ncmsa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "23X8a"
+          ],
+          "ketivAlignment": [
+            "23X8a"
+          ]
+        }
+      ],
       "definitionHe": "ארץ פורייה, שדה מעובד; גם שיבולים רכות וטריות.",
       "definitionEn": "a planted field (garden, orchard, vineyard or park); by implication, garden produce",
       "definitionSource": {
@@ -267198,6 +267972,29 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Josh.9.7",
+          "variantOrdinal": 2,
+          "words": [
+            {
+              "tokenId": "06NxJ",
+              "form": "אֶֽכְרָת",
+              "lemmaRaw": "3772",
+              "morphRaw": "HVqi1cs"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "06VkB"
+          ],
+          "ketivAlignment": [
+            "06VkB"
+          ]
+        }
+      ],
       "definitionHe": "לחתוך ולגדוע, לקצוץ עצים; בצירוף עם \"ברית\" – לחתום ולקבוע הסכם; בנפעל ובהפעיל – להשמיד ולמחות.",
       "definitionEn": "to cut (off, down or asunder); by implication, to destroy or consume; specifically, to covenant (i.e. make an alliance or bargain, originally by cutting flesh and passing between the pieces)",
       "definitionSource": {
@@ -267486,6 +268283,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "36swV"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "2Sam.20.23",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "10N2F",
+              "form": "הַ/כְּרֵתִ֖י",
+              "lemmaRaw": "d/3774",
+              "morphRaw": "HTd/Ngmsa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "10KjA"
+          ],
+          "ketivAlignment": [
+            "10KjA"
+          ]
         }
       ],
       "definitionHe": "קבוצת לוחמים שהיו משמר הראש של דוד יחד עם הפלתי; כנראה ממוצא כרתים.",
@@ -267956,6 +268776,29 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Ezra.5.12",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "15mxT",
+              "form": "כַּסְדָּאָ֑/ה",
+              "lemmaRaw": "3679",
+              "morphRaw": "ANgmsd/Td"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "15rNM"
+          ],
+          "ketivAlignment": [
+            "15rNM"
+          ]
+        }
+      ],
       "definitionHe": "בארמית: בן לעם הבבלי ששלט בבבל; נבוכדנצר בעזרא ה׳, י״ב.",
       "definitionEn": "",
       "definitionSource": {
@@ -268127,6 +268970,113 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "27rRN"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Dan.2.5",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "27Q2u",
+              "form": "לְ/כַשְׂדָּאֵ֔/י",
+              "lemmaRaw": "l/3779",
+              "morphRaw": "AR/Ngmpa/Sp1cs"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "27MEz"
+          ],
+          "ketivAlignment": [
+            "27MEz"
+          ]
+        },
+        {
+          "verseId": "Dan.2.10",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "27tc4",
+              "form": "כַשְׂדָּאֵ֤/י",
+              "lemmaRaw": "3779",
+              "morphRaw": "ANgmpc/Sp1cs"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "27kwz"
+          ],
+          "ketivAlignment": [
+            "27kwz"
+          ]
+        },
+        {
+          "verseId": "Dan.4.4",
+          "variantOrdinal": 2,
+          "words": [
+            {
+              "tokenId": "277ej",
+              "form": "כַּשְׂדָּאֵ֖/י",
+              "lemmaRaw": "3779",
+              "morphRaw": "ANgmsc/Sp1cs"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "27avL"
+          ],
+          "ketivAlignment": [
+            "27avL"
+          ]
+        },
+        {
+          "verseId": "Dan.5.7",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "27kTA",
+              "form": "כַּשְׂדָּאֵ֖/י",
+              "lemmaRaw": "3779",
+              "morphRaw": "ANgmpc/Sp1cs"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "27FN2"
+          ],
+          "ketivAlignment": [
+            "27FN2"
+          ]
+        },
+        {
+          "verseId": "Dan.5.30",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "27Ade",
+              "form": "כַשְׂדָּאָֽ/ה",
+              "lemmaRaw": "3779",
+              "morphRaw": "ANgmsd/Td"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "27rRN"
+          ],
+          "ketivAlignment": [
+            "27rRN"
+          ]
         }
       ],
       "definitionHe": "בארמית: בן לעם הבבלי, וכן חכם וחוזה כוכבים בחצר מלך בבל.",
@@ -269310,6 +270260,50 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "2Chr.36.17",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "14UwH",
+              "form": "כַּשְׂדִּ֗ים",
+              "lemmaRaw": "3778",
+              "morphRaw": "HNgmpa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "146as"
+          ],
+          "ketivAlignment": [
+            "146as"
+          ]
+        },
+        {
+          "verseId": "Ezek.23.14",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "261kr",
+              "form": "כַשְׂדִּ֔ים",
+              "lemmaRaw": "3778",
+              "morphRaw": "HNgmpa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "2658Y"
+          ],
+          "ketivAlignment": [
+            "2658Y"
+          ]
+        }
+      ],
       "definitionHe": "עם ארמי־בבלי וארצם בדרום בבל; עמם של נבוכדנאצר ומלכי בבל המאוחרים.",
       "definitionEn": "a Kasdite, or descendant of Kesed; by implication, a Chaldaean (as if so descended); also an astrologer (as if proverbial of that people",
       "definitionSource": {
@@ -270403,6 +271397,50 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Nah.3.3",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "34AXb",
+              "form": "וְ/כָשְׁל֖וּ",
+              "lemmaRaw": "c/3782",
+              "morphRaw": "HC/Vqp3cp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "34F88"
+          ],
+          "ketivAlignment": [
+            "34F88"
+          ]
+        },
+        {
+          "verseId": "Prov.4.16",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "20UCh",
+              "form": "יַכְשִֽׁילוּ",
+              "lemmaRaw": "3782",
+              "morphRaw": "HVhi3mp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "201pD"
+          ],
+          "ketivAlignment": [
+            "201pD"
+          ]
+        }
+      ],
       "definitionHe": "למעוד ולהתנודד, ליפול; גם להיחלש ולקרוס.",
       "definitionEn": "to totter or waver (through weakness of the legs, especially the ankle); by implication, to falter, stumble, faint or fall",
       "definitionSource": {
@@ -270944,6 +271982,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "17UWF"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Eccl.10.10",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "212fr",
+              "form": "הַכְשֵׁ֖ר",
+              "lemmaRaw": "3787",
+              "morphRaw": "HVhc"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "21jhu"
+          ],
+          "ketivAlignment": [
+            "21jhu"
+          ]
         }
       ],
       "definitionHe": "להצליח, להיות ראוי ומתאים; לשון מאוחרת.",
@@ -274260,6 +275321,50 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Ezek.24.2",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "26MW7",
+              "form": "כְּתָב",
+              "lemmaRaw": "3789",
+              "morphRaw": "HVqv2ms"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "26GEL"
+          ],
+          "ketivAlignment": [
+            "26GEL"
+          ]
+        },
+        {
+          "verseId": "Hos.8.12",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "28u6Y",
+              "form": "אֶ֨כְתָּב",
+              "lemmaRaw": "3789",
+              "morphRaw": "HVqi1cs"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "28Pv9"
+          ],
+          "ketivAlignment": [
+            "28Pv9"
+          ]
+        }
+      ],
       "definitionHe": "לרשום אותיות, לחרוט ולתעד; גם לרשום בספר המפקד ולמנות.",
       "definitionEn": "to grave, by implication, to write (describe, inscribe, prescribe, subscribe)",
       "definitionSource": {
@@ -275193,6 +276298,50 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "04ns6"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Ezek.27.6",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "26NiH",
+              "form": "כִּתִּיִּֽים",
+              "lemmaRaw": "3794",
+              "morphRaw": "HNgmpa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "26tm1"
+          ],
+          "ketivAlignment": [
+            "26tm1"
+          ]
+        },
+        {
+          "verseId": "Isa.23.12",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "23p6Q",
+              "form": "כִּתִּים֙",
+              "lemmaRaw": "3794",
+              "morphRaw": "HNp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "23Qpi"
+          ],
+          "ketivAlignment": [
+            "23Qpi"
+          ]
         }
       ],
       "definitionHe": "יושבי קפריסין, ובהשאלה תושבי איי הים שבמערב; תמיד ברבים.",

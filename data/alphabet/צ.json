@@ -11,7 +11,7 @@
   "limitations": [
     "Attested MorphHB Strong references only; not a complete dictionary of unattested lexemes",
     "Unmapped or genuinely ambiguous Strong references cannot be assigned to an initial letter",
-    "Qere alternatives excluded pending explicit Ketiv-Qere alignment",
+    "Qere alternatives are stored as qereVariants under the entry of their lemma (with the Ketiv tokenIds they replace when the alignment is 1:1); they are not occurrences and take no tokenPosition",
     "Machine lexicon joins and headwords are not independently scholarly reviewed"
   ],
   "entryCount": 302,
@@ -163,6 +163,50 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "20h7b"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "2Kgs.18.27",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "1247T",
+              "form": "צוֹאָתָ֗/ם",
+              "lemmaRaw": "6675",
+              "morphRaw": "HNcfsc/Sp3mp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "12Zna"
+          ],
+          "ketivAlignment": [
+            "12Zna"
+          ]
+        },
+        {
+          "verseId": "Isa.36.12",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "233dV",
+              "form": "צוֹאָתָ֗/ם",
+              "lemmaRaw": "6675",
+              "morphRaw": "HNcfsc/Sp3mp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "23r46"
+          ],
+          "ketivAlignment": [
+            "23r46"
+          ]
         }
       ],
       "definitionHe": "לכלוך וטינופת; בהשאלה טומאה מוסרית, כמו בישעיהו על רחיצת בנות ציון.",
@@ -7910,6 +7954,29 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Ps.148.2",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "19Hac",
+              "form": "צְבָאָֽי/ו",
+              "lemmaRaw": "6635 a",
+              "morphRaw": "HNcbpc/Sp3ms"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "19ohp"
+          ],
+          "ketivAlignment": [
+            "19ohp"
+          ]
+        }
+      ],
       "definitionHe": "חיל של לוחמים, מערכה ומלחמה; גם שירות ועבודה מוטלת, כמו עבודת הלויים.",
       "definitionEn": "a mass of persons (or figuratively, things), especially reg. organized for war (an army); by implication, a campaign, literally or figuratively (specifically, hardship, worship)",
       "definitionSource": {
@@ -11975,6 +12042,25 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "2Kgs.19.31",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "12kTe",
+              "form": "צְבָא֖וֹת",
+              "lemmaRaw": "6635 b",
+              "morphRaw": "HNcbpa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [],
+          "ketivAlignment": null
+        }
+      ],
       "definitionHe": "בצירוף שם ה׳ ככינוי לאלוהים כאדון ההמונים והחילות, בשמיים ובארץ.",
       "definitionEn": "a mass of persons (or figuratively, things), especially reg. organized for war (an army); by implication, a campaign, literally or figuratively (specifically, hardship, worship)",
       "definitionSource": {
@@ -13466,6 +13552,71 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "28wDc"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Deut.29.22",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "05A35",
+              "form": "וּ/צְבוֹיִ֔ם",
+              "lemmaRaw": "c/6636",
+              "morphRaw": "HC/Np"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "05J3v"
+          ],
+          "ketivAlignment": [
+            "05J3v"
+          ]
+        },
+        {
+          "verseId": "Gen.14.2",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "01kJL",
+              "form": "צְבוֹיִ֔ים",
+              "lemmaRaw": "6636",
+              "morphRaw": "HNp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "01gUj"
+          ],
+          "ketivAlignment": [
+            "01gUj"
+          ]
+        },
+        {
+          "verseId": "Gen.14.8",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "01Jqs",
+              "form": "צְבוֹיִ֔ם",
+              "lemmaRaw": "6636",
+              "morphRaw": "HNp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "01UUW"
+          ],
+          "ketivAlignment": [
+            "01UUW"
+          ]
         }
       ],
       "definitionHe": "אחת מערי הכיכר שנהפכו יחד עם סדום ועמורה.",
@@ -23746,6 +23897,50 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Ezek.18.24",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "26M3A",
+              "form": "צִדְקֹתָ֤י/ו",
+              "lemmaRaw": "6666",
+              "morphRaw": "HNcfpc/Sp3ms"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "26xzK"
+          ],
+          "ketivAlignment": [
+            "26xzK"
+          ]
+        },
+        {
+          "verseId": "Ezek.33.13",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "26Aca",
+              "form": "צִדְקֹתָי/ו֙",
+              "lemmaRaw": "6666",
+              "morphRaw": "HNcfpc/Sp3ms"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "26CQq"
+          ],
+          "ketivAlignment": [
+            "26CQq"
+          ]
+        }
+      ],
       "definitionHe": "מעשה ישר ומידת הגינות של אדם; גם חסד, נאמנות ותשועה שאלוהים עושה עם עמו.",
       "definitionEn": "rightness (abstractly), subjectively (rectitude), objectively (justice), morally (virtue) or figuratively (prosperity)",
       "definitionSource": {
@@ -25113,6 +25308,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "244tT"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Jer.50.11",
+          "variantOrdinal": 4,
+          "words": [
+            {
+              "tokenId": "24EJj",
+              "form": "וְ/תִצְהֲל֖וּ",
+              "lemmaRaw": "c/6670 a",
+              "morphRaw": "HC/Vqi2mp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "244tT"
+          ],
+          "ketivAlignment": [
+            "244tT"
+          ]
         }
       ],
       "definitionHe": "לקרוא בקול רם בשמחה ולשיר בקול; גם קולו של סוס המבקש סוסה.",
@@ -34228,6 +34446,71 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "2Kgs.16.15",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "12zJN",
+              "form": "וַ/יְצַוֶּ֣ה",
+              "lemmaRaw": "c/6680",
+              "morphRaw": "HC/Vpw3ms"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "12yDf"
+          ],
+          "ketivAlignment": [
+            "12yDf"
+          ]
+        },
+        {
+          "verseId": "Ezra.8.17",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "15D5E",
+              "form": "וָ/אֲצַוֶּ֤ה",
+              "lemmaRaw": "c/6680",
+              "morphRaw": "HC/Vpw1cs"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "15Pym"
+          ],
+          "ketivAlignment": [
+            "15Pym"
+          ]
+        },
+        {
+          "verseId": "Judg.21.20",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "07VKr",
+              "form": "וַ/יְצַוּ֕וּ",
+              "lemmaRaw": "c/6680",
+              "morphRaw": "HC/Vpw3mp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "07St2"
+          ],
+          "ketivAlignment": [
+            "07St2"
+          ]
+        }
+      ],
       "definitionHe": "לתת פקודה ולהורות, להטיל משימה; גם למנות לתפקיד ולהזהיר.",
       "definitionEn": "(intensively) to constitute, enjoin",
       "definitionSource": {
@@ -35713,6 +35996,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "09JSM"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "1Chr.6.20",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "13896",
+              "form": "צוּף֙",
+              "lemmaRaw": "6689",
+              "morphRaw": "HNp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "13vE1"
+          ],
+          "ketivAlignment": [
+            "13vE1"
+          ]
         }
       ],
       "definitionHe": "אביו הקדמון של אלקנה מבני אפרים, מאבות שמואל הנביא; גם שם הארץ שאליה הגיע שאול בחיפוש האתונות.",
@@ -38491,6 +38797,29 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Ps.49.15",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "19T67",
+              "form": "וְ֭/צוּרָ/ם",
+              "lemmaRaw": "c/6697",
+              "morphRaw": "HC/Ncmsc/Sp3mp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "19wi9"
+          ],
+          "ketivAlignment": [
+            "19wi9"
+          ]
+        }
+      ],
       "definitionHe": "סלע גדול וקשה, מצוק; בהשאלה כינוי לאלוהים כמגן ומבטח.",
       "definitionEn": "properly, a cliff (or sharp rock, as compressed); generally, a rock or boulder; figuratively, a refuge; also an edge (as precipitous)",
       "definitionSource": {
@@ -38826,6 +39155,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "261C4"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Ezek.43.11",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "26eP8",
+              "form": "צ֨וּרֹתָ֤י/ו",
+              "lemmaRaw": "6699",
+              "morphRaw": "HNcfpc/Sp3ms"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "26WVg"
+          ],
+          "ketivAlignment": [
+            "26WVg"
+          ]
         }
       ],
       "definitionHe": "תבנית ומבנה, דמותו ותכניתו של הבית בחזון יחזקאל.",
@@ -39594,6 +39946,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "26WEx"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Neh.4.7",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "16j2a",
+              "form": "בַּ/צְּחִיחִ֑ים",
+              "lemmaRaw": "b/6706",
+              "morphRaw": "HRd/Ncmpa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "16w2r"
+          ],
+          "ketivAlignment": [
+            "16w2r"
+          ]
         }
       ],
       "definitionHe": "משטח חשוף ויבש הנתון לשמש, כגון סלע חלק.",
@@ -40418,6 +40793,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "01WPy"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "1Chr.4.7",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "13aWe",
+              "form": "וְ/צֹ֖חַר",
+              "lemmaRaw": "c/6714",
+              "morphRaw": "HC/Np"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "138LK"
+          ],
+          "ketivAlignment": [
+            "138LK"
+          ]
         }
       ],
       "definitionHe": "אביו של עפרון החתי; גם בנו של שמעון, ושם איש בבני יהודה.",
@@ -41690,6 +42088,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "19A59"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Gen.27.3",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "01ydd",
+              "form": "צָֽיִד",
+              "lemmaRaw": "6720",
+              "morphRaw": "HNcbsa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "01dHk"
+          ],
+          "ketivAlignment": [
+            "01dHk"
+          ]
         }
       ],
       "definitionHe": "מזון לדרך או למסע, כמו שנתנו לאחי יוסף.",
@@ -49013,6 +49434,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "07hNP"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Judg.7.13",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "07vwy",
+              "form": "צְלִ֜יל",
+              "lemmaRaw": "6742",
+              "morphRaw": "HNcmsc"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "07hNP"
+          ],
+          "ketivAlignment": [
+            "07hNP"
+          ]
         }
       ],
       "definitionHe": "ככר לחם עגולה או עוגה, בחלום המדייני על צבא גדעון; משמעות המילה אינה ודאית.",
@@ -57569,6 +58013,29 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Isa.62.3",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "23xrM",
+              "form": "וּ/צְנִ֥יף",
+              "lemmaRaw": "c/6797",
+              "morphRaw": "HC/Ncbsc"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "232Hk"
+          ],
+          "ketivAlignment": [
+            "232Hk"
+          ]
+        }
+      ],
       "definitionHe": "כיסוי ראש מגולגל, מצנפת או מטפחת ראש, כגון של הכוהן הגדול בזכריה.",
       "definitionEn": "a head-dress (i.e. piece of cloth wrapped around)",
       "definitionSource": {
@@ -59319,6 +59786,50 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Jer.14.3",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "24rN2",
+              "form": "צְעִירֵי/הֶ֖ם",
+              "lemmaRaw": "6810",
+              "morphRaw": "HAampc/Sp3mp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "24nVn"
+          ],
+          "ketivAlignment": [
+            "24nVn"
+          ]
+        },
+        {
+          "verseId": "Jer.48.4",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "24zaA",
+              "form": "צְעִירֶֽי/הָ",
+              "lemmaRaw": "6810",
+              "morphRaw": "HAampc/Sp3fs"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "24qG7"
+          ],
+          "ketivAlignment": [
+            "24qG7"
+          ]
+        }
+      ],
       "definitionHe": "קטן בשנים או במעמד, הבן הקטן במשפחה; גם חסר חשיבות ושפל.",
       "definitionEn": "little; (in number) few; (in age) young, (in value) ignoble",
       "definitionSource": {
@@ -59790,6 +60301,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "077rm"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Judg.4.11",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "07aFY",
+              "form": "בְּ/צַעֲנַנִּ֖ים",
+              "lemmaRaw": "b/6815",
+              "morphRaw": "HR/Np"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "077rm"
+          ],
+          "ketivAlignment": [
+            "077rm"
+          ]
         }
       ],
       "definitionHe": "מקום על גבול נפתלי ליד קדש, שבו נטה חבר הקיני את אהלו.",
@@ -61981,6 +62515,50 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "224Yz"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Isa.56.10",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "237Pb",
+              "form": "צֹפָ֞י/ו",
+              "lemmaRaw": "6822",
+              "morphRaw": "HVqrmpc/Sp3ms"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "23va8"
+          ],
+          "ketivAlignment": [
+            "23va8"
+          ]
+        },
+        {
+          "verseId": "Job.15.22",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "18Ade",
+              "form": "וְ/צָפ֖וּי",
+              "lemmaRaw": "c/6822",
+              "morphRaw": "HC/Vqsmsa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "18rRN"
+          ],
+          "ketivAlignment": [
+            "18rRN"
+          ]
         }
       ],
       "definitionHe": "להביט מרחוק ולהשגיח, לעמוד על המשמר; כשם עצם השומר הניצב על החומה.",
@@ -66903,6 +67481,29 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Ezek.4.15",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "267vQ",
+              "form": "צְפִיעֵ֣י",
+              "lemmaRaw": "6832",
+              "morphRaw": "HNcmpc"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "26DK9"
+          ],
+          "ketivAlignment": [
+            "26DK9"
+          ]
+        }
+      ],
       "definitionHe": "גללי בקר, שה׳ התיר ליחזקאל לאפות עליהם את לחמו במקום צואת אדם.",
       "definitionEn": "excrement (as protruded)",
       "definitionSource": {
@@ -67869,6 +68470,71 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "22CGY"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Prov.2.7",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "20GpK",
+              "form": "יִצְפֹּ֣ן",
+              "lemmaRaw": "6845",
+              "morphRaw": "HVqi3ms"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "208GY"
+          ],
+          "ketivAlignment": [
+            "208GY"
+          ]
+        },
+        {
+          "verseId": "Ps.17.14",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "19oGS",
+              "form": "וּֽ/צְפוּנְ/ךָ֮",
+              "lemmaRaw": "c/6845",
+              "morphRaw": "HC/Vqsmsc/Sp2ms"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "19sRx"
+          ],
+          "ketivAlignment": [
+            "19sRx"
+          ]
+        },
+        {
+          "verseId": "Ps.56.7",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "19Djm",
+              "form": "יִצְפּ֗וֹנוּ",
+              "lemmaRaw": "6845",
+              "morphRaw": "HVqi3mp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "195bN"
+          ],
+          "ketivAlignment": [
+            "195bN"
+          ]
         }
       ],
       "definitionHe": "להסתיר ולשמור באוצר, לגנוז; גם לארוב בסתר.",
@@ -77059,6 +77725,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "38hh3"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Ps.26.2",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "196Zy",
+              "form": "צָרְפָ֖/ה",
+              "lemmaRaw": "6884",
+              "morphRaw": "HVqv2ms/Sh"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "19VL7"
+          ],
+          "ketivAlignment": [
+            "19VL7"
+          ]
         }
       ],
       "definitionHe": "להתיך מתכת ולזקק אותה מסיגים; בהשאלה לבחון ולטהר את האדם.",

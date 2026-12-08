@@ -20,7 +20,7 @@
 </div>
 <div class="notice"><strong>על הפירושים:</strong> בערכים שבהם הושלמה בדיקת המקורות מוצגים פירושים עבריים שנבדקו מול מילוני Strong ו־BDB, עם קישורים למקורות ותקציר באנגלית. הפירושים ממתינים לאישור עריכתי. העבודה על יתר הערכים נמשכת בהדרגה. הנתונים המילוניים וההיקרויות הופקו אוטומטית ועוברים בקרת איכות.</div>
 </main>
-<footer>מקורות: Open Scriptures MorphHB ו־HebrewLexicon (CC BY 4.0). המידע כולל את הכתיב/הטוקנים הקיימים במאגר; קרי חלופי אינו כלול. <a href="https://github.com/elfifo4/bible-concordance">קוד ומקורות ב־GitHub</a></footer>
+<footer>מקורות: Open Scriptures MorphHB ו־HebrewLexicon (CC BY 4.0). המידע כולל את הכתיב/הטוקנים הקיימים במאגר; הקרי מוצג ליד מילת הכתיב שהוא מחליף, ואינו נספר כהיקרות. <a href="https://github.com/elfifo4/bible-concordance">קוד ומקורות ב־GitHub</a></footer>
 <script>
 "use strict";
 const letters=[..."אבגדהוזחטיכלמנסעפצקרשת"], tabs=document.getElementById("tabs"),words=document.getElementById("words"),details=document.getElementById("details"),status=document.getElementById("status"),stats=document.getElementById("stats"),search=document.getElementById("search"),wordPager=document.getElementById("wordPager");
@@ -264,6 +264,7 @@ function compareOccurrences(a,b){
   for(let i=0;i<x.length;i++)if(x[i]!==y[i])return x[i]-y[i];
   return 0;
 }
+function qereLabel(v){const words=(v.words||[]).map(w=>String(w.form||"").replace(/\//g,"")).join(" ");return words?"קרי: "+words:"כתיב ולא קרי (המילה אינה נקראת)";}
 function renderDetails(){
   const renderId=++verseRenderId;
   clear(details);
@@ -306,14 +307,21 @@ function renderDetails(){
   details.append(node("h3","היקרויות במקרא"));
   const list=node("div");details.append(list);
   const arr=[...(shard.occurrences||[])].sort(compareOccurrences),pages=Math.max(1,Math.ceil(arr.length/occSize));
+  const qereByKetiv=new Map(),own=new Set((shard.occurrences||[]).map(o=>o.tokenId)),qereOnly=[];
+  (shard.qereVariants||[]).forEach(v=>{const span=(v.ketivSpan||[]).filter(id=>own.has(id));span.forEach(id=>{if(!qereByKetiv.has(id))qereByKetiv.set(id,[]);qereByKetiv.get(id).push(v);});if(!span.length)qereOnly.push(v);});
   arr.slice(occPage*occSize,(occPage+1)*occSize).forEach(o=>{
     const item=node("div");item.className="occ";
     item.append(node("div",hebrewVerseRef(o.verseId),"ref"));
     const verse=node("div","טוען פסוק מספריא…","verse verse-pending");
     item.append(verse,node("div",`מיקום ${o.tokenPosition} בפסוק · ${o.readingType==="ketiv"?"כתיב":"נוסח רגיל"}`,"small"));
+    (qereByKetiv.get(o.tokenId)||[]).forEach(v=>item.append(node("div",qereLabel(v),"small qere")));
     list.append(item);
     renderVerse(o,verse,renderId,e.headword,e.strongNumber);
   });
+  if(qereOnly.length){
+    details.append(node("h3","בקרי בלבד"),node("p","קריאות קרי של ערך זה, שהכתיב שלהן הוא מילה אחרת. אינן נספרות כהיקרויות.","small"));
+    qereOnly.forEach(v=>{const item=node("div");item.className="occ";item.append(node("div",hebrewVerseRef(v.verseId),"ref"),node("div",qereLabel(v),"small qere"));details.append(item);});
+  }
   const p=node("div");p.className="pager";details.append(p);
   pager(p,occPage,pages,n=>{occPage=n;renderDetails();details.scrollIntoView({behavior:"smooth",block:"start"});});
 }

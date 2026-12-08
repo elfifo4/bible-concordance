@@ -108,19 +108,38 @@ def iter_tokens(path, revision, stats=None):
 def iter_qere_variants(path, revision):
     """Preserve Qere alternatives as verse-anchored variants, not extra written tokens.
 
-    This does not claim word-to-word Ketiv alignment.
+    Each record keeps the Qere words with their own MorphHB ids, and ketivSpan: the ids of the
+    run of x-ketiv written words directly before the variant note (MorphHB writes the Ketiv,
+    then <note type="variant"><rdg type="x-qere">). ketivAlignment lists, per Qere word, the
+    Ketiv tokenId it replaces, and only when the span and the reading have the same number of
+    words (1:1); otherwise it is null and no word-to-word pairing is claimed.
     """
     verse = None
     ordinal = 0
+    note_depth = 0
+    run = []
     for event, element in ET.iterparse(path, events=("start", "end")):
         tag = local_name(element.tag)
-        if event == "start" and tag == "verse":
-            if element.get("eID"):
-                verse = None
+        if event == "start":
+            if tag == "verse":
+                if element.get("eID"):
+                    verse = None
+                else:
+                    verse = element.get("osisID") or element.get("sID")
+                    ordinal = 0
+                run = []
+            elif tag == "note":
+                note_depth += 1
+            continue
+        if tag == "w" and note_depth == 0:
+            if element.get("type") == "x-ketiv":
+                run.append(element.get("id"))
             else:
-                verse = element.get("osisID") or element.get("sID")
-                ordinal = 0
-        elif event == "end" and tag == "note" and element.get("type") == "variant":
+                run = []
+        elif tag == "note":
+            note_depth -= 1
+            if element.get("type") != "variant":
+                continue
             readings = [
                 rdg for rdg in element.iter()
                 if local_name(rdg.tag) == "rdg" and rdg.get("type") == "x-qere"
@@ -128,18 +147,22 @@ def iter_qere_variants(path, revision):
             for reading in readings:
                 ordinal += 1
                 words = [
-                    {"form": "".join(w.itertext()), "lemmaRaw": w.get("lemma"),
+                    {"tokenId": w.get("id"), "form": "".join(w.itertext()), "lemmaRaw": w.get("lemma"),
                      "morphRaw": w.get("morph")}
                     for w in reading.iter() if local_name(w.tag) == "w"
                 ]
                 if not verse:
                     raise ValueError(f"{path}: unanchored qere reading")
+                span = list(run)
                 yield {"verseId": verse, "variantOrdinal": ordinal, "readingType": "qere",
-                       "words": words, "ketivAlignment": None,
+                       "words": words, "ketivSpan": span,
+                       "ketivAlignment": span if span and len(span) == len(words) else None,
                        "source": {"dataset": "openscriptures/morphhb", "revision": revision}}
+            run = []
             element.clear()
-        elif event == "end" and tag == "verse" and not element.get("sID"):
+        elif tag == "verse" and not element.get("sID"):
             verse = None
+
 
 def run(input_dir, output_path, revision, expected_books=39, qere_output=None):
     if not SHA.fullmatch(revision):

@@ -11,7 +11,7 @@
   "limitations": [
     "Attested MorphHB Strong references only; not a complete dictionary of unattested lexemes",
     "Unmapped or genuinely ambiguous Strong references cannot be assigned to an initial letter",
-    "Qere alternatives excluded pending explicit Ketiv-Qere alignment",
+    "Qere alternatives are stored as qereVariants under the entry of their lemma (with the Ketiv tokenIds they replace when the alignment is 1:1); they are not occurrences and take no tokenPosition",
     "Machine lexicon joins and headwords are not independently scholarly reviewed"
   ],
   "entryCount": 366,
@@ -1933,6 +1933,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "264L5"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Ezek.31.5",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "26u4x",
+              "form": "פֹארֹתָ֛י/ו",
+              "lemmaRaw": "6288 a",
+              "morphRaw": "HNcfpc/Sp3ms"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "26YhB"
+          ],
+          "ketivAlignment": [
+            "26YhB"
+          ]
         }
       ],
       "definitionHe": "ענף או זמורה עם עלווה, כמו בענפי הארז במשל של יחזקאל.",
@@ -13418,6 +13441,29 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Prov.15.14",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "204qd",
+              "form": "וּ/פִ֥י",
+              "lemmaRaw": "c/6310",
+              "morphRaw": "HC/Ncmsc"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "20gKV"
+          ],
+          "ketivAlignment": [
+            "20gKV"
+          ]
+        }
+      ],
       "definitionHe": "איבר הדיבור והאכילה בפני האדם; במשמעות מושאלת — חדה של חרב, ציווי או דיבור.",
       "definitionEn": "the mouth (as the means of blowing), whether literal or figurative (particularly speech); specifically edge, portion or side; adverbially (with preposition) according to",
       "definitionSource": {
@@ -17316,6 +17362,29 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "2Sam.18.8",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "10YV4",
+              "form": "נָפֹ֖צֶת",
+              "lemmaRaw": "6327 a",
+              "morphRaw": "HVNsfsa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "10Ph4"
+          ],
+          "ketivAlignment": [
+            "10Ph4"
+          ]
+        }
+      ],
       "definitionHe": "להתבדר ולהתפרס לכל עבר; בהפעיל — לגרום לעם או לצבא להיפרד ולברוח.",
       "definitionEn": "to dash in pieces, literally or figuratively (especially to disperse)",
       "definitionSource": {
@@ -18255,6 +18324,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "39bvs"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Jer.50.11",
+          "variantOrdinal": 3,
+          "words": [
+            {
+              "tokenId": "24zT5",
+              "form": "תָפ֨וּשׁוּ֙",
+              "lemmaRaw": "6335 a",
+              "morphRaw": "HVqi2mp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "247M5"
+          ],
+          "ketivAlignment": [
+            "247M5"
+          ]
         }
       ],
       "definitionHe": "כנראה לקפוץ ולדהור בעוז, כמו פרשי הכשדים בחבקוק א׳.",
@@ -20692,6 +20784,29 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Job.40.17",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "18SUy",
+              "form": "פַחֲדָ֣י/ו",
+              "lemmaRaw": "6344",
+              "morphRaw": "HNcmdc/Sp3ms"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "18RVq"
+          ],
+          "ketivAlignment": [
+            "18RVq"
+          ]
+        }
+      ],
       "definitionHe": "איבר בגוף החיה, כנראה האשך או הירך, בתיאור הבהמות באיוב מ׳.",
       "definitionEn": "a testicle (as a cause of shame akin to fear)",
       "definitionSource": {
@@ -22947,6 +23062,29 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "1Chr.9.33",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "13oGq",
+              "form": "פְּטוּרִ֑ים",
+              "lemmaRaw": "6362",
+              "morphRaw": "HVqsmpa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "13tFR"
+          ],
+          "ketivAlignment": [
+            "13tFR"
+          ]
+        }
+      ],
       "definitionHe": "לחמוק ולהימלט, כמו דוד מפני שאול; בהפעיל — לפתוח שפתיים בלעג.",
       "definitionEn": "to cleave or burst through, i.e. (causatively) to emit, whether literal or figurative (gape)",
       "definitionSource": {
@@ -23310,6 +23448,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "277rm"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Dan.3.21",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "27aFY",
+              "form": "פַּטְּשֵׁי/ה֔וֹן",
+              "lemmaRaw": "6361",
+              "morphRaw": "ANcmpc/Sp3mp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "277rm"
+          ],
+          "ketivAlignment": [
+            "277rm"
+          ]
         }
       ],
       "definitionHe": "בארמית: פריט לבוש, כנראה מעיל או כותונת, המופיע בדניאל ג׳; משמעותו אינה ודאית.",
@@ -26513,6 +26674,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "19DeV"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Ps.139.6",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "193jA",
+              "form": "פְּלִ֣יאָֽה",
+              "lemmaRaw": "6383",
+              "morphRaw": "HAafsa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "19DeV"
+          ],
+          "ketivAlignment": [
+            "19DeV"
+          ]
         }
       ],
       "definitionHe": "בלתי מובן ומדהים; כך אמר מלאך ה׳ על שמו כשנשאל על ידי מנוח.",
@@ -33979,6 +34163,29 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Mic.1.10",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "33aMT",
+              "form": "הִתְפַּלָּֽשִׁי",
+              "lemmaRaw": "6428",
+              "morphRaw": "HVtv2fs"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "33C32"
+          ],
+          "ketivAlignment": [
+            "33C32"
+          ]
+        }
+      ],
       "definitionHe": "להתגלגל באבק או באפר כמנהג אבלים.",
       "definitionEn": "to roll (in dust)",
       "definitionSource": {
@@ -38243,6 +38450,58 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "366JA"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "1Chr.14.10",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "13XTu",
+              "form": "פְּלִשְׁתִּ֔ים",
+              "lemmaRaw": "6430",
+              "morphRaw": "HNgmpa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "13ugU"
+          ],
+          "ketivAlignment": [
+            "13ugU"
+          ]
+        },
+        {
+          "verseId": "2Sam.21.12",
+          "variantOrdinal": 2,
+          "words": [
+            {
+              "tokenId": "10gnL",
+              "form": "שָׁ֨מָּ/ה֙",
+              "lemmaRaw": "8033",
+              "morphRaw": "HD/Sd"
+            },
+            {
+              "tokenId": "10u2Q",
+              "form": "פְּלִשְׁתִּ֔ים",
+              "lemmaRaw": "6430",
+              "morphRaw": "HNgmpa"
+            }
+          ],
+          "matchedWords": [
+            1
+          ],
+          "ketivSpan": [
+            "10nn6",
+            "10srQ"
+          ],
+          "ketivAlignment": [
+            "10nn6",
+            "10srQ"
+          ]
         }
       ],
       "definitionHe": "בן עם הים שישב בחוף הדרומי של כנען, אויבם התמידי של ישראל בימי השופטים, שאול ודוד.",
@@ -73155,6 +73414,29 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "1Chr.8.25",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "13KVb",
+              "form": "וּ/פְנוּאֵ֖ל",
+              "lemmaRaw": "c/6439",
+              "morphRaw": "HC/Np"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "13NSu"
+          ],
+          "ketivAlignment": [
+            "13NSu"
+          ]
+        }
+      ],
       "definitionHe": "מקום ממזרח לירדן ליד נחל יבוק שבו נאבק יעקב; וגם שם של שני אנשים מיהודה ומבנימין.",
       "definitionEn": "Penuel or Peniel, a place East of Jordan; also (as Penuel) the name of two Israelites",
       "definitionSource": {
@@ -74050,6 +74332,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "20Xn7"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Prov.3.15",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "20w1U",
+              "form": "מִ/פְּנִינִ֑ים",
+              "lemmaRaw": "m/6443",
+              "morphRaw": "HR/Ncbpa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "20brh"
+          ],
+          "ketivAlignment": [
+            "20brh"
+          ]
         }
       ],
       "definitionHe": "כנראה אבני ים יקרות כמו אלמוגים או מרגליות, שחכמה יקרה מהן.",
@@ -82272,6 +82577,29 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Isa.49.13",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "23ruf",
+              "form": "וּ/פִצְח֥וּ",
+              "lemmaRaw": "c/6476",
+              "morphRaw": "HC/Vqv2mp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "23VKZ"
+          ],
+          "ketivAlignment": [
+            "23VKZ"
+          ]
+        }
+      ],
       "definitionHe": "לפרוץ בקול רנה ושירה; ובפיעל — לשבור עצמות.",
       "definitionEn": "to break out (in joyful sound)",
       "definitionSource": {
@@ -87460,6 +87788,29 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "2Kgs.12.12",
+          "variantOrdinal": 2,
+          "words": [
+            {
+              "tokenId": "124Hh",
+              "form": "הַ/מֻּפְקָדִ֖ים",
+              "lemmaRaw": "d/6485 a",
+              "morphRaw": "HTd/VHsmpa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "12BE6"
+          ],
+          "ketivAlignment": [
+            "12BE6"
+          ]
+        }
+      ],
       "definitionHe": "לשים לב ולטפל, לבקר בחסד או בעונש; למנות, לספור ולהטיל תפקיד.",
       "definitionEn": "to visit (with friendly or hostile intent); by analogy, to oversee, muster, charge, care for, miss, deposit, etc.",
       "definitionSource": {
@@ -89047,6 +89398,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "38jVW"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Dan.9.18",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "27wcG",
+              "form": "פְּקַ֣ח",
+              "lemmaRaw": "6491",
+              "morphRaw": "HVqv2ms"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "27bD6"
+          ],
+          "ketivAlignment": [
+            "27bD6"
+          ]
         }
       ],
       "definitionHe": "לפתוח את העיניים או האוזניים כדי לראות או לשמוע; ובנפעל — להיפתח.",
@@ -94854,6 +95228,29 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Hab.3.14",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "35uf4",
+              "form": "פְּרָזָ֔י/ו",
+              "lemmaRaw": "6518",
+              "morphRaw": "HNcmpc/Sp3ms"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "35emQ"
+          ],
+          "ketivAlignment": [
+            "35emQ"
+          ]
+        }
+      ],
       "definitionHe": "כנראה לוחמים או מנהיגים; בחבקוק ג׳ הנוסח והמשמעות מסופקים.",
       "definitionEn": "a chieftain",
       "definitionSource": {
@@ -95147,6 +95544,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "17N17"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Esth.9.19",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "173Nb",
+              "form": "הַ/פְּרָזִ֗ים",
+              "lemmaRaw": "d/6521",
+              "morphRaw": "HTd/Ncmpa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "17N17"
+          ],
+          "ketivAlignment": [
+            "17N17"
+          ]
         }
       ],
       "definitionHe": "תושב כפר פתוח שאין לו חומה.",
@@ -100946,6 +101366,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "27pNa"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Dan.6.29",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "27xdk",
+              "form": "פָּרְסָאָֽ/ה",
+              "lemmaRaw": "6543",
+              "morphRaw": "ANgmsd/Td"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "27pNa"
+          ],
+          "ketivAlignment": [
+            "27pNa"
+          ]
         }
       ],
       "definitionHe": "בארמית: מי שמתייחס לאנשי הממלכה שהחליפה את בבל, כמו כורש בדניאל ו׳.",
@@ -107178,6 +107621,33 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Neh.2.13",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "16Nq4",
+              "form": "הֵ֣ם",
+              "lemmaRaw": "1992",
+              "morphRaw": "HPp3mp"
+            },
+            {
+              "tokenId": "16rZH",
+              "form": "פְּרוּצִ֔ים",
+              "lemmaRaw": "6555",
+              "morphRaw": "HVqsmpa"
+            }
+          ],
+          "matchedWords": [
+            1
+          ],
+          "ketivSpan": [
+            "16pXi"
+          ],
+          "ketivAlignment": null
+        }
+      ],
       "definitionHe": "לשבור גדר או חומה ולעבור דרכה בכוח; גם להתרבות ולהתפשט.",
       "definitionEn": "to break out (in many applications, direct and indirect, literal and figurative)",
       "definitionSource": {
@@ -112530,6 +113000,25 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "2Sam.8.3",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "10dp9",
+              "form": "פְּרָֽת",
+              "lemmaRaw": "6578",
+              "morphRaw": "HNp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [],
+          "ketivAlignment": null
+        }
+      ],
       "definitionHe": "הנהר הגדול בצפון־מזרח, גבול ארץ ישראל המובטחת ומקור המים בבבל.",
       "definitionEn": "Perath (i.e. Euphrates), a river of the East",
       "definitionSource": {
@@ -116891,6 +117380,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "27jsc"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Dan.5.8",
+          "variantOrdinal": 2,
+          "words": [
+            {
+              "tokenId": "27BK2",
+              "form": "וּ/פִשְׁרֵ֖/הּ",
+              "lemmaRaw": "c/6591",
+              "morphRaw": "AC/Ncmsd/Sp3ms"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "27FoN"
+          ],
+          "ketivAlignment": [
+            "27FoN"
+          ]
         }
       ],
       "definitionHe": "בארמית: ההסבר של חלום או כתובת, כמו מה שדניאל מסר למלך.",
@@ -121451,6 +121963,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "383Kp"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Isa.52.2",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "238eG",
+              "form": "הִֽתְפַּתְּחִי֙",
+              "lemmaRaw": "6605 a",
+              "morphRaw": "HVtv2fs"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "23125"
+          ],
+          "ketivAlignment": [
+            "23125"
+          ]
         }
       ],
       "definitionHe": "להסיר סגירה ולתת גישה; להתיר ולשחרר, וגם להתחיל.",
