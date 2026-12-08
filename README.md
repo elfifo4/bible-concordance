@@ -2,6 +2,8 @@
 
 🌐 **האתר (GitHub Pages):** https://elfifo4.github.io/bible-concordance/
 
+The site loads small generated files, not the letter files: `pages.yml` runs `python3 scripts/concordance.py build-site --out _site/data/site`, which writes a per-letter index (no occurrences, no XML excerpts) and one occurrence shard per entry. To preview locally, copy `docs/index.html` and `data/alphabet` into a folder and run `build-site --out <folder>/data/site` (Pages layout).
+
 An open, Hebrew-first concordance of the Hebrew Bible, designed for precise word lookup, grammatical analysis, and navigation to every occurrence in the biblical text.
 
 > **Status (2026-11-25):** all 22 letters are generated from the pinned MorphHB and HebrewLexicon revisions (9,241 entries, 299,536 occurrences); every entry has a Hebrew gloss draft with byte-exact Strong and BDB excerpts, and every occurrence is audited against the source. **No entry is editorially approved yet.** Per-letter status: [docs/STATUS.md](docs/STATUS.md). Tooling: `scripts/concordance.py` (see `python3 scripts/concordance.py --help`). Editorial approval goes only through `review-sheet` → `approve`; see [docs/EDITORIAL_REVIEW.md](docs/EDITORIAL_REVIEW.md).

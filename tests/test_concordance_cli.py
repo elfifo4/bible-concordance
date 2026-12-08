@@ -329,5 +329,32 @@ class EditorialReviewTest(unittest.TestCase):
             cli.parse_sheet_decision("אולי")
 
 
+class BuildSiteTest(unittest.TestCase):
+    def test_index_has_no_occurrences_and_each_entry_has_a_shard(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            alpha, out = Path(tmp) / "alphabet", Path(tmp) / "site"
+            alpha.mkdir()
+            doc = letter_doc()
+            doc["entries"][0]["definitionOriginalEnglish"] = {
+                "strong": {"source": "s", "meaning": "a hook", "usage": "hook.", "entryId": "H2053", "meaningXml": "x"},
+                "bdb": {"entryId": "f.aa.ab", "entryBodyXml": "<w>וָו</w> <def>hook</def>"}}
+            (alpha / "ו.json").write_text(json.dumps(doc, ensure_ascii=False), encoding="utf-8")
+            (out / "ו").mkdir(parents=True)
+            (out / "ו" / "9-stale.json").write_text("{}")
+            orig, cli.LETTERS = cli.LETTERS, "ו"
+            try:
+                cli.build_site(alpha, out)
+            finally:
+                cli.LETTERS = orig
+            idx = json.loads((out / "ו" / "index.json").read_text(encoding="utf-8"))
+            self.assertEqual(len(idx["entries"]), len(doc["entries"]))
+            self.assertNotIn("occurrences", json.dumps(idx))
+            self.assertNotIn("entryBodyXml", json.dumps(idx, ensure_ascii=False))
+            shard = json.loads((out / "ו" / idx["entries"][0]["shard"]).read_text(encoding="utf-8"))
+            self.assertEqual(shard["occurrences"], doc["entries"][0]["occurrences"])
+            self.assertEqual(shard["excerpts"]["bdb"]["text"], "וָו hook")
+            self.assertFalse((out / "ו" / "9-stale.json").exists())
+
+
 if __name__ == "__main__":
     unittest.main()

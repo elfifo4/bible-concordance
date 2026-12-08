@@ -26,6 +26,8 @@
 const letters=[..."אבגדהוזחטיכלמנסעפצקרשת"], tabs=document.getElementById("tabs"),words=document.getElementById("words"),details=document.getElementById("details"),status=document.getElementById("status"),stats=document.getElementById("stats"),search=document.getElementById("search"),wordPager=document.getElementById("wordPager");
 let current="א", data=null, selected=null, wordPage=0,occPage=0,request=0;
 const cache=new Map(),wordSize=80,occSize=40;
+const shardCache=new Map();
+function loadShard(l,e){const key=l+"/"+e.shard;if(!shardCache.has(key)){shardCache.set(key,fetch("./data/site/"+encodeURIComponent(l)+"/"+encodeURIComponent(e.shard)).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(s=>{if(!Array.isArray(s.occurrences)||String(s.strongNumber)!==String(e.strongNumber))throw Error("קובץ היקרויות לא תקין");return s;}).catch(err=>{shardCache.delete(key);throw err;}));}return shardCache.get(key);}
 const initialParams=new URLSearchParams(location.search);
 let pendingWord=initialParams.get("word");
 let pendingStrong=initialParams.get("strong");
@@ -44,7 +46,7 @@ function node(tag,text,cls){const e=document.createElement(tag);if(text!==undefi
 function clear(el){el.replaceChildren();}
 function pager(el,page,total,fn){clear(el);if(total<=1)return;const prev=node("button","הקודם");prev.disabled=page===0;prev.onclick=()=>fn(page-1);const next=node("button","הבא");next.disabled=page===total-1;next.onclick=()=>fn(page+1);el.append(prev,node("span",`${page+1} מתוך ${total}`,"small"),next);}
 function drawTabs(){clear(tabs);letters.forEach(l=>{const b=node("button",l);b.type="button";b.setAttribute("aria-selected",String(l===current));b.onclick=()=>setLetter(l);tabs.append(b);});}
-async function setLetter(l,{preserveSearch=false}={}){current=l;selected=null;wordPage=0;occPage=0;if(!preserveSearch){search.value="";syncClearSearch();pendingWord=null;pendingStrong=null;updateWordUrl("");}drawTabs();clear(words);clear(wordPager);clear(details);details.append(node("p","בחרו מילה מהרשימה.","muted"));stats.textContent="";status.textContent="טוען את האות "+l+"…";const seq=++request;try{if(!cache.has(l)){const res=await fetch("./data/alphabet/"+encodeURIComponent(l)+".json");if(!res.ok)throw Error("HTTP "+res.status);const d=await res.json();if(!Array.isArray(d.entries)||d.letter!==l)throw Error("קובץ נתונים לא תקין");cache.set(l,d);}if(seq!==request)return;data=cache.get(l);status.textContent="";renderWords();
+async function setLetter(l,{preserveSearch=false}={}){current=l;selected=null;wordPage=0;occPage=0;if(!preserveSearch){search.value="";syncClearSearch();pendingWord=null;pendingStrong=null;updateWordUrl("");}drawTabs();clear(words);clear(wordPager);clear(details);details.append(node("p","בחרו מילה מהרשימה.","muted"));stats.textContent="";status.textContent="טוען את האות "+l+"…";const seq=++request;try{if(!cache.has(l)){const res=await fetch("./data/site/"+encodeURIComponent(l)+"/index.json");if(!res.ok)throw Error("HTTP "+res.status);const d=await res.json();if(!Array.isArray(d.entries)||d.letter!==l)throw Error("קובץ נתונים לא תקין");cache.set(l,d);}if(seq!==request)return;data=cache.get(l);status.textContent="";renderWords();
   if(pendingWord!==null){
     const word=plain(pendingWord.trim());
     const matches=data.entries.filter(e=>plain(e.headword)===word);
@@ -272,6 +274,7 @@ function renderDetails(){
   if(e.definitionReviewStatus==="source-checked-pending-editorial-review"){
     details.append(node("p","נבדק מול Strong ו־BDB — ממתין לאישור עריכתי.","definition-status"));
   }
+  if(e.definitionReviewStatus==="approved")details.append(node("p","נבדק מול Strong ו־BDB ואושר עריכתית.","definition-status"));
   if(e.definitionConfidence==="disputed"||e.definitionConfidence==="uncertain")details.append(node("p",e.definitionConfidence==="disputed"?"זיהוי או נוסח מסופקים":"זיהוי לא ודאי","definition-status"));
   if(e.definitionEn){
     details.append(node("p","תקציר באנגלית: "+e.definitionEn,"definition-source"));
@@ -285,9 +288,24 @@ function renderDetails(){
   }
   if(e.definitionNote)details.append(node("p","הערת בקרה: "+e.definitionNote,"definition-source"));
   if(e.joinMethod!=="aug-index")details.append(node("p","שיוך מילוני לפי התאמה חלופית; טעון אימות.","small"));
+  const shard=e._shard;
+  if(!shard){
+    const wait=node("p","טוען היקרויות…","loading");details.append(wait);
+    const letter=current;
+    loadShard(letter,e).then(s=>{e._shard=s;if(selected===e&&renderId===verseRenderId)renderDetails();})
+      .catch(err=>{if(selected===e&&renderId===verseRenderId){wait.textContent="שגיאה בטעינת ההיקרויות: "+err.message;wait.className="error";}});
+    return;
+  }
+  const ex=shard.excerpts||{};
+  if(ex.strong||ex.bdb){
+    const box=node("details");box.className="definition-source";box.append(node("summary","המקור המילוני באנגלית"));
+    if(ex.strong)box.append(node("p",`Strong ${ex.strong.entryId}: ${[ex.strong.source,ex.strong.meaning,ex.strong.usage].filter(Boolean).join(" · ")}`));
+    if(ex.bdb)box.append(node("p",`BDB ${ex.bdb.entryId} (פתיחת הערך): ${ex.bdb.text}`));
+    details.append(box);
+  }
   details.append(node("h3","היקרויות במקרא"));
   const list=node("div");details.append(list);
-  const arr=[...(e.occurrences||[])].sort(compareOccurrences),pages=Math.max(1,Math.ceil(arr.length/occSize));
+  const arr=[...(shard.occurrences||[])].sort(compareOccurrences),pages=Math.max(1,Math.ceil(arr.length/occSize));
   arr.slice(occPage*occSize,(occPage+1)*occSize).forEach(o=>{
     const item=node("div");item.className="occ";
     item.append(node("div",hebrewVerseRef(o.verseId),"ref"));

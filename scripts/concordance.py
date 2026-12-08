@@ -28,6 +28,9 @@ Sub-commands
   decisions-from-sheet  the filled "הכרעה" column -> reviews/<letter>-decisions.txt
   approve         apply reviews/<letter>-decisions.txt (strong|lexId|approve|edit|
                   reject|uncertain): the only command that sets editoriallyApproved
+  build-site      data/alphabet -> <out>/<letter>/index.json (entries without
+                  occurrences or XML excerpts) + one <strong>-<lexId>.json shard per
+                  entry, the small files docs/index.html loads (pages.yml runs it)
   export-app      data/alphabet -> build/app/{entries.json,occurrences.bin}, the small
                   offline files the "הראשון בחידון" app ships, in the app text's own
                   coordinates (see docs/APP_EXPORT.md)
@@ -952,6 +955,69 @@ def cmd_status(args):
 
 # -------------------------------------------------------------------- main
 
+# ------------------------------------------------------------- site build
+# docs/index.html used to fetch whole letter files (א is 26 MB). The site now loads a small
+# per-letter index first and an entry's shard only when the entry is selected.
+# data/alphabet/*.json stays the canonical source; this output is generated (pages.yml).
+
+SITE_INDEX_FIELDS = ("strongNumber", "lexiconEntryId", "headword", "joinMethod", "occurrenceCount",
+                     "definitionHe", "definitionEn", "definitionReviewStatus", "definitionConfidence", "definitionNote")
+SITE_LETTER_FIELDS = ("letter", "status", "tokenPositionSemantics", "entryCount", "totalOccurrences", "summary")
+
+def site_shard_name(e):
+    return f"{e['strongNumber']}-{e['lexiconEntryId']}.json"
+
+def site_excerpts(e):
+    oe = e.get("definitionOriginalEnglish") or {}
+    out = {}
+    if oe.get("strong"):
+        out["strong"] = {k: oe["strong"].get(k, "") for k in ("source", "meaning", "usage", "entryId")}
+    if oe.get("bdb"):
+        out["bdb"] = {"entryId": oe["bdb"].get("entryId", ""), "text": xml_plain(oe["bdb"].get("entryBodyXml", ""))}
+    return out
+
+def build_site(alphabet_dir, out_dir):
+    out_dir = Path(out_dir)
+    totals = Counter()
+    for letter in LETTERS:
+        d = read_json(Path(alphabet_dir) / f"{letter}.json")
+        ldir = out_dir / letter
+        ldir.mkdir(parents=True, exist_ok=True)
+        wanted = set()
+        index = {k: d[k] for k in SITE_LETTER_FIELDS if k in d}
+        index["entries"] = []
+        for e in d["entries"]:
+            row = {k: e[k] for k in SITE_INDEX_FIELDS if k in e}
+            if (e.get("definitionSource") or {}).get("strongUrl"):
+                row["definitionSource"] = {"strongUrl": e["definitionSource"]["strongUrl"]}
+            row["shard"] = site_shard_name(e)
+            index["entries"].append(row)
+            shard = {"strongNumber": e["strongNumber"], "lexiconEntryId": e["lexiconEntryId"],
+                     "occurrences": e.get("occurrences") or [], "excerpts": site_excerpts(e)}
+            if e.get("qereVariants"):
+                shard["qereVariants"] = e["qereVariants"]
+            wanted.add(row["shard"])
+            totals["shardBytes"] += len(write_compact(ldir / row["shard"], shard))
+        totals["indexBytes"] += len(write_compact(ldir / "index.json", index))
+        for stale in ldir.glob("*.json"):
+            if stale.name != "index.json" and stale.name not in wanted:
+                stale.unlink()
+        totals["entries"] += len(d["entries"])
+        totals["maxIndexBytes"] = max(totals["maxIndexBytes"], (ldir / "index.json").stat().st_size)
+    return totals
+
+def write_compact(path, obj):
+    text = json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
+    path = Path(path)
+    if not (path.exists() and path.read_text(encoding="utf-8") == text):
+        path.write_text(text, encoding="utf-8")
+    return text.encode("utf-8")
+
+def cmd_build_site(args):
+    t = build_site(ROOT / "data" / "alphabet", args.out)
+    log(f"{args.out}: 22 letter indexes ({t['indexBytes'] / 1e6:.2f} MB, largest {t['maxIndexBytes'] / 1e3:.0f} KB), "
+        f"{t['entries']} entry shards ({t['shardBytes'] / 1e6:.2f} MB)")
+
 # ----------------------------------------------------------- app export
 DEFAULT_APP_TEXT = Path.home() / "AndroidStudioProjects/BibleContestMultiPlatformApp/shared/src/commonMain/moko-resources/assets/allChapters"
 
@@ -1016,6 +1082,8 @@ def main(argv=None):
     s.add_argument("--drafts", help="drafts file to keep in step with edits (default data/drafts/<letter>.txt)")
     s.add_argument("--strict", action="store_true", help="write nothing if any decision is refused")
     s.set_defaults(fn=cmd_approve)
+    s = sub.add_parser("build-site", help="small per-letter indexes + per-entry shards for docs/index.html")
+    s.add_argument("--out", default=str(ROOT / "data" / "site")); s.set_defaults(fn=cmd_build_site)
     s = sub.add_parser("export-app", help="write entries.json + occurrences.bin for the app")
     s.add_argument("--out", default=str(ROOT / "build" / "app"), help="output directory")
     s.add_argument("--app-text", default=str(DEFAULT_APP_TEXT), help="the app's allChapters directory")
