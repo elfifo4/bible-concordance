@@ -114224,7 +114224,7 @@
           }
         }
       ],
-      "definitionHe": "בארמית: ייתכן ״נחרץ וקבוע״ (אבן עזרא), ולפי רש״י ״הלך ויצא״; בדברי המלך על החלום בדניאל ב׳.",
+      "definitionHe": "בארמית: לפי רש״י ״הלך״, כלומר נשכח ממני, ולפי אבן עזרא ״קיים ואמת״; בדברי המלך על החלום בדניאל ב׳.",
       "definitionEn": "firm",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -114233,7 +114233,7 @@
         "strongNumber": "230"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "uncertain",
+      "definitionConfidence": "source-based",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/230.htm"
@@ -114252,7 +114252,7 @@
           "by": "Claude (AI)",
           "at": "2026-12-08",
           "requestedBy": "project owner",
-          "sources": "Strong: firm; Ibn Ezra Dan.2.5 (certain, firm) vs Rashi, Metzudat Zion, Steinsaltz Dan.2.5 (gone from me); BDB (Sefaria): to be gone; old gloss presented one view as certain"
+          "sources": "Strong: firm; Ibn Ezra Dan.2.5 (certain, firm) vs Rashi, Metzudat Zion, Steinsaltz Dan.2.5 (gone from me); BDB (Sefaria): to be gone; old gloss presented one view as certain; second review fix: NEW attributes נחרץ וקבוע to Ibn Ezra who says קיימא ואמת and adds ויצא to Rashi who says only הלך; Rashi and Steinsaltz Dan.2.5 and 2.8 mean gone from me"
         }
       },
       "definitionOriginalEnglish": {
@@ -152517,7 +152517,7 @@
           }
         }
       ],
-      "definitionHe": "בנו של גרא, מבני אחוד משבט בנימין, בדברי הימים א׳ ח׳.",
+      "definitionHe": "בנו של גרא, מבני אהוד משבט בנימין, בדברי הימים א׳ ח׳.",
       "definitionEn": "Achichud, an Israelite",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -152545,7 +152545,7 @@
           "by": "Claude (AI)",
           "at": "2026-12-08",
           "requestedBy": "project owner",
-          "sources": "Steinsaltz, Ralbag 1Chr.8.6-7 (Gera begot Uzza and Ahihud; Gera one of the sons of Ehud); BDB (Sefaria) lists him loosely as son of Ehud; old gloss skipped Gera"
+          "sources": "Steinsaltz, Ralbag 1Chr.8.6-7 (Gera begot Uzza and Ahihud; Gera one of the sons of Ehud); BDB (Sefaria) lists him loosely as son of Ehud; old gloss skipped Gera; second review fix: typo אחוד should be אהוד Ehud; Gera begot Ahihud per 1Chr.8.7 and is among the sons of Ehud in 8.6"
         }
       },
       "definitionOriginalEnglish": {
@@ -407336,7 +407336,7 @@
           }
         }
       ],
-      "definitionHe": "מבני אפרים, שנהרג בידי אנשי גת כשירד עם אחיו לקחת את מקניהם, בדברי הימים א׳ ז׳.",
+      "definitionHe": "מבני אפרים, שנהרג בידי אנשי גת כשירדו לקחת את מקניהם, בדברי הימים א׳ ז׳.",
       "definitionEn": "Elad, an Israelite",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -407364,7 +407364,7 @@
           "by": "Claude (AI)",
           "at": "2026-12-08",
           "requestedBy": "project owner",
-          "sources": "Steinsaltz 1Chr.7.21 (the Ephraimites went down to take the Gathites' cattle, old 'גנבת מקנה' read it backwards)"
+          "sources": "Steinsaltz 1Chr.7.21 (the Ephraimites went down to take the Gathites' cattle, old 'גנבת מקנה' read it backwards); second review fix: NEW adds עם אחיו which no source supports; Steinsaltz 1Chr.7.21 says only that they went down to take the Gathites cattle"
         }
       },
       "definitionOriginalEnglish": {
@@ -439430,7 +439430,7 @@
           }
         }
       ],
-      "definitionHe": "המון העם, יתר ההמון שנשארו בעיר; כך לפי רש״י, רד״ק ומצודות; BDB: בעלי מלאכה; בירמיהו נ״ב.",
+      "definitionHe": "המון העם, יתר ההמון שהגלה נבוזראדן; כך לפי רש״י, רד״ק ומצודות; BDB: בעלי מלאכה; בירמיהו נ״ב.",
       "definitionEn": "a throng of people",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -439458,7 +439458,7 @@
           "by": "Claude (AI)",
           "at": "2026-12-08",
           "requestedBy": "project owner",
-          "sources": "Strong: a throng of people; Rashi, Metzudat David, Metzudat Zion, Radak, Steinsaltz Jer.52.15 all read 'multitude'; BDB (Sefaria) artificer is the minority sense"
+          "sources": "Strong: a throng of people; Rashi, Metzudat David, Metzudat Zion, Radak, Steinsaltz Jer.52.15 all read 'multitude'; BDB (Sefaria) artificer is the minority sense; second review fix: NEW says שנשארו בעיר which contradicts Metzudat David (all cities of Judah); Steinsaltz Jer.52.15 says the multitude whom Nebuzaradan exiled"
         }
       },
       "definitionOriginalEnglish": {
@@ -579297,7 +579297,7 @@
           }
         }
       ],
-      "definitionHe": "מפרק או חיבור בגוף, כמפרק היד ביחזקאל י״ג וכבית השחי בירמיהו ל״ח; ביחזקאל מ״א כנראה בליטה או מדרגה בקיר הבניין.",
+      "definitionHe": "מפרק או חיבור בגוף, כמפרק היד ביחזקאל י״ג וכבית השחי בירמיהו ל״ח; ביחזקאל מ״א כנראה תיאור אמה גדולה, הנמדדת עד בית השחי.",
       "definitionEn": "a joint of the hand (i.e. knuckle); also (according to some) a party-wall (Ezekiel 41:8)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -579325,7 +579325,7 @@
           "by": "Claude (AI)",
           "at": "2026-12-08",
           "requestedBy": "project owner",
-          "sources": "Strong: a joint of the hand, also (some) a party-wall Ezek 41:8; occurrences Ezek 13:18, 41:8, Jer 38:12 (old gloss omitted Ezek 41:8); Rashi, Malbim Ezek 13:18"
+          "sources": "Strong: a joint of the hand, also (some) a party-wall Ezek 41:8; occurrences Ezek 13:18, 41:8, Jer 38:12 (old gloss omitted Ezek 41:8); Rashi, Malbim Ezek 13:18; second review fix: NEW claims a ledge or step in the wall for Ezek.41.8 which no source supports; Metzudat Zion Radak Steinsaltz Ezek.41.8 read אמה אצילה as a large cubit measured to the armpit"
         }
       },
       "definitionOriginalEnglish": {
