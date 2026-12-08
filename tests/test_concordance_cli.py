@@ -230,5 +230,104 @@ class EnrichLintTest(unittest.TestCase):
         self.assertEqual(cli.lint_entry(dict(name, definitionHe="עיר בגבול הדרומי של מצרים.")), [])
 
 
+class EditorialReviewTest(unittest.TestCase):
+    """review-sheet / decisions-from-sheet / approve over the same offline fixture."""
+    tearDown = EnrichLintTest.tearDown
+    run_cli = EnrichLintTest.run_cli
+
+    def setUp(self):
+        EnrichLintTest.setUp(self)
+        self.run_cli("enrich", "--letter", "ו", "--drafts", str(self.drafts))
+        self.decisions = Path(self.tmp.name) / "decisions.txt"
+        self.sheet = Path(self.tmp.name) / "sheet.md"
+
+    def entries(self):
+        return {e["strongNumber"]: e for e in json.loads(self.letter_file.read_text(encoding="utf-8"))["entries"]}
+
+    def approve(self, text, *extra):
+        self.decisions.write_text(text, encoding="utf-8")
+        return self.run_cli("approve", "--letter", "ו", "--decisions", str(self.decisions), "--reviewer", "עורך",
+                            "--date", "2026-12-08", "--drafts", str(self.drafts), *extra)
+
+    def test_review_sheet_has_one_row_per_entry_and_an_empty_decision_column(self):
+        self.run_cli("review-sheet", "--letter", "ו", "--out", str(self.sheet))
+        rows = [cli.split_md_row(l) for l in self.sheet.read_text(encoding="utf-8").splitlines() if l.startswith("|")]
+        self.assertEqual(rows[0], cli.SHEET_HEADERS)
+        self.assertEqual(len(rows), 2 + 2)
+        self.assertEqual(rows[2][:5], ["2053", "del", "וָו", "Nc", "2"])
+        self.assertEqual(rows[2][5], "a hook")
+        self.assertEqual(rows[2][-1], "")
+
+    def test_approve_sets_the_editorial_fields_and_is_idempotent(self):
+        self.assertEqual(self.approve("2053|del|approve\n"), 0)
+        e = self.entries()["2053"]
+        v = e["definitionVerification"]
+        self.assertEqual((e["definitionReviewStatus"], v["editoriallyApproved"], v["reviewedBy"], v["reviewedAt"]),
+                         ("approved", True, "עורך", "2026-12-08"))
+        self.assertFalse(self.entries()["5921"]["definitionVerification"]["editoriallyApproved"])  # no bulk approval
+        before = self.letter_file.read_text(encoding="utf-8")
+        self.assertEqual(self.approve("2053|del|approve\n"), 0)
+        self.assertEqual(self.letter_file.read_text(encoding="utf-8"), before)
+        rep = json.loads((self.build / "reports" / "approve-ו.json").read_text(encoding="utf-8"))
+        self.assertEqual(rep["counts"], {"unchanged": 1})
+
+    def test_edit_replaces_the_gloss_in_the_letter_and_the_drafts_then_approves(self):
+        self.approve("5921|frj|edit|ייתכן שזה מוט עץ המונח בצוואר שור.\n")
+        e = self.entries()["5921"]
+        self.assertEqual(e["definitionHe"], "ייתכן שזה מוט עץ המונח בצוואר שור.")
+        self.assertEqual(e["definitionConfidence"], "uncertain")
+        self.assertTrue(e["definitionVerification"]["editoriallyApproved"])
+        self.assertIn("5921|frj|ייתכן שזה מוט עץ המונח בצוואר שור.", self.drafts.read_text(encoding="utf-8"))
+        self.run_cli("enrich", "--letter", "ו", "--drafts", str(self.drafts))   # unchanged gloss keeps approval
+        self.assertTrue(self.entries()["5921"]["definitionVerification"]["editoriallyApproved"])
+
+    def test_enrich_with_a_changed_gloss_drops_the_approval(self):
+        self.approve("2053|del|approve\n")
+        self.drafts.write_text("2053|del|יתד לתליית יריעות.\n5921|frj|מוט עץ על צוואר בהמת משא.\n", encoding="utf-8")
+        self.run_cli("enrich", "--letter", "ו", "--drafts", str(self.drafts))
+        self.assertFalse(self.entries()["2053"]["definitionVerification"]["editoriallyApproved"])
+
+    def test_reject_and_uncertain_keep_the_status_and_store_the_note(self):
+        self.approve("2053|del|approve\n")
+        self.approve("2053|del|reject|הפירוש צר מדי\n5921|frj|uncertain|לבדוק מול BDB\n")
+        e, f = self.entries()["2053"], self.entries()["5921"]
+        self.assertEqual(e["definitionReviewStatus"], "source-checked-pending-editorial-review")
+        self.assertFalse(e["definitionVerification"]["editoriallyApproved"])
+        self.assertIn("reject", e["definitionNote"])
+        self.assertIn("לבדוק מול BDB", f["definitionNote"])
+        self.assertEqual(f["definitionReviewStatus"], "draft")
+        self.run_cli("enrich", "--letter", "ו", "--drafts", str(self.drafts))   # the editor's note survives enrich
+        self.assertIn("לבדוק מול BDB", self.entries()["5921"]["definitionNote"])
+
+    def test_refuses_open_lint_flags_and_unchecked_strong(self):
+        self.assertEqual(self.approve("2053|del|edit|וָו של המשכן.\n"), 1)      # repeats the headword
+        self.assertFalse(self.entries()["2053"]["definitionVerification"]["editoriallyApproved"])
+        d = json.loads(self.letter_file.read_text(encoding="utf-8"))
+        d["entries"][0]["definitionVerification"]["strongSourceChecked"] = False
+        self.letter_file.write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+        self.assertEqual(self.approve("2053|del|approve\n"), 1)
+        self.assertFalse(self.entries()["2053"]["definitionVerification"]["editoriallyApproved"])
+
+    def test_malformed_or_unknown_decisions_write_nothing(self):
+        before = self.letter_file.read_text(encoding="utf-8")
+        for text in ("2053|del|yes\n", "9999|zz|approve\n", "2053|del|reject\n", "*|*|approve\n"):
+            with self.assertRaises(SystemExit):
+                self.approve(text)
+            self.assertEqual(self.letter_file.read_text(encoding="utf-8"), before)
+
+    def test_decisions_from_sheet(self):
+        self.run_cli("review-sheet", "--letter", "ו", "--out", str(self.sheet))
+        text = self.sheet.read_text(encoding="utf-8").splitlines()
+        text[-2] = text[-2][:-3] + "אשר |"
+        text[-1] = text[-1][:-3] + "ערוך: מוט עץ \\| עול |"
+        self.sheet.write_text("\n".join(text) + "\n", encoding="utf-8")
+        out = Path(self.tmp.name) / "dec.txt"
+        self.run_cli("decisions-from-sheet", "--letter", "ו", "--sheet", str(self.sheet), "--out", str(out))
+        self.assertEqual(out.read_text(encoding="utf-8"), "2053|del|approve\n5921|frj|edit|מוט עץ | עול\n")
+        self.assertEqual(cli.parse_sheet_decision("דחה: לא מדויק"), ("reject", "לא מדויק"))
+        with self.assertRaises(ValueError):
+            cli.parse_sheet_decision("אולי")
+
+
 if __name__ == "__main__":
     unittest.main()
