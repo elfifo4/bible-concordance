@@ -77298,7 +77298,7 @@
           }
         }
       ],
-      "definitionHe": "מילה מסופקת באיוב ל״ד, ל״ו: לפי Strong משאלה וכיסופים, ולפי BDB מפועל שעניינו תחינה; משמעות לא ודאית.",
+      "definitionHe": "מילה מסופקת באיוב ל״ד ל״ו, כנראה ביטוי של משאלה וכיסופים, \"הלוואי\"; משמעות לא ודאית.",
       "definitionEn": "longing",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -77322,11 +77322,11 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
           "at": "2026-12-08",
           "requestedBy": "project owner",
-          "sources": "Strong: longing; Rashi, Ibn Ezra Job.34.36"
+          "sources": "Strong: longing; Rashi, Ibn Ezra Job.34.36; second review fix: BDB אינו בדוסייה ולכן הוסר; אבן עזרא: כמו רצוני"
         }
       },
       "definitionOriginalEnglish": {
@@ -240722,7 +240722,7 @@
           }
         }
       ],
-      "definitionHe": "ביער שבזכריה י״א: לפי Strong יער סבוך ובלתי חדיר; BDB מפרש לפי הקרי במובן קטיף הענבים.",
+      "definitionHe": "על היער בזכריה י״א, כתיב שפירושו בלתי חדיר וסבוך; הקרי שונה, ולפי הרד״ק משמעותו קרובה.",
       "definitionEn": "inaccessible, i.e. lofty",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -240746,11 +240746,11 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
           "at": "2026-12-08",
           "requestedBy": "project owner",
-          "sources": "Strong: inaccessible, i.e. lofty; Metzudat Zion Zech.11.2, Radak Zech.11.2"
+          "sources": "Strong: inaccessible, i.e. lofty; Metzudat Zion Zech.11.2, Radak Zech.11.2; second review fix: טענת BDB על קטיף ענבים אינה בדוסייה; רד\"ק: הקרי כמו ערים בצורות"
         }
       },
       "definitionOriginalEnglish": {
@@ -243307,7 +243307,7 @@
           }
         }
       ],
-      "definitionHe": "מילה מסופקת באיוב ל״ו: לפי Strong זהב ועושר, ולפי BDB מילת היחס ב׳ עם \"צר\", כלומר במצוקה; משמעות לא ודאית.",
+      "definitionHe": "מילה מסופקת באיוב ל״ו: לפי Strong ו־BDB זהב או עפרה יקרה, ולפי רש״י ושטיינזלץ מילת היחס ב׳ עם \"צר\", כלומר במצוקה; משמעות לא ודאית.",
       "definitionEn": "gold",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -243331,11 +243331,11 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
           "at": "2026-12-08",
           "requestedBy": "project owner",
-          "sources": "Strong: gold; BDB (Sefaria): precious ore, gold, ring-gold; Rashi Job.36.19, Ralbag Job.36.19, Malbim Job.36.19, Steinsaltz Job.36.19"
+          "sources": "Strong: gold; BDB (Sefaria): precious ore, gold, ring-gold; Rashi Job.36.19, Ralbag Job.36.19, Malbim Job.36.19, Steinsaltz Job.36.19; second review fix: BDB בדוסייה הוא זהב ולא ב׳ + צר; ההסבר האחרון מרש\"י ושטיינזלץ"
         }
       },
       "definitionOriginalEnglish": {

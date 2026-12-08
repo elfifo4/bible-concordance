@@ -2368,7 +2368,7 @@
           }
         }
       ],
-      "definitionHe": "אביו של זבדיאל, פקיד בימי נחמיה (נחמיה י״א, י״ד); ייתכן שאינו שם פרטי אלא תואר של אצילים, כבתרגום השבעים.",
+      "definitionHe": "אביו של זבדיאל, פקיד בימי נחמיה (נחמיה י״א, י״ד); ייתכן שאינו שם פרטי אלא כינוי לאדם מגדולי העם.",
       "definitionEn": "great (in any sense); hence, older; also insolent",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -2392,11 +2392,11 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
           "at": "2026-12-08",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): n pr m Haggedolim; Ibn Ezra Neh 11:14 (בן אחד מהגדולים); Steinsaltz (כינוי או שם)"
+          "sources": "BDB (Sefaria): n pr m Haggedolim; Ibn Ezra Neh 11:14 (בן אחד מהגדולים); Steinsaltz (כינוי או שם); second review fix: טענת תרגום השבעים אינה בדוסייה; אבן עזרא: בן אחד מהגדולים; שטיינזלץ: כינוי או שם פרטי"
         }
       },
       "definitionOriginalEnglish": {
@@ -36069,7 +36069,7 @@
           }
         }
       ],
-      "definitionHe": "אבי משפחה של לויים שעלו מבבל (נחמיה ז׳, מ״ג); הכתיב והקרי שונים.",
+      "definitionHe": "אבי משפחה של לויים שעלו מבבל (נחמיה ז׳, מ״ג); בעזרא ב׳ נקראת המשפחה בשם ארוך יותר.",
       "definitionEn": "Hodevah (or Hodevjah), an Israelite",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -36093,11 +36093,11 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
           "at": "2026-12-08",
           "requestedBy": "project owner",
-          "sources": "Strong: Hodevah (Hodevjah), an Israelite; Neh 7:43 ketiv-qere"
+          "sources": "Strong: Hodevah (Hodevjah), an Israelite; Neh 7:43 ketiv-qere; second review fix: Neh 7:43 has a single standard form without ketiv-qere pair (Sefaria and the entry occurrences); Ezra 2:40 has the longer name"
         }
       },
       "definitionOriginalEnglish": {

@@ -3010,7 +3010,7 @@
           }
         }
       ],
-      "definitionHe": "אחד מאבות אסף המשורר, בשלשלת היחס של הלוויים בדברי הימים א׳ ו׳.",
+      "definitionHe": "לוי מבני גרשון, בן זרח, ברשימת היחס של הלוויים בדברי הימים א׳ ו׳.",
       "definitionEn": "Jeatherai, an Israelite",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -3034,11 +3034,11 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
           "at": "2026-12-08",
           "requestedBy": "project owner",
-          "sources": "Strong: Jeatherai, an Israelite; BDB (Sefaria): Jeaterai = whom Jehovah leads / a Gershonite Levite, son of Zerah; Steinsaltz 1Chr.6.6"
+          "sources": "Strong: Jeatherai, an Israelite; BDB (Sefaria): Jeaterai = whom Jehovah leads / a Gershonite Levite, son of Zerah; Steinsaltz 1Chr.6.6; second review fix: gloss says ancestor of Asaph but Jeatherai is Gershonite line Gershom-Libni-Zerah-Jeatherai in 1Chr 6:6 (Steinsaltz, BDB); Asaph line goes through Shimei/Jahath not Zerah son of Iddo"
         }
       },
       "definitionOriginalEnglish": {
@@ -168975,7 +168975,7 @@
           }
         }
       ],
-      "definitionHe": "צורה ארוכה של שם בנו של יעקב מרחל, הנזכרת פעם אחת בתהלים פ״א ככינוי לעם ישראל.",
+      "definitionHe": "צורה ארוכה של השם יוסף, בן יעקב מרחל, הנזכרת פעם אחת בתהלים פ״א; ייתכן שהכוונה לעם ישראל.",
       "definitionEn": "Jehoseph (i.e. Joseph), a son of Jacob",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -168984,7 +168984,7 @@
         "strongNumber": "3084"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "source-based",
+      "definitionConfidence": "uncertain",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/3084.htm"
@@ -168999,11 +168999,11 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
           "at": "2026-12-08",
           "requestedBy": "project owner",
-          "sources": "Strong: Jehoseph (i.e. Joseph), a son of Jacob; Rashi Ps.81.6; Steinsaltz Ps.81.6; Ibn Ezra Ps.81.6; Malbim Ps.81.6"
+          "sources": "Strong: Jehoseph (i.e. Joseph), a son of Jacob; Rashi Ps.81.6; Steinsaltz Ps.81.6; Ibn Ezra Ps.81.6; Malbim Ps.81.6; second review fix: claim that it is a designation for the people is stated as fact but Rashi and Steinsaltz read Joseph the person; Ibn Ezra reads Israel, so hedge"
         }
       },
       "definitionOriginalEnglish": {
@@ -226314,7 +226314,7 @@
           }
         }
       ],
-      "definitionHe": "בן תקוה, שעמד עם יונתן בן עשהאל בעניין הנשים הנכריות בימי עזרא; כנראה התנגד להחלטה.",
+      "definitionHe": "בן תקוה, שעמד עם יונתן בן עשהאל בעניין הנשים הנכריות בימי עזרא; מפרשים חלוקים אם התנגד להחלטה או תמך בה.",
       "definitionEn": "Jachzejah, an Israelite",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -226323,7 +226323,7 @@
         "strongNumber": "3167"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "uncertain",
+      "definitionConfidence": "source-based",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/3167.htm"
@@ -226338,11 +226338,11 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
           "at": "2026-12-08",
           "requestedBy": "project owner",
-          "sources": "Strong: Jachzejah, an Israelite; Steinsaltz Ezra.10.15"
+          "sources": "Strong: Jachzejah, an Israelite; Steinsaltz Ezra.10.15; second review fix: gloss says he probably opposed but Rashi (Ezra 10:15) reads opposition while Metzudat David and Steinsaltz read support, so the claim must reflect the dispute"
         }
       },
       "definitionOriginalEnglish": {
