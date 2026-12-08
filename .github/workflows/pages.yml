@@ -6,6 +6,7 @@ on:
       - 'docs/**'
       - 'data/alphabet/**'
       - '.github/workflows/pages.yml'
+      - 'scripts/concordance.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -24,6 +25,7 @@ jobs:
           mkdir -p _site/data
           cp docs/index.html _site/index.html
           cp -r data/alphabet _site/data/
+          python3 scripts/concordance.py build-site --out _site/data/site
           touch _site/.nojekyll
           python - <<'PY'
           import json,pathlib
@@ -35,6 +37,10 @@ jobs:
               assert p.is_file(), str(p)
               d=json.loads(p.read_text())
               assert d["letter"]==x["letter"]
+              idx=json.loads((pathlib.Path("_site/data/site")/x["letter"]/"index.json").read_text())
+              assert len(idx["entries"])==len(d["entries"])==x["entryCount"]
+              for e in idx["entries"]:
+                  assert (pathlib.Path("_site/data/site")/x["letter"]/e["shard"]).is_file(), e["shard"]
           assert pathlib.Path("_site/index.html").is_file()
           PY
       - name: Configure Pages
