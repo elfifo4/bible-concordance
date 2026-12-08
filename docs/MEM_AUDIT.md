@@ -12,3 +12,5 @@ Pinned sources: MorphHB `db6c5c9b`, HebrewLexicon `21c9add1`. All commands run l
 | `python3 -m unittest discover -s tests` | 35 tests OK |
 
 Glosses: 1,091 drafts, 68 hedged as `uncertain`. Status `source-checked-pending-editorial-review`; `editoriallyApproved: false` for all 1,091. With מ, every letter that had no glosses now has verified drafts; ו/ה/ל/ט/ז/כ still carry the pre-CLI data and await the regeneration round.
+
+- 2026-12-08: Claude's researched decisions at the owner's request (`scripts/sefaria_research.py` dossiers: BDB via Sefaria, Rashi, Radak, Ibn Ezra, Metzudot, Ralbag, Malbim, Steinsaltz): 1006 approved, 85 edited, 0 uncertain, all 1091 `ai-decided` (`reviews/מ-ai-decisions.txt`); lint 0, audit PASS. Not editorially approved.
