@@ -12,3 +12,5 @@ Pinned sources: MorphHB `db6c5c9b`, HebrewLexicon `21c9add1`. All commands run l
 | `python3 -m unittest discover -s tests` | 35 tests OK |
 
 Glosses: 225 drafts, 23 marked `definitionConfidence: "uncertain"` (hedged rare words, places and identifications). Nine Strong numbers split into several lexicon entries (1699, 1713, 1760, 1793, 1799, 1803, 1826, 1861; 1817 into three); each entry has its own gloss. Status `source-checked-pending-editorial-review`; `editoriallyApproved: false` for all 225.
+
+- 2026-12-08: Claude's researched decisions at the owner's request (`scripts/sefaria_research.py` dossiers: BDB via Sefaria, Rashi, Radak, Ibn Ezra, Metzudot, Ralbag, Malbim, Steinsaltz): 210 approved, 15 edited, 0 uncertain, all 225 `ai-decided` (`reviews/ד-ai-decisions.txt`); lint 0, audit PASS. Not editorially approved.
