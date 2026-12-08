@@ -18,3 +18,5 @@
 
 
 - 2026-12-08: rewrote 72 terse glosses (selected by `scripts/select_terse_glosses.py`: under 25 characters, bare name/epithet phrase, proper name without context, or `uncertain` without a hedge) per `docs/DEFINITION_STYLE_GUIDE.md`; `enrich`, `lint` 0, `audit` PASS. Still drafts, none editorially approved.
+
+- 2026-12-08: Claude's researched decisions at the owner's request (`scripts/sefaria_research.py` dossiers: BDB via Sefaria, Rashi, Radak, Ibn Ezra, Metzudot, Ralbag, Malbim, Steinsaltz): 130 approved, 42 edited, 0 uncertain, all 172 `ai-decided` (`reviews/ל-ai-decisions.txt`); lint 0, audit PASS. Not editorially approved.
