@@ -1,4 +1,6 @@
-# Data model v0.1 (proposal)
+# Data model
+
+> **Current format (2026-12-08).** The files are `data/alphabet/<letter>.json` as written by `scripts/concordance.py` and described exactly by `schemas/letter.schema.json`, `entry.schema.json`, `occurrence.schema.json` and `manifest.schema.json`; `python3 scripts/concordance.py validate` (also run by `audit --all`) checks every file against them plus counts, unique entry keys and token ids. An entry is keyed by `strongNumber` + `lexiconEntryId`; it has `occurrences` (written MorphHB tokens), optional `qereVariants` (below) and the `definition*` fields (Hebrew gloss, Strong/BDB excerpts, confidence, review state, editorial approval). The sections on `id`, `senses`, `senseId` and `root` below are the original v0.1 proposal: those fields do not exist yet.
 
 The canonical entities are **entries**, **occurrences**, and a **release manifest**. Verse text is not bundled. See PR #1 for the proposed external verse-provider strategy.
 

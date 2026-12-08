@@ -23,6 +23,8 @@ Sub-commands
   lint            report glosses that are missing, repeat the headword, are too
                   long, or are proper names without context
   status          22-letter status table (markdown), optionally to a file
+  validate        check every letter file and the manifest against schemas/*.json
+                  plus the counts and unique ids (also run by audit --all)
   review-sheet    reviews/<letter>.md: one Markdown row per entry for the editor,
                   with an empty "הכרעה" column (docs/EDITORIAL_REVIEW.md)
   decisions-from-sheet  the filled "הכרעה" column -> reviews/<letter>-decisions.txt
@@ -404,8 +406,6 @@ def cmd_generate(args):
         deltas.append(delta)
         if args.write and write_json_if_changed(existing_path, merged):
             written.append(existing_path.name)
-    if args.write and "ו" in letters:
-        sync_vav_pilot_positions(alphabet / "ו.json")
     unresolved_doc = {"status": "unassigned-to-letter", "note": "Strong references with no unambiguous lexicon join, over the whole corpus",
                       "entries": [{"lemmaRef": k, **v} for k, v in sorted(unresolved.items(), key=lambda kv: -kv[1]["tokenCount"])]}
     manifest = {"status": "machine-generated-needs-human-review",
@@ -437,18 +437,6 @@ def cmd_generate(args):
     log(f"total entries {manifest['totalEntries']:,}, occurrences {manifest['totalOccurrences']:,}; "
         f"{'written: ' + ', '.join(written) if args.write else 'DRY RUN, nothing written'}; "
         f"full report build/reports/generate-delta.json")
-
-def sync_vav_pilot_positions(vav_path):
-    pilot = ROOT / "data" / "letter-vav-occurrences.json"
-    if not pilot.exists():
-        return
-    positions = {o["tokenId"]: o["tokenPosition"] for e in read_json(vav_path)["entries"] for o in e["occurrences"]}
-    doc = read_json(pilot)
-    for e in doc["entries"]:
-        for o in e["occurrences"]:
-            if o["tokenId"] in positions:
-                o["tokenPosition"] = positions[o["tokenId"]]
-    write_json_if_changed(pilot, doc)
 
 # ------------------------------------------------------------------- audit
 
@@ -554,6 +542,8 @@ def cmd_audit(args):
             log("  not stored: " + ", ".join(f"{v}#{o}" for v, o in missing[:10]))
     elif sidecar is None:
         log("Qere sidecar missing (run import): qereVariants not checked")
+    if args.all and cmd_validate(args):
+        failed_total += 1
     log(f"{len(letters) - failed_total}/{len(letters)} letters pass; reports in build/reports/audit-<letter>.json")
     return 1 if failed_total else 0
 
@@ -1040,6 +1030,138 @@ def cmd_approve(args):
         log("  refused " + r)
     return 1 if refused else 0
 
+# ---------------------------------------------------------------- validate
+# A small JSON Schema subset (type, enum, const, pattern, minLength, minimum, required,
+# properties, additionalProperties, items, minItems, $ref to a sibling file or #/$defs)
+# so validation runs without third-party packages. schemas/*.json use nothing else.
+
+SCHEMA_DIR = ROOT / "schemas"
+_JSON_TYPES = {"object": dict, "array": list, "string": str, "boolean": bool, "null": type(None)}
+
+class SchemaValidator:
+    def __init__(self, schema_dir=SCHEMA_DIR):
+        self.dir = Path(schema_dir)
+        self.files, self.patterns = {}, {}
+
+    def load(self, name):
+        if name not in self.files:
+            self.files[name] = read_json(self.dir / name)
+        return self.files[name]
+
+    def resolve(self, ref, doc_name):
+        name, _, frag = ref.partition("#")
+        name = name or doc_name
+        node = self.load(name)
+        for part in [x for x in frag.split("/") if x]:
+            node = node[part]
+        return node, name
+
+    def errors(self, value, schema, doc_name, path="$", out=None, limit=50):
+        out = [] if out is None else out
+        if len(out) >= limit:
+            return out
+        if "$ref" in schema:
+            target, name = self.resolve(schema["$ref"], doc_name)
+            return self.errors(value, target, name, path, out, limit)
+        t = schema.get("type")
+        if t is not None:
+            types = t if isinstance(t, list) else [t]
+            ok = any((isinstance(value, int) and not isinstance(value, bool)) if x == "integer"
+                     else isinstance(value, _JSON_TYPES[x]) and not (x != "boolean" and isinstance(value, bool))
+                     for x in types)
+            if not ok:
+                out.append(f"{path}: expected {t}, got {type(value).__name__}"); return out
+        if "const" in schema and value != schema["const"]:
+            out.append(f"{path}: expected {schema['const']!r}")
+        if "enum" in schema and value not in schema["enum"]:
+            out.append(f"{path}: {value!r} not in enum")
+        if isinstance(value, str):
+            if len(value) < schema.get("minLength", 0):
+                out.append(f"{path}: shorter than {schema['minLength']}")
+            if "pattern" in schema:
+                rx = self.patterns.setdefault(schema["pattern"], re.compile(schema["pattern"]))
+                if not rx.search(value):
+                    out.append(f"{path}: {value!r} does not match {schema['pattern']}")
+        if isinstance(value, int) and not isinstance(value, bool) and value < schema.get("minimum", value):
+            out.append(f"{path}: below minimum {schema['minimum']}")
+        if isinstance(value, dict):
+            for k in schema.get("required", []):
+                if k not in value:
+                    out.append(f"{path}: missing {k}")
+            props = schema.get("properties", {})
+            extra = schema.get("additionalProperties", True)
+            for k, v in value.items():
+                if k in props:
+                    self.errors(v, props[k], doc_name, f"{path}.{k}", out, limit)
+                elif extra is False:
+                    out.append(f"{path}: unexpected property {k}")
+                elif isinstance(extra, dict):
+                    self.errors(v, extra, doc_name, f"{path}.{k}", out, limit)
+        if isinstance(value, list):
+            if len(value) < schema.get("minItems", 0):
+                out.append(f"{path}: fewer than {schema['minItems']} items")
+            if "items" in schema:
+                for i, v in enumerate(value):
+                    self.errors(v, schema["items"], doc_name, f"{path}[{i}]", out, limit)
+                    if len(out) >= limit:
+                        break
+        return out
+
+def letter_consistency_errors(d):
+    """What JSON Schema cannot say: counts, unique keys and token ids, the entry's initial letter."""
+    errs = []
+    entries = d.get("entries", [])
+    if d.get("entryCount") != len(entries):
+        errs.append(f"entryCount {d.get('entryCount')} != {len(entries)} entries")
+    total = sum(len(e.get("occurrences", [])) for e in entries)
+    if d.get("totalOccurrences") != total:
+        errs.append(f"totalOccurrences {d.get('totalOccurrences')} != {total}")
+    keys, tokens = set(), set()
+    for e in entries:
+        key = (e.get("strongNumber"), e.get("lexiconEntryId"))
+        if key in keys:
+            errs.append(f"duplicate entry {key}")
+        keys.add(key)
+        if e.get("occurrenceCount") != len(e.get("occurrences", [])):
+            errs.append(f"{key}: occurrenceCount != len(occurrences)")
+        if consonants(e.get("headword", ""))[:1] != d.get("letter"):
+            errs.append(f"{key}: headword does not start with {d.get('letter')}")
+        for o in e.get("occurrences", []):
+            if o.get("tokenId") in tokens:
+                errs.append(f"duplicate tokenId {o.get('tokenId')}")
+            tokens.add(o.get("tokenId"))
+    if d.get("summary") != letter_summary(entries):
+        errs.append("summary differs from the entries")
+    return errs
+
+def validate_all(alphabet=None, schema_dir=SCHEMA_DIR):
+    """-> {file: [errors]} for the 22 letter files and the manifest."""
+    alphabet = Path(alphabet or ROOT / "data" / "alphabet")
+    v = SchemaValidator(schema_dir)
+    out = {}
+    for letter in LETTERS:
+        d = read_json(alphabet / f"{letter}.json")
+        out[f"{letter}.json"] = v.errors(d, v.load("letter.schema.json"), "letter.schema.json") + letter_consistency_errors(d)
+    m = read_json(alphabet / "manifest.json")
+    errs = v.errors(m, v.load("manifest.schema.json"), "manifest.schema.json")
+    for x in m.get("letters", []):
+        d = read_json(alphabet / f"{x['letter']}.json")
+        if (x["entryCount"], x["occurrenceCount"]) != (d["entryCount"], d["totalOccurrences"]):
+            errs.append(f"manifest counts for {x['letter']} differ from the letter file")
+    if (m.get("totalEntries"), m.get("totalOccurrences")) != (sum(x["entryCount"] for x in m["letters"]),
+                                                               sum(x["occurrenceCount"] for x in m["letters"])):
+        errs.append("manifest totals differ from its letters")
+    out["manifest.json"] = errs
+    return out
+
+def cmd_validate(args):
+    res = validate_all()
+    bad = {k: v for k, v in res.items() if v}
+    for name, errs in bad.items():
+        log(f"{name}: {len(errs)} errors, e.g. {errs[0]}")
+    log(f"validate: {len(res) - len(bad)}/{len(res)} files match schemas/*.json and the consistency checks")
+    return 1 if bad else 0
+
 # ------------------------------------------------------------------ status
 
 def cmd_status(args):
@@ -1187,6 +1309,8 @@ def main(argv=None):
     s = sub.add_parser("lint", help="report missing/circular/too-long glosses")
     s.add_argument("--letter", required=True); s.add_argument("--max", type=int, default=40); s.set_defaults(fn=cmd_lint)
     s = sub.add_parser("status"); s.add_argument("--write", metavar="PATH"); s.set_defaults(fn=cmd_status)
+    s = sub.add_parser("validate", help="check letter files and the manifest against schemas/*.json")
+    s.set_defaults(fn=cmd_validate)
     s = sub.add_parser("review-sheet", help="reviews/<letter>.md: the editor's decision sheet")
     s.add_argument("--letter", required=True); s.add_argument("--out"); s.set_defaults(fn=cmd_review_sheet)
     s = sub.add_parser("decisions-from-sheet", help="filled review sheet -> reviews/<letter>-decisions.txt")

@@ -382,5 +382,65 @@ class BuildSiteTest(unittest.TestCase):
             self.assertFalse((out / "ו" / "9-stale.json").exists())
 
 
+class VavPilotOverCachedStreamTest(unittest.TestCase):
+    """The ו pilot checks (formerly scripts/*letter_vav*.py and data/letter-vav-*.json), run through
+    the CLI over the cached pinned stream. Skipped when build/ has no sources (run fetch-sources, import)."""
+    PILOT = {"2051": ("dej", 1), "2052": ("dek", 1), "2053": ("del", 13), "2054": ("dem", 1), "2055": ("deo", 1),
+             "2056": ("dep", 1), "2057": ("deq", 1), "2058": ("der", 1), "2059": ("det", 1), "2060": ("deu", 10)}
+
+    @classmethod
+    def setUpClass(cls):
+        cls.p = cli.paths(cli.ROOT / "build")
+        if not (cls.p["tokens"].exists() and (cls.p["lexicon"] / "LexicalIndex.xml").exists()):
+            raise unittest.SkipTest("pinned source cache missing in build/")
+        cls.by_letter, _, _ = generate_all(cls.p["tokens"], cls.p["lexicon"], cls.p["qere"])
+
+    def test_vav_inventory_is_the_ten_checked_headwords_with_31_tokens(self):
+        vav = self.by_letter["ו"]
+        self.assertEqual({e["strongNumber"]: (e["lexiconEntryId"], len(e["occurrences"])) for e in vav}, self.PILOT)
+        self.assertEqual(sum(len(e["occurrences"]) for e in vav), 31)
+        self.assertTrue(all(e["joinMethod"] == "aug-index" for e in vav))
+
+    def test_committed_vav_occurrences_equal_the_generated_ones(self):
+        committed = json.loads((cli.ROOT / "data" / "alphabet" / "ו.json").read_text(encoding="utf-8"))
+        self.assertEqual([e["occurrences"] for e in committed["entries"]], [e["occurrences"] for e in self.by_letter["ו"]])
+
+    def test_no_conjunction_prefixed_surface_form_becomes_a_vav_entry(self):
+        # וַיֹּאמֶר is ו + אמר: it must land under א, never as a ו headword
+        self.assertFalse(any(e["strongNumber"] == "559" for e in self.by_letter["ו"]))
+        self.assertTrue(any(e["strongNumber"] == "559" for e in self.by_letter["א"]))
+
+
+class ValidateTest(unittest.TestCase):
+    def test_committed_files_validate(self):
+        res = cli.validate_all()
+        self.assertEqual({k: v for k, v in res.items() if v}, {})
+
+    def test_schema_subset_catches_errors(self):
+        v = cli.SchemaValidator()
+        schema = v.load("entry.schema.json")
+        e = json.loads((cli.ROOT / "data" / "alphabet" / "ו.json").read_text(encoding="utf-8"))["entries"][0]
+        self.assertEqual(v.errors(e, schema, "entry.schema.json"), [])
+        bad = json.loads(json.dumps(e))
+        bad["occurrences"][0]["tokenPosition"] = 0
+        bad["occurrences"][0]["readingType"] = "qere"
+        bad["definitionConfidence"] = "sure"
+        bad["extra"] = 1
+        del bad["headword"]
+        errs = " | ".join(v.errors(bad, schema, "entry.schema.json"))
+        for needle in ("tokenPosition: below minimum", "readingType: 'qere' not in enum", "'sure' not in enum",
+                       "unexpected property extra", "missing headword"):
+            self.assertIn(needle, errs)
+
+    def test_consistency_checks(self):
+        d = json.loads((cli.ROOT / "data" / "alphabet" / "ו.json").read_text(encoding="utf-8"))
+        self.assertEqual(cli.letter_consistency_errors(d), [])
+        d["entries"][1]["occurrences"].append(d["entries"][0]["occurrences"][0])
+        d["entryCount"] = 9
+        errs = " | ".join(cli.letter_consistency_errors(d))
+        for needle in ("entryCount 9", "totalOccurrences", "occurrenceCount", "duplicate tokenId"):
+            self.assertIn(needle, errs)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -5,6 +5,8 @@
 
 > **Update 2026-11-25.** The per-letter builders (`scripts/build-*-dictionary.cjs`), the `data/*-hebrew-drafts.txt` files and `data/kaf-audit/` described below were replaced by the general CLI `scripts/concordance.py` and `data/drafts/<letter>.txt`, and have been deleted. All 22 letters are regenerated, glossed and audited; see `docs/STATUS.md`, `docs/DATA_MODEL.md` (tokenPosition decision) and the per-letter `docs/*_AUDIT.md`. The historical sections below are kept as context.
 
+> **Update 2026-12-08.** `he-build.yml`, `lamed-build.yml`, `vav-audit.yml` and `generate-alphabet.yml` are deleted; `tests.yml` (manual only) runs the unit and Node tests and reproduces `fetch-sources`/`import`/`generate`/`audit --all` from the pinned sources. The ו pilot scripts and `data/letter-vav-*.json` are folded into the CLI (`docs/LETTER_VAV_PILOT.md`). `pages.yml` runs `build-site`.
+
 ## Your immediate assignment
 
 Become familiar with the repository and prepare to complete the remaining Hebrew alphabet letters in future sessions. **For this first assignment, investigate only:** do not edit source/data files, create commits or PRs, merge branches, or re-enable GitHub Actions. You may run genuinely read-only local tests. Write your assessment in your response; prepare the contents of `PROJECT_ASSESSMENT.md` for approval rather than committing or creating it without permission.
