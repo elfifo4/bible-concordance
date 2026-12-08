@@ -24235,7 +24235,7 @@
           }
         }
       ],
-      "definitionHe": "עיר מבוצרת בנחלת נפתלי ברשימת יהושע י״ט; זיהויה אינו ודאי, ייתכן בבקעת גינוסר.",
+      "definitionHe": "עיר בנחלת נפתלי ברשימת יהושע י״ט; מקומה אינו ידוע בוודאות.",
       "definitionEn": "Migdal-El, a place in Palestine",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -24244,7 +24244,7 @@
         "strongNumber": "4027"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "uncertain",
+      "definitionConfidence": "source-based",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/4027.htm"
@@ -24259,11 +24259,11 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
           "at": "2026-12-08",
           "requestedBy": "project owner",
-          "sources": "Strong: Migdal-El, a place in Palestine; Steinsaltz Josh.19.38"
+          "sources": "Strong: Migdal-El, a place in Palestine; Steinsaltz Josh.19.38; second review fix: the Gennesaret location and fortified status are not in dossier (Steinsaltz and BDB give neither) so removed memory-only claims"
         }
       },
       "definitionOriginalEnglish": {
@@ -220518,7 +220518,7 @@
           }
         }
       ],
-      "definitionHe": "בנו של יכניה (יהויכין) בגולה (דברי הימים א׳ ג׳).",
+      "definitionHe": "מצאצאי יכניה (יהויכין) מלך יהודה בגלות, ברשימת דברי הימים א׳ ג׳.",
       "definitionEn": "Malkiram, an Israelite",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -220542,11 +220542,11 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
           "at": "2026-12-08",
           "requestedBy": "project owner",
-          "sources": "Strong: Malkiram, an Israelite; Metzudat David, Radak, Steinsaltz 1Chr.3.18; gloss and verse context checked"
+          "sources": "Strong: Malkiram, an Israelite; Metzudat David, Radak, Steinsaltz 1Chr.3.18; gloss and verse context checked; second review fix: gloss states son of Jeconiah as fact but Radak and Metzudat David on 1Chr 3:18 read the whole group as sons of Shealtiel, so state the safe descent"
         }
       },
       "definitionOriginalEnglish": {
