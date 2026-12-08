@@ -12,3 +12,5 @@ Pinned sources: MorphHB `db6c5c9b`, HebrewLexicon `21c9add1`. All commands run l
 | `python3 -m unittest discover -s tests` | 35 tests OK |
 
 Glosses: 366 drafts, 42 hedged. Known limits of the Sonnet drafts (from the review): wording occasionally stiff; verse context for some proper names (פְּדָיָהוּ, פִּלְטִי, פֶּלֶט, פַּלְטִיאֵל, פְּלַטְיָהוּ, פְּלָאיָה, Haman's sons, פּוֹטִי פֶרַע, פִּינְחָס, פַּרְעֹה נְכֹה) was added from memory beyond the worksheet and should get editorial attention. `editoriallyApproved: false` for all 366.
+
+- 2026-12-08: Claude's researched decisions at the owner's request (`scripts/sefaria_research.py` dossiers: BDB via Sefaria, Rashi, Radak, Ibn Ezra, Metzudot, Ralbag, Malbim, Steinsaltz): 337 approved, 29 edited, 0 uncertain, all 366 `ai-decided` (`reviews/פ-ai-decisions.txt`); lint 0, audit PASS. Not editorially approved.
