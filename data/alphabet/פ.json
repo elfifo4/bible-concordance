@@ -18341,7 +18341,7 @@
           }
         }
       ],
-      "definitionHe": "גורל שמטילים כדי לבחור יום או מקום; המן הטיל אותו כדי לקבוע מתי להשמיד את היהודים.",
+      "definitionHe": "גורל שמטילים כדי לבחור יום או חודש; המן הטיל אותו כדי לקבוע מתי להשמיד את היהודים.",
       "definitionEn": "a lot (as by means of a broken piece)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -18365,11 +18365,11 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
           "at": "2026-12-08",
           "requestedBy": "project owner",
-          "sources": "Strong H6332: a lot (as by means of a broken piece); BDB (Sefaria): Pur or Purim = \"lot\" or \"piece\"; full dossier read: Malbim Esth.3.7, Rashi Esth.3.7, Ralbag Esth.3.7"
+          "sources": "Strong H6332: a lot (as by means of a broken piece); BDB (Sefaria): Pur or Purim = \"lot\" or \"piece\"; full dossier read: Malbim Esth.3.7, Rashi Esth.3.7, Ralbag Esth.3.7; second review fix: \"or place\" unsupported: Esth.3.7 pur picks day and month (Rashi Malbim Ralbag)"
         }
       },
       "definitionOriginalEnglish": {
@@ -18423,7 +18423,7 @@
           }
         }
       ],
-      "definitionHe": "ענפים עם עלווה; בישעיהו י׳ זהו הקרי, והכתיב \"פארה\".",
+      "definitionHe": "ענפים עם עלווה; בישעיהו י׳ בתיאור כריתת הענפים הגבוהים בכוח.",
       "definitionEn": "properly, ornamentation, i.e. (plural) foliage (including the limbs) as bright green",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -18447,11 +18447,11 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
           "at": "2026-12-08",
           "requestedBy": "project owner",
-          "sources": "Strong H6288: properly, ornamentation, i.e. (plural) foliage (including the limbs) a; no BDB sense on Sefaria, checked against occurrences; full dossier read: Rashi Isa.10.33"
+          "sources": "Strong H6288: properly, ornamentation, i.e. (plural) foliage (including the limbs) a; no BDB sense on Sefaria, checked against occurrences; full dossier read: Rashi Isa.10.33; second review fix: claim that the form is Qere with Ketiv פארה is false: the token is standard reading, written with aleph (data readingType standard; Rashi Isa.10.33 says spelled with aleph; Sefaria text)"
         }
       },
       "definitionOriginalEnglish": {
@@ -112984,7 +112984,7 @@
           }
         }
       ],
-      "definitionHe": "להבהיר ולקבוע בבירור; כמו שלא הוחלט מה לעשות במקלל, בויקרא כ״ד.",
+      "definitionHe": "להבהיר ולקבוע בבירור, כמו שלא הוחלט מה לעשות במקלל בויקרא כ״ד; בנפעל: להיפזר, על צאן ביחזקאל ל״ד.",
       "definitionEn": "to separate, literally (to disperse) or figuratively (to specify); also (by implication) to wound",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -113008,11 +113008,11 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
           "at": "2026-12-08",
           "requestedBy": "project owner",
-          "sources": "Strong H6567: to separate, literally (to disperse) or figuratively (to specify); als; BDB (Sefaria): to make distinct, declare, distinguish, separate; verses in data/alphabet checked"
+          "sources": "Strong H6567: to separate, literally (to disperse) or figuratively (to specify); als; BDB (Sefaria): to make distinct, declare, distinguish, separate; verses in data/alphabet checked; second review fix: Ezek.34.12 נפרשות (scattered, Nif) is in the entry but sense missing"
         }
       },
       "definitionOriginalEnglish": {
