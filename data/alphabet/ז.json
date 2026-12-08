@@ -11,7 +11,7 @@
   "limitations": [
     "Attested MorphHB Strong references only; not a complete dictionary of unattested lexemes",
     "Unmapped or genuinely ambiguous Strong references cannot be assigned to an initial letter",
-    "Qere alternatives excluded pending explicit Ketiv-Qere alignment",
+    "Qere alternatives are stored as qereVariants under the entry of their lemma (with the Ketiv tokenIds they replace when the alignment is 1:1); they are not occurrences and take no tokenPosition",
     "Machine lexicon joins and headwords are not independently scholarly reviewed"
   ],
   "entryCount": 191,
@@ -8794,6 +8794,29 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Jer.26.6",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "24h7X",
+              "form": "הַ/זֹּאת֙",
+              "lemmaRaw": "d/2063",
+              "morphRaw": "HTd/Pdxfs"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "24PyF"
+          ],
+          "ketivAlignment": [
+            "24PyF"
+          ]
+        }
+      ],
       "definitionHe": "מילת הצבעה לנקבה: הדבר או הענין הקרוב והנוכח.",
       "definitionEn": "this (often used adverb)",
       "definitionSource": {
@@ -9850,6 +9873,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "12Lim"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "2Kgs.23.36",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "12aJ7",
+              "form": "זְבוּדָּ֥ה",
+              "lemmaRaw": "2080",
+              "morphRaw": "HNp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "12Lim"
+          ],
+          "ketivAlignment": [
+            "12Lim"
+          ]
         }
       ],
       "definitionHe": "אם יהויקים מלך יהודה, בת פדיה מרומה (מלכים ב׳ כ״ג, ל״ו); הכתיב והקרי שונים.",
@@ -32803,6 +32849,33 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Exod.4.2",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "02Hmd",
+              "form": "מַה",
+              "lemmaRaw": "4100",
+              "morphRaw": "HTi"
+            },
+            {
+              "tokenId": "024Yz",
+              "form": "זֶּ֣ה",
+              "lemmaRaw": "2088",
+              "morphRaw": "HPdxms"
+            }
+          ],
+          "matchedWords": [
+            1
+          ],
+          "ketivSpan": [
+            "02S67"
+          ],
+          "ketivAlignment": null
+        }
+      ],
       "definitionHe": "מילת הצבעה לזכר: הדבר או האדם הקרוב והנוכח; משמש גם כמילת זיקה.",
       "definitionEn": "the masculine demonstrative pronoun, this or that",
       "definitionSource": {
@@ -39119,6 +39192,29 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "2Kgs.6.10",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "12Sxm",
+              "form": "וְ/הִזְהִיר֖/וֹ",
+              "lemmaRaw": "c/2094 b",
+              "morphRaw": "HC/Vhp3ms/Sp3ms"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "12aC7"
+          ],
+          "ketivAlignment": [
+            "12aC7"
+          ]
+        }
+      ],
       "definitionHe": "בהפעיל – להורות ולהתריע מפני סכנה; בנפעל – לקבל התראה ולהישמר.",
       "definitionEn": "to gleam; figuratively, to enlighten (by caution)",
       "definitionSource": {
@@ -41640,6 +41736,50 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Dan.5.19",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "277xd",
+              "form": "זָיְעִ֥ין",
+              "lemmaRaw": "2112",
+              "morphRaw": "AVqrmsa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "27Uz3"
+          ],
+          "ketivAlignment": [
+            "27Uz3"
+          ]
+        },
+        {
+          "verseId": "Dan.6.27",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "27Us4",
+              "form": "זָיְעִין֙",
+              "lemmaRaw": "2112",
+              "morphRaw": "AVqrmpa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "27JGt"
+          ],
+          "ketivAlignment": [
+            "27JGt"
+          ]
+        }
+      ],
       "definitionHe": "בארמית: לרעוד מפחד; נזכר בדניאל על העמים שפחדו מנבוכדנצר.",
       "definitionEn": "to shake (with fear)",
       "definitionSource": {
@@ -41783,6 +41923,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "24vYR"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Jer.24.9",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "2466z",
+              "form": "לְ/זַעֲוָ֣ה",
+              "lemmaRaw": "l/2113",
+              "morphRaw": "HR/Ncfsa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "24hFJ"
+          ],
+          "ketivAlignment": [
+            "24hFJ"
+          ]
         }
       ],
       "definitionHe": "רעדה ופחד; גם דבר שמעורר אימה בעמים.",
@@ -46354,6 +46517,29 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Ezra.8.14",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "15mUy",
+              "form": "וְ/זַכּ֑וּר",
+              "lemmaRaw": "c/2139",
+              "morphRaw": "HC/Np"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "15sWs"
+          ],
+          "ketivAlignment": [
+            "15sWs"
+          ]
+        }
+      ],
       "definitionHe": "שמם של כמה אישים: ראובני, שמעוני, לויים, ומי שחתם על האמנה בימי נחמיה.",
       "definitionEn": "Zakkur, the name of seven Israelites",
       "definitionSource": {
@@ -46441,6 +46627,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "16Yny"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Neh.3.20",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "16fZA",
+              "form": "זַכַּ֖י",
+              "lemmaRaw": "2140",
+              "morphRaw": "HNp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "16azH"
+          ],
+          "ketivAlignment": [
+            "16azH"
+          ]
         }
       ],
       "definitionHe": "ראש משפחה של עולים מבבל (עזרא ב׳, ט׳).",
@@ -49867,6 +50076,71 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "38fVR"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Ezek.16.22",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "26khN",
+              "form": "זָכַ֖רְתְּ",
+              "lemmaRaw": "2142",
+              "morphRaw": "HVqp2fs"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "26hca"
+          ],
+          "ketivAlignment": [
+            "26hca"
+          ]
+        },
+        {
+          "verseId": "Ezek.16.43",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "26mmj",
+              "form": "זָכַרְתְּ֙",
+              "lemmaRaw": "2142",
+              "morphRaw": "HVqp2fs"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "26GXn"
+          ],
+          "ketivAlignment": [
+            "26GXn"
+          ]
+        },
+        {
+          "verseId": "Ps.77.12",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "19pcc",
+              "form": "אֶזְכּ֥וֹר",
+              "lemmaRaw": "2142",
+              "morphRaw": "HVqi1cs"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "19DTM"
+          ],
+          "ketivAlignment": [
+            "19DTM"
+          ]
         }
       ],
       "definitionHe": "לשמור בדעת, להעלות במחשבה ולא לשכוח; בהפעיל – להעלות דבר על לשון ולהביאו לתשומת לב.",
@@ -55099,6 +55373,29 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Dan.2.9",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "27vLv",
+              "form": "הִזְדְּמִנְתּוּן֙",
+              "lemmaRaw": "2164",
+              "morphRaw": "AVMp3mp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "27dPK"
+          ],
+          "ketivAlignment": [
+            "27dPK"
+          ]
+        }
+      ],
       "definitionHe": "בארמית: להסכים ולתאם ביחד; נזכר בדניאל ב׳, ט׳.",
       "definitionEn": "to agree (on a time and place)",
       "definitionSource": {
@@ -59081,6 +59378,29 @@
           }
         }
       ],
+      "qereVariants": [
+        {
+          "verseId": "Ezek.23.43",
+          "variantOrdinal": 2,
+          "words": [
+            {
+              "tokenId": "26CLp",
+              "form": "יִזְנ֥וּ",
+              "lemmaRaw": "2181",
+              "morphRaw": "HVqi3mp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "26kf6"
+          ],
+          "ketivAlignment": [
+            "26kf6"
+          ]
+        }
+      ],
       "definitionHe": "לזנות; לעסוק בזנות או לבגוד בנאמנות.",
       "definitionEn": "to commit adultery (usually of the female, and less often of simple fornication, rarely of involuntary ravishment); figuratively, to commit idolatry (the Jewish people being regarded as the spouse of Jehovah)",
       "definitionSource": {
@@ -60356,6 +60676,92 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "26jQn"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "2Chr.29.8",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "14FaA",
+              "form": "לְ/זַֽעֲוָה֙",
+              "lemmaRaw": "l/2189",
+              "morphRaw": "HR/Ncfsa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "14YzW"
+          ],
+          "ketivAlignment": [
+            "14YzW"
+          ]
+        },
+        {
+          "verseId": "Jer.15.4",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "24U8E",
+              "form": "לְ/זַֽעֲוָ֔ה",
+              "lemmaRaw": "l/2189",
+              "morphRaw": "HR/Ncfsa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "24Njp"
+          ],
+          "ketivAlignment": [
+            "24Njp"
+          ]
+        },
+        {
+          "verseId": "Jer.29.18",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "24J16",
+              "form": "לְ/זַעֲוָ֜ה",
+              "lemmaRaw": "l/2189",
+              "morphRaw": "HR/Ncfsa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "24u4q"
+          ],
+          "ketivAlignment": [
+            "24u4q"
+          ]
+        },
+        {
+          "verseId": "Jer.34.17",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "24L7e",
+              "form": "לְ/זַעֲוָ֔ה",
+              "lemmaRaw": "l/2189",
+              "morphRaw": "HR/Ncfsa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "24vYR"
+          ],
+          "ketivAlignment": [
+            "24vYR"
+          ]
         }
       ],
       "definitionHe": "רעדה ואימה; גם דבר שמעורר בהלה בממלכות.",
@@ -62758,6 +63164,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "38RqC"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Jer.48.20",
+          "variantOrdinal": 2,
+          "words": [
+            {
+              "tokenId": "24cLh",
+              "form": "וּֽ/זְעָ֑קוּ",
+              "lemmaRaw": "c/2199",
+              "morphRaw": "HC/Vqv2mp"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "24oLj"
+          ],
+          "ketivAlignment": [
+            "24oLj"
+          ]
         }
       ],
       "definitionHe": "לצעוק ולקרוא לעזרה במצוקה; גם לכנס אנשים בקריאה.",
@@ -66550,6 +66979,29 @@
             "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
             "sourceTokenId": "38UhH"
           }
+        }
+      ],
+      "qereVariants": [
+        {
+          "verseId": "Lam.4.16",
+          "variantOrdinal": 1,
+          "words": [
+            {
+              "tokenId": "25yrH",
+              "form": "וּ/זְקֵנִ֖ים",
+              "lemmaRaw": "c/2205",
+              "morphRaw": "HC/Aampa"
+            }
+          ],
+          "matchedWords": [
+            0
+          ],
+          "ketivSpan": [
+            "25P5E"
+          ],
+          "ketivAlignment": [
+            "25P5E"
+          ]
         }
       ],
       "definitionHe": "תואר: בא בימים, מבוגר; כשם עצם – איש או אישה מבוגרים, וגם מנהיג העם ונכבדיו.",

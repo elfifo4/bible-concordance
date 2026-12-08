@@ -67,7 +67,8 @@ class GenerateTest(unittest.TestCase):
         (root / "lex" / "LexicalIndex.xml").write_text(LEXICAL_INDEX, encoding="utf-8")
         (root / "lex" / "AugIndex.xml").write_text(AUG_INDEX, encoding="utf-8")
         self.tokens = root / "tokens.jsonl"
-        import_run(root / "wlc", self.tokens, "d" * 40, expected_books=1)
+        self.qere = root / "qere.jsonl"
+        import_run(root / "wlc", self.tokens, "d" * 40, expected_books=1, qere_output=self.qere)
         self.lex = root / "lex"
 
     def tearDown(self):
@@ -77,6 +78,31 @@ class GenerateTest(unittest.TestCase):
         positions = {t["tokenId"]: t["tokenPosition"] for t in map(json.loads, self.tokens.read_text().splitlines())}
         # q1 (Qere) takes no position: t2 follows t1 directly.
         self.assertEqual(positions, {"t1": 1, "t2": 2, "t3": 3, "t4": 4, "t5": 5})
+
+    def test_qere_variants_are_stored_under_their_lemma_and_not_counted(self):
+        by_letter, _, stats = generate_all(self.tokens, self.lex, self.qere)
+        al = next(e for e in by_letter["ע"] if e["lexiconEntryId"] == "jkq")
+        self.assertEqual(al["occurrenceCount"], 1)                       # Qere q1 is not an occurrence
+        (v,) = al["qereVariants"]
+        self.assertEqual((v["verseId"], v["variantOrdinal"], v["matchedWords"]), ("Exod.1.1", 1, [0]))
+        self.assertEqual(v["words"][0]["tokenId"], "q1")
+        self.assertEqual((v["ketivSpan"], v["ketivAlignment"]), ([], None))
+        self.assertEqual(stats["qereVariantsStored"], 1)
+        self.assertNotIn("qereVariants", next(e for e in by_letter["ע"] if e["lexiconEntryId"] == "frj"))
+
+    def test_audit_checks_qere_variants_against_the_sidecar(self):
+        by_letter, _, _ = generate_all(self.tokens, self.lex, self.qere)
+        al = next(e for e in by_letter["ע"] if e["lexiconEntryId"] == "jkq")
+        side = {(r["verseId"], r["variantOrdinal"]): r for r in map(json.loads, self.qere.read_text().splitlines())}
+        tokens = {t["tokenId"]: t for t in map(json.loads, self.tokens.read_text().splitlines())}
+        v = al["qereVariants"][0]
+        self.assertEqual(cli.qere_variant_failures(al, v, side, tokens), [])
+        bad = dict(v, words=[dict(v["words"][0], form="x")])
+        self.assertEqual([f["kind"] for f in cli.qere_variant_failures(al, bad, side, tokens)], ["differs-from-sidecar"])
+        other = dict(al, strongNumber="2053")
+        self.assertIn("lemma-not-this-entry", [f["kind"] for f in cli.qere_variant_failures(other, v, side, tokens)])
+        self.assertEqual([f["kind"] for f in cli.qere_variant_failures(al, dict(v, variantOrdinal=9), side, tokens)],
+                         ["not-in-sidecar"])
 
     def test_homographs_land_in_their_letter_with_distinct_entries(self):
         by_letter, unresolved, stats = generate_all(self.tokens, self.lex)

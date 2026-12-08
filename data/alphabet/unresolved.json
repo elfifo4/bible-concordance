@@ -9,10 +9,31 @@
       "reason": "ambiguous-strong"
     },
     {
+      "lemmaRef": "qere:l",
+      "tokenCount": 3,
+      "exampleVerse": "2Sam.21.4",
+      "reason": "qere reading and its ketiv carry no Strong lemma (prefix-only), so no entry",
+      "qereVariants": [
+        "2Sam.21.4#1",
+        "Jer.50.29#1",
+        "Judg.16.18#1"
+      ]
+    },
+    {
       "lemmaRef": "2030",
       "tokenCount": 2,
       "exampleVerse": "Judg.13.5",
       "reason": "ambiguous-strong"
+    },
+    {
+      "lemmaRef": "qere:b",
+      "tokenCount": 2,
+      "exampleVerse": "Isa.30.32",
+      "reason": "qere reading and its ketiv carry no Strong lemma (prefix-only), so no entry",
+      "qereVariants": [
+        "Isa.30.32#1",
+        "Jer.17.24#1"
+      ]
     },
     {
       "lemmaRef": "738",
@@ -43,6 +64,105 @@
       "tokenCount": 1,
       "exampleVerse": "Lev.5.23",
       "reason": "ambiguous-strong"
+    },
+    {
+      "lemmaRef": "qere:1686",
+      "tokenCount": 1,
+      "exampleVerse": "2Kgs.6.25",
+      "reason": "qere-only lemma cpz (ד): no written occurrence, so no entry",
+      "qereVariants": [
+        "2Kgs.6.25#1"
+      ]
+    },
+    {
+      "lemmaRef": "qere:1723",
+      "tokenCount": 1,
+      "exampleVerse": "Ezra.4.9",
+      "reason": "qere-only lemma ofh (ד): no written occurrence, so no entry",
+      "qereVariants": [
+        "Ezra.4.9#2"
+      ]
+    },
+    {
+      "lemmaRef": "qere:2402",
+      "tokenCount": 1,
+      "exampleVerse": "Ezra.6.17",
+      "reason": "qere-only lemma oir (ח): no written occurrence, so no entry",
+      "qereVariants": [
+        "Ezra.6.17#1"
+      ]
+    },
+    {
+      "lemmaRef": "qere:3512",
+      "tokenCount": 1,
+      "exampleVerse": "Ps.10.10",
+      "reason": "qere-only lemma fns (כ): no written occurrence, so no entry",
+      "qereVariants": [
+        "Ps.10.10#2"
+      ]
+    },
+    {
+      "lemmaRef": "qere:3614",
+      "tokenCount": 1,
+      "exampleVerse": "1Sam.25.3",
+      "reason": "qere-only lemma fsk (כ): no written occurrence, so no entry",
+      "qereVariants": [
+        "1Sam.25.3#1"
+      ]
+    },
+    {
+      "lemmaRef": "qere:4024",
+      "tokenCount": 1,
+      "exampleVerse": "2Sam.22.51",
+      "reason": "qere-only lemma gkg (מ): no written occurrence, so no entry",
+      "qereVariants": [
+        "2Sam.22.51#1"
+      ]
+    },
+    {
+      "lemmaRef": "qere:5770",
+      "tokenCount": 1,
+      "exampleVerse": "1Sam.18.9",
+      "reason": "qere-only lemma jil (ע): no written occurrence, so no entry",
+      "qereVariants": [
+        "1Sam.18.9#1"
+      ]
+    },
+    {
+      "lemmaRef": "qere:5868",
+      "tokenCount": 1,
+      "exampleVerse": "Hos.10.10",
+      "reason": "qere-only lemma jek (ע): no written occurrence, so no entry",
+      "qereVariants": [
+        "Hos.10.10#1"
+      ]
+    },
+    {
+      "lemmaRef": "qere:7207",
+      "tokenCount": 1,
+      "exampleVerse": "Eccl.5.10",
+      "reason": "qere-only lemma lpk (ר): no written occurrence, so no entry",
+      "qereVariants": [
+        "Eccl.5.10#1"
+      ]
+    },
+    {
+      "lemmaRef": "qere:8281",
+      "tokenCount": 1,
+      "exampleVerse": "Jer.15.11",
+      "reason": "qere-only lemma niz (ש): no written occurrence, so no entry",
+      "qereVariants": [
+        "Jer.15.11#1"
+      ]
+    },
+    {
+      "lemmaRef": "qere:8623",
+      "tokenCount": 1,
+      "exampleVerse": "Eccl.6.10",
+      "reason": "qere-only lemma nxa (ת): no written occurrence, so no entry",
+      "qereVariants": [
+        "Eccl.6.10#1"
+      ]
     }
   ]
 }

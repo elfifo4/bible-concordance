@@ -97,11 +97,26 @@ class MorphHBImportTests(unittest.TestCase):
             variants = list(iter_qere_variants(path, self.REV))
             self.assertEqual(len(variants), 1)
             self.assertEqual(variants[0]["words"][0]["form"], "יַעַשׂ")
-            self.assertIsNone(variants[0]["ketivAlignment"])
+            self.assertEqual(variants[0]["ketivSpan"], ["08abc"])
+            self.assertEqual(variants[0]["ketivAlignment"], ["08abc"])     # one Ketiv word, one Qere word
             qere_output = Path(d) / "qere.jsonl"
             run(Path(d), Path(d) / "tokens.jsonl", self.REV,
                 expected_books=1, qere_output=qere_output)
             self.assertEqual(len(qere_output.read_text().splitlines()), 1)
+
+    def test_qere_alignment_is_null_unless_one_to_one(self):
+        xml = ('<osis><verse osisID="Ruth.1.9" sID="Ruth.1.9"/>'
+               '<w id="a1">אחד</w><w id="k1" type="x-ketiv">שני</w>'
+               '<note type="variant"><rdg type="x-qere"><w id="q1" lemma="1">א</w><w id="q2" lemma="2">ב</w></rdg></note>'
+               '<w id="a2">שלוש</w><note type="variant"><rdg type="x-qere"><w id="q3" lemma="3">ג</w></rdg></note>'
+               '<verse eID="Ruth.1.9"/></osis>')
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / "Ruth.xml"
+            path.write_text(xml, encoding="utf-8")
+            one_two, no_ketiv = list(iter_qere_variants(path, self.REV))
+            self.assertEqual((one_two["ketivSpan"], one_two["ketivAlignment"]), (["k1"], None))
+            self.assertEqual([w["tokenId"] for w in one_two["words"]], ["q1", "q2"])
+            self.assertEqual((no_ketiv["ketivSpan"], no_ketiv["ketivAlignment"]), ([], None))
 
     def test_empty_qere_is_preserved(self):
         xml = ('<osis><verse osisID="2Kgs.1.1" sID="2Kgs.1.1"/>'

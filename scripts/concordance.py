@@ -197,8 +197,43 @@ def iter_tokens(path):
             if line.strip():
                 yield json.loads(line)
 
-def generate_all(tokens_path, lexicon_dir):
-    """One pass over the token stream -> {letter: entries rows}, unresolved, stats."""
+def qere_record(rec, matched):
+    """The stored form of one Qere variant under one entry (the sidecar line minus its source block)."""
+    return {"verseId": rec["verseId"], "variantOrdinal": rec["variantOrdinal"],
+            "words": [{k: w.get(k) for k in ("tokenId", "form", "lemmaRaw", "morphRaw")} for w in rec["words"]],
+            "matchedWords": matched, "ketivSpan": rec.get("ketivSpan", []), "ketivAlignment": rec.get("ketivAlignment")}
+
+def qere_by_entry(qere_path, entries, strong_index, aug, stats):
+    """Qere sidecar -> {(letter, strong, lexId): [variant records]} and the Qere lemmas no written entry carries."""
+    out, orphans = defaultdict(list), []
+    if not qere_path or not Path(qere_path).exists():
+        return out, orphans
+    for rec in iter_tokens(qere_path):
+        stats["qereVariants"] += 1
+        keys = defaultdict(list)
+        for i, w in enumerate(rec["words"]):
+            for number, aug_key in lemma_refs(w.get("lemmaRaw")):
+                lex_id, _ = resolve(aug_key, number, entries, strong_index, aug)
+                letter = consonants(entries[lex_id])[:1] if lex_id else ""
+                if lex_id and letter in LETTERS:
+                    if i not in keys[(letter, number, lex_id)]:
+                        keys[(letter, number, lex_id)].append(i)
+                else:
+                    stats["qereRefsUnresolved"] += 1
+        for key, matched in keys.items():
+            out[key].append(qere_record(rec, matched))
+            stats["qereRefsAssigned"] += 1
+        if not keys:
+            # Ketiv without Qere, or a Qere whose words carry no resolvable Strong lemma (e.g. the
+            # prefix-only לו for לא): filed under the entry of the Ketiv word(s) it replaces.
+            orphans.append(rec)
+    return out, orphans
+
+def generate_all(tokens_path, lexicon_dir, qere_path=None):
+    """One pass over the token stream -> {letter: entries rows}, unresolved, stats.
+
+    With qere_path, each row also gets qereVariants: the Qere readings (sidecar records) whose
+    words carry this entry's lemma. Qere words never become occurrences and take no position."""
     entries, strong_index, aug, _ = load_lexicon(lexicon_dir)
     occurrences = defaultdict(list)
     unresolved = defaultdict(lambda: {"tokenCount": 0, "exampleVerse": None, "reason": None})
@@ -233,12 +268,47 @@ def generate_all(tokens_path, lexicon_dir):
                 "readingType": token["readingType"], "lemmaRaw": token.get("lemmaRaw"),
                 "morphRaw": token.get("morphRaw"), "source": token["source"]})
             stats["assignedRefs"] += 1
+    qere, empty = qere_by_entry(qere_path, entries, strong_index, aug, stats)
+    token_key = {t["tokenId"]: (k[0], k[1], k[2]) for k, toks in occurrences.items() for t in toks}
+    written = set(token_key.values())
+    for key in [k for k in qere if k not in written]:
+        # Qere-only lemma: no written occurrence, so no entry of its own. Listed in unresolved.json
+        # below, and also shown under the entry of the Ketiv word it replaces.
+        for v in qere[key]:
+            for k2 in dict.fromkeys(token_key[t] for t in v["ketivSpan"] if t in token_key):
+                if not any(x["verseId"] == v["verseId"] and x["variantOrdinal"] == v["variantOrdinal"] for x in qere[k2]):
+                    qere[k2].append(dict(v, matchedWords=[]))
+                    stats["qereFiledUnderKetiv"] += 1
+    if empty:
+        for rec in empty:
+            keys = list(dict.fromkeys(token_key[t] for t in rec.get("ketivSpan", []) if t in token_key))
+            for key in keys:
+                qere[key].append(qere_record(rec, []))
+                stats["qereFiledUnderKetiv"] += 1
+            if not keys:   # neither reading carries a Strong lemma (preposition + suffix on both sides)
+                row = unresolved["qere:" + "/".join(w.get("lemmaRaw") or "-" for w in rec["words"])]
+                row["tokenCount"] += 1
+                row["exampleVerse"] = row["exampleVerse"] or rec["verseId"]
+                row["reason"] = "qere reading and its ketiv carry no Strong lemma (prefix-only), so no entry"
+                row.setdefault("qereVariants", []).append(f"{rec['verseId']}#{rec['variantOrdinal']}")
+                stats["qereWithoutAnyEntry"] += 1
     by_letter = defaultdict(list)
     for (letter, number, lex_id, headword, method), toks in sorted(
             occurrences.items(), key=lambda kv: (kv[0][0], consonants(kv[0][3]), int(kv[0][1]), kv[0][2])):
         by_letter[letter].append({"strongNumber": number, "lexiconEntryId": lex_id, "headword": headword,
                                   "joinMethod": method, "reviewStatus": "needs-human-review",
                                   "occurrenceCount": len(toks), "occurrences": toks})
+        variants = qere.pop((letter, number, lex_id), None)
+        if variants:
+            by_letter[letter][-1]["qereVariants"] = variants
+            stats["qereVariantsStored"] += len(variants)
+    for (letter, number, lex_id), variants in sorted(qere.items()):
+        stats["qereOnlyLemmas"] += 1
+        stats["qereVariantsWithoutWrittenEntry"] += len(variants)
+        unresolved["qere:" + number]["tokenCount"] += len(variants)
+        unresolved["qere:" + number]["exampleVerse"] = variants[0]["verseId"]
+        unresolved["qere:" + number]["qereVariants"] = [f"{v['verseId']}#{v['variantOrdinal']}" for v in variants]
+        unresolved["qere:" + number]["reason"] = f"qere-only lemma {lex_id} ({letter}): no written occurrence, so no entry"
     return by_letter, dict(unresolved), stats
 
 PRESERVED_ENTRY_KEYS = ("reviewStatus",)  # plus every definition* key
@@ -282,7 +352,7 @@ def merge_letter(letter, rows, existing):
         "limitations": [
             "Attested MorphHB Strong references only; not a complete dictionary of unattested lexemes",
             "Unmapped or genuinely ambiguous Strong references cannot be assigned to an initial letter",
-            "Qere alternatives excluded pending explicit Ketiv-Qere alignment",
+            "Qere alternatives are stored as qereVariants under the entry of their lemma (with the Ketiv tokenIds they replace when the alignment is 1:1); they are not occurrences and take no tokenPosition",
             "Machine lexicon joins and headwords are not independently scholarly reviewed"],
         "entryCount": len(merged), "totalOccurrences": sum(len(e["occurrences"]) for e in merged),
         "summary": summary, "entries": merged})
@@ -324,7 +394,7 @@ def cmd_generate(args):
             raise SystemExit(f"not a Hebrew letter: {ch}")
     if not p["tokens"].exists():
         raise SystemExit("token stream missing; run import first")
-    by_letter, unresolved, stats = generate_all(p["tokens"], p["lexicon"])
+    by_letter, unresolved, stats = generate_all(p["tokens"], p["lexicon"], p["qere"])
     alphabet = ROOT / "data" / "alphabet"
     deltas, written = [], []
     for letter in letters:
@@ -412,12 +482,15 @@ def cmd_audit(args):
     bdb_xml = (p["lexicon"] / "BrownDriverBriggs.xml").open(encoding="utf-8", newline="").read()
     _, _, _, bdb_by_entry = load_lexicon(p["lexicon"])
     exceptions = load_exceptions()
+    sidecar = {(r["verseId"], r["variantOrdinal"]): r for r in iter_tokens(p["qere"])} if p["qere"].exists() else None
+    stored_variants = set()
     p["reports"].mkdir(parents=True, exist_ok=True)
     failed_total = 0
     log("L | entries | occurrences | occ failures (pos/form/lemma/morph/missing) | Strong/BDB excerpt failures | approved flags")
     for letter in letters:
         d = read_json(ROOT / "data" / "alphabet" / f"{letter}.json")
-        rep = {"letter": letter, "checkedOccurrences": 0, "occurrenceFailures": [], "lexiconFailures": [], "flagFailures": []}
+        rep = {"letter": letter, "checkedOccurrences": 0, "occurrenceFailures": [], "lexiconFailures": [], "flagFailures": [],
+               "checkedQereVariants": 0, "qereFailures": []}
         kinds = Counter()
         for e in d["entries"]:
             for o in e["occurrences"]:
@@ -430,6 +503,10 @@ def cmd_audit(args):
                         kinds[kind] += 1
                         rep["occurrenceFailures"].append({"tokenId": o["tokenId"], "verseId": o["verseId"], "kind": kind,
                                                           "stored": o.get(field), "source": t.get(field)})
+            for v in e.get("qereVariants") or []:
+                rep["checkedQereVariants"] += 1
+                rep["qereFailures"] += qere_variant_failures(e, v, sidecar, tokens)
+                stored_variants.add((v["verseId"], v["variantOrdinal"]))
             orig = e.get("definitionOriginalEnglish") or {}
             sid = "H" + e["strongNumber"]
             if orig.get("strong"):
@@ -458,14 +535,54 @@ def cmd_audit(args):
             if ver.get("editoriallyApproved") and e.get("definitionReviewStatus") != "approved":
                 rep["flagFailures"].append({"entry": sid, "kind": "approved-flag-without-approved-status"})
         rep["occurrenceFailureKinds"] = dict(kinds)
-        rep["pass"] = not (rep["occurrenceFailures"] or rep["lexiconFailures"] or rep["flagFailures"])
+        rep["pass"] = not (rep["occurrenceFailures"] or rep["lexiconFailures"] or rep["flagFailures"] or rep["qereFailures"])
         failed_total += 0 if rep["pass"] else 1
         (p["reports"] / f"audit-{letter}.json").write_text(json.dumps(rep, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         log(f"{letter} | {len(d['entries'])} | {rep['checkedOccurrences']:,} | {len(rep['occurrenceFailures'])} "
             f"({kinds['pos']}/{kinds['form']}/{kinds['lemma']}/{kinds['morph']}/{kinds['missing']}) | "
-            f"{len(rep['lexiconFailures'])} | {len(rep['flagFailures'])} {'PASS' if rep['pass'] else 'FAIL'}")
+            f"{len(rep['lexiconFailures'])} | {len(rep['flagFailures'])} | qere {rep['checkedQereVariants']}/"
+            f"{len(rep['qereFailures'])} {'PASS' if rep['pass'] else 'FAIL'}")
+    if args.all and sidecar is not None:
+        # every Qere reading is stored under an entry or listed in unresolved.json as a Qere-only lemma
+        listed = {x for u in read_json(ROOT / "data" / "alphabet" / "unresolved.json")["entries"]
+                  for x in u.get("qereVariants", [])}
+        missing = [k for k in sidecar if k not in stored_variants and f"{k[0]}#{k[1]}" not in listed]
+        log(f"Qere sidecar: {len(sidecar)} readings, {len(stored_variants)} stored under entries, "
+            f"{len(listed)} listed in unresolved.json, {len(missing)} neither")
+        if missing:
+            failed_total += 1
+            log("  not stored: " + ", ".join(f"{v}#{o}" for v, o in missing[:10]))
+    elif sidecar is None:
+        log("Qere sidecar missing (run import): qereVariants not checked")
     log(f"{len(letters) - failed_total}/{len(letters)} letters pass; reports in build/reports/audit-<letter>.json")
     return 1 if failed_total else 0
+
+def qere_variant_failures(entry, v, sidecar, tokens):
+    """A stored Qere variant must equal its sidecar record and belong to this entry by lemma."""
+    where = {"entry": "H" + entry["strongNumber"], "verseId": v.get("verseId"), "variantOrdinal": v.get("variantOrdinal")}
+    if sidecar is None:
+        return [dict(where, kind="no-sidecar")]
+    src = sidecar.get((v.get("verseId"), v.get("variantOrdinal")))
+    if src is None:
+        return [dict(where, kind="not-in-sidecar")]
+    fails = []
+    if qere_record(src, v.get("matchedWords", [])) != v:
+        fails.append(dict(where, kind="differs-from-sidecar"))
+    if v.get("matchedWords"):
+        for i in v["matchedWords"]:
+            numbers = [n for n, _ in lemma_refs(src["words"][i].get("lemmaRaw"))] if i < len(src["words"]) else []
+            if entry["strongNumber"] not in numbers:
+                fails.append(dict(where, kind="lemma-not-this-entry", word=i))
+    else:   # no word of the reading resolves to an entry: filed under the entry of the Ketiv it replaces
+        own = {o["tokenId"] for o in entry["occurrences"]}
+        if not own & set(src.get("ketivSpan", [])):
+            fails.append(dict(where, kind="unmatched-reading-not-on-its-ketiv"))
+        if any(entry["strongNumber"] in [n for n, _ in lemma_refs(w.get("lemmaRaw"))] for w in src["words"]):
+            fails.append(dict(where, kind="matching-word-not-marked"))
+    for t in src.get("ketivSpan", []):
+        if tokens.get(t, {}).get("readingType") != "ketiv":
+            fails.append(dict(where, kind="ketiv-span-not-ketiv", tokenId=t))
+    return fails
 
 _strong_to_entry_cache = {}
 
