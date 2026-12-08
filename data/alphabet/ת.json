@@ -66509,7 +66509,7 @@
           }
         }
       ],
-      "definitionHe": "יריקה בפנים, סמל לבוז; באיוב המתלונן שנעשה מושא לבוז.",
+      "definitionHe": "מושא לבוז ולתיעוב: לפי מצודת ציון ושטיינזלץ כגיהינום לעיני הבריות, לפי אבן עזרא כמקום השרפה שבגיא בן הנום, ולפי מילונים חדשים יריקה בפנים.",
       "definitionEn": "a smiting, i.e. (figuratively) contempt",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -66517,7 +66517,7 @@
         "strongUrl": "https://biblehub.com/hebrew/8611.htm",
         "strongNumber": "8611"
       },
-      "definitionReviewStatus": "source-checked-pending-editorial-review",
+      "definitionReviewStatus": "ai-decided",
       "definitionConfidence": "source-based",
       "definitionVerification": {
         "sources": [
@@ -66533,12 +66533,11 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "uncertain",
+          "decision": "edit",
           "by": "Claude (AI)",
           "at": "2026-12-08",
           "requestedBy": "project owner",
-          "sources": "Strong: a smiting, i.e. contempt; Rashi (תף), Ibn Ezra (spitting / place), Metzudat Zion, Steinsaltz (Gehenna) Job.17.6",
-          "note": "המקורות חלוקים: מושא לבוז ולגועל, כנראה יריקה בפנים; לפי חלק מהמפרשים גיהינום או תוף. הגלוסה הקיימת נשארת."
+          "sources": "Metzudat Zion, Steinsaltz Job.17.6 (Gehenna); Ibn Ezra Job.17.6 (place of Topheth before men); Strong: contempt; modern lexica: spitting; Rashi (drum) and Ralbag (lord) are minority readings"
         }
       },
       "definitionOriginalEnglish": {
