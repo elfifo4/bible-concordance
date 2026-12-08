@@ -1,46 +1,100 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Concordance release manifest",
+  "$id": "https://github.com/elfifo4/bible-concordance/blob/main/schemas/manifest.schema.json",
+  "title": "Alphabet manifest (data/alphabet/manifest.json)",
   "type": "object",
   "additionalProperties": false,
   "required": [
-    "schemaVersion",
-    "dataVersion",
+    "status",
     "sourceRevisions",
-    "letters"
+    "tokenPositionSemantics",
+    "letters",
+    "totalEntries",
+    "totalOccurrences"
   ],
   "properties": {
-    "schemaVersion": {
-      "type": "string"
-    },
-    "dataVersion": {
-      "type": "string"
+    "status": {
+      "type": "string",
+      "minLength": 1
     },
     "sourceRevisions": {
       "type": "object",
-      "additionalProperties": {
-        "type": "string"
+      "additionalProperties": false,
+      "required": [
+        "morphhb",
+        "hebrewLexicon"
+      ],
+      "properties": {
+        "morphhb": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "hebrewLexicon": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        }
       }
     },
+    "tokenPositionSemantics": {
+      "type": "string",
+      "minLength": 1
+    },
     "letters": {
-      "type": "object",
-      "additionalProperties": {
+      "type": "array",
+      "minItems": 22,
+      "items": {
         "type": "object",
         "additionalProperties": false,
         "required": [
-          "entriesPath",
-          "entryCount"
+          "letter",
+          "entryCount",
+          "occurrenceCount"
         ],
         "properties": {
-          "entriesPath": {
-            "type": "string"
+          "letter": {
+            "enum": [
+              "א",
+              "ב",
+              "ג",
+              "ד",
+              "ה",
+              "ו",
+              "ז",
+              "ח",
+              "ט",
+              "י",
+              "כ",
+              "ל",
+              "מ",
+              "נ",
+              "ס",
+              "ע",
+              "פ",
+              "צ",
+              "ק",
+              "ר",
+              "ש",
+              "ת"
+            ]
           },
           "entryCount": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "occurrenceCount": {
             "type": "integer",
             "minimum": 0
           }
         }
       }
+    },
+    "totalEntries": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "totalOccurrences": {
+      "type": "integer",
+      "minimum": 0
     }
   }
 }

@@ -1,18 +1,18 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/elfifo4/bible-concordance/blob/main/schemas/occurrence.schema.json",
-  "title": "Token-level biblical occurrence",
+  "title": "One written MorphHB token of an entry (data/alphabet/<letter>.json, entries[].occurrences[])",
+  "description": "Written stream only (standard and Ketiv). tokenPosition is 1-based in the verse's written token stream; Qere words take no position (docs/DATA_MODEL.md).",
   "type": "object",
   "additionalProperties": false,
   "required": [
     "tokenId",
-    "entryId",
     "verseId",
     "tokenPosition",
     "form",
-    "senseId",
-    "classificationMethod",
-    "reviewStatus",
+    "readingType",
+    "lemmaRaw",
+    "morphRaw",
     "source"
   ],
   "properties": {
@@ -20,13 +20,9 @@
       "type": "string",
       "minLength": 1
     },
-    "entryId": {
-      "type": "string",
-      "minLength": 1
-    },
     "verseId": {
       "type": "string",
-      "pattern": "^[A-Z0-9]+\\.[0-9]+\\.[0-9]+$"
+      "pattern": "^[1-3]?[A-Z][A-Za-z]+\\.[0-9]+\\.[0-9]+$"
     },
     "tokenPosition": {
       "type": "integer",
@@ -36,65 +32,39 @@
       "type": "string",
       "minLength": 1
     },
-    "senseId": {
-      "type": [
-        "string",
-        "null"
-      ]
-    },
-    "senseCandidates": {
-      "type": "array",
-      "uniqueItems": true,
-      "items": {
-        "type": "string"
-      }
-    },
-    "confidence": {
-      "type": [
-        "number",
-        "null"
-      ],
-      "minimum": 0,
-      "maximum": 1
-    },
-    "classificationMethod": {
-      "type": "string",
+    "readingType": {
       "enum": [
-        "unclassified",
-        "rule",
-        "ai",
-        "human"
+        "standard",
+        "ketiv"
       ]
     },
-    "reviewStatus": {
+    "lemmaRaw": {
       "type": "string",
-      "enum": [
-        "pending",
-        "reviewed",
-        "verified"
-      ]
+      "minLength": 1
+    },
+    "morphRaw": {
+      "type": "string",
+      "minLength": 1
     },
     "source": {
       "type": "object",
       "additionalProperties": false,
       "required": [
         "dataset",
-        "revision"
+        "revision",
+        "sourceTokenId"
       ],
       "properties": {
         "dataset": {
-          "type": "string",
-          "minLength": 1
+          "const": "openscriptures/morphhb"
         },
         "revision": {
           "type": "string",
-          "minLength": 1
+          "pattern": "^[0-9a-f]{40}$"
         },
         "sourceTokenId": {
-          "type": [
-            "string",
-            "null"
-          ]
+          "type": "string",
+          "minLength": 1
         }
       }
     }

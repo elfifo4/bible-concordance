@@ -39,52 +39,33 @@ An open, Hebrew-first concordance of the Hebrew Bible, designed for precise word
 
 **חשוב:** יש לבדוק את הרישיונות של כל מקור ושל כל רכיב נתונים לפני ייבוא או הפצה. הגדרות בעברית ייכתבו באופן מקורי או יילקחו ממקורות בעלי רישיון מתאים; אין להעתיק הגדרות מוגנות מקונקורדנציות מסחריות.
 
-## מבנה נתונים מתוכנן
+## מבנה הנתונים בפועל
 
 ```text
-data/
-  entries/           # רשימות ערכים לפי אות
-  occurrences/       # היקרויות לפי מזהה ערך
-  verses/            # טקסט הפסוקים
-  index.json         # מטא־דאטה ואינדקסים
-schemas/             # JSON Schema
-scripts/             # ייבוא, נרמול, בנייה ואימות
-docs/                # אפיון, מקורות והחלטות
+data/alphabet/<אות>.json   # 22 קובצי אות: ערכים, היקרויות כתובות, קרי, פירוש ומקורות (המקור הקנוני)
+data/alphabet/manifest.json, unresolved.json
+data/drafts/<אות>.txt      # טיוטות הפירוש העברי: strong|lexId|פירוש
+reviews/                   # גיליונות וקובצי הכרעה עריכתית (docs/EDITORIAL_REVIEW.md)
+schemas/                   # JSON Schema של הפורמט בפועל: letter, entry, occurrence, manifest
+scripts/concordance.py     # ה-CLI היחיד לכל 22 האותיות
+docs/index.html            # האתר; טוען אינדקס אות קטן ורסיס היקרויות לכל ערך (build-site)
 ```
 
-המבנה הזה הוא **תכנון ראשוני**, לא התחייבות לשמות קבצים סופיים.
+ערך (`schemas/entry.schema.json`): `strongNumber`, `lexiconEntryId` (מזהה LexicalIndex, מבחין בין הומוגרפים), `headword`, `occurrences[]` (כל מילה כתובה ב-MorphHB: `tokenId`, `verseId`, `tokenPosition`, `form`, `readingType` standard/ketiv, `lemmaRaw`, `morphRaw`, `source`), `qereVariants[]` (קריאות קרי, אינן היקרויות), ושדות `definition*`: הפירוש העברי, קטעי Strong ו-BDB המקוריים, ודאות ומצב ביקורת. פירוט: [docs/DATA_MODEL.md](docs/DATA_MODEL.md).
 
-### דוגמה רעיונית — ערך
+פקודות ה-CLI העיקריות:
 
-```json
-{
-  "id": "heb-eretz",
-  "headword": "אֶרֶץ",
-  "headwordUnpointed": "ארץ",
-  "letter": "א",
-  "type": "word",
-  "root": null,
-  "senses": [
-    { "id": "land", "definition": "שטח יבשה או חבל ארץ" }
-  ],
-  "reviewStatus": "pending"
-}
+```text
+fetch-sources, import        מקורות מקובעים -> build/tokens-<rev>.jsonl + build/qere-<rev>.jsonl
+generate --all [--write]      בניית קובצי האותיות (שומר פירושים קיימים)
+worksheet, enrich, lint       כתיבת פירושים וצירופם לקטעי Strong/BDB
+audit --all                   השוואת כל היקרות, קטע מילוני וקרי למקור, ו-validate מול schemas/
+validate                      בדיקת הקבצים מול schemas/*.json והספירות
+review-sheet, decisions-from-sheet, approve   הכרעה עריכתית
+status --write docs/STATUS.md, build-site, export-app, check-app-text
 ```
 
-### דוגמה רעיונית — היקרות
-
-```json
-{
-  "tokenId": "example-token-id",
-  "entryId": "heb-eretz",
-  "verseId": "GEN.1.10",
-  "senseId": null,
-  "classificationMethod": "unclassified",
-  "reviewStatus": "pending"
-}
-```
-
-הדוגמאות להמחשת המבנה בלבד; הן אינן רשומות מיובאות או מסווגות ממאגר התנ״ך.
+הבדיקות רצות מקומית: `python3 -m unittest discover -s tests` ו-`for t in tests/*.test.cjs; do node $t; done`. `.github/workflows/tests.yml` משחזר אותן מהמקורות המקובעים בהפעלה ידנית בלבד; `pages.yml` מפרסם את האתר.
 
 ## אחסון והפצה
 
@@ -96,7 +77,7 @@ docs/                # אפיון, מקורות והחלטות
 
 ## אבני דרך
 
-1. הגדרת JSON Schema ומזהים יציבים.
+1. ~~הגדרת JSON Schema ומזהים יציבים.~~ (schemas/ מתארים את הפורמט בפועל; `validate`)
 2. בדיקת רישיונות, גרסאות ומידת הכיסוי של מקורות הנתונים.
 3. ייבוא הטקסט והמורפולוגיה ויצירת אינדקס היקרויות.
 4. יצירת ערכים מילוניים, צורות נטייה והגדרות בעברית.

@@ -1,5 +1,7 @@
 # Pilot: letter ו (Vav)
 
+> **Update 2026-12-08.** The pilot pipeline described below (`scripts/letter_vav_candidates.py`, `resolve_letter_vav.py`, `verify_letter_vav.py`, `build_letter_vav_occurrences.py`, `build_alphabet_concordance.py`, `data/letter-vav-*.json`, `tests/vav-source-audit.cjs`) was folded into `scripts/concordance.py` and deleted. Its checks (the ten AugIndex-joined headwords H2051–H2060, 31 written tokens, committed occurrences equal to the generated ones, no conjunction-prefixed surface form as a ו headword) are `VavPilotOverCachedStreamTest` in `tests/test_concordance_cli.py`, run over the cached pinned stream; token positions are checked by `concordance.py audit`. The text below is kept as history.
+
 ## First milestone
 Build a reproducible lemma-reference index from the pinned MorphHB token staging output. This is **not yet** a list of Hebrew headwords beginning with ו.
 
