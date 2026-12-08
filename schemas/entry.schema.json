@@ -95,6 +95,7 @@
       "enum": [
         "draft",
         "source-checked-pending-editorial-review",
+        "ai-decided",
         "approved"
       ]
     },
@@ -161,6 +162,45 @@
         "reviewedAt": {
           "type": "string",
           "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "aiDecision": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Claude's researched decision at the owner's request (2026-12-08). Not an editorial approval: editoriallyApproved stays false.",
+          "required": [
+            "decision",
+            "by",
+            "at",
+            "requestedBy",
+            "sources"
+          ],
+          "properties": {
+            "decision": {
+              "enum": [
+                "approve",
+                "edit",
+                "uncertain"
+              ]
+            },
+            "by": {
+              "const": "Claude (AI)"
+            },
+            "at": {
+              "type": "string",
+              "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+            },
+            "requestedBy": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sources": {
+              "type": "string",
+              "minLength": 1
+            },
+            "note": {
+              "type": "string"
+            }
+          }
         }
       }
     },

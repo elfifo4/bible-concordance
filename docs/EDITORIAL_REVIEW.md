@@ -28,3 +28,10 @@
 - `edit` מעדכן גם את `data/drafts/<אות>.txt`, כך ש־`enrich` מאוחר יותר לא יחזיר את הנוסח הישן.
 - `enrich` שומר אישור כל עוד הפירוש לא השתנה; שינוי בפירוש מבטל את האישור ומחזיר את הערך לבדיקה.
 - `reject` או `uncertain` לערך שכבר אושר מבטלים את האישור.
+
+## הכרעות של Claude (החלטת בעל הפרויקט, 8.12.2026)
+בעל הפרויקט ביקש ש-Claude יחקור ויכריע בעצמו. ההכרעות האלה מסומנות בנפרד ואינן "אישור עריכתי":
+- `python3 scripts/sefaria_research.py --letter X` מוריד מספריא (עם מטמון) את BDB לפי מספר Strong, את ג׳סטרו לארמית ואת המפרשים על הפסוקים (רש״י, רד״ק, אבן עזרא, מצודות, רלב״ג, מלבי״ם, שטיינזלץ). התוצרים נכתבים ל-`build/research/`.
+- Claude כותב את `reviews/X-ai-decisions.txt` בשורות `strong|lexId|approve|מקורות`, `…|edit|פירוש|מקורות` או `…|uncertain|הערה|מקורות`. בכל שורה חובה לציין מקורות.
+- `python3 scripts/concordance.py ai-decide --letter X --decisions reviews/X-ai-decisions.txt` קובע את המצב `ai-decided` ושומר את ההכרעה ב-`definitionVerification.aiDecision`, עם `by: "Claude (AI)"`, תאריך ומקורות. השדה `editoriallyApproved` נשאר `false`. הכרעה של עורך אנושי גוברת תמיד.
+- האתר מציג "הוכרע על ידי Claude (בינה מלאכותית) לבקשת בעל הפרויקט" יחד עם המקורות.

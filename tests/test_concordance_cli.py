@@ -442,5 +442,40 @@ class ValidateTest(unittest.TestCase):
             self.assertIn(needle, errs)
 
 
+class AiDecideTest(unittest.TestCase):
+    setUp = EditorialReviewTest.setUp
+    tearDown = EnrichLintTest.tearDown
+    run_cli = EnrichLintTest.run_cli
+    entries = EditorialReviewTest.entries
+
+    def decide(self, text):
+        self.decisions.write_text(text, encoding="utf-8")
+        return self.run_cli("ai-decide", "--letter", "ו", "--decisions", str(self.decisions), "--date", "2026-12-08",
+                            "--drafts", str(self.drafts))
+
+    def test_ai_decision_is_labelled_and_never_an_editorial_approval(self):
+        self.assertEqual(self.decide("2053|del|approve|BDB; Sefaria; Rashi Exod 26:32\n"
+                                     "5921|frj|edit|מוט עץ המונח בצוואר שור.|BDB; Metzudat Zion\n"), 0)
+        e, f = self.entries()["2053"], self.entries()["5921"]
+        self.assertEqual(e["definitionReviewStatus"], "ai-decided")
+        self.assertFalse(e["definitionVerification"]["editoriallyApproved"])
+        self.assertEqual(e["definitionVerification"]["aiDecision"]["by"], "Claude (AI)")
+        self.assertEqual(f["definitionHe"], "מוט עץ המונח בצוואר שור.")
+        self.assertIn("5921|frj|מוט עץ המונח בצוואר שור.", self.drafts.read_text(encoding="utf-8"))
+        before = self.letter_file.read_text(encoding="utf-8")
+        self.decide("2053|del|approve|BDB; Sefaria; Rashi Exod 26:32\n")             # idempotent
+        self.assertEqual(self.letter_file.read_text(encoding="utf-8"), before)
+        self.run_cli("enrich", "--letter", "ו", "--drafts", str(self.drafts))         # kept while gloss unchanged
+        self.assertEqual(self.entries()["2053"]["definitionReviewStatus"], "ai-decided")
+
+    def test_sources_are_required_and_human_approval_wins(self):
+        with self.assertRaises(SystemExit):
+            self.decide("2053|del|approve\n")
+        EditorialReviewTest.approve(self, "2053|del|approve\n")
+        self.decide("2053|del|edit|יתד אחר.|BDB\n")
+        e = self.entries()["2053"]
+        self.assertEqual((e["definitionReviewStatus"], e["definitionHe"]), ("approved", "קרס או יתד לתליית יריעות המשכן."))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -276,6 +276,9 @@ function renderDetails(){
     details.append(node("p","נבדק מול Strong ו־BDB — ממתין לאישור עריכתי.","definition-status"));
   }
   if(e.definitionReviewStatus==="approved")details.append(node("p","נבדק מול Strong ו־BDB ואושר עריכתית.","definition-status"));
+  if(e.definitionReviewStatus==="ai-decided")details.append(node("p","נבדק מול Strong, BDB ופרשנים והוכרע על ידי Claude (בינה מלאכותית) לבקשת בעל הפרויקט; טרם נבדק בידי עורך אנושי.","definition-status"));
+  if(e.aiDecision?.sources)details.append(node("p","מקורות ההכרעה: "+e.aiDecision.sources,"definition-source"));
+  if(e.aiDecision?.note)details.append(node("p","הערה: "+e.aiDecision.note,"definition-source"));
   if(e.definitionConfidence==="disputed"||e.definitionConfidence==="uncertain")details.append(node("p",e.definitionConfidence==="disputed"?"זיהוי או נוסח מסופקים":"זיהוי לא ודאי","definition-status"));
   if(e.definitionEn){
     details.append(node("p","תקציר באנגלית: "+e.definitionEn,"definition-source"));

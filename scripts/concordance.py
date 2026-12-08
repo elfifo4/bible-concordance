@@ -28,6 +28,8 @@ Sub-commands
   review-sheet    reviews/<letter>.md: one Markdown row per entry for the editor,
                   with an empty "הכרעה" column (docs/EDITORIAL_REVIEW.md)
   decisions-from-sheet  the filled "הכרעה" column -> reviews/<letter>-decisions.txt
+  ai-decide       apply Claude's researched decisions (reviews/<letter>-ai-decisions.txt):
+                  status "ai-decided", labelled as Claude's, never editoriallyApproved
   approve         apply reviews/<letter>-decisions.txt (strong|lexId|approve|edit|
                   reject|uncertain): the only command that sets editoriallyApproved
   build-site      data/alphabet -> <out>/<letter>/index.json (entries without
@@ -847,6 +849,8 @@ def editorial_state(e, new_gloss):
     state = {"note": note if note.startswith(EDITORIAL_NOTE) else None}
     if v.get("editoriallyApproved") and e.get("definitionHe") == new_gloss:
         state.update(approved=True, reviewedBy=v.get("reviewedBy"), reviewedAt=v.get("reviewedAt"))
+    elif v.get("aiDecision") and e.get("definitionHe") == new_gloss:
+        state.update(aiDecision=v["aiDecision"])
     return state
 
 def restore_editorial_state(e, state):
@@ -854,6 +858,16 @@ def restore_editorial_state(e, state):
         e["definitionNote"] = state["note"]
     if state.get("approved"):
         mark_approved(e, state["reviewedBy"], state["reviewedAt"])
+    elif state.get("aiDecision"):
+        mark_ai_decided(e, state["aiDecision"])
+
+AI_DECIDER = "Claude (AI)"
+
+def mark_ai_decided(e, decision):
+    """Claude's researched decision at the owner's request: a status of its own, never an editorial approval."""
+    if decision["decision"] in ("approve", "edit"):
+        e["definitionReviewStatus"] = "ai-decided"
+    e["definitionVerification"]["aiDecision"] = decision
 
 def mark_approved(e, reviewer, when):
     e["definitionReviewStatus"] = "approved"
@@ -1030,6 +1044,80 @@ def cmd_approve(args):
         log("  refused " + r)
     return 1 if refused else 0
 
+def parse_ai_decisions(path):
+    """'strong|lexId|approve|<sources>', 'strong|lexId|edit|<gloss>|<sources>',
+    'strong|lexId|uncertain|<note>|<sources>'. Sources are required on every line."""
+    out, errors = {}, []
+    for n, line in enumerate(Path(path).read_text(encoding="utf-8").splitlines(), 1):
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        parts = [x.strip() for x in line.split("|")]
+        if len(parts) < 4 or not parts[0].isdigit() or parts[2] not in ("approve", "edit", "uncertain"):
+            errors.append(f"line {n}: malformed"); continue
+        want = 4 if parts[2] == "approve" else 5
+        if len(parts) != want or not all(parts[3:]):
+            errors.append(f"line {n}: {parts[2]} needs {want - 3} text field(s) incl. sources"); continue
+        key = (str(int(parts[0])), parts[1])
+        if key in out:
+            errors.append(f"line {n}: duplicate {key}")
+        out[key] = (parts[2], parts[3] if want == 5 else "", parts[-1])
+    return out, errors
+
+def cmd_ai_decide(args):
+    from datetime import date
+    p = paths(args.build)
+    path = letter_path(args.letter)
+    d = read_json(path)
+    decisions, errors = parse_ai_decisions(args.decisions)
+    by_key = {(e["strongNumber"], e["lexiconEntryId"]): e for e in d["entries"]}
+    errors += [f"decision for unknown entry {k}" for k in sorted(set(decisions) - set(by_key))]
+    if errors:
+        for err in errors[:10]:
+            log("ERROR " + err)
+        raise SystemExit(f"{len(errors)} decision errors; nothing written")
+    when = args.date or date.today().isoformat()
+    drafts_path = Path(args.drafts or ROOT / "data" / "drafts" / f"{args.letter}.txt")
+    counts, refused, edits = Counter(), [], {}
+    for key, (kind, text, sources) in decisions.items():
+        e = by_key[key]
+        v = e.get("definitionVerification") or {}
+        if v.get("editoriallyApproved"):
+            counts["humanApprovedKept"] += 1; continue          # a human editor's decision wins
+        if not v.get("strongSourceChecked"):
+            refused.append(f"{key[0]}|{key[1]}: strongSourceChecked is false"); continue
+        gloss = text if kind == "edit" else e.get("definitionHe", "")
+        flags = lint_entry(dict(e, definitionHe=gloss))
+        if kind != "uncertain" and flags:
+            refused.append(f"{key[0]}|{key[1]}: lint flags {','.join(flags)}"); continue
+        decision = {"decision": kind, "by": AI_DECIDER, "at": when, "requestedBy": "project owner",
+                    "sources": sources}
+        if kind == "uncertain":
+            decision["note"] = text
+        old = v.get("aiDecision")
+        if old and {k: v2 for k, v2 in old.items() if k != "at"} == {k: v2 for k, v2 in decision.items() if k != "at"} \
+                and e.get("definitionHe") == gloss:
+            counts["unchanged"] += 1; continue
+        if kind == "edit" and e.get("definitionHe") != gloss:
+            e["definitionHe"] = gloss
+            e["definitionConfidence"] = "uncertain" if any(h in gloss for h in HEDGES) else "source-based"
+            edits[key] = gloss
+        mark_ai_decided(e, decision)
+        counts[kind] += 1
+    summary = letter_summary(d["entries"])
+    d["summary"], d["status"] = summary, letter_status(summary)
+    changed = write_json_if_changed(path, d)
+    for key, gloss in edits.items():
+        update_draft_line(drafts_path, key, gloss)
+    p["reports"].mkdir(parents=True, exist_ok=True)
+    write_json_if_changed(p["reports"] / f"ai-decide-{args.letter}.json",
+                          {"letter": args.letter, "date": when, "counts": dict(counts), "refused": refused})
+    n_ai = sum(1 for e in d["entries"] if e.get("definitionReviewStatus") == "ai-decided")
+    log(f"{args.letter}: " + ", ".join(f"{k} {counts[k]}" for k in ("approve", "edit", "uncertain", "unchanged", "humanApprovedKept"))
+        + f", refused {len(refused)}; {'written' if changed else 'unchanged'}; ai-decided in letter {n_ai}/{len(d['entries'])}")
+    for r in refused[:10]:
+        log("  refused " + r)
+    return 1 if refused else 0
+
 # ---------------------------------------------------------------- validate
 # A small JSON Schema subset (type, enum, const, pattern, minLength, minimum, required,
 # properties, additionalProperties, items, minItems, $ref to a sibling file or #/$defs)
@@ -1171,17 +1259,19 @@ def cmd_status(args):
         d = read_json(alphabet / f"{letter}.json")
         s = letter_summary(d["entries"])
         occ = sum(len(e["occurrences"]) for e in d["entries"])
+        ai = sum(1 for e in d["entries"] if e.get("definitionReviewStatus") == "ai-decided")
+        totals["aiDecided"] += ai
         rows.append((letter, s["entries"], occ, s["withDefinitionHe"], s["strongSourceChecked"], s["bdbSourceChecked"],
-                     s["occurrenceCountChecked"], s["editoriallyApproved"], d.get("status", "-")))
+                     s["occurrenceCountChecked"], ai, s["editoriallyApproved"], d.get("status", "-")))
         for k, v in s.items():
             totals[k] += v
         totals["occurrences"] += occ
-    lines = ["| אות | ערכים | היקרויות | פירוש עברי | Strong נבדק | BDB נבדק | טוקנים נבדקו | מאושר עריכתית | סטטוס |",
-             "|---|---:|---:|---:|---:|---:|---:|---:|---|"]
-    lines += [f"| {r[0]} | {r[1]} | {r[2]:,} | {r[3]} | {r[4]} | {r[5]} | {r[6]} | {r[7]} | {r[8]} |" for r in rows]
+    lines = ["| אות | ערכים | היקרויות | פירוש עברי | Strong נבדק | BDB נבדק | טוקנים נבדקו | הוכרע ע״י Claude | מאושר עריכתית | סטטוס |",
+             "|---|---:|---:|---:|---:|---:|---:|---:|---:|---|"]
+    lines += [f"| {r[0]} | {r[1]} | {r[2]:,} | {r[3]} | {r[4]} | {r[5]} | {r[6]} | {r[7]} | {r[8]} | {r[9]} |" for r in rows]
     lines.append(f"| **סה״כ** | **{totals['entries']:,}** | **{totals['occurrences']:,}** | **{totals['withDefinitionHe']}** | "
                  f"**{totals['strongSourceChecked']}** | **{totals['bdbSourceChecked']}** | **{totals['occurrenceCountChecked']}** | "
-                 f"**{totals['editoriallyApproved']}** | |")
+                 f"**{totals['aiDecided']}** | **{totals['editoriallyApproved']}** | |")
     table = "\n".join(lines)
     if args.write:
         from datetime import date
@@ -1229,6 +1319,9 @@ def build_site(alphabet_dir, out_dir):
             row = {k: e[k] for k in SITE_INDEX_FIELDS if k in e}
             if (e.get("definitionSource") or {}).get("strongUrl"):
                 row["definitionSource"] = {"strongUrl": e["definitionSource"]["strongUrl"]}
+            ai = (e.get("definitionVerification") or {}).get("aiDecision")
+            if ai:
+                row["aiDecision"] = {k: ai[k] for k in ("decision", "at", "sources", "note") if k in ai}
             row["shard"] = site_shard_name(e)
             index["entries"].append(row)
             shard = {"strongNumber": e["strongNumber"], "lexiconEntryId": e["lexiconEntryId"],
@@ -1316,6 +1409,9 @@ def main(argv=None):
     s = sub.add_parser("decisions-from-sheet", help="filled review sheet -> reviews/<letter>-decisions.txt")
     s.add_argument("--letter", required=True); s.add_argument("--sheet"); s.add_argument("--out")
     s.set_defaults(fn=cmd_decisions_from_sheet)
+    s = sub.add_parser("ai-decide", help="apply Claude's researched decisions (labelled as AI, never editorial approval)")
+    s.add_argument("--letter", required=True); s.add_argument("--decisions", required=True)
+    s.add_argument("--date"); s.add_argument("--drafts"); s.set_defaults(fn=cmd_ai_decide)
     s = sub.add_parser("approve", help="apply an editor's decisions file (the only way to approve)")
     s.add_argument("--letter", required=True); s.add_argument("--decisions", required=True)
     s.add_argument("--reviewer", required=True, help="name of the editor who made the decisions")
