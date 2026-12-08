@@ -12125,7 +12125,7 @@
           }
         }
       ],
-      "definitionHe": "יחיד, המספר 1 בצורה מקוצרת; רק ביחזקאל ל״ג, ויש המתקנים את הנוסח.",
+      "definitionHe": "יחיד, המספר 1 בצורה מקוצרת בלי האל״ף; רק ביחזקאל ל״ג.",
       "definitionEn": "one",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -12149,11 +12149,11 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
           "at": "2026-12-08",
           "requestedBy": "project owner",
-          "sources": "Strong: one; BDB (Sefaria): one (number), same, single, first, each, once; Malbim, Metzudat David, Metzudat Zion, Radak, Steinsaltz Ezek.33.30"
+          "sources": "Strong: one; BDB (Sefaria): one (number), same, single, first, each, once; Malbim, Metzudat David, Metzudat Zion, Radak, Steinsaltz Ezek.33.30; second review fix: הטענה על מתקנים את הנוסח אינה נתמכת בדוסייה; רדק ומצודת ציון מפרשים אחד בלי אל״ף"
         }
       },
       "definitionOriginalEnglish": {
@@ -127682,7 +127682,7 @@
           }
         }
       ],
-      "definitionHe": "הקדשה וטקס פתיחה של מזבח, בית או חומה; לשון מאוחרת.",
+      "definitionHe": "הקדשה וטקס פתיחה של מזבח, בית או חומה.",
       "definitionEn": "initiation, i.e. consecration",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -127706,11 +127706,11 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
           "at": "2026-12-08",
           "requestedBy": "project owner",
-          "sources": "Strong/BDB (Sefaria): dedication, consecration; gloss checked against the entry's own occurrences"
+          "sources": "Strong/BDB (Sefaria): dedication, consecration; gloss checked against the entry's own occurrences; second review fix: הטענה לשון מאוחרת אינה נתמכת בדוסייה ומנוגדת לבמדבר ז׳ ולתהלים ל׳"
         }
       },
       "definitionOriginalEnglish": {
@@ -195310,7 +195310,7 @@
           }
         }
       ],
-      "definitionHe": "לצפות ולחבר בטבעות, על עמודי המשכן; רק בפיעל ובפועל.",
+      "definitionHe": "לחבר ולהקיף בטבעות או ברצועות של כסף, על עמודי החצר במשכן; רק בפיעל ובפועל.",
       "definitionEn": "to cling, i.e. join, (figuratively) to love, delight in; elliptically; to deliver",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -195334,11 +195334,11 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
           "at": "2026-12-08",
           "requestedBy": "project owner",
-          "sources": "Strong: to cling, i.e. join, (figuratively) to love, delight in; elliptically; to deliver; BDB (Sefaria): to love, be attached to, long for / fillet / fillet; Steinsaltz Exod.27.17; no conflict in the sources"
+          "sources": "Strong: to cling, i.e. join, (figuratively) to love, delight in; elliptically; to deliver; BDB (Sefaria): to love, be attached to, long for / fillet / fillet; Steinsaltz Exod.27.17; no conflict in the sources; second review fix: הניסוח לצפות סותר את שמות לח17-28 שמפרידים בין ציפוי הראשים לבין חישוק העמודים; לפי סטיינזלץ"
         }
       },
       "definitionOriginalEnglish": {

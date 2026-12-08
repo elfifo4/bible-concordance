@@ -58072,7 +58072,7 @@
           }
         }
       ],
-      "definitionHe": "רומח, כלי הנשק של ישבי בנוב מילידי הענק.",
+      "definitionHe": "רומח, כלי הנשק של ישבי בנוב מילידי הרפה; משמעות המילה אינה ודאית.",
       "definitionEn": "a lance (as striking fast)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -58081,7 +58081,7 @@
         "strongNumber": "7013"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "source-based",
+      "definitionConfidence": "uncertain",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/7013.htm"
@@ -58096,11 +58096,11 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
           "at": "2026-12-08",
           "requestedBy": "project owner",
-          "sources": "Strong: a lance (as striking fast); BDB (Sefaria): spear"
+          "sources": "Strong: a lance (as striking fast); BDB (Sefaria): spear; second review fix: הטקסט (שמ״ב כ״א 16) הוא מילידי הרפה ולא הענק; BDB/Strong: spear, משמעות לא ודאית"
         }
       },
       "definitionOriginalEnglish": {
@@ -84347,7 +84347,7 @@
           }
         }
       ],
-      "definitionHe": "סוף ושוליים, כגון שולי הארץ; וגם חלק מתוך שלם, וסוף פרק זמן כבדניאל א׳.",
+      "definitionHe": "סוף וקצה, כגון פינות האפוד ומכבר המזבח; וגם חלק מתוך שלם, וסוף פרק זמן כבדניאל א׳.",
       "definitionEn": "a termination (literally or figuratively); also (by implication) a portion; adverbially (with prepositional prefix) after",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -84371,11 +84371,11 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
           "at": "2026-12-08",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria) senses and Strong meaning match the gloss; no conflict in the sources"
+          "sources": "BDB (Sefaria) senses and Strong meaning match the gloss; no conflict in the sources; second review fix: הדוגמה שולי הארץ אינה באף פסוק של הערך; הפסוקים הם שמות ל״ז 8 ל״ח 5 ל״ט 4 קצוות ודניאל א׳ ונחמיה ז׳ 69"
         }
       },
       "definitionOriginalEnglish": {
