@@ -12,3 +12,5 @@ Pinned sources: MorphHB `db6c5c9b`, HebrewLexicon `21c9add1`. All commands run l
 | `python3 -m unittest discover -s tests` | 35 tests OK |
 
 Glosses: 690 drafts. Status `source-checked-pending-editorial-review`; `editoriallyApproved: false` for all 690.
+
+- 2026-12-08: Claude's researched decisions at the owner's request (`scripts/sefaria_research.py` dossiers: BDB via Sefaria, Rashi, Radak, Ibn Ezra, Metzudot, Ralbag, Malbim, Steinsaltz): 618 approved, 72 edited, 0 uncertain, all 690 `ai-decided` (`reviews/ע-ai-decisions.txt`); lint 0, audit PASS. Not editorially approved.
