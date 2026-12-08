@@ -35,3 +35,4 @@
 - Claude כותב את `reviews/X-ai-decisions.txt` בשורות `strong|lexId|approve|מקורות`, `…|edit|פירוש|מקורות` או `…|uncertain|הערה|מקורות`. בכל שורה חובה לציין מקורות.
 - `python3 scripts/concordance.py ai-decide --letter X --decisions reviews/X-ai-decisions.txt` קובע את המצב `ai-decided` ושומר את ההכרעה ב-`definitionVerification.aiDecision`, עם `by: "Claude (AI)"`, תאריך ומקורות. השדה `editoriallyApproved` נשאר `false`. הכרעה של עורך אנושי גוברת תמיד.
 - האתר מציג "הוכרע על ידי Claude (בינה מלאכותית) לבקשת בעל הפרויקט" יחד עם המקורות.
+- בדיקה שנייה ובלתי תלויה (8.12.2026): כל 774 התיקונים של הסבב הראשון נבדקו שוב בידי סוכנים נפרדים, מול התיק, ההיקרויות וספריא. 748 אושרו, 25 תוקנו ו-1 הוחזר לפירוש הקודם. כל ההחלטות שמורות ב-`reviews/second-review-verdicts.txt`, והסיבה מופיעה גם במקורות של כל ערך שהשתנה.
