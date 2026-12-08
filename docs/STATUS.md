@@ -20,10 +20,10 @@
 | נ | 475 | 12,554 | 475 | 475 | 475 | 475 | 0 | 0 | source-cross-checked-pending-editorial-review |
 | ס | 239 | 2,941 | 239 | 239 | 239 | 239 | 239 | 0 | source-cross-checked-pending-editorial-review |
 | ע | 690 | 28,196 | 690 | 690 | 690 | 690 | 0 | 0 | source-cross-checked-pending-editorial-review |
-| פ | 366 | 7,449 | 366 | 366 | 366 | 366 | 0 | 0 | source-cross-checked-pending-editorial-review |
+| פ | 366 | 7,449 | 366 | 366 | 366 | 366 | 366 | 0 | source-cross-checked-pending-editorial-review |
 | צ | 302 | 4,295 | 302 | 302 | 302 | 302 | 0 | 0 | source-cross-checked-pending-editorial-review |
 | ק | 334 | 7,237 | 334 | 334 | 334 | 334 | 334 | 0 | source-cross-checked-pending-editorial-review |
 | ר | 410 | 9,058 | 410 | 410 | 410 | 410 | 0 | 0 | source-cross-checked-pending-editorial-review |
 | ש | 855 | 22,449 | 855 | 855 | 855 | 855 | 0 | 0 | source-cross-checked-pending-editorial-review |
 | ת | 319 | 4,054 | 319 | 319 | 319 | 319 | 0 | 0 | source-cross-checked-pending-editorial-review |
-| **סה״כ** | **9,241** | **299,536** | **9241** | **9241** | **9241** | **9241** | **1449** | **0** | |
+| **סה״כ** | **9,241** | **299,536** | **9241** | **9241** | **9241** | **9241** | **1815** | **0** | |
