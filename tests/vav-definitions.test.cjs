@@ -8,8 +8,9 @@ assert.equal(data.entries.reduce((sum,e)=>sum+e.occurrenceCount,0),31);
 assert.equal(data.definitionPilot.reviewedByHuman,false);
 for(const entry of data.entries){
   assert(entry.definitionHe&&entry.definitionEn,entry.headword+" missing bilingual definition");
-  assert.equal(entry.definitionReviewStatus,"source-checked-pending-editorial-review");
-  assert(["high","uncertain","disputed"].includes(entry.definitionConfidence));
+  assert(["source-checked-pending-editorial-review","ai-decided"].includes(entry.definitionReviewStatus));
+  if(entry.definitionReviewStatus==="ai-decided")assert.equal(entry.definitionVerification.aiDecision.by,"Claude (AI)");
+  assert(["high","uncertain","disputed","source-based"].includes(entry.definitionConfidence));
   assert.equal(entry.definitionVerification.editoriallyApproved,false);
   assert.equal(entry.definitionSource.strongNumber,entry.strongNumber);
   const original=entry.definitionOriginalEnglish?.strong;

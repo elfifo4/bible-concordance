@@ -70,7 +70,7 @@
         "strongUrl": "https://biblehub.com/hebrew/2051.htm",
         "strongNumber": "2051"
       },
-      "definitionReviewStatus": "source-checked-pending-editorial-review",
+      "definitionReviewStatus": "ai-decided",
       "definitionNote": "BDB doubts the identification and possibly the underlying text.",
       "definitionConfidence": "disputed",
       "definitionVerification": {
@@ -85,7 +85,14 @@
         "editoriallyApproved": false,
         "strongSourceChecked": true,
         "bdbSourceChecked": true,
-        "occurrenceCountChecked": true
+        "occurrenceCountChecked": true,
+        "aiDecision": {
+          "decision": "approve",
+          "by": "Claude (AI)",
+          "at": "2026-12-08",
+          "requestedBy": "project owner",
+          "sources": "BDB (Sefaria): place, site uncertain, perh. near Medina, or read \"and Dan\"; Rashi Ezek 27:19 \"מדינות הם\"; Radak; Steinsaltz"
+        }
       },
       "definitionOriginalEnglish": {
         "strong": {
@@ -140,14 +147,14 @@
         }
       ],
       "definitionEn": "Perhaps a place in Moab; exact location unknown.",
-      "definitionHe": "כנראה שם מקום הנזכר בבמדבר כ״א, י״ד; ייתכן שהיה באזור מואב, אך מיקומו אינו ידוע.",
+      "definitionHe": "כנראה שם מקום הנזכר בספר במדבר (כ״א, י״ד), ייתכן במואב ומיקומו אינו ידוע; רש״י מפרש ״את אשר יָהַב״, כלומר נתן.",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
         "url": "https://github.com/openscriptures/HebrewLexicon",
         "strongUrl": "https://biblehub.com/hebrew/2052.htm",
         "strongNumber": "2052"
       },
-      "definitionReviewStatus": "source-checked-pending-editorial-review",
+      "definitionReviewStatus": "ai-decided",
       "definitionNote": "BDB: apparently a place name; its situation is unknown.",
       "definitionConfidence": "uncertain",
       "definitionVerification": {
@@ -162,7 +169,14 @@
         "editoriallyApproved": false,
         "strongSourceChecked": true,
         "bdbSourceChecked": true,
-        "occurrenceCountChecked": true
+        "occurrenceCountChecked": true,
+        "aiDecision": {
+          "decision": "edit",
+          "by": "Claude (AI)",
+          "at": "2026-12-08",
+          "requestedBy": "project owner",
+          "sources": "BDB (Sefaria): place in Moab, site unknown; Rashi, Ibn Ezra, Malbim, Steinsaltz on Num 21:14"
+        }
       },
       "definitionOriginalEnglish": {
         "strong": {
@@ -392,7 +406,7 @@
         "strongUrl": "https://biblehub.com/hebrew/2053.htm",
         "strongNumber": "2053"
       },
-      "definitionReviewStatus": "source-checked-pending-editorial-review",
+      "definitionReviewStatus": "ai-decided",
       "definitionNote": "",
       "definitionConfidence": "high",
       "definitionVerification": {
@@ -407,7 +421,14 @@
         "editoriallyApproved": false,
         "strongSourceChecked": true,
         "bdbSourceChecked": true,
-        "occurrenceCountChecked": true
+        "occurrenceCountChecked": true,
+        "aiDecision": {
+          "decision": "approve",
+          "by": "Claude (AI)",
+          "at": "2026-12-08",
+          "requestedBy": "project owner",
+          "sources": "Strong: hook; Rashi Exod 26:32 (אונקליות); Malbim; Steinsaltz on Exod 26:32, 26:37"
+        }
       },
       "definitionOriginalEnglish": {
         "strong": {
@@ -462,16 +483,16 @@
         }
       ],
       "definitionEn": "Criminal, guilty; the reading of the text is doubtful.",
-      "definitionHe": "לפי פירוש מילוני אחד: אדם אשם או פושע; הקריאה ומשמעותה בפסוק מסופקות.",
+      "definitionHe": "כנראה אדם אשם ועמוס בחטא (משלי כ״א, ח׳); רש״י מפרש ״איש והוא זר״, כלומר סר מן המצווה.",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
         "url": "https://github.com/openscriptures/HebrewLexicon",
         "strongUrl": "https://biblehub.com/hebrew/2054.htm",
         "strongNumber": "2054"
       },
-      "definitionReviewStatus": "source-checked-pending-editorial-review",
+      "definitionReviewStatus": "ai-decided",
       "definitionNote": "Proverbs 21:8: BDB marks the text as dubious; do not present 'crime' as a certain noun meaning.",
-      "definitionConfidence": "disputed",
+      "definitionConfidence": "uncertain",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/2054.htm"
@@ -484,7 +505,14 @@
         "editoriallyApproved": false,
         "strongSourceChecked": true,
         "bdbSourceChecked": true,
-        "occurrenceCountChecked": true
+        "occurrenceCountChecked": true,
+        "aiDecision": {
+          "decision": "edit",
+          "by": "Claude (AI)",
+          "at": "2026-12-08",
+          "requestedBy": "project owner",
+          "sources": "BDB (Sefaria): guilty, laden with guilt; Rashi, Ralbag, Malbim, Steinsaltz on Prov 21:8"
+        }
       },
       "definitionOriginalEnglish": {
         "strong": {
@@ -546,7 +574,7 @@
         "strongUrl": "https://biblehub.com/hebrew/2055.htm",
         "strongNumber": "2055"
       },
-      "definitionReviewStatus": "source-checked-pending-editorial-review",
+      "definitionReviewStatus": "ai-decided",
       "definitionNote": "",
       "definitionConfidence": "high",
       "definitionVerification": {
@@ -561,7 +589,14 @@
         "editoriallyApproved": false,
         "strongSourceChecked": true,
         "bdbSourceChecked": true,
-        "occurrenceCountChecked": true
+        "occurrenceCountChecked": true,
+        "aiDecision": {
+          "decision": "approve",
+          "by": "Claude (AI)",
+          "at": "2026-12-08",
+          "requestedBy": "project owner",
+          "sources": "BDB (Sefaria): one of the ten sons of Haman hanged with their father; Steinsaltz Esth 9:9"
+        }
       },
       "definitionOriginalEnglish": {
         "strong": {
@@ -616,16 +651,16 @@
         }
       ],
       "definitionEn": "Offspring, child.",
-      "definitionHe": "ילד או צאצא, זכר או נקבה.",
+      "definitionHe": "ילד או צאצא, זכר או נקבה; נזכר רק בבראשית י״א, ל׳, על שרי שהייתה עקרה.",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
         "url": "https://github.com/openscriptures/HebrewLexicon",
         "strongUrl": "https://biblehub.com/hebrew/2056.htm",
         "strongNumber": "2056"
       },
-      "definitionReviewStatus": "source-checked-pending-editorial-review",
+      "definitionReviewStatus": "ai-decided",
       "definitionNote": "Genesis 11:30; earlier wording 'particularly a boy' was overly narrow.",
-      "definitionConfidence": "high",
+      "definitionConfidence": "source-based",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/2056.htm"
@@ -638,7 +673,14 @@
         "editoriallyApproved": false,
         "strongSourceChecked": true,
         "bdbSourceChecked": true,
-        "occurrenceCountChecked": true
+        "occurrenceCountChecked": true,
+        "aiDecision": {
+          "decision": "edit",
+          "by": "Claude (AI)",
+          "at": "2026-12-08",
+          "requestedBy": "project owner",
+          "sources": "BDB (Sefaria): child, offspring, only Gn 11:30; Radak, Malbim, Steinsaltz on Gen 11:30"
+        }
       },
       "definitionOriginalEnglish": {
         "strong": {
@@ -701,7 +743,7 @@
         "strongUrl": "https://biblehub.com/hebrew/2057.htm",
         "strongNumber": "2057"
       },
-      "definitionReviewStatus": "source-checked-pending-editorial-review",
+      "definitionReviewStatus": "ai-decided",
       "definitionNote": "BDB notes uncertainty about the textual reading.",
       "definitionConfidence": "uncertain",
       "definitionVerification": {
@@ -716,7 +758,14 @@
         "editoriallyApproved": false,
         "strongSourceChecked": true,
         "bdbSourceChecked": true,
-        "occurrenceCountChecked": true
+        "occurrenceCountChecked": true,
+        "aiDecision": {
+          "decision": "approve",
+          "by": "Claude (AI)",
+          "at": "2026-12-08",
+          "requestedBy": "project owner",
+          "sources": "BDB (Sefaria): one of the sons of Bani who took a foreign wife; Ibn Ezra Num 21:14 (initial-vav names not Hebrew); Steinsaltz Ezra 10:36"
+        }
       },
       "definitionOriginalEnglish": {
         "strong": {
@@ -778,7 +827,7 @@
         "strongUrl": "https://biblehub.com/hebrew/2058.htm",
         "strongNumber": "2058"
       },
-      "definitionReviewStatus": "source-checked-pending-editorial-review",
+      "definitionReviewStatus": "ai-decided",
       "definitionNote": "BDB notes textual uncertainty.",
       "definitionConfidence": "uncertain",
       "definitionVerification": {
@@ -793,7 +842,14 @@
         "editoriallyApproved": false,
         "strongSourceChecked": true,
         "bdbSourceChecked": true,
-        "occurrenceCountChecked": true
+        "occurrenceCountChecked": true,
+        "aiDecision": {
+          "decision": "approve",
+          "by": "Claude (AI)",
+          "at": "2026-12-08",
+          "requestedBy": "project owner",
+          "sources": "Strong: an Israelite of Naphtali; Ibn Ezra Num 21:14 (initial-vav names not Hebrew); style-guide pilot notes"
+        }
       },
       "definitionOriginalEnglish": {
         "strong": {
@@ -855,7 +911,7 @@
         "strongUrl": "https://biblehub.com/hebrew/2059.htm",
         "strongNumber": "2059"
       },
-      "definitionReviewStatus": "source-checked-pending-editorial-review",
+      "definitionReviewStatus": "ai-decided",
       "definitionNote": "BDB מציין שם פרטי לפי נוסח המסורה. הקריאה ״והשני״ היא אפשרות פרשנית הנלמדת מהקשר הפסוק ומן המקבילה בשמואל א׳ ח׳, ב׳, ולא מהציטוט השמור מ־BDB.",
       "definitionConfidence": "disputed",
       "definitionVerification": {
@@ -870,7 +926,14 @@
         "editoriallyApproved": false,
         "strongSourceChecked": true,
         "bdbSourceChecked": true,
-        "occurrenceCountChecked": true
+        "occurrenceCountChecked": true,
+        "aiDecision": {
+          "decision": "approve",
+          "by": "Claude (AI)",
+          "at": "2026-12-08",
+          "requestedBy": "project owner",
+          "sources": "BDB: MT name of Samuel's son, read prob. \"and the second\" (cf. 1 Sam 8:2); Ibn Ezra Num 21:14 offers the same"
+        }
       },
       "definitionOriginalEnglish": {
         "strong": {
@@ -1058,7 +1121,7 @@
         "strongUrl": "https://biblehub.com/hebrew/2060.htm",
         "strongNumber": "2060"
       },
-      "definitionReviewStatus": "source-checked-pending-editorial-review",
+      "definitionReviewStatus": "ai-decided",
       "definitionNote": "",
       "definitionConfidence": "high",
       "definitionVerification": {
@@ -1073,7 +1136,14 @@
         "editoriallyApproved": false,
         "strongSourceChecked": true,
         "bdbSourceChecked": true,
-        "occurrenceCountChecked": true
+        "occurrenceCountChecked": true,
+        "aiDecision": {
+          "decision": "approve",
+          "by": "Claude (AI)",
+          "at": "2026-12-08",
+          "requestedBy": "project owner",
+          "sources": "Strong/BDB: queen of Xerxes; Esther 1"
+        }
       },
       "definitionOriginalEnglish": {
         "strong": {
