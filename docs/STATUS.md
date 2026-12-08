@@ -4,7 +4,7 @@
 
 | אות | ערכים | היקרויות | פירוש עברי | Strong נבדק | BDB נבדק | טוקנים נבדקו | הוכרע ע״י Claude | מאושר עריכתית | סטטוס |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| א | 899 | 61,891 | 899 | 899 | 899 | 899 | 0 | 0 | source-cross-checked-pending-editorial-review |
+| א | 899 | 61,891 | 899 | 899 | 899 | 899 | 899 | 0 | source-cross-checked-pending-editorial-review |
 | ב | 487 | 18,712 | 487 | 487 | 487 | 487 | 0 | 0 | source-cross-checked-pending-editorial-review |
 | ג | 339 | 5,764 | 339 | 339 | 339 | 339 | 339 | 0 | source-cross-checked-pending-editorial-review |
 | ד | 225 | 7,251 | 225 | 225 | 225 | 225 | 225 | 0 | source-cross-checked-pending-editorial-review |
@@ -26,4 +26,4 @@
 | ר | 410 | 9,058 | 410 | 410 | 410 | 410 | 410 | 0 | source-cross-checked-pending-editorial-review |
 | ש | 855 | 22,449 | 855 | 855 | 855 | 855 | 0 | 0 | source-cross-checked-pending-editorial-review |
 | ת | 319 | 4,054 | 319 | 319 | 319 | 319 | 318 | 0 | source-cross-checked-pending-editorial-review |
-| **סה״כ** | **9,241** | **299,536** | **9241** | **9241** | **9241** | **9241** | **6309** | **0** | |
+| **סה״כ** | **9,241** | **299,536** | **9241** | **9241** | **9241** | **9241** | **7208** | **0** | |
