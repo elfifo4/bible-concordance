@@ -29,6 +29,39 @@ Sizes on 2026-11-26 (9,241 entries, 299,536 occurrences):
 | `entries.json` | 1.38 MB | 0.38 MB |
 | `occurrences.bin` | 0.75 MB | 0.61 MB |
 
+## Updates without a release (`publish-app`)
+
+The app ships both files, and also downloads newer **definitions** (`entries.json` only) from
+GitHub Pages, so a fixed definition reaches users without a new app version:
+
+```bash
+python3 scripts/concordance.py publish-app   # export-app, then app/v1/ with the next dataVersion
+git add app/v1 && git commit -m "app: publish definitions" && git push   # pages.yml serves it
+```
+
+- `https://elfifo4.github.io/bible-concordance/app/v1/manifest.json`:
+  `{"format", "dataVersion", "entries": "entries.json", "entriesBytes", "entriesSha256", "occurrencesSha256"}`.
+  `entries.json` sits next to it.
+- `meta.dataVersion` (in `entries.json`) is 0 for a plain `export-app`. `publish-app` sets it to
+  the published number plus 1, and does nothing when the content did not change.
+- `pages.yml` refuses to deploy when the manifest's size or SHA-256 does not match `entries.json`
+  (`verify_published()`).
+- The app checks the manifest, downloads `entries.json`, and takes it only if:
+  - its `dataVersion` is higher than the one it has;
+  - its SHA-256 equals `entriesSha256`;
+  - its `meta.occurrencesSha256` equals the SHA-256 of the `occurrences.bin` **bundled in the
+    app**.
+
+  Otherwise it keeps what it has.
+- **When a download does not reach users:** a change that alters `occurrences.bin` (new or
+  removed entries, a different alignment, a change in the app's Bible text) changes
+  `occurrencesSha256`, so every installed app rejects it. Ship such a change in the app: copy
+  `build/app/entries.json` and `build/app/occurrences.bin` into the app's
+  `moko-resources/assets/concordance/` after `publish-app`, so the bundled `dataVersion` matches
+  the published one.
+- `v1` is the major of `format`. A new format gets `app/v2/`, and older apps keep reading
+  `app/v1/`.
+
 ## Why the app's coordinates, not MorphHB's
 
 The app shows its own Bible text, not MorphHB's. Each of MorphHB's 305,507 written words falls
@@ -103,7 +136,7 @@ should make the same check. If the app's chapter files change, rerun `check-app-
   "format": "bible-concordance-app/1",
   "meta": {"status": "…", "editoriallyApproved": false, "sourceRevisions": {…},
            "entryCount": 9241, "occurrenceCount": 299536, "coordinates": "…",
-           "occurrencesBytes": 749046, "occurrencesSha256": "6c09…"},
+           "occurrencesBytes": 749046, "occurrencesSha256": "6c09…", "dataVersion": 1},
   "books": [["Gen", "בראשית", "bereshit"], …],
   "definitionStatuses": ["source-checked-pending-editorial-review"],
   "fields": ["lexiconId", "strong", "letter", "headword", "definitionHe",

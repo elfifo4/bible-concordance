@@ -133,6 +133,47 @@ class ExportTest(unittest.TestCase):
         self.assertEqual(summary["unplaced"], 1)
         self.assertEqual(summary["joinedSameEntry"], 1)
 
+    def test_publish_bumps_the_version_only_when_the_content_changes(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            app_dir, tokens, alphabet = write_fixture(root)
+            out, pub = root / "out", root / "app" / "v1"
+            ax.export_app(alphabet, tokens, app_dir, out, 2, min_mapped_pct=0)
+            self.assertEqual(json.loads((out / "entries.json").read_bytes())["meta"]["dataVersion"], 0)
+
+            self.assertEqual(ax.publish_app(out, pub), {"dataVersion": 1, "changed": True})
+            manifest = ax.verify_published(pub)
+            entries_bytes = (pub / "entries.json").read_bytes()
+            self.assertEqual(manifest["dataVersion"], 1)
+            self.assertEqual(manifest["entriesSha256"], hashlib.sha256(entries_bytes).hexdigest())
+            self.assertEqual(manifest["entriesBytes"], len(entries_bytes))
+            self.assertEqual(manifest["occurrencesSha256"],
+                             hashlib.sha256((out / "occurrences.bin").read_bytes()).hexdigest())
+            # the export the app bundles is the published file, version included
+            self.assertEqual((out / "entries.json").read_bytes(), entries_bytes)
+
+            ax.export_app(alphabet, tokens, app_dir, out, 2, min_mapped_pct=0)
+            self.assertEqual(ax.publish_app(out, pub), {"dataVersion": 1, "changed": False})
+
+            letter = alphabet / "א.json"
+            data = json.loads(letter.read_text(encoding="utf-8"))
+            data["entries"][0]["definitionHe"] = "אב, הורה."
+            letter.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+            ax.export_app(alphabet, tokens, app_dir, out, 2, min_mapped_pct=0)
+            self.assertEqual(ax.publish_app(out, pub), {"dataVersion": 2, "changed": True})
+            self.assertEqual(ax.verify_published(pub)["dataVersion"], 2)
+
+    def test_verify_published_refuses_a_manifest_that_does_not_match(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            app_dir, tokens, alphabet = write_fixture(root)
+            out, pub = root / "out", root / "app" / "v1"
+            ax.export_app(alphabet, tokens, app_dir, out, 2, min_mapped_pct=0)
+            ax.publish_app(out, pub)
+            (pub / "entries.json").write_bytes((pub / "entries.json").read_bytes().replace("אבא".encode(), "אמא".encode()))
+            with self.assertRaises(ValueError):
+                ax.verify_published(pub)
+
     def test_varint_and_location_packing(self):
         for n in (0, 1, 127, 128, 300, 2 ** 31):
             data = ax.MAGIC + ax.varint(1) + ax.varint(n)

@@ -361,8 +361,12 @@ def load_entries(alphabet_dir):
 
 
 def export_app(alphabet_dir, tokens_path, app_dir, out_dir, expected_chapters=CHAPTER_COUNT,
-               min_mapped_pct=MIN_MAPPED_PCT):
-    """Write entries.json and occurrences.bin to out_dir. Returns a summary dict."""
+               min_mapped_pct=MIN_MAPPED_PCT, data_version=0):
+    """Write entries.json and occurrences.bin to out_dir. Returns a summary dict.
+
+    data_version goes into meta.dataVersion: 0 for a plain export, the published number for
+    publish_app(). The app takes a downloaded entries.json only when its dataVersion is higher
+    than the one it has."""
     manifest, entries = load_entries(alphabet_dir)
     ids = Counter(e["lexiconEntryId"] for _, e in entries)
     dup = [k for k, n in ids.items() if n > 1 or not k]
@@ -418,6 +422,7 @@ def export_app(alphabet_dir, tokens_path, app_dir, out_dir, expected_chapters=CH
             # lets the loader check that occurrences.bin belongs to this entries.json
             "occurrencesBytes": len(blob),
             "occurrencesSha256": hashlib.sha256(bytes(blob)).hexdigest(),
+            "dataVersion": data_version,
         },
         "books": [[osis, he, slug] for osis, slug, he in BOOKS],
         "definitionStatuses": statuses,
@@ -439,3 +444,75 @@ def export_app(alphabet_dir, tokens_path, app_dir, out_dir, expected_chapters=CH
         "files": {name: {"bytes": len(b), "gzipBytes": len(gzip.compress(b, 9, mtime=0))}
                   for name, b in (("entries.json", entries_bytes), ("occurrences.bin", bytes(blob)))},
     }
+
+
+# -------------------------------------------------------------- publish
+#
+# The app downloads only entries.json (the definitions). occurrences.bin stays bundled in the
+# app, because its locations belong to the app's own Bible text; the app accepts a download only
+# when its meta.occurrencesSha256 equals the bundled file's. Layout, served by GitHub Pages:
+#
+# app/v1/manifest.json  {"format", "dataVersion", "entries", "entriesBytes", "entriesSha256",
+#                        "occurrencesSha256"}
+# app/v1/entries.json   entries.json of that dataVersion
+#
+# "v1" is the major of FORMAT: a new format gets a new folder, so older apps keep reading theirs.
+
+PUBLISH_DIR = "app/v1"
+
+
+def manifest_for(entries_bytes):
+    doc = json.loads(entries_bytes)
+    meta = doc["meta"]
+    return {
+        "format": doc["format"],
+        "dataVersion": meta["dataVersion"],
+        "entries": "entries.json",
+        "entriesBytes": len(entries_bytes),
+        "entriesSha256": hashlib.sha256(entries_bytes).hexdigest(),
+        "occurrencesSha256": meta["occurrencesSha256"],
+    }
+
+
+def without_version(entries_bytes):
+    doc = json.loads(entries_bytes)
+    doc["meta"].pop("dataVersion", None)
+    return doc
+
+
+def publish_app(build_dir, publish_dir):
+    """Copy build_dir/entries.json (an export made with a placeholder dataVersion) into
+    publish_dir with the next dataVersion, and write its manifest. Nothing changes when the
+    content equals what is already published. Returns {"dataVersion", "changed"}."""
+    build_dir, publish_dir = Path(build_dir), Path(publish_dir)
+    built = (build_dir / "entries.json").read_bytes()
+    published_manifest = publish_dir / "manifest.json"
+    previous = json.loads(published_manifest.read_text(encoding="utf-8")) if published_manifest.exists() else None
+    previous_version = previous["dataVersion"] if previous else 0
+    published_entries = publish_dir / "entries.json"
+    if previous and published_entries.exists() and without_version(published_entries.read_bytes()) == without_version(built):
+        return {"dataVersion": previous_version, "changed": False}
+
+    doc = json.loads(built)
+    doc["meta"]["dataVersion"] = previous_version + 1
+    entries_bytes = (json.dumps(doc, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
+    publish_dir.mkdir(parents=True, exist_ok=True)
+    (build_dir / "entries.json").write_bytes(entries_bytes)   # the app bundles this same file
+    published_entries.write_bytes(entries_bytes)
+    published_manifest.write_text(json.dumps(manifest_for(entries_bytes), ensure_ascii=False, indent=2) + "\n",
+                                  encoding="utf-8")
+    return {"dataVersion": previous_version + 1, "changed": True}
+
+
+def verify_published(publish_dir):
+    """Raise ValueError when publish_dir's manifest does not describe its entries.json."""
+    publish_dir = Path(publish_dir)
+    manifest = json.loads((publish_dir / "manifest.json").read_text(encoding="utf-8"))
+    entries_bytes = (publish_dir / manifest["entries"]).read_bytes()
+    expected = manifest_for(entries_bytes)
+    bad = {k: (manifest.get(k), v) for k, v in expected.items() if manifest.get(k) != v}
+    if bad:
+        raise ValueError(f"{publish_dir}/manifest.json does not match its entries: {bad}")
+    if manifest["format"] != FORMAT or manifest["dataVersion"] < 1:
+        raise ValueError(f"{publish_dir}/manifest.json: format {manifest['format']}, dataVersion {manifest['dataVersion']}")
+    return manifest
