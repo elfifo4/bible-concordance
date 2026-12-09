@@ -38,6 +38,9 @@ Sub-commands
   export-app      data/alphabet -> build/app/{entries.json,occurrences.bin}, the small
                   offline files the "הראשון בחידון" app ships, in the app text's own
                   coordinates (see docs/APP_EXPORT.md)
+  publish-app     export-app, then app/v1/{entries.json,manifest.json} with the next
+                  dataVersion: what the app downloads to update its definitions
+                  without a release (pages.yml serves it)
   check-app-text  map every written MorphHB token onto the app's own Bible text
                   (allChapters/*.txt) and report what does not map 1:1
 
@@ -1363,6 +1366,19 @@ def cmd_export_app(args):
     for name, f in s["files"].items():
         log(f"  {name}: {f['bytes'] / 1e6:.2f} MB ({f['gzipBytes'] / 1e6:.2f} MB gzip)")
 
+def cmd_publish_app(args):
+    """export-app, then put entries.json under app/v1/ with the next dataVersion (see docs/APP_EXPORT.md)."""
+    rc = cmd_export_app(args)
+    if rc:
+        return rc
+    r = app_export.publish_app(args.out, ROOT / app_export.PUBLISH_DIR)
+    if not r["changed"]:
+        log(f"{app_export.PUBLISH_DIR}: unchanged, still dataVersion {r['dataVersion']}; nothing to publish")
+        return 0
+    app_export.verify_published(ROOT / app_export.PUBLISH_DIR)
+    log(f"{app_export.PUBLISH_DIR}: dataVersion {r['dataVersion']}. Commit and push it; GitHub Pages serves it to the app.")
+    log(f"  to bundle it in the app, copy {args.out}/entries.json and {args.out}/occurrences.bin")
+
 def cmd_check_app_text(args):
     p = paths(args.build)
     if not p["tokens"].exists():
@@ -1425,6 +1441,10 @@ def main(argv=None):
     s.add_argument("--out", default=str(ROOT / "build" / "app"), help="output directory")
     s.add_argument("--app-text", default=str(DEFAULT_APP_TEXT), help="the app's allChapters directory")
     s.set_defaults(fn=cmd_export_app)
+    s = sub.add_parser("publish-app", help="export-app, then app/v1/{entries,manifest}.json with the next dataVersion")
+    s.add_argument("--out", default=str(ROOT / "build" / "app"), help="export directory")
+    s.add_argument("--app-text", default=str(DEFAULT_APP_TEXT), help="the app's allChapters directory")
+    s.set_defaults(fn=cmd_publish_app)
     s = sub.add_parser("check-app-text", help="check tokenPositions against the app's Bible text")
     s.add_argument("--app-text", default=str(DEFAULT_APP_TEXT), help="the app's allChapters directory")
     s.add_argument("--strict", action="store_true", help="exit 1 if verse counts differ from the app's csv or too few tokens map"); s.set_defaults(fn=cmd_check_app_text)
