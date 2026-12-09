@@ -42321,7 +42321,7 @@
           }
         }
       ],
-      "definitionHe": "קרוב משפחה, קרבה; ברות ג׳ על בועז קרובה של נעמי.",
+      "definitionHe": "קרוב משפחה או ידיד קרוב; ברות ג׳ על בועז, קרוב משפחתה של נעמי.",
       "definitionEn": "acquaintance",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -42345,11 +42345,11 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-09",
           "requestedBy": "project owner",
-          "sources": "Strong: acquaintance; Steinsaltz Ruth.3.2; Rashi Ruth.3.2"
+          "sources": "Strong: acquaintance; Steinsaltz Ruth.3.2; Rashi Ruth.3.2; second review fix: בועז הוא קרוב ולא קרובה; רש״י רות ג ב: קרובנו"
         }
       },
       "definitionOriginalEnglish": {
@@ -64144,7 +64144,7 @@
           }
         }
       ],
-      "definitionHe": "ברית העורלה; בשמות ד׳ בדברי צפורה \"חתן דמים\" אחרי שחתכה את ערלת בנה.",
+      "definitionHe": "כריתת הערלה של הבן בברית; בשמות ד׳ בדברי צפורה, אחרי שחתכה את ערלת בנה.",
       "definitionEn": "circumcision",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -64168,11 +64168,11 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-09",
           "requestedBy": "project owner",
-          "sources": "Strong: circumcision; Ibn Ezra Exod.4.26; Rashi Exod.4.26; Malbim Exod.4.26"
+          "sources": "Strong: circumcision; Ibn Ezra Exod.4.26; Rashi Exod.4.26; Malbim Exod.4.26; second review fix: הניסוח ברית העורלה אינו תקין; מולות הוא ריבוי של מילה לפי רש״י ואבן עזרא שמות ד כו"
         }
       },
       "definitionOriginalEnglish": {
@@ -268707,7 +268707,7 @@
           }
         }
       ],
-      "definitionHe": "גרגרים, כגרגרי החול; בישעיהו מ״ח על צאצאי ישראל הרבים.",
+      "definitionHe": "ייתכן גרגרי חול, ולפי פירוש אחר בטן הים וצאצאיו; בישעיהו מ״ח על רבוי צאצאי ישראל.",
       "definitionEn": "the belly, i.e. (figuratively) interior",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -268716,7 +268716,7 @@
         "strongNumber": "4579"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "source-based",
+      "definitionConfidence": "uncertain",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/4579.htm"
@@ -268731,11 +268731,11 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-09",
           "requestedBy": "project owner",
-          "sources": "Strong: the belly, i.e. (figuratively) interior; no commentator text in the dossier, the gloss matches Strong and the entry's occurrences"
+          "sources": "Strong: the belly, i.e. (figuratively) interior; no commentator text in the dossier, the gloss matches Strong and the entry's occurrences; second review fix: Strong בטן; רד\"ק ותרגום גרגרי חול מול מצודות ואבן עזרא מעי הדגים, ולכן הניסוח הוחלש להסתייגות"
         }
       },
       "definitionOriginalEnglish": {
@@ -323016,7 +323016,7 @@
           }
         }
       ],
-      "definitionHe": "פטיש; בשופטים ד׳ על יעל שתקעה יתד ברקתו של סיסרא; לפי Strong גם נקרה בסלע.",
+      "definitionHe": "פטיש; בשופטים ד׳ על יעל שתקעה יתד ברקתו של סיסרא.",
       "definitionEn": "properly, a perforator, i.e. a hammer (as piercing); also (intransitively) a perforation, i.e. a quarry",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -323040,11 +323040,11 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-09",
           "requestedBy": "project owner",
-          "sources": "Strong: properly, a perforator, i.e. a hammer (as piercing); also (intransitively) a per; BDB (Sefaria): hole, excavation, perforation / hammer, perforator; Rashi, Metzudat David, Metzudat Zion, Ralbag Judg.4.21"
+          "sources": "Strong: properly, a perforator, i.e. a hammer (as piercing); also (intransitively) a per; BDB (Sefaria): hole, excavation, perforation / hammer, perforator; Rashi, Metzudat David, Metzudat Zion, Ralbag Judg.4.21; second review fix: הסרת \"נקרה בסלע\" שהוא משמעות אחיו hma בישעיהו נא א; כאן רק פטיש (רש\"י, מצודת ציון, רלב\"ג)"
         }
       },
       "definitionOriginalEnglish": {
