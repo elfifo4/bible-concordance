@@ -765,7 +765,12 @@ def cmd_verse(args):
         print(f"{r}: {v.get(r, 'no such verse')}")
 
 def normal_gloss(g, aramaic):
-    """One way to write the stem names that unpointed Hebrew makes ambiguous: "בפועל" alone reads as "in practice"."""
+    """One way to write the stem names that unpointed Hebrew makes ambiguous ("בפועל" alone reads as "in practice"), and no
+    ";" inside brackets: the app and the site show the text up to the first ";" alone."""
+    def bracket(m):
+        head, *rest = m.group(0).split("; ")
+        return " ".join([head] + [("" if re.match("ו[א-ת]{2}", r) else "ו" if re.match("[א-ת]{3}", r) else "וכן ") + r for r in rest])
+    if g.split(";")[0].count("(") != g.split(";")[0].count(")"): g = re.sub(r"\([^()]*\)", bracket, g)
     g = re.sub(r"(?<![א-ת])(ו?)בפועל(?: סביל)?(?= גם |\s*[:,]| ב[א-ת]+ [א-ת]{1,2}[״׳])", r"\1בבניין פועל", g)
     return re.sub(r"(?<![א-ת])(ו?)בהפעיל(?![א-ת])", r"\1בהפעל", g) if aramaic else g
 
