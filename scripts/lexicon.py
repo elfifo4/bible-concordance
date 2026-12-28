@@ -523,16 +523,19 @@ def cmd_collect2(args):
         for k, note in ok.items():
             if k in ledger and not ledger[k]["second"]:
                 ledger[k]["second"] = "ok"; kept.append(f"ok|{k}|{note}"); n_ok += 1
+            elif args.again: kept.append(f"again-ok|{k}|{note}"); n_ok += 1
         for k, b in rep.items():
             e = check_block(k, b, index)
             if e: refused += e; continue
-            if k in ledger and not ledger[k]["second"]:
-                old = blocks.get(k)
+            if k in ledger and (args.again or not ledger[k]["second"]):
+                old, again = blocks.get(k), "again-" if ledger[k]["second"] else ""
                 if old and not b["findings"]: b["findings"] = old["findings"]
-                blocks[k] = b; ledger[k]["second"] = "fixed"; kept.append(f"fix|{k}|{notes[k]}"); n_fix += 1
+                blocks[k] = b; ledger[k]["second"] = "fixed"; kept.append(f"{again}fix|{k}|{notes[k]}"); n_fix += 1
     write_lexicon_source(blocks, index); write_ledger(ledger, index); write_text_if_changed(SECOND, "\n".join(kept) + "\n")
     print(f"second review: ok {n_ok}, fixed {n_fix}; refused {len(refused)}")
     for r in refused[:args.max]: print("  " + r)
+
+UNSURE = re.compile("כנראה|אולי|ויש|יש המפרשים|לפי|ייתכן|אינה ודאית|אינו ודאי|מסופק|שנוי|סתומ| או |ואפשר|קרי")
 
 def flags(k, block, x, old):
     """Mechanical signs of a defect that a reviewer must settle: a stem without a sense, a source's name inside the gloss, a misleading stem name."""
@@ -543,6 +546,14 @@ def flags(k, block, x, old):
         if miss: out.append("stems with occurrences and no sense line: " + ", ".join(f"{st} {n}" for st, n in miss.items())
                              + " (a passive or reflexive that follows wholly from a listed sense may stay without a line)")
     if re.search(r"Strong|BDB|סטרונג", gloss): out.append("the concise gloss names a dictionary (Strong/BDB); app readers do not know it: say what is doubtful in plain Hebrew, the source goes to S/N")
+    by_verse = defaultdict(list)
+    for s in block["senses"]:
+        for r in s["refs"]: by_verse[r].append(s["flags"][0])
+    if x["count"] <= 3 and not UNSURE.search(gloss) and any(len(f) > 1 and "d" in f for f in by_verse.values()):
+        out.append("a rare word whose S lines give rival readings of the same verse, but the concise gloss states one of them as certain: "
+                   "name the other in G too when a known commentator or BDB holds it, or say in the OK note why it is marginal")
+    if "Ng" in x["mainPos"] and re.search("בשם זה|בשם הזה|על שם|ההיא", gloss):
+        out.append("a name of origin that does not name the town, people or ancestor: write it (now allowed: \"בן העיר ערוער\")")
     return out
 
 def cmd_dossier2(args):
@@ -557,6 +568,7 @@ def cmd_dossier2(args):
     def sampled(k): return int(hashlib.sha1(k.encode()).hexdigest()[:8], 16) % 100 < args.sample
     todo = [k for k in ctx["index"] if k in blocks and k not in taken and not ledger[k]["second"]
             and (blocks[k]["verdict"] != "ok" or sampled(k) or k in rejoined or flags(k, blocks[k], ctx["index"][k], ledger[k]["old"]))]
+    if args.flagged: todo = [k for k in ctx["index"] if ledger[k]["second"] and flags(k, blocks[k], ctx["index"][k], ledger[k]["old"])]
     if args.tiers: todo = [k for k in todo if tier(k, ctx["index"][k], ctx["shared"])[0] in args.tiers]
     todo.sort(key=lambda k: (tier(k, ctx["index"][k], ctx["shared"]), -ctx["index"][k]["count"]))
     i = 1 + max([int(b.split("-")[1]) for b in manifest] or [0]); batch, size, first = [], 0, i
@@ -818,8 +830,8 @@ def main(argv=None):
     c = sub.add_parser("check"); c.add_argument("files", nargs="+"); c.add_argument("--max", type=int, default=25); c.set_defaults(fn=cmd_check)
     for name, fn in (("collect", cmd_collect), ("check2", cmd_check2), ("collect2", cmd_collect2)):
         c = sub.add_parser(name); c.add_argument("files", nargs="+"); c.add_argument("--max", type=int, default=25)
-        c.add_argument("--replace", action="store_true"); c.set_defaults(fn=fn)
-    c = sub.add_parser("dossier2"); c.add_argument("--tiers", help="tier digits, e.g. 1234"); c.add_argument("--sample", type=int, default=12, help="percent of the ok entries"); c.add_argument("--cap", type=int, default=5200)
+        c.add_argument("--replace", action="store_true"); c.add_argument("--again", action="store_true", help="collect2: also entries already reviewed twice"); c.set_defaults(fn=fn)
+    c = sub.add_parser("dossier2"); c.add_argument("--flagged", action="store_true", help="a third look at entries with a mechanical finding"); c.add_argument("--tiers", help="tier digits, e.g. 1234"); c.add_argument("--sample", type=int, default=12, help="percent of the ok entries"); c.add_argument("--cap", type=int, default=5200)
     c.set_defaults(fn=cmd_dossier2)
     c = sub.add_parser("report"); c.add_argument("--examples", type=int, default=25); c.set_defaults(fn=cmd_report)
     sub.add_parser("build").set_defaults(fn=cmd_build)
