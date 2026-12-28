@@ -3,7 +3,7 @@
   "letter": "ה",
   "editoriallyApproved": false,
   "authorship": "Written and reviewed by Claude (AI) at the project owner's request; not reviewed by a human editor.",
-  "entryCount": 12,
+  "entryCount": 13,
   "entries": [
     {
       "strongNumber": "1892",
@@ -1798,8 +1798,9 @@
           "text": "לפני בינוני: דבר שעומד לקרות בקרוב",
           "verses": [
             "Gen.6.17",
+            "Exod.7.17",
             "1Sam.3.11",
-            "Isa.7.14"
+            "Isa.3.1"
           ],
           "sources": [
             "Bb",
@@ -1848,7 +1849,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "fixed",
         "findings": [
           {
             "type": "missing-sense",
@@ -1856,6 +1857,220 @@
             "what": "חסרו המענה בגוף ראשון (בראשית כ״ב, א׳), הדבר העומד לקרות והמשמעות ״אם״ בדיני נגעים"
           }
         ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2015",
+      "lexiconEntryId": "dct",
+      "headword": "הָפַךְ",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "הפך",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 55,
+        "niphal": 34,
+        "hithpael": 4,
+        "hophal": 1
+      },
+      "concise": "לסובב דבר על צדו, לשנות את מצבו או להחריבו כמו את סדום.",
+      "senses": [
+        {
+          "id": "H2015-dct.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לסובב דבר לצד האחר: עוגה, צלחת, יד, עורף",
+          "verses": [
+            "Hos.7.8",
+            "2Kgs.21.13",
+            "1Kgs.22.34",
+            "Josh.7.8"
+          ],
+          "sources": [
+            "BQal1a"
+          ]
+        },
+        {
+          "id": "H2015-dct.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להחריב עיר או ארץ עד היסוד",
+          "verses": [
+            "Gen.19.21",
+            "Gen.19.25",
+            "Amos.4.11",
+            "Lam.4.6"
+          ],
+          "sources": [
+            "BQal1b"
+          ]
+        },
+        {
+          "id": "H2015-dct.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לעשות דבר לאחר ממה שהיה: מים לדם, אבל לששון, קללה לברכה",
+          "verses": [
+            "Ps.105.29",
+            "Jer.31.13",
+            "Deut.23.6",
+            "Jer.13.23",
+            "Ps.66.6"
+          ],
+          "sources": [
+            "BQal1c"
+          ]
+        },
+        {
+          "id": "H2015-dct.4",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "לסלף: דבר ה׳, משפט",
+          "verses": [
+            "Jer.23.36",
+            "Amos.5.7",
+            "Amos.6.12"
+          ],
+          "sources": [
+            "BQal1c"
+          ]
+        },
+        {
+          "id": "H2015-dct.5",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לפנות לאחור או לשוב בדרך",
+          "verses": [
+            "Judg.20.39",
+            "1Sam.25.12",
+            "2Chr.9.12",
+            "Ps.78.9"
+          ],
+          "sources": [
+            "BQal2a"
+          ]
+        },
+        {
+          "id": "H2015-dct.6",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לקבל צבע אחר, על שיער ונגע",
+          "verses": [
+            "Lev.13.3",
+            "Lev.13.13",
+            "Lev.13.20"
+          ],
+          "sources": [
+            "BQal2b"
+          ]
+        },
+        {
+          "id": "H2015-dct.7",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיעשות דבר אחר: מטה לנחש, יגון לשמחה; גם על לב שהתחרט",
+          "verses": [
+            "Exod.7.15",
+            "Exod.14.5",
+            "1Sam.10.6",
+            "Esth.9.22",
+            "Hos.11.8"
+          ],
+          "sources": [
+            "BNi1b"
+          ]
+        },
+        {
+          "id": "H2015-dct.8",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לפנות אל מישהו או נגדו; לעבור לידי אחר",
+          "verses": [
+            "Josh.8.20",
+            "Job.19.19",
+            "Lam.5.2"
+          ],
+          "sources": [
+            "BNi1a",
+            "BNi2a"
+          ]
+        },
+        {
+          "id": "H2015-dct.9",
+          "stem": "hithpael",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להתגלגל או להסתובב לכל עבר",
+          "verses": [
+            "Gen.3.24",
+            "Judg.7.13",
+            "Job.37.12"
+          ],
+          "sources": [
+            "BHith1"
+          ]
+        },
+        {
+          "id": "H2015-dct.10",
+          "stem": "hithpael",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "ללבוש צורה חדשה",
+          "verses": [
+            "Job.38.14"
+          ],
+          "sources": [
+            "BHith2"
+          ]
+        },
+        {
+          "id": "H2015-dct.11",
+          "stem": "hophal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על אימה: לבוא על אדם ולתקוף אותו",
+          "verses": [
+            "Job.30.15"
+          ],
+          "sources": [
+            "BHo"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [
+        "2016|dcs",
+        "2017|dcu"
+      ],
+      "bdb": {
+        "records": [
+          "BDB02466"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
         "editoriallyApproved": false
       }
     },

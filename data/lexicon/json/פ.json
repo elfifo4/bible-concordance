@@ -3,7 +3,7 @@
   "letter": "פ",
   "editoriallyApproved": false,
   "authorship": "Written and reviewed by Claude (AI) at the project owner's request; not reviewed by a human editor.",
-  "entryCount": 15,
+  "entryCount": 18,
   "entries": [
     {
       "strongNumber": "6285",
@@ -1682,6 +1682,162 @@
       }
     },
     {
+      "strongNumber": "6471",
+      "lexiconEntryId": "khy",
+      "headword": "פַּ֫עַם",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "root": {
+        "value": "פעם",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "כל אחד מן המקרים החוזרים של מעשה, לציון מספרם; עם ה״א הידיעה: עתה, סוף סוף (בראשית ב׳, כ״ג); גם רגל וצעד, רגלי הארון, והסדן (ישעיהו מ״א, ז׳).",
+      "senses": [
+        {
+          "id": "H6471-khy.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מקרה אחד מתוך מקרים חוזרים; עם מספר: כמה פעמים נעשה הדבר",
+          "verses": [
+            "Gen.27.36",
+            "Josh.6.3",
+            "1Sam.26.8",
+            "Neh.13.20",
+            "Deut.1.11"
+          ],
+          "sources": [
+            "B3a"
+          ]
+        },
+        {
+          "id": "H6471-khy.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "עם ה״א הידיעה: עתה, רק הנוכחית ולא עוד, או עתה סוף סוף",
+          "verses": [
+            "Gen.2.23",
+            "Gen.18.32",
+            "Gen.29.34",
+            "Exod.10.17",
+            "Judg.16.28"
+          ],
+          "sources": [
+            "B3d"
+          ]
+        },
+        {
+          "id": "H6471-khy.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בכפילות: עכשיו כאן ועכשיו שם, חליפות",
+          "verses": [
+            "Prov.7.12"
+          ],
+          "sources": [
+            "B3e"
+          ]
+        },
+        {
+          "id": "H6471-khy.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "רגל, וגם צעדיה: של אדם, של ה׳, או הלמות סוסים ומרכבות",
+          "verses": [
+            "Judg.5.28",
+            "Ps.17.5",
+            "Ps.57.7",
+            "Isa.26.6",
+            "Song.7.2"
+          ],
+          "sources": [
+            "B1a",
+            "B1b"
+          ]
+        },
+        {
+          "id": "H6471-khy.5",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "רגלי הארון, או בסיסי המכונות במקדש",
+          "verses": [
+            "Exod.25.12",
+            "Exod.37.3",
+            "1Kgs.7.30"
+          ],
+          "sources": [
+            "B1c"
+          ]
+        },
+        {
+          "id": "H6471-khy.6",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "הסדן, הגוש שעליו הולמים בפטיש",
+          "verses": [
+            "Isa.41.7"
+          ],
+          "sources": [
+            "B2"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "כפעם בפעם",
+          "meaning": "כרגיל, כמו בפעמים הקודמות",
+          "refs": [
+            "Num.24.1",
+            "Judg.16.20",
+            "1Sam.3.10"
+          ]
+        }
+      ],
+      "notes": [
+        "שמות כ״ה, י״ב (״ארבע פעמותיו״): רגלי הארון; ויש המפרשים פינותיו."
+      ],
+      "related": [
+        {
+          "strongNumber": "6470",
+          "lexiconEntryId": "khz",
+          "relation": "הפועל מאותו שורש"
+        }
+      ],
+      "homographs": [
+        "6470|khz"
+      ],
+      "bdb": {
+        "records": [
+          "BDB08002"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסרו ״הפעם״ במשמעות עתה וסוף סוף (בראשית ב׳, כ״ג), רגלי הארון (שמות כ״ה, י״ב) והסדן (ישעיהו מ״א, ז׳)"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
       "strongNumber": "6485",
       "lexiconEntryId": "kio",
       "headword": "פָּקַד",
@@ -2041,6 +2197,101 @@
       }
     },
     {
+      "strongNumber": "6529",
+      "lexiconEntryId": "kkn",
+      "headword": "פְּרִי",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "פרה",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "התוצר הבשל של עץ או שדה; ומכאן גם צאצאים ותוצאות של מעשים.",
+      "senses": [
+        {
+          "id": "H6529-kkn.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מה שמצמיחים העץ, הגפן או האדמה, למאכל",
+          "verses": [
+            "Gen.1.29",
+            "Gen.4.3",
+            "Num.13.20",
+            "Deut.7.13"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H6529-kkn.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "צאצאים, של אדם או של בהמה",
+          "verses": [
+            "Gen.30.2",
+            "Deut.28.4",
+            "Ps.21.11",
+            "Lam.2.20"
+          ],
+          "sources": [
+            "B2"
+          ]
+        },
+        {
+          "id": "H6529-kkn.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "התוצאה של מעשה, מחשבה או דיבור, לטובה או לרעה",
+          "verses": [
+            "Isa.3.10",
+            "Hos.10.13",
+            "Jer.6.19",
+            "Prov.1.31"
+          ],
+          "sources": [
+            "B3"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "פרי בטן",
+          "meaning": "צאצאים, ילדי האישה",
+          "refs": [
+            "Gen.30.2",
+            "Deut.7.13",
+            "Ps.127.3"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB08053"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
       "strongNumber": "6566",
       "lexiconEntryId": "kmf",
       "headword": "פָּרַשׂ",
@@ -2204,6 +2455,148 @@
       "bdb": {
         "records": [
           "BDB08118"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "6588",
+      "lexiconEntryId": "kmw",
+      "headword": "פֶּ֫שַׁע",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "פשׁע",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "מרד בסמכות, בעיקר עבירה מכוונת נגד ה׳ או נגד אדם.",
+      "senses": [
+        {
+          "id": "H6588-kmw.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "עבירה חמורה ומכוונת נגד ה׳, מרידה בדברו",
+          "verses": [
+            "Isa.58.1",
+            "Isa.59.12",
+            "Mic.1.5",
+            "Ps.32.1",
+            "Exod.34.7"
+          ],
+          "sources": [
+            "B3a",
+            "B3b",
+            "B3c",
+            "B3d"
+          ]
+        },
+        {
+          "id": "H6588-kmw.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "עוול של אדם כלפי חברו, הפרת אמון; גם פגיעה ברכוש",
+          "verses": [
+            "Gen.31.36",
+            "Gen.50.17",
+            "Exod.22.8",
+            "1Sam.24.12"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H6588-kmw.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מעשה אכזרי של עם נגד עם אחר",
+          "verses": [
+            "Amos.1.3",
+            "Amos.1.9",
+            "Amos.1.11"
+          ],
+          "sources": [
+            "B2"
+          ]
+        },
+        {
+          "id": "H6588-kmw.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "האשמה הרובצת על החוטא",
+          "verses": [
+            "Job.33.9",
+            "Job.34.6",
+            "Ezek.33.10"
+          ],
+          "sources": [
+            "B4"
+          ]
+        },
+        {
+          "id": "H6588-kmw.5",
+          "stem": null,
+          "certainty": "probable",
+          "figurative": false,
+          "text": "העונש על החטא",
+          "verses": [
+            "Dan.8.12",
+            "Dan.8.13"
+          ],
+          "sources": [
+            "B5"
+          ]
+        },
+        {
+          "id": "H6588-kmw.6",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "קורבן לכפר על החטא",
+          "verses": [
+            "Mic.6.7"
+          ],
+          "sources": [
+            "B6"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "דניאל ח׳, י״ב–י״ג: יש המפרשים את העונש על החטא, ויש המפרשים את מעשה החילול עצמו."
+      ],
+      "related": [
+        {
+          "strongNumber": "6586",
+          "lexiconEntryId": "kmy",
+          "relation": "הפועל מאותו שורש"
+        }
+      ],
+      "homographs": [
+        "6585|kmz",
+        "6586|kmy",
+        "6587|kmx"
+      ],
+      "bdb": {
+        "records": [
+          "BDB08147"
         ],
         "join": "unique"
       },

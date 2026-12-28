@@ -53,7 +53,7 @@ def other_entry(index, recs, m):
     same, cited = defaultdict(list), {}
     for k in index:
         same[norm(k)].append(k)
-        if m[k]["join"] in ("unique", "manual"):
+        if m[k]["join"] in ("unique", "manual", "verses"):
             cited[k] = set()
             for _, html in lexicon.bdb_senses(recs[m[k]["rids"][0]]):
                 bdb_full.plain(html, lambda v, k=k: (cited[k].add(v), "")[1])
@@ -72,7 +72,7 @@ def main():
         number, lex = k.split("|")
         by_lex[lex].append(k)
         for r in m[k]["rids"][:1]:
-            if m[k]["join"] in ("unique", "manual"): by_rid[r].append(k)
+            if m[k]["join"] in ("unique", "manual", "verses"): by_rid[r].append(k)
         d = li.get(lex, {})
         if d.get("strong") and number not in re.findall(r"\d+", d["strong"]): add("strong-not-in-index", k, f"index: {d['strong']}")
         if re.search("ש(?![\u05b0-\u05bc\u05c7]*[\u05c1\u05c2])", unicodedata.normalize("NFD", bdb_full.clean(x["headword"]))): add("shin-dot", k, "")

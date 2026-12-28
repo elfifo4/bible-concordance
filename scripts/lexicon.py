@@ -541,9 +541,10 @@ def cmd_dossier2(args):
     out.mkdir(parents=True, exist_ok=True)
     manifest = read_json(mf) if mf.exists() else {}
     taken = {k for ks in manifest.values() for k in ks}
+    rf = BUILD / "rejoined.json"; rejoined = set(read_json(rf)) if rf.exists() else set()   # BDB join corrected after round one
     def sampled(k): return int(hashlib.sha1(k.encode()).hexdigest()[:8], 16) % 100 < args.sample
     todo = [k for k in ctx["index"] if k in blocks and k not in taken and not ledger[k]["second"]
-            and (blocks[k]["verdict"] != "ok" or sampled(k))]
+            and (blocks[k]["verdict"] != "ok" or sampled(k) or k in rejoined)]
     todo.sort(key=lambda k: (tier(k, ctx["index"][k], ctx["shared"]), -ctx["index"][k]["count"]))
     i = 1 + max([int(b.split("-")[1]) for b in manifest] or [0]); batch, size, first = [], 0, i
     def flush():

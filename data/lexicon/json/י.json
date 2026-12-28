@@ -3,7 +3,7 @@
   "letter": "י",
   "editoriallyApproved": false,
   "authorship": "Written and reviewed by Claude (AI) at the project owner's request; not reviewed by a human editor.",
-  "entryCount": 25,
+  "entryCount": 32,
   "entries": [
     {
       "strongNumber": "3001",
@@ -430,6 +430,176 @@
       }
     },
     {
+      "strongNumber": "3034",
+      "lexiconEntryId": "eum",
+      "headword": "יָדָה",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "ידה",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "hiphil": 100,
+        "hithpael": 11,
+        "piel": 2,
+        "qal": 1
+      },
+      "concise": "להלל את ה׳ ולהכיר בטובו, ולעיתים לשבח אדם; להכיר בחטא ולספר אותו בפה, בעיקר בהתפעל. בקל ובפיעל, נדיר: לירות חץ, להשליך אבן (איכה ג׳, נ״ג).",
+      "senses": [
+        {
+          "id": "H3034-eum.1",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להלל את ה׳ ולהכיר בטובו, לרוב בשירה ובעבודת המקדש",
+          "verses": [
+            "Gen.29.35",
+            "Isa.25.1",
+            "Ps.106.47",
+            "1Chr.16.35",
+            "Ps.30.5"
+          ],
+          "sources": [
+            "BHi1a",
+            "BHi1b"
+          ]
+        },
+        {
+          "id": "H3034-eum.2",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לשבח אדם ולהכיר בגדולתו",
+          "verses": [
+            "Gen.49.8",
+            "Ps.45.18",
+            "Ps.49.19",
+            "Job.40.14"
+          ],
+          "sources": [
+            "BHi1a"
+          ]
+        },
+        {
+          "id": "H3034-eum.3",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להכיר בשם ה׳ ולחזור אליו אחרי חטא",
+          "verses": [
+            "1Kgs.8.33",
+            "1Kgs.8.35",
+            "2Chr.6.24"
+          ],
+          "sources": [
+            "BHi2a"
+          ]
+        },
+        {
+          "id": "H3034-eum.4",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לספר את חטאו ולא לכסותו",
+          "verses": [
+            "Ps.32.5",
+            "Prov.28.13"
+          ],
+          "sources": [
+            "BHi2b"
+          ]
+        },
+        {
+          "id": "H3034-eum.5",
+          "stem": "hithpael",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לומר בפה את החטא, של עצמו או של העם",
+          "verses": [
+            "Lev.5.5",
+            "Lev.16.21",
+            "Num.5.7",
+            "Dan.9.4",
+            "Neh.9.2"
+          ],
+          "sources": [
+            "BHith1"
+          ]
+        },
+        {
+          "id": "H3034-eum.6",
+          "stem": "hithpael",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להלל את ה׳ בעבודת המקדש",
+          "verses": [
+            "2Chr.30.22"
+          ],
+          "sources": [
+            "BHith2"
+          ]
+        },
+        {
+          "id": "H3034-eum.7",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להשליך: אבן על אדם, או את קרנות הגויים ארצה",
+          "verses": [
+            "Lam.3.53",
+            "Zech.2.4"
+          ],
+          "sources": [
+            "BPi"
+          ]
+        },
+        {
+          "id": "H3034-eum.8",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לירות חיצים",
+          "verses": [
+            "Jer.50.14"
+          ],
+          "sources": [
+            "B"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "הקשר בין ״להשליך״ לבין ״להלל״ אינו ברור; ייתכן שאלה שני שורשים."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB03826"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "major",
+            "what": "הפירוש פתח ב״לירות ולהשליך״, שמשמעותו נדירה (שלוש היקרויות מתוך 114), וכך ברשימה הוסתרה המשמעות הרגילה, להלל ולהודות"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
       "strongNumber": "3045",
       "lexiconEntryId": "euy",
       "headword": "יָדַע",
@@ -700,14 +870,16 @@
         },
         {
           "phrase": "ידע ספר",
-          "meaning": "קרא וכתב",
+          "meaning": "היה מסוגל לקרוא בספר, היה משכיל",
           "refs": [
             "Isa.29.11",
             "Isa.29.12"
           ]
         }
       ],
-      "notes": [],
+      "notes": [
+        "שמואל א׳ כ״א, ג׳ (״יודעתי״): צורה יחידה. רד״ק מפרש ״כמו הודעתי״; BDB מציע לגזור אותה מן השורש יע״ד: קבעתי להם מקום."
+      ],
       "related": [
         {
           "strongNumber": "3046",
@@ -730,7 +902,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "fixed",
         "findings": [
           {
             "type": "missing-sense",
@@ -1093,6 +1265,279 @@
             "what": "חסרו ברבים ״שנה״ (ויקרא כ״ה, כ״ט; שמואל א׳ כ״ז, ז׳) ו״משך החיים״, וכן שעת האסון (״בא יומו״)"
           }
         ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3162",
+      "lexiconEntryId": "ezq",
+      "headword": "יָחְדָּו",
+      "language": "hebrew",
+      "partOfSpeech": "adverb",
+      "gender": null,
+      "root": {
+        "value": "יחד",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "בצוותא, כולם כאחד, בבת אחת ובאותו מקום.",
+      "senses": [
+        {
+          "id": "H3162-ezq.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "זה עם זה, במקום אחד או במעשה משותף",
+          "verses": [
+            "Gen.13.6",
+            "Gen.22.6",
+            "Deut.25.5",
+            "Ps.34.4",
+            "Isa.52.9"
+          ],
+          "sources": [
+            "Ba"
+          ]
+        },
+        {
+          "id": "H3162-ezq.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "כולם, בלי יוצא מן הכלל; בבת אחת",
+          "verses": [
+            "Exod.19.8",
+            "1Sam.31.6",
+            "Isa.10.8",
+            "Ps.19.10"
+          ],
+          "sources": [
+            "Bb"
+          ]
+        },
+        {
+          "id": "H3162-ezq.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "במידה שווה, זה כמו זה",
+          "verses": [
+            "Deut.12.22",
+            "Deut.15.22",
+            "1Sam.30.24"
+          ],
+          "sources": [
+            "Bc"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [
+        "3163|ezp"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03913"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3190",
+      "lexiconEntryId": "fat",
+      "headword": "יָטַב",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "יטב",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "hiphil": 69,
+        "qal": 43
+      },
+      "concise": "להיות טוב, נעים ורצוי; לשמוח; בהפעיל: לעשות טוב לאחר, לגמול בטובה, ולעשות דבר כראוי וביסודיות.",
+      "senses": [
+        {
+          "id": "H3190-fat.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיות לאדם נוח ומוצלח, שיהיה מצבו שפיר",
+          "verses": [
+            "Gen.12.13",
+            "Deut.4.40",
+            "Deut.5.16",
+            "Jer.7.23"
+          ],
+          "sources": [
+            "BQal3"
+          ]
+        },
+        {
+          "id": "H3190-fat.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "למצוא חן, להיות רצוי בעיני מישהו",
+          "verses": [
+            "Gen.34.18",
+            "Gen.41.37",
+            "Lev.10.19",
+            "Esth.2.4"
+          ],
+          "sources": [
+            "BQal4"
+          ]
+        },
+        {
+          "id": "H3190-fat.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על הלב: להיות שמח",
+          "verses": [
+            "Judg.19.6",
+            "Ruth.3.7",
+            "1Kgs.21.7"
+          ],
+          "sources": [
+            "BQal1"
+          ]
+        },
+        {
+          "id": "H3190-fat.4",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לגמול חסד לאדם, לנהוג בו בטובה",
+          "verses": [
+            "Gen.12.16",
+            "Exod.1.20",
+            "Josh.24.20",
+            "1Sam.25.31"
+          ],
+          "sources": [
+            "BHi2"
+          ]
+        },
+        {
+          "id": "H3190-fat.5",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לעשות דבר כראוי וביסודיות",
+          "verses": [
+            "Deut.13.15",
+            "1Sam.16.17",
+            "Jer.1.12",
+            "Prov.15.2",
+            "Isa.23.16"
+          ],
+          "sources": [
+            "BHi3"
+          ]
+        },
+        {
+          "id": "H3190-fat.6",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לתקן, לסדר או לייפות: נרות, ראש, דרכים ומעשים",
+          "verses": [
+            "Exod.30.7",
+            "2Kgs.9.30",
+            "Jer.7.3",
+            "Hos.10.1"
+          ],
+          "sources": [
+            "BHi4"
+          ]
+        },
+        {
+          "id": "H3190-fat.7",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להתנהג ביושר",
+          "verses": [
+            "Gen.4.7",
+            "Isa.1.17",
+            "Jer.4.22",
+            "Ps.36.4"
+          ],
+          "sources": [
+            "BHi5a"
+          ]
+        },
+        {
+          "id": "H3190-fat.8",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לשמח את הלב או את הפנים",
+          "verses": [
+            "Judg.19.22",
+            "Prov.15.13",
+            "Eccl.11.9"
+          ],
+          "sources": [
+            "BHi1"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "ההיטב חרה לך",
+          "meaning": "האם כעסך מוצדק, או: האם אתה כועס מאוד",
+          "refs": [
+            "Jonah.4.4",
+            "Jonah.4.9"
+          ]
+        }
+      ],
+      "notes": [
+        "בראשית ד׳, ז׳ (״אם תיטיב שאת״): הפסוק קשה, אך הפועל עצמו פירושו התנהגות טובה."
+      ],
+      "related": [
+        {
+          "strongNumber": "3191",
+          "lexiconEntryId": "olc",
+          "relation": "מקביל בארמית"
+        }
+      ],
+      "homographs": [
+        "3191|olc"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03938"
+        ],
+        "join": "weak"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
         "editoriallyApproved": false
       }
     },
@@ -2585,6 +3030,96 @@
       }
     },
     {
+      "strongNumber": "3282",
+      "lexiconEntryId": "fek",
+      "headword": "יַעַן",
+      "language": "hebrew",
+      "partOfSpeech": "conjunction",
+      "gender": null,
+      "root": {
+        "value": "ענה",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "בגלל, משום ש־; מילת סיבה.",
+      "senses": [
+        {
+          "id": "H3282-fek.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "משום ש־, מפני ש־; לרוב מקדימה את החטא או המעשה לגמולו, ואחריה ״אשר״ או ״כי״",
+          "verses": [
+            "Gen.22.16",
+            "Num.11.20",
+            "Num.20.12",
+            "1Sam.15.23",
+            "1Kgs.14.13"
+          ],
+          "sources": [
+            "B2a",
+            "B2b",
+            "B2c"
+          ]
+        },
+        {
+          "id": "H3282-fek.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בגלל, לפני שם או מקור",
+          "verses": [
+            "1Kgs.21.20",
+            "Ezek.5.9",
+            "Hag.1.9",
+            "Isa.37.29"
+          ],
+          "sources": [
+            "B1"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "יען וביען",
+          "meaning": "משום ומשום, בהדגשה",
+          "refs": [
+            "Lev.26.43",
+            "Ezek.13.10",
+            "Ezek.36.3"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "4616",
+          "lexiconEntryId": "hhq",
+          "relation": "מילת סיבה ותכלית קרובה"
+        }
+      ],
+      "homographs": [
+        "3283|fel"
+      ],
+      "bdb": {
+        "records": [
+          "BDB07441"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
       "strongNumber": "3289",
       "lexiconEntryId": "fet",
       "headword": "יָעַץ",
@@ -3025,7 +3560,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "ok",
         "findings": [
           {
             "type": "missing-sense",
@@ -4229,14 +4764,14 @@
         "hophal": 2,
         "piel": 1
       },
-      "concise": "להניח את הגוף על כיסא או על הארץ; להישאר במקום; להתגורר, ועל ארץ — להיות מאוכלסת; למלוך או לדון. בהפעיל: לשכן במקום, ובעזרא ובנחמיה גם לשאת אישה נוכרייה.",
+      "concise": "לרדת מעמידה ולנוח על כיסא או על הארץ; להישאר במקום; להתגורר, ועל ארץ — להיות מאוכלסת; למלוך או לדון. בהפעיל: לשכן במקום, ובעזרא ובנחמיה גם לשאת אישה נוכרייה.",
       "senses": [
         {
           "id": "H3427-fke.1",
           "stem": "qal",
           "certainty": "certain",
           "figurative": false,
-          "text": "להניח את הגוף על כיסא, אבן, מיטה או קרקע",
+          "text": "לרדת מעמידה ולנוח על כיסא, אבן, מיטה או קרקע",
           "verses": [
             "Gen.31.34",
             "Exod.17.12",
@@ -4458,7 +4993,7 @@
         }
       ],
       "notes": [
-        "יחזקאל ל״ה, ט׳: בכתיב ״תישבנה״ (ישוב הערים), בקרי מן השורש שו״ב (חזרתן לקדמותן)."
+        "יחזקאל ל״ה, ט׳ (״ועריך לא תישבנה״): הכתיב מן השורש יש״ב, כלומר הערים לא יהיו מאוכלסות; הקרי מן השורש שו״ב, כלומר לא יחזרו לקדמותן."
       ],
       "related": [],
       "homographs": [],
@@ -4473,7 +5008,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "fixed",
         "findings": [
           {
             "type": "missing-sense",
@@ -4716,6 +5251,418 @@
       "bdb": {
         "records": [
           "BDB04264"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3477",
+      "lexiconEntryId": "fmd",
+      "headword": "יָשָׁר",
+      "language": "hebrew",
+      "partOfSpeech": "adjective",
+      "gender": null,
+      "root": {
+        "value": "ישׁר",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "בלי עיקול, חלק ונוח להליכה; ובהשאלה, לרוב: הגון וצודק במעשיו ובליבו; וגם טוב ורצוי בעיני ה׳ או בעיני אדם.",
+      "senses": [
+        {
+          "id": "H3477-fmd.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בלי עיקול או מכשול, מתוח קדימה: דרך, רגל או כנף",
+          "verses": [
+            "Jer.31.9",
+            "Ps.107.7",
+            "Ezek.1.7",
+            "Ezek.1.23",
+            "Isa.26.7"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H3477-fmd.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "הגון, צודק וישר־לב: ה׳ ודבריו, או אדם; לעיתים כשם עצם, קבוצת הצדיקים",
+          "verses": [
+            "Deut.32.4",
+            "Job.1.1",
+            "Ps.11.7",
+            "Prov.29.27",
+            "Eccl.7.29"
+          ],
+          "sources": [
+            "B3a",
+            "B3b",
+            "B3c"
+          ]
+        },
+        {
+          "id": "H3477-fmd.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "טוב ורצוי בעיני ה׳, ומכאן המעשה הראוי שהוא דורש",
+          "verses": [
+            "Exod.15.26",
+            "Deut.12.25",
+            "1Kgs.11.38"
+          ],
+          "sources": [
+            "B2a"
+          ]
+        },
+        {
+          "id": "H3477-fmd.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "נראה טוב ונוח לאדם לפי דעתו שלו, גם כשאינו ראוי באמת",
+          "verses": [
+            "Deut.12.8",
+            "Judg.17.6",
+            "Judg.21.25",
+            "Prov.12.15"
+          ],
+          "sources": [
+            "B2b"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "ספר הישר",
+          "meaning": "ספר שירה קדום שאבד ומוזכר כמקור",
+          "refs": [
+            "Josh.10.13",
+            "2Sam.1.18"
+          ]
+        },
+        {
+          "phrase": "ישרי לב",
+          "meaning": "אנשים שכוונותיהם הגונות",
+          "refs": [
+            "Ps.7.11",
+            "Ps.32.11",
+            "Ps.97.11"
+          ]
+        }
+      ],
+      "notes": [
+        "תהלים קי״א, ח׳ (״עשוים באמת וישר״): המילה משמשת שם כשם עצם, הגינות."
+      ],
+      "related": [
+        {
+          "strongNumber": "3474",
+          "lexiconEntryId": "fmc",
+          "relation": "הפועל מאותו שורש"
+        },
+        {
+          "strongNumber": "3476",
+          "lexiconEntryId": "fme",
+          "relation": "שם העצם מאותו שורש"
+        }
+      ],
+      "homographs": [
+        "3474|fmc",
+        "3475|fmb",
+        "3476|fme"
+      ],
+      "bdb": {
+        "records": [
+          "BDB04284"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "״רצוי וטוב בעיני״ נקטע ונקרא כאילו פירושו ״בעיניי״; ו״שווה״ בפתיחה הטעה, כי רוב ההיקרויות עוסקות בהגינות"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3498",
+      "lexiconEntryId": "fnd",
+      "headword": "יָתַר",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "יתר",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "niphal": 82,
+        "hiphil": 24
+      },
+      "concise": "להישאר אחרי שהשאר נלקח, נאכל או מת; בהפעיל: להניח חלק ולא לכלותו; גם להעניק שפע (דברים כ״ח, י״א), ולהיות ראשון במעלה (בראשית מ״ט, ד׳).",
+      "senses": [
+        {
+          "id": "H3498-fnd.1",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להישאר אחרי שהשאר נלקח, נאכל או מת",
+          "verses": [
+            "Exod.10.15",
+            "Gen.32.25",
+            "1Kgs.19.10",
+            "Lev.8.32",
+            "Isa.30.17"
+          ],
+          "sources": [
+            "BNi"
+          ]
+        },
+        {
+          "id": "H3498-fnd.2",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להניח חלק ולא לכלותו: אוכל, שלל או אנשים",
+          "verses": [
+            "Exod.12.10",
+            "Exod.16.19",
+            "Ruth.2.14",
+            "2Sam.8.4",
+            "Isa.1.9"
+          ],
+          "sources": [
+            "BHi1a",
+            "BHi1b"
+          ]
+        },
+        {
+          "id": "H3498-fnd.3",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להעניק שפע; וגם להימצא מעל ומעבר לצורך",
+          "verses": [
+            "Deut.28.11",
+            "Deut.30.9",
+            "Exod.36.7",
+            "2Kgs.4.43"
+          ],
+          "sources": [
+            "BHi3"
+          ]
+        },
+        {
+          "id": "H3498-fnd.4",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיות ראשון במעלה, לעלות על אחרים",
+          "verses": [
+            "Gen.49.4"
+          ],
+          "sources": [
+            "BHi2"
+          ]
+        },
+        {
+          "id": "H3498-fnd.5",
+          "stem": "hiphil",
+          "certainty": "probable",
+          "figurative": false,
+          "text": "להציל ממוות, להשאיר בחיים",
+          "verses": [
+            "Ps.79.11"
+          ],
+          "sources": [
+            "BHi1c"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "בראשית מ״ט, ד׳ (״אל תותר״): לא תהיה לך עדיפות על אחיך; ויש המפרשים: לא יישאר לך דבר."
+      ],
+      "related": [
+        {
+          "strongNumber": "3499",
+          "lexiconEntryId": "fna",
+          "relation": "שם העצם מאותו שורש"
+        }
+      ],
+      "homographs": [
+        "3499|fna",
+        "3499|fnb",
+        "3500|fnc"
+      ],
+      "bdb": {
+        "records": [
+          "BDB04311"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסרה הענקת השפע (דברים כ״ח, י״א; ל׳, ט׳), שבה ״השאיר״ מטעה; ״להחיות פליטים״ הוצג כמשמעות רגילה"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3499",
+      "lexiconEntryId": "fna",
+      "headword": "יֶ֫תֶר",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "יתר",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "שארית, מה שנשאר; וגם עדיפות והצטיינות, ועודף.",
+      "senses": [
+        {
+          "id": "H3499-fna.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מה שנשאר אחרי שלקחו, אכלו או השמידו את הרוב",
+          "verses": [
+            "Exod.10.5",
+            "Exod.23.11",
+            "Deut.3.11",
+            "Joel.1.4",
+            "Josh.12.4"
+          ],
+          "sources": [
+            "B1a"
+          ]
+        },
+        {
+          "id": "H3499-fna.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "השאר, החלק האחר של עם, של שנים או של דברים",
+          "verses": [
+            "2Sam.10.10",
+            "Judg.7.6",
+            "Isa.38.10",
+            "Neh.2.16"
+          ],
+          "sources": [
+            "B1b"
+          ]
+        },
+        {
+          "id": "H3499-fna.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "עודף: עושר מעל לצורך, או מידה גדושה",
+          "verses": [
+            "Ps.17.14",
+            "Job.22.20",
+            "Ps.31.24",
+            "Isa.56.12",
+            "Dan.8.9"
+          ],
+          "sources": [
+            "B2b",
+            "B2c"
+          ]
+        },
+        {
+          "id": "H3499-fna.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "עליונות על אחרים, מעלה ועוצמה",
+          "verses": [
+            "Gen.49.3"
+          ],
+          "sources": [
+            "B3"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "שפת יתר",
+          "meaning": "דיבור גבוה או יהיר",
+          "refs": [
+            "Prov.17.7"
+          ]
+        },
+        {
+          "phrase": "ויתר דברי",
+          "meaning": "נוסחת הסיכום של ימי מלך במלכים ובדברי הימים",
+          "refs": [
+            "1Kgs.11.41",
+            "1Kgs.14.19"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "3498",
+          "lexiconEntryId": "fnd",
+          "relation": "הפועל מאותו שורש"
+        },
+        {
+          "strongNumber": "3499",
+          "lexiconEntryId": "fnb",
+          "relation": "כתיב זהה: חבל, מיתר"
+        }
+      ],
+      "homographs": [
+        "3498|fnd",
+        "3499|fnb",
+        "3500|fnc"
+      ],
+      "bdb": {
+        "records": [
+          "BDB04313"
         ],
         "join": "unique"
       },

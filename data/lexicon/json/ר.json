@@ -3,7 +3,7 @@
   "letter": "ר",
   "editoriallyApproved": false,
   "authorship": "Written and reviewed by Claude (AI) at the project owner's request; not reviewed by a human editor.",
-  "entryCount": 21,
+  "entryCount": 28,
   "entries": [
     {
       "strongNumber": "7200",
@@ -2365,6 +2365,265 @@
       }
     },
     {
+      "strongNumber": "7323",
+      "lexiconEntryId": "lub",
+      "headword": "רוּץ",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "רוץ",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 97,
+        "hiphil": 5,
+        "polel": 1
+      },
+      "concise": "לנוע במהירות על הרגליים; ברבים גם השליחים והשומרים המלווים את המלך.",
+      "senses": [
+        {
+          "id": "H7323-lub.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לנוע מהר על הרגליים, אל אדם או מקום, או הלאה ממנו",
+          "verses": [
+            "Gen.18.2",
+            "Gen.24.20",
+            "1Sam.3.5",
+            "2Sam.18.21",
+            "Isa.40.31"
+          ],
+          "sources": [
+            "BQal1"
+          ]
+        },
+        {
+          "id": "H7323-lub.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להסתער על אויב",
+          "verses": [
+            "Job.15.26",
+            "Job.16.14",
+            "Ps.18.30",
+            "Dan.8.6"
+          ],
+          "sources": [
+            "BQal1"
+          ]
+        },
+        {
+          "id": "H7323-lub.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "להזדרז לעשות, לטוב או לרע; ועל דבר ה׳: להתפשט מהר",
+          "verses": [
+            "Isa.59.7",
+            "Prov.1.16",
+            "Ps.119.32",
+            "Ps.147.15",
+            "Hab.2.2"
+          ],
+          "sources": [
+            "BQal1"
+          ]
+        },
+        {
+          "id": "H7323-lub.4",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בבינוני: שומרי המלך, המלווים את מרכבתו ושומרים את פתחו",
+          "verses": [
+            "1Sam.22.17",
+            "2Sam.15.1",
+            "1Kgs.14.27",
+            "2Kgs.11.4"
+          ],
+          "sources": [
+            "BQal2a"
+          ]
+        },
+        {
+          "id": "H7323-lub.5",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בבינוני: שליח המלך, הנושא איגרות או ידיעות",
+          "verses": [
+            "Jer.51.31",
+            "2Chr.30.6",
+            "Esth.3.13",
+            "Job.9.25"
+          ],
+          "sources": [
+            "BQal2b"
+          ]
+        },
+        {
+          "id": "H7323-lub.6",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להביא או להושיט מהר",
+          "verses": [
+            "Gen.41.14",
+            "1Sam.17.17",
+            "2Chr.35.13",
+            "Ps.68.32"
+          ],
+          "sources": [
+            "BHi1"
+          ]
+        },
+        {
+          "id": "H7323-lub.7",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להבריח ממקום",
+          "verses": [
+            "Jer.49.19",
+            "Jer.50.44"
+          ],
+          "sources": [
+            "BHi2"
+          ]
+        },
+        {
+          "id": "H7323-lub.8",
+          "stem": "polel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להתרוצץ כברקים, על מרכבות",
+          "verses": [
+            "Nah.2.5"
+          ],
+          "sources": [
+            "BQal2b"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB09234"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "7341",
+      "lexiconEntryId": "lur",
+      "headword": "רֹ֫חַב",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "רחב",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "המידה מצד לצד, לעומת האורך; בהשאלה גם היקף, כבינת הלב שניתנה לשלמה.",
+      "senses": [
+        {
+          "id": "H7341-lur.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "המידה הקצרה של שטח, של בניין או של חפץ, לעומת האורך; גם עוביו של קיר",
+          "verses": [
+            "Gen.6.15",
+            "Exod.25.10",
+            "1Kgs.6.3",
+            "Ezek.42.10"
+          ],
+          "sources": [
+            "B"
+          ]
+        },
+        {
+          "id": "H7341-lur.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מלוא שטחה של ארץ או של מים, מקצה לקצה",
+          "verses": [
+            "Gen.13.17",
+            "Isa.8.8",
+            "Job.37.10"
+          ],
+          "sources": [
+            "B",
+            "OCC"
+          ]
+        },
+        {
+          "id": "H7341-lur.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "עם ״לב״: בינה הכוללת דברים רבים",
+          "verses": [
+            "1Kgs.5.9"
+          ],
+          "sources": [
+            "B"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "7342",
+          "lexiconEntryId": "lup",
+          "relation": "התואר מאותו שורש"
+        }
+      ],
+      "homographs": [
+        "7337|luo",
+        "7338|lun",
+        "7342|lup",
+        "7343|luq"
+      ],
+      "bdb": {
+        "records": [
+          "BDB09254"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
       "strongNumber": "7364",
       "lexiconEntryId": "lvs",
       "headword": "רָחַץ",
@@ -3038,6 +3297,254 @@
       }
     },
     {
+      "strongNumber": "7393",
+      "lexiconEntryId": "lxa",
+      "headword": "רֶ֫כֶב",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "רכב",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "עגלות מלחמה רתומות לסוסים, וגם הסוסים והאנשים שבהן; גם אבן הטחינה העליונה.",
+      "senses": [
+        {
+          "id": "H7393-lxa.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "עגלות המלחמה כקבוצה, כזרוע בצבא מצרים, כנען, ארם וישראל, לרוב לצד הפרשים",
+          "verses": [
+            "Exod.14.9",
+            "Josh.11.4",
+            "Judg.4.7",
+            "2Kgs.13.7"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H7393-lxa.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "עגלה אחת כזו, של מלך או של שר",
+          "verses": [
+            "1Kgs.22.35",
+            "2Kgs.9.21",
+            "2Chr.35.24"
+          ],
+          "sources": [
+            "B2"
+          ]
+        },
+        {
+          "id": "H7393-lxa.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "אבן הטחינה העליונה, הנעה על גבי התחתונה",
+          "verses": [
+            "Deut.24.6",
+            "Judg.9.53",
+            "2Sam.11.21"
+          ],
+          "sources": [
+            "B3"
+          ]
+        },
+        {
+          "id": "H7393-lxa.4",
+          "stem": null,
+          "certainty": "probable",
+          "figurative": false,
+          "text": "הנוסעים או הרותמים עצמם: שיירה או גדוד על סוסים, חמורים וגמלים, וגם הסוסים שלהם",
+          "verses": [
+            "Isa.21.7",
+            "Isa.21.9",
+            "Isa.22.6",
+            "2Sam.8.4"
+          ],
+          "sources": [
+            "B4",
+            "OCC"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "רכב ברזל",
+          "meaning": "עגלת מלחמה מחוזקת או מצופה בברזל",
+          "refs": [
+            "Judg.4.3",
+            "Josh.17.18",
+            "Judg.1.19"
+          ]
+        }
+      ],
+      "notes": [
+        "ישעיהו כ״א, ז׳ (״רכב חמור, רכב גמל״): לא ברור אם מדובר ברוכבים על הבהמות או בעגלות הרתומות להן."
+      ],
+      "related": [
+        {
+          "strongNumber": "7392",
+          "lexiconEntryId": "lxc",
+          "relation": "הפועל שממנו נגזר השם"
+        }
+      ],
+      "homographs": [
+        "7392|lxc",
+        "7394|lwz",
+        "7395|lxb"
+      ],
+      "bdb": {
+        "records": [
+          "BDB09336"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "7451",
+      "lexiconEntryId": "lzu",
+      "headword": "רַע",
+      "language": "hebrew",
+      "partOfSpeech": "adjective",
+      "gender": null,
+      "root": {
+        "value": "רעע",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "חטא ועוול, ומה שאסור ומגונה, היפוכו של הטוב; וגם צרה, נזק או סבל הבאים על אדם.",
+      "senses": [
+        {
+          "id": "H7451-lzu.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מעשה או מחשבה של חטא ורשע, מה שמנוגד לטוב",
+          "verses": [
+            "Deut.13.6",
+            "Isa.5.20",
+            "Amos.5.14",
+            "Ps.34.15",
+            "Job.1.1"
+          ],
+          "sources": [
+            "B3"
+          ]
+        },
+        {
+          "id": "H7451-lzu.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "צרה, אסון ומצוקה",
+          "verses": [
+            "Ps.23.4",
+            "Isa.45.7",
+            "Gen.48.16",
+            "Job.30.26",
+            "Mic.1.12"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H7451-lzu.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "נזק או עוול שאדם גורם לאחר",
+          "verses": [
+            "Gen.31.29",
+            "Jer.39.12",
+            "Prov.31.12",
+            "Ps.7.5"
+          ],
+          "sources": [
+            "B2"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "טוב ורע",
+          "meaning": "ההבחנה בין מה שראוי ומועיל לבין מה שאינו; ובשלילה — שום דבר",
+          "refs": [
+            "Gen.2.17",
+            "Gen.3.5",
+            "Deut.1.39",
+            "1Kgs.3.9"
+          ]
+        },
+        {
+          "phrase": "ובערת הרע מקרבך",
+          "meaning": "סלק את החוטא ואת החטא מתוך העם",
+          "refs": [
+            "Deut.13.6",
+            "Deut.17.7"
+          ]
+        }
+      ],
+      "notes": [
+        "״הדעת טוב ורע״ (בראשית ב׳, ט׳): נחלקו אם הכוונה להבחנה מוסרית, לבגרות או לידיעת הכול."
+      ],
+      "related": [
+        {
+          "strongNumber": "7451",
+          "lexiconEntryId": "lzv",
+          "relation": "התואר בעל אותו כתיב"
+        }
+      ],
+      "homographs": [
+        "7451|lzv",
+        "7452|lzt",
+        "7453|lzs",
+        "7454|lzr",
+        "7455|lzw"
+      ],
+      "bdb": {
+        "records": [
+          "BDB09466"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "״מה שאינו טוב, בעיקר כשם עצם״ הוא הערה דקדוקית במקום פירוש, ודחק לסוף את הצרה והנזק"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
       "strongNumber": "7451",
       "lexiconEntryId": "lzv",
       "headword": "רַע",
@@ -3352,6 +3859,105 @@
       }
     },
     {
+      "strongNumber": "7458",
+      "lexiconEntryId": "lzz",
+      "headword": "רָעָב",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "רעב",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "מחסור קשה במזון, בארץ או בעיר, מפני בצורת, מצור או מלחמה; גם הצורך של אדם באוכל; ובמשל: כמיהה לשמוע את דבר ה׳ (עמוס ח׳, י״א).",
+      "senses": [
+        {
+          "id": "H7458-lzz.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מחסור קשה במזון בארץ או בעיר, גם כעונש מה׳ לצד חרב ודבר",
+          "verses": [
+            "Gen.12.10",
+            "Gen.41.30",
+            "2Sam.21.1",
+            "2Kgs.6.25",
+            "Jer.14.12"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H7458-lzz.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "הצורך באוכל של אדם יחיד, וסבלו",
+          "verses": [
+            "Exod.16.3",
+            "Deut.28.48",
+            "Jer.38.9",
+            "Neh.9.15",
+            "Lam.2.19"
+          ],
+          "sources": [
+            "B2"
+          ]
+        },
+        {
+          "id": "H7458-lzz.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "כמיהה לדבר ה׳, שאינו נשמע עוד",
+          "verses": [
+            "Amos.8.11"
+          ],
+          "sources": [
+            "B1"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "7457",
+          "lexiconEntryId": "lzx",
+          "relation": "התואר מאותו שורש"
+        }
+      ],
+      "homographs": [
+        "7456|lzy",
+        "7457|lzx"
+      ],
+      "bdb": {
+        "records": [
+          "BDB09418"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "wrong",
+            "severity": "minor",
+            "what": "״בצורת״ אינה משמעות המילה אלא אחת הסיבות; במלכים ב׳ ו׳, כ״ה; כ״ה, ג׳ הסיבה היא מצור. חסר המשל בעמוס ח׳, י״א"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
       "strongNumber": "7451",
       "lexiconEntryId": "mag",
       "headword": "רָעָה",
@@ -3647,6 +4253,175 @@
       }
     },
     {
+      "strongNumber": "7489",
+      "lexiconEntryId": "mbi",
+      "headword": "רָעַע",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "רעע",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "hiphil": 68,
+        "qal": 23,
+        "niphal": 2
+      },
+      "concise": "בהפעיל: לפגוע באדם, להזיק, ולעשות מעשי חטא ורשע; בקל: שלא למצוא חן (״בעיני״ אדם או ה׳, בראשית כ״א, י״א), להיות עצוב, או צר עין (דברים ט״ו, ט׳).",
+      "senses": [
+        {
+          "id": "H7489-mbi.1",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לפגוע באדם או בעם, להזיק לו",
+          "verses": [
+            "Gen.31.7",
+            "Exod.5.22",
+            "Deut.26.6",
+            "1Sam.26.21",
+            "Isa.11.9"
+          ],
+          "sources": [
+            "BHi1"
+          ]
+        },
+        {
+          "id": "H7489-mbi.2",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לעשות מעשי חטא ורשע; בבינוני: רשע, חוטא",
+          "verses": [
+            "Gen.19.7",
+            "1Sam.12.25",
+            "Isa.1.16",
+            "Isa.1.4",
+            "Jer.4.22"
+          ],
+          "sources": [
+            "BHi2"
+          ]
+        },
+        {
+          "id": "H7489-mbi.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "עם ״בעיני״, ״אל״ או ל־: שלא למצוא חן, להכעיס או לצער",
+          "verses": [
+            "Gen.21.11",
+            "Gen.38.10",
+            "2Sam.11.27",
+            "1Sam.8.6",
+            "Jonah.4.1"
+          ],
+          "sources": [
+            "BQal1",
+            "BQal4"
+          ]
+        },
+        {
+          "id": "H7489-mbi.4",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על לב או פנים: להיות עצוב",
+          "verses": [
+            "Deut.15.10",
+            "Neh.2.3"
+          ],
+          "sources": [
+            "BQal2"
+          ]
+        },
+        {
+          "id": "H7489-mbi.5",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על עין: להיות קמצן ולקנא באחר",
+          "verses": [
+            "Deut.15.9",
+            "Deut.28.54",
+            "Deut.28.56"
+          ],
+          "sources": [
+            "BQal3"
+          ]
+        },
+        {
+          "id": "H7489-mbi.6",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לסבול נזק, לצאת נפסד",
+          "verses": [
+            "Ps.106.32"
+          ],
+          "sources": [
+            "BQal3"
+          ]
+        },
+        {
+          "id": "H7489-mbi.7",
+          "stem": "niphal",
+          "certainty": "probable",
+          "figurative": false,
+          "text": "להיפגע, לסבול נזק",
+          "verses": [
+            "Prov.11.15",
+            "Prov.13.20"
+          ],
+          "sources": [
+            "BNi"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "7451",
+          "lexiconEntryId": "lzv",
+          "relation": "התואר מאותו שורש"
+        },
+        {
+          "strongNumber": "7489",
+          "lexiconEntryId": "mbj",
+          "relation": "כתיב זהה: לשבור"
+        }
+      ],
+      "homographs": [
+        "7489|mbj",
+        "7490|oyr"
+      ],
+      "bdb": {
+        "records": [
+          "BDB09468"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסרה משמעות הקל הרגילה, ״וירע בעיני״: שלא למצוא חן (בראשית כ״א, י״א; ל״ח, י׳), ועמה עין צרה ולב עצוב"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
       "strongNumber": "7495",
       "lexiconEntryId": "mbq",
       "headword": "רָפָא",
@@ -3835,6 +4610,139 @@
       "bdb": {
         "records": [
           "BDB09474"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "7535",
+      "lexiconEntryId": "mdh",
+      "headword": "רַק",
+      "language": "hebrew",
+      "partOfSpeech": "particle",
+      "gender": null,
+      "root": {
+        "value": "רקק",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "מילת הגבלה: בלבד, אך; גם להדגשה: אכן, בוודאי.",
+      "senses": [
+        {
+          "id": "H7535-mdh.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בלבד, לא יותר מזה",
+          "verses": [
+            "Gen.14.24",
+            "Gen.47.22",
+            "Exod.8.5",
+            "Amos.3.2"
+          ],
+          "sources": [
+            "B2a"
+          ]
+        },
+        {
+          "id": "H7535-mdh.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "אבל, ובלבד ש־: מסייגת את מה שנאמר לפניה",
+          "verses": [
+            "Gen.19.8",
+            "Gen.24.8",
+            "Num.20.19",
+            "Deut.12.15"
+          ],
+          "sources": [
+            "B2b"
+          ]
+        },
+        {
+          "id": "H7535-mdh.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "כולו, ולא אחרת: מדגישה תואר או מצב",
+          "verses": [
+            "Gen.6.5",
+            "Gen.26.29",
+            "Deut.28.33",
+            "Isa.28.19"
+          ],
+          "sources": [
+            "B2c"
+          ]
+        },
+        {
+          "id": "H7535-mdh.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "אחרי שלילה: חוץ מ־",
+          "verses": [
+            "1Kgs.8.9",
+            "1Kgs.15.5",
+            "2Kgs.17.18"
+          ],
+          "sources": [
+            "B2d"
+          ]
+        },
+        {
+          "id": "H7535-mdh.5",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "אכן, בוודאי",
+          "verses": [
+            "Gen.20.11",
+            "Deut.4.6",
+            "1Kgs.21.25"
+          ],
+          "sources": [
+            "B2e"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "רק אם",
+          "meaning": "ובלבד שיתקיים התנאי",
+          "refs": [
+            "Deut.15.5",
+            "1Kgs.8.25"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "7534",
+          "lexiconEntryId": "mdg",
+          "relation": "כתיב זהה: תואר, כחוש"
+        }
+      ],
+      "homographs": [
+        "7534|mdg",
+        "7536|mdi"
+      ],
+      "bdb": {
+        "records": [
+          "BDB09555"
         ],
         "join": "unique"
       },

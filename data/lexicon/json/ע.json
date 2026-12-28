@@ -3,7 +3,7 @@
   "letter": "ע",
   "editoriallyApproved": false,
   "authorship": "Written and reviewed by Claude (AI) at the project owner's request; not reviewed by a human editor.",
-  "entryCount": 41,
+  "entryCount": 45,
   "entries": [
     {
       "strongNumber": "5647",
@@ -433,7 +433,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "ok",
         "findings": [
           {
             "type": "missing-sense",
@@ -2193,6 +2193,119 @@
       }
     },
     {
+      "strongNumber": "5785",
+      "lexiconEntryId": "jev",
+      "headword": "עוֹר",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "עור",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "המעטה החיצוני של גוף האדם או הבהמה; וגם המעטה שהופשט מבהמה ועובד לבגדים, לחגורות ולכיסוי המשכן.",
+      "senses": [
+        {
+          "id": "H5785-jev.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "המעטה החיצוני של גוף האדם, שבו נבדקת הצרעת",
+          "verses": [
+            "Exod.34.29",
+            "Lev.13.2",
+            "Jer.13.23",
+            "Job.7.5",
+            "Lam.4.8"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H5785-jev.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "המעטה שהופשט מבהמה, גולמי או מעובד: לבגד, לכלי, ליריעה",
+          "verses": [
+            "Gen.3.21",
+            "Gen.27.16",
+            "Exod.26.14",
+            "Lev.4.11",
+            "2Kgs.1.8"
+          ],
+          "sources": [
+            "B2"
+          ]
+        },
+        {
+          "id": "H5785-jev.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "המעטה של בעל חיים בעודו חי",
+          "verses": [
+            "Job.40.31"
+          ],
+          "sources": [
+            "B2"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "עור בעד עור",
+          "meaning": "פתגם: אדם מוותר על דבר כדי להציל דבר יקר ממנו",
+          "refs": [
+            "Job.2.4"
+          ]
+        },
+        {
+          "phrase": "נמלט בעור שיניו",
+          "meaning": "ניצל בקושי, כמעט בלי כלום",
+          "refs": [
+            "Job.19.20"
+          ]
+        }
+      ],
+      "notes": [
+        "איוב י״ט, כ׳ (״ואתמלטה בעור שיני״): אין לשיניים מעטה כזה, ולכן יש המפרשים את החניכיים; הביטוי אינו ברור."
+      ],
+      "related": [],
+      "homographs": [
+        "5782|jex",
+        "5783|jew",
+        "5784|osx",
+        "5786|jeu",
+        "5787|jet"
+      ],
+      "bdb": {
+        "records": [
+          "BDB07133"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "״שלח הבהמה״ מילה לא מוכרת לקורא, ו״מעובד לחומר״ אינו אומר לשם מה"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
       "strongNumber": "5795",
       "lexiconEntryId": "jfg",
       "headword": "עֵז",
@@ -2304,6 +2417,159 @@
             "what": "חסר השיער כחומר אריגה: ב״תכלת וארגמן... ועזים״ (שמות כ״ה, ד׳) אין הכוונה לבהמות"
           }
         ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "5797",
+      "lexiconEntryId": "jfi",
+      "headword": "עֹז",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "עזז",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "כוח וגבורה, תקיפות ועוצמה; גם מבצר ומחסה, ותהילת אלוהים.",
+      "senses": [
+        {
+          "id": "H5797-jfi.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "כוחו וגבורתו של ה׳, הנגלים בטבע ובהצלת עמו",
+          "verses": [
+            "Exod.15.13",
+            "Job.12.16",
+            "Ps.62.12",
+            "Ps.66.3",
+            "Hab.3.4"
+          ],
+          "sources": [
+            "B3",
+            "B3a",
+            "B3c"
+          ]
+        },
+        {
+          "id": "H5797-jfi.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "כוח שה׳ נותן לאדם, למלך או לעם",
+          "verses": [
+            "1Sam.2.10",
+            "Ps.29.11",
+            "Ps.68.36",
+            "Ps.84.6"
+          ],
+          "sources": [
+            "B2b",
+            "B2c"
+          ]
+        },
+        {
+          "id": "H5797-jfi.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "חוזק של מבנה או מקום: מגדל, עיר, מחסה",
+          "verses": [
+            "Judg.9.51",
+            "Ps.61.4",
+            "Prov.18.10",
+            "Prov.10.15"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H5797-jfi.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "גאווה ובטחון של עם בכוחו",
+          "verses": [
+            "Lev.26.19",
+            "Ezek.24.21",
+            "Ezek.30.6"
+          ],
+          "sources": [
+            "B2a"
+          ]
+        },
+        {
+          "id": "H5797-jfi.5",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "ההלל הניתן לה׳ על גבורתו",
+          "verses": [
+            "Ps.29.1",
+            "Ps.96.7",
+            "1Chr.16.28"
+          ],
+          "sources": [
+            "B3b"
+          ]
+        },
+        {
+          "id": "H5797-jfi.6",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "קשיחות, חוצפה",
+          "verses": [
+            "Eccl.8.1"
+          ],
+          "sources": [
+            "B4"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "ארון עוזך",
+          "meaning": "ארון הברית, סמל לכוחו של ה׳",
+          "refs": [
+            "Ps.132.8",
+            "2Chr.6.41"
+          ]
+        }
+      ],
+      "notes": [
+        "תהלים ח׳, ג׳ (״ייסדת עוז״): יש המפרשים מבצר וכוח, ויש המפרשים הלל, כמו בתרגומים הקדומים."
+      ],
+      "related": [
+        {
+          "strongNumber": "5794",
+          "lexiconEntryId": "jfh",
+          "relation": "התואר מאותו שורש"
+        }
+      ],
+      "homographs": [
+        "5794|jfh",
+        "5795|jfg",
+        "5796|osy"
+      ],
+      "bdb": {
+        "records": [
+          "BDB07154"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
         "editoriallyApproved": false
       }
     },
@@ -2982,7 +3248,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "ok",
         "findings": [
           {
             "type": "missing-sense",
@@ -3751,7 +4017,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "ok",
         "findings": [
           {
             "type": "missing-sense",
@@ -4284,7 +4550,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "ok",
         "findings": [
           {
             "type": "missing-sense",
@@ -4590,6 +4856,112 @@
             "what": "חסרו כל בניין הפעיל (להציב, למנות ולחזק; שמות ט׳, ט״ז; דברי הימים א׳ ט״ו, י״ז), החדילה ממעשה (בראשית כ״ט, ל״ה) והשימוש המאוחר ״לקום ולהופיע״ (דניאל י״א, ב׳)"
           }
         ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "5982",
+      "lexiconEntryId": "jmz",
+      "headword": "עַמּוּד",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "עמד",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "תומכה זקופה מאבן, עץ או נחושת הנושאת מבנה; גם הענן והאש שהלכו לפני ישראל במדבר.",
+      "senses": [
+        {
+          "id": "H5982-jmz.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "תומכה זקופה הנושאת גג או מחזיקה יריעות, בבית, במשכן ובארמון",
+          "verses": [
+            "Judg.16.25",
+            "Exod.27.10",
+            "1Kgs.7.2",
+            "Prov.9.1",
+            "Esth.1.6"
+          ],
+          "sources": [
+            "B1",
+            "B5c"
+          ]
+        },
+        {
+          "id": "H5982-jmz.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "שתי תומכות הנחושת בפתח מקדש שלמה, יכין ובועז",
+          "verses": [
+            "1Kgs.7.15",
+            "1Kgs.7.21",
+            "2Kgs.25.13",
+            "Jer.52.17"
+          ],
+          "sources": [
+            "B2"
+          ]
+        },
+        {
+          "id": "H5982-jmz.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "הענן והאש שקמו כתימרה זקופה לפני ישראל במדבר, ובהם ה׳; גם עשן זקוף",
+          "verses": [
+            "Exod.13.21",
+            "Num.14.14",
+            "Neh.9.12",
+            "Judg.20.40"
+          ],
+          "sources": [
+            "B4"
+          ]
+        },
+        {
+          "id": "H5982-jmz.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "מה שהארץ או השמיים נשענים עליו; דימוי לחוזק",
+          "verses": [
+            "Job.9.6",
+            "Job.26.11",
+            "Ps.75.4",
+            "Jer.1.18"
+          ],
+          "sources": [
+            "B5a",
+            "B5b"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "מלכים ב׳ י״א, י״ד; כ״ג, ג׳ (המלך עומד ״על העמוד״): ליד אחת התומכות שבפתח המקדש, או על במה מיוחדת."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB07364"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
         "editoriallyApproved": false
       }
     },
@@ -5344,6 +5716,196 @@
             "what": "הוזכר ״עמוד״ שמילא את המקדש, ולא הענן שהוליך את ישראל במדבר ושכן על המשכן, שהוא רוב ההיקרויות"
           }
         ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "6083",
+      "lexiconEntryId": "jrg",
+      "headword": "עָפָר",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "עפר",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "אדמה יבשה ופירורית, אבק; גם חומר הבריאה של האדם, ובהשאלה שפלות ומוות.",
+      "senses": [
+        {
+          "id": "H6083-jrg.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "אדמה יבשה ומפוררת; זורים אותה על הראש באבל ומערימים אותה במצור",
+          "verses": [
+            "Josh.7.6",
+            "Job.2.12",
+            "1Kgs.18.38",
+            "Hab.1.10",
+            "2Sam.16.13"
+          ],
+          "sources": [
+            "B1a"
+          ]
+        },
+        {
+          "id": "H6083-jrg.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "החומר שממנו נוצר האדם, ואליו הוא חוזר",
+          "verses": [
+            "Gen.2.7",
+            "Gen.3.19",
+            "Eccl.3.20",
+            "Ps.103.14"
+          ],
+          "sources": [
+            "B1b"
+          ]
+        },
+        {
+          "id": "H6083-jrg.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "הקבר ועולם המתים",
+          "verses": [
+            "Job.7.21",
+            "Ps.22.30",
+            "Isa.26.19",
+            "Dan.12.2"
+          ],
+          "sources": [
+            "B1f"
+          ]
+        },
+        {
+          "id": "H6083-jrg.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "אבק של דבר שנכתש או נשרף, או עיי מפולת של עיר",
+          "verses": [
+            "Deut.9.21",
+            "2Kgs.23.6",
+            "Num.19.17",
+            "Ezek.26.12",
+            "Neh.4.4"
+          ],
+          "sources": [
+            "B1d",
+            "B1e"
+          ]
+        },
+        {
+          "id": "H6083-jrg.5",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "טיח לקירות הבית",
+          "verses": [
+            "Lev.14.41",
+            "Lev.14.42",
+            "Lev.14.45"
+          ],
+          "sources": [
+            "B1g"
+          ]
+        },
+        {
+          "id": "H6083-jrg.6",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "סמל לשפל ולביזיון",
+          "verses": [
+            "Gen.18.27",
+            "1Sam.2.8",
+            "Isa.47.1",
+            "Ps.7.6",
+            "Lam.3.29"
+          ],
+          "sources": [
+            "B2d",
+            "B2e"
+          ]
+        },
+        {
+          "id": "H6083-jrg.7",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "סמל לכמות שאין לה מספר",
+          "verses": [
+            "Gen.13.16",
+            "Gen.28.14",
+            "2Chr.1.9",
+            "Job.27.16"
+          ],
+          "sources": [
+            "B2a"
+          ]
+        },
+        {
+          "id": "H6083-jrg.8",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "קרקע שמוציאים ממנה מתכת",
+          "verses": [
+            "Job.28.2",
+            "Job.28.6"
+          ],
+          "sources": [
+            "B1h"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "עפר ואפר",
+          "meaning": "ביטוי לאפסות האדם לפני ה׳",
+          "refs": [
+            "Gen.18.27",
+            "Job.30.19",
+            "Job.42.6"
+          ]
+        },
+        {
+          "phrase": "ליחך עפר",
+          "meaning": "נכנע והושפל עד הארץ",
+          "refs": [
+            "Isa.49.23",
+            "Mic.7.17",
+            "Ps.72.9"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [],
+      "homographs": [
+        "6080|jrf",
+        "6081|jre",
+        "6082|jrh"
+      ],
+      "bdb": {
+        "records": [
+          "BDB07502"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
         "editoriallyApproved": false
       }
     },

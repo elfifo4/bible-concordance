@@ -3,7 +3,7 @@
   "letter": "ס",
   "editoriallyApproved": false,
   "authorship": "Written and reviewed by Claude (AI) at the project owner's request; not reviewed by a human editor.",
-  "entryCount": 7,
+  "entryCount": 9,
   "entries": [
     {
       "strongNumber": "5437",
@@ -488,6 +488,226 @@
       }
     },
     {
+      "strongNumber": "5462",
+      "lexiconEntryId": "iqr",
+      "headword": "סָגַר",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "סגר",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 36,
+        "hiphil": 30,
+        "niphal": 8,
+        "pual": 5,
+        "piel": 4
+      },
+      "concise": "לחסום פתח: דלת, שער או רחם; בהפעיל: למסור אדם לידי אויב, וגם לבודד מצורע (ויקרא י״ג, ד׳); ״זהב...״ — כנראה מזוקק (מלכים א׳ ו׳, כ׳).",
+      "senses": [
+        {
+          "id": "H5462-iqr.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לחסום פתח, דלת או שער",
+          "verses": [
+            "Gen.19.6",
+            "Josh.2.7",
+            "2Chr.29.7",
+            "Isa.22.22",
+            "Mal.1.10"
+          ],
+          "sources": [
+            "BQal1"
+          ]
+        },
+        {
+          "id": "H5462-iqr.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "על ה׳ והרחם: למנוע היריון",
+          "verses": [
+            "1Sam.1.5",
+            "1Sam.1.6"
+          ],
+          "sources": [
+            "BQal1"
+          ]
+        },
+        {
+          "id": "H5462-iqr.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לכסות או למלא רווח, או לחסום דרך מכל צד",
+          "verses": [
+            "Gen.2.21",
+            "Judg.3.22",
+            "Exod.14.3",
+            "1Kgs.11.27"
+          ],
+          "sources": [
+            "BQal2a",
+            "BQal2b"
+          ]
+        },
+        {
+          "id": "H5462-iqr.4",
+          "stem": null,
+          "certainty": "probable",
+          "figurative": false,
+          "text": "כתואר לזהב: מזוקק ומשובח",
+          "verses": [
+            "1Kgs.6.20",
+            "1Kgs.7.49",
+            "2Chr.4.20"
+          ],
+          "sources": [
+            "BQal4"
+          ]
+        },
+        {
+          "id": "H5462-iqr.5",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על אדם: להיות מבודד או לכוד; על שער: להיות חסום",
+          "verses": [
+            "Num.12.14",
+            "1Sam.23.7",
+            "Isa.45.1",
+            "Ezek.46.2"
+          ],
+          "sources": [
+            "BNi1",
+            "BNi2"
+          ]
+        },
+        {
+          "id": "H5462-iqr.6",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "למסור אדם לידי אויבו או אדוניו",
+          "verses": [
+            "Deut.23.16",
+            "1Sam.23.11",
+            "Josh.20.5",
+            "Amos.1.6",
+            "Ps.31.9"
+          ],
+          "sources": [
+            "BHi1"
+          ]
+        },
+        {
+          "id": "H5462-iqr.7",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לבודד לשבעה ימים אדם, בגד או בית שיש בו נגע",
+          "verses": [
+            "Lev.13.4",
+            "Lev.13.50",
+            "Lev.14.38"
+          ],
+          "sources": [
+            "BHi2a",
+            "BHi2b"
+          ]
+        },
+        {
+          "id": "H5462-iqr.8",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "למסור לידי אויב",
+          "verses": [
+            "1Sam.17.46",
+            "1Sam.24.19",
+            "1Sam.26.8",
+            "2Sam.18.28"
+          ],
+          "sources": [
+            "BPi"
+          ]
+        },
+        {
+          "id": "H5462-iqr.9",
+          "stem": "pual",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיות חסום: עיר, בית, דלתות; ועל אסירים — להיכלא",
+          "verses": [
+            "Josh.6.1",
+            "Isa.24.10",
+            "Isa.24.22",
+            "Eccl.12.4"
+          ],
+          "sources": [
+            "BPu1",
+            "BPu2",
+            "BPu3"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "סוגר ואין פותח, סוגרת ומסוגרת",
+          "meaning": "הראשון: סמכות מוחלטת; השני: עיר חסומה לגמרי",
+          "refs": [
+            "Isa.22.22",
+            "Josh.6.1"
+          ]
+        }
+      ],
+      "notes": [
+        "תהלים ל״ה, ג׳ (״וסגור לקראת רודפי״): חסום את הדרך; ויש המפרשים כאן שם של כלי נשק."
+      ],
+      "related": [
+        {
+          "strongNumber": "5463",
+          "lexiconEntryId": "orz",
+          "relation": "מקביל בארמית"
+        },
+        {
+          "strongNumber": "5458",
+          "lexiconEntryId": "iqm",
+          "relation": "באיוב כ״ח, ט״ו: כנראה אותו זהב"
+        }
+      ],
+      "homographs": [
+        "5463|orz"
+      ],
+      "bdb": {
+        "records": [
+          "BDB06650"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "wrong",
+            "severity": "major",
+            "what": "״לנעול״ שגוי: בשופטים ג׳, כ״ג הנעילה היא פעולה נוספת; וחסרו בידוד המצורע (ויקרא י״ג, ד׳) והזהב המזוקק (מלכים א׳ ו׳, כ׳)"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
       "strongNumber": "5483",
       "lexiconEntryId": "irt",
       "headword": "סוּס",
@@ -874,6 +1094,191 @@
       "review": {
         "round": 2,
         "verdict": "uncertain",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "5608",
+      "lexiconEntryId": "ixn",
+      "headword": "סָפַר",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "ספר",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "piel": 67,
+        "qal": 27,
+        "niphal": 8,
+        "pual": 5
+      },
+      "concise": "למנות ולחשב; בפיעל: לתאר, להגיד ולהודיע דברים.",
+      "senses": [
+        {
+          "id": "H5608-ixn.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "למנות פריטים או ימים כדי לדעת את מספרם",
+          "verses": [
+            "Gen.15.5",
+            "Gen.41.49",
+            "Lev.23.15",
+            "2Sam.24.10",
+            "Lev.15.13"
+          ],
+          "sources": [
+            "BQal1"
+          ]
+        },
+        {
+          "id": "H5608-ixn.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לשים לב לכל פרט, להביא בחשבון",
+          "verses": [
+            "Job.14.16",
+            "Job.31.4",
+            "Ps.56.9"
+          ],
+          "sources": [
+            "BQal2"
+          ]
+        },
+        {
+          "id": "H5608-ixn.3",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להימנות, לרוב בשלילה: רבים מכדי למנותם",
+          "verses": [
+            "Gen.16.10",
+            "Gen.32.13",
+            "1Kgs.8.5",
+            "1Chr.23.3"
+          ],
+          "sources": [
+            "BNi"
+          ]
+        },
+        {
+          "id": "H5608-ixn.4",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להגיד לאחרים מה קרה, לתאר חלום או מאורע",
+          "verses": [
+            "Gen.24.66",
+            "Gen.40.9",
+            "Judg.7.13",
+            "Josh.2.23"
+          ],
+          "sources": [
+            "BPi1"
+          ]
+        },
+        {
+          "id": "H5608-ixn.5",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להכריז ברבים את שם ה׳, מעשיו ותהילתו",
+          "verses": [
+            "Exod.9.16",
+            "Ps.19.2",
+            "Ps.44.2",
+            "Ps.96.3"
+          ],
+          "sources": [
+            "BPi1"
+          ]
+        },
+        {
+          "id": "H5608-ixn.6",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לדבר, לשוחח",
+          "verses": [
+            "Ps.59.13",
+            "Ps.64.6",
+            "Ps.73.15"
+          ],
+          "sources": [
+            "BPi2"
+          ]
+        },
+        {
+          "id": "H5608-ixn.7",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "למנות במדויק",
+          "verses": [
+            "Ps.22.18",
+            "Job.38.37"
+          ],
+          "sources": [
+            "BPi3"
+          ]
+        },
+        {
+          "id": "H5608-ixn.8",
+          "stem": "pual",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיאמר, להיות מתואר לאחרים",
+          "verses": [
+            "Isa.52.15",
+            "Ps.22.31",
+            "Job.37.20",
+            "Hab.1.5"
+          ],
+          "sources": [
+            "BPu"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "5608",
+          "lexiconEntryId": "ixo",
+          "relation": "בעל המקצוע מאותו שורש"
+        },
+        {
+          "strongNumber": "5612",
+          "lexiconEntryId": "ixm",
+          "relation": "שם העצם: דבר כתוב"
+        }
+      ],
+      "homographs": [
+        "5608|ixo",
+        "5609|osf",
+        "5610|ixl",
+        "5611|ixk",
+        "5612|ixm",
+        "5613|osg"
+      ],
+      "bdb": {
+        "records": [
+          "BDB06862"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
         "by": "Claude (AI)",
         "at": "2026-12-28",
         "secondReview": null,

@@ -241,7 +241,36 @@ OVERRIDES = {"3240|fcw": ["BDB06150"],                          # יָנַח: BD
              "1933|czm": ["BDB:הָוָא"], "371|apd": ["BDB:אִין"], "2678|efc": ["BDB:חֵ֫צִי"], "2712|egs": ["BDB:חֻקֹֿק"],
              "1754|fpb": ["BDB:כַּדּוּר"], "3733|fxu": ["BDB:כָּר"], "1688|gcu": ["BDB:לִדְבִר"], "227|gih": ["BDB:מֵאָז"],
              "4257|gtp": ["BDB:מַחֲלַת"], "4365|gxv": ["BDB04550"], "4880|hsl": ["BDB:מִשּׁוֹט"], "6595|kno": ["BDB:פָּתוֹת²"],
-             "7754|mms": ["BDB09637"], "7933|mud": ["BDB:שֵׁ֫כֶן"], "4135|haz": ["BDB05471"]}
+             "7754|mms": ["BDB09637"], "7933|mud": ["BDB:שֵׁ֫כֶן"], "4135|haz": ["BDB05471"],
+             "4808|hpp": ["BDB09314", "BDB09315"], "7786|moi": ["BDB09826", "BDB09645"]}
+
+# Records that BDB files under one noun or name although our entry is another part of speech, and it still cites its verses.
+KEEP_JOIN = {"8076|mzv", "5917|jkn", "2661|eeg", "7955|paf"}
+
+def cited_verses(rec):
+    out = set()
+    def go(node):
+        for s in node.get("senses", []) or []:
+            if s.get("definition"): plain(s["definition"], lambda v: (out.add(v), "")[1])
+            go(s)
+    go(rec["content"]); return out
+
+def join_by_verses(out, entries, recs):
+    """The strongest evidence there is: a record with the same consonants that cites the entry's own verses, at least twice
+    as many as the record that Strong number, pointing and gloss had chosen, replaces it. -> number of joins changed."""
+    same, cited, n = defaultdict(list), {}, 0
+    for rid, r in recs.items():
+        same[(r["lang"], cons(r["headword"]))].append(rid); cited[rid] = cited_verses(r)
+    for e, arc in entries:
+        key = f"{e['strongNumber']}|{e['lexiconEntryId']}"
+        m, own = out[key], {o["verseId"] for o in e["occurrences"]}
+        if m["join"] == "manual" or key in KEEP_JOIN: continue
+        now = len(set().union(*(cited[r] for r in m["rids"])) & own) if m["rids"] else 0
+        hits = sorted(((len(cited[r] & own), r) for r in same[("arc" if arc else "he", cons(e["headword"]))] if r not in m["rids"]), key=lambda t: (-t[0], t[1]))
+        if hits and hits[0][0] > now and hits[0][0] >= 2 * now:
+            best = [r for c, r in hits if c == hits[0][0]]
+            out[key] = {"rids": best[:2], "join": "verses", "evidence": {r: [f"cites {hits[0][0]} of {len(own)} verses"] for r in best[:2]}}; n += 1
+    return n
 
 def cmd_map(args):
     from scripts.concordance import Sources, entry_pos
@@ -256,7 +285,7 @@ def cmd_map(args):
         for w in {cons(w) for w in re.findall(r"[\u0590-\u05ea]+", " ".join([r["headword"], *(str(a.get("word", "") if isinstance(a, dict) else a) for a in r["altHeadwords"]), texts[rid][:260]]))}:
             if len(w) >= 2 and w != cons(r["headword"]):
                 by_form[(r["lang"], w)].append(rid)     # headword printed in another form ("[שָׁמַי]", "שָׁמַ֫יִם")
-    out, stats = {}, Counter()
+    out, stats, seen = {}, Counter(), []
     # An entry that already has a review batch keeps its join: the reviewer cited sense tags of those records.
     mf, old = ROOT / "build" / "lexicon" / "batches.json", OUT / "map.json"
     frozen = {k for ks in read_json(mf).values() for k in ks} if mf.exists() and old.exists() else set()
@@ -264,6 +293,7 @@ def cmd_map(args):
     for letter in LETTERS:
         for e in read_json(letter_path(letter))["entries"]:
             key = f"{e['strongNumber']}|{e['lexiconEntryId']}"
+            seen.append((e, entry_pos(e).startswith("A:")))
             if key in OVERRIDES and all(r in recs for r in OVERRIDES[key]):
                 out[key] = {"rids": OVERRIDES[key], "join": "manual"}; stats["manual"] += 1; continue
             if key in frozen and previous.get(key, {}).get("rids"):
@@ -303,6 +333,7 @@ def cmd_map(args):
             join = "ambiguous" if len(best) > 1 else "unique" if sure else "weak"
             stats[join] += 1
             out[key] = {"rids": best, "join": join, "evidence": {r: cands[r][1] for r in best}}
+    stats["replaced by verses"] = join_by_verses(out, seen, recs)
     write_json_if_changed(OUT / "map.json", out)
     print(f"entries {len(out)}: " + ", ".join(f"{k} {v}" for k, v in stats.most_common()) + f" -> {OUT/'map.json'}")
 

@@ -3,7 +3,7 @@
   "letter": "מ",
   "editoriallyApproved": false,
   "authorship": "Written and reviewed by Claude (AI) at the project owner's request; not reviewed by a human editor.",
-  "entryCount": 42,
+  "entryCount": 48,
   "entries": [
     {
       "strongNumber": "3966",
@@ -460,6 +460,78 @@
       }
     },
     {
+      "strongNumber": "4054",
+      "lexiconEntryId": "glj",
+      "headword": "מִגְרָשׁ",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "גרשׁ",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "שטח פתוח סביב עיר, אדמת מרעה לבהמות; בעיקר סביב ערי הלוויים.",
+      "senses": [
+        {
+          "id": "H4054-glj.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "שטח המרעה הפתוח סביב עיר, השייך לה; בעיקר בערי הלוויים",
+          "verses": [
+            "Num.35.2",
+            "Lev.25.34",
+            "Josh.21.11",
+            "1Chr.5.16",
+            "2Chr.31.19"
+          ],
+          "sources": [
+            "B"
+          ]
+        },
+        {
+          "id": "H4054-glj.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "שטח פנוי המקיף מקדש או עיר, בחזון יחזקאל",
+          "verses": [
+            "Ezek.45.2",
+            "Ezek.48.15",
+            "Ezek.48.17"
+          ],
+          "sources": [
+            "B"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "יחזקאל כ״ז, כ״ח (״ירעשו מגרשות״): לא ברור אם הכוונה לשטחים שסביב צור, לחופיה או לספינותיה.",
+        "יחזקאל ל״ו, ה׳ (״למען מגרשה לבז״): הלשון קשה; יש הרואים כאן צורת פועל, לגרש את יושביה."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB01966"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
       "strongNumber": "4057",
       "lexiconEntryId": "glm",
       "headword": "מִדְבָּר",
@@ -842,7 +914,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "ok",
         "findings": [
           {
             "type": "missing-sense",
@@ -1314,7 +1386,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "ok",
         "findings": [
           {
             "type": "missing-sense",
@@ -3145,6 +3217,178 @@
       }
     },
     {
+      "strongNumber": "4422",
+      "lexiconEntryId": "gzz",
+      "headword": "מָלַט",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "מלט",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "niphal": 63,
+        "piel": 28,
+        "hiphil": 2,
+        "hithpael": 2
+      },
+      "concise": "לברוח ולהינצל מסכנה, לחמוק; בפיעל ובהפעיל: להציל ממוות או מיד אויב; וגם ללדת (ישעיהו ס״ו, ז׳) ולהטיל ביצים (ישעיהו ל״ד, ט״ו).",
+      "senses": [
+        {
+          "id": "H4422-gzz.1",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לברוח ולהינצל מסכנה, מאויב או ממקום",
+          "verses": [
+            "Gen.19.17",
+            "Judg.3.26",
+            "1Sam.19.10",
+            "1Sam.22.1",
+            "Job.1.15"
+          ],
+          "sources": [
+            "BNi2",
+            "BNi3"
+          ]
+        },
+        {
+          "id": "H4422-gzz.2",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לחמוק, ללכת בלי משים או להתגנב פנימה",
+          "verses": [
+            "1Sam.20.29",
+            "2Sam.4.6"
+          ],
+          "sources": [
+            "BNi1"
+          ]
+        },
+        {
+          "id": "H4422-gzz.3",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להציל אדם או עיר; עם ״נפש״: להציל את חייו",
+          "verses": [
+            "1Sam.19.11",
+            "2Sam.19.6",
+            "Eccl.9.15",
+            "Jer.39.18",
+            "Ps.41.2"
+          ],
+          "sources": [
+            "BPi3"
+          ]
+        },
+        {
+          "id": "H4422-gzz.4",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להשאיר בלי פגע, על עצמות הנביא",
+          "verses": [
+            "2Kgs.23.18"
+          ],
+          "sources": [
+            "BPi2"
+          ]
+        },
+        {
+          "id": "H4422-gzz.5",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להטיל ביצים",
+          "verses": [
+            "Isa.34.15"
+          ],
+          "sources": [
+            "BPi1"
+          ]
+        },
+        {
+          "id": "H4422-gzz.6",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להציל, על הגנת ה׳ על ירושלים",
+          "verses": [
+            "Isa.31.5"
+          ],
+          "sources": [
+            "BHi2"
+          ]
+        },
+        {
+          "id": "H4422-gzz.7",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "ללדת",
+          "verses": [
+            "Isa.66.7"
+          ],
+          "sources": [
+            "BHi1"
+          ]
+        },
+        {
+          "id": "H4422-gzz.8",
+          "stem": "hithpael",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להינצל בקושי; ועל ניצוצות: להינתז החוצה",
+          "verses": [
+            "Job.19.20",
+            "Job.41.11"
+          ],
+          "sources": [
+            "BHith1",
+            "BHith2"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "5337",
+          "lexiconEntryId": "ilq",
+          "relation": "פועל קרוב במשמעותו"
+        }
+      ],
+      "homographs": [
+        "4423|gzy"
+      ],
+      "bdb": {
+        "records": [
+          "BDB05433"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "״להחליק״ היא השערה על מקור הפועל ולא משמעות, ולא הובחן בין לידה (ישעיהו ס״ו, ז׳) לבין הטלת ביצים (ישעיהו ל״ד, ט״ו)"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
       "strongNumber": "4427",
       "lexiconEntryId": "hag",
       "headword": "מָלַךְ",
@@ -3430,6 +3674,229 @@
             "what": "לא נאמר שגם ראש של עיר אחת נקרא כך (כבשלושים ואחד שליטי כנען), וחסר השימוש המושאל"
           }
         ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "4438",
+      "lexiconEntryId": "han",
+      "headword": "מַלְכוּת",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "root": {
+        "value": "מלך",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "שלטון ושררה, תקופת שלטון; וגם הארץ שתחת שלטון, בעיקר בספרים המאוחרים.",
+      "senses": [
+        {
+          "id": "H4438-han.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "השלטון, כוחו ומעמדו של המלך; גם של ה׳",
+          "verses": [
+            "Num.24.7",
+            "1Sam.20.31",
+            "1Kgs.2.12",
+            "Ps.145.11",
+            "Dan.11.21"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H4438-han.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מעמדה של מלכה, ומה ששייך למלך: כתר, לבוש, יין, בית",
+          "verses": [
+            "Esth.1.7",
+            "Esth.1.11",
+            "Esth.2.17",
+            "Esth.4.14",
+            "Esth.8.15"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H4438-han.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "שנות שלטונו של מלך",
+          "verses": [
+            "1Chr.26.31",
+            "2Chr.15.10",
+            "Esth.2.16",
+            "Dan.1.1",
+            "Ezra.4.5"
+          ],
+          "sources": [
+            "B2"
+          ]
+        },
+        {
+          "id": "H4438-han.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "הארץ והעמים שתחת שלטונו",
+          "verses": [
+            "2Chr.20.30",
+            "Esth.3.6",
+            "Dan.9.1",
+            "Dan.11.9",
+            "Ezra.1.1"
+          ],
+          "sources": [
+            "B3"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "4467",
+          "lexiconEntryId": "hbu",
+          "relation": "מילה נרדפת, רגילה בספרים הקדומים"
+        },
+        {
+          "strongNumber": "4437",
+          "lexiconEntryId": "opa",
+          "relation": "מקביל בארמית"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB05447"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "4467",
+      "lexiconEntryId": "hbu",
+      "headword": "מַמְלָכָה",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "root": {
+        "value": "מלך",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "ארץ ועם תחת שלטון, וכן השלטון והריבונות עצמם.",
+      "senses": [
+        {
+          "id": "H4467-hbu.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "ארץ ועם שמלך שולט בהם",
+          "verses": [
+            "Gen.10.10",
+            "Deut.3.4",
+            "Exod.19.6",
+            "Isa.13.4",
+            "Jer.1.10"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H4467-hbu.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "השלטון עצמו: כוחו ומעמדו של המלך",
+          "verses": [
+            "1Sam.13.14",
+            "1Kgs.11.11",
+            "2Kgs.14.5",
+            "1Chr.29.11"
+          ],
+          "sources": [
+            "B2"
+          ]
+        },
+        {
+          "id": "H4467-hbu.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "ימי מלכותו של מלך",
+          "verses": [
+            "Jer.27.1",
+            "Jer.28.1"
+          ],
+          "sources": [
+            "B3"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "ממלכת כהנים",
+          "meaning": "עם שכולו משרת את ה׳, כמו הכוהנים בתוך העם",
+          "refs": [
+            "Exod.19.6"
+          ]
+        },
+        {
+          "phrase": "עיר הממלכה, בית ממלכה",
+          "meaning": "בירתו של המלך או מקדשו",
+          "refs": [
+            "Josh.10.2",
+            "1Sam.27.5",
+            "Amos.7.13"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "4438",
+          "lexiconEntryId": "han",
+          "relation": "מילה נרדפת, רגילה בספרים המאוחרים"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB05448"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
         "editoriallyApproved": false
       }
     },
@@ -3922,6 +4389,170 @@
             "type": "missing-sense",
             "severity": "minor",
             "what": "חסרה המשמעות היחידאית ״סיפור״ בשופטים ז׳, ט״ו, שאינה ניתנת להבנה מן הפירוש"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "4592",
+      "lexiconEntryId": "hgq",
+      "headword": "מְעַט",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "מעט",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "כמות קטנה, קצת: של דברים, אנשים או זמן; עם כ״ף: קרוב ל־, לא חסר הרבה (בראשית כ״ו, י׳); עם ה״א השאלה: האם אין די בכך (במדבר ט״ז, ט׳).",
+      "senses": [
+        {
+          "id": "H4592-hgq.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "כמות או מספר קטן, גם כתואר",
+          "verses": [
+            "Gen.18.4",
+            "Gen.43.11",
+            "Deut.7.7",
+            "Isa.10.7",
+            "Eccl.5.1"
+          ],
+          "sources": [
+            "B1a",
+            "B1b",
+            "B1c"
+          ]
+        },
+        {
+          "id": "H4592-hgq.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "במידה, במרחק או בזמן קצרים",
+          "verses": [
+            "2Sam.16.1",
+            "Job.10.20",
+            "2Kgs.10.18",
+            "Ps.8.6",
+            "Ruth.2.7"
+          ],
+          "sources": [
+            "B1d"
+          ]
+        },
+        {
+          "id": "H4592-hgq.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "עם כ׳: קרוב לקרות ולא קרה, לא חסר הרבה",
+          "verses": [
+            "Gen.26.10",
+            "Ps.73.2",
+            "Ps.94.17",
+            "Ps.119.87",
+            "Prov.5.14"
+          ],
+          "sources": [
+            "B2a"
+          ]
+        },
+        {
+          "id": "H4592-hgq.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "עם כ׳: מהר, בקלות, תוך זמן קצר",
+          "verses": [
+            "Ps.2.12",
+            "Ps.81.15",
+            "Job.32.22",
+            "Song.3.4",
+            "2Chr.12.7"
+          ],
+          "sources": [
+            "B2a",
+            "B2b",
+            "B2c"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "המעט מכם, המעט ש...",
+          "meaning": "האם אין זה מספיק?",
+          "refs": [
+            "Gen.30.15",
+            "Num.16.9",
+            "Num.16.13",
+            "Isa.7.13",
+            "Ezek.34.18"
+          ]
+        },
+        {
+          "phrase": "מעט מעט",
+          "meaning": "בהדרגה",
+          "refs": [
+            "Exod.23.30",
+            "Deut.7.22"
+          ]
+        },
+        {
+          "phrase": "עוד מעט",
+          "meaning": "תוך זמן קצר",
+          "refs": [
+            "Exod.17.4",
+            "Jer.51.33",
+            "Hos.1.4",
+            "Ps.37.10"
+          ]
+        },
+        {
+          "phrase": "מתי מעט",
+          "meaning": "קומץ אנשים",
+          "refs": [
+            "Deut.26.5",
+            "Deut.28.62"
+          ]
+        }
+      ],
+      "notes": [
+        "יחזקאל י״א, ט״ז (״למקדש מעט״): יש המפרשים מקדש קטן, ויש המפרשים לזמן קצר או במידה מועטת."
+      ],
+      "related": [
+        {
+          "strongNumber": "4591",
+          "lexiconEntryId": "hgr",
+          "relation": "הפועל מאותו שורש"
+        }
+      ],
+      "homographs": [
+        "4591|hgr",
+        "4593|hgs"
+      ],
+      "bdb": {
+        "records": [
+          "BDB05613"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסרו ״כמעט״ (בראשית כ״ו, י׳; תהלים ע״ג, ב׳) ו״המעט מכם״ (במדבר ט״ז, ט׳); ״לעיתים בהשוואה״ לא הסביר דבר"
           }
         ],
         "editoriallyApproved": false
@@ -5278,6 +5909,129 @@
       "bdb": {
         "records": [
           "BDB08856"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "4758",
+      "lexiconEntryId": "hnq",
+      "headword": "מַרְאֶה",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "ראה",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "תמונה הנגלית לעין, הופעה ופנים; גם חזון נבואי, וכושר העין.",
+      "senses": [
+        {
+          "id": "H4758-hnq.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "איך אדם או דבר נראים מבחוץ: צורה, צבע, יופי",
+          "verses": [
+            "Gen.2.9",
+            "Gen.12.11",
+            "Lev.13.4",
+            "1Sam.16.7",
+            "Song.5.15"
+          ],
+          "sources": [
+            "B1b"
+          ]
+        },
+        {
+          "id": "H4758-hnq.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מה שרואים: מחזה מפליא, או כל מה שהעיניים פוגשות",
+          "verses": [
+            "Exod.3.3",
+            "Deut.28.34",
+            "Isa.11.3",
+            "Lev.13.12"
+          ],
+          "sources": [
+            "B1a",
+            "B2"
+          ]
+        },
+        {
+          "id": "H4758-hnq.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "חזון שה׳ מגלה לנביא",
+          "verses": [
+            "Ezek.8.4",
+            "Ezek.43.3",
+            "Dan.8.16",
+            "Dan.9.23"
+          ],
+          "sources": [
+            "B3"
+          ]
+        },
+        {
+          "id": "H4758-hnq.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "פעולת הראייה וההנאה ממנה",
+          "verses": [
+            "Eccl.6.9",
+            "Eccl.11.9"
+          ],
+          "sources": [
+            "B4"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "יפת מראה, טובת מראה",
+          "meaning": "יפה, נאה למביט",
+          "refs": [
+            "Gen.12.11",
+            "Gen.29.17",
+            "Gen.24.16"
+          ]
+        }
+      ],
+      "notes": [
+        "במדבר י״ב, ח׳ (״ומראה ולא בחידות״): בגלוי וברור; לא ברור אם הכוונה לחזון או לדיבור פנים אל פנים."
+      ],
+      "related": [
+        {
+          "strongNumber": "4759",
+          "lexiconEntryId": "hns",
+          "relation": "מילה קרובה: חזון נבואי"
+        }
+      ],
+      "homographs": [
+        "4759|hnr",
+        "4759|hns",
+        "4760|hnt"
+      ],
+      "bdb": {
+        "records": [
+          "BDB09058"
         ],
         "join": "unique"
       },

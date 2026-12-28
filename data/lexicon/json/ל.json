@@ -3,7 +3,7 @@
   "letter": "ל",
   "editoriallyApproved": false,
   "authorship": "Written and reviewed by Claude (AI) at the project owner's request; not reviewed by a human editor.",
-  "entryCount": 11,
+  "entryCount": 13,
   "entries": [
     {
       "strongNumber": "3808",
@@ -633,6 +633,162 @@
         "at": "2026-12-28",
         "secondReview": null,
         "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3847",
+      "lexiconEntryId": "gcr",
+      "headword": "לָבֵשׁ",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "לבשׁ",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 71,
+        "hiphil": 32,
+        "pual": 4
+      },
+      "concise": "לעטות בגד או שריון; בהפעיל: לתת בגד על גופו של אחר; ובהשאלה: להתמלא בעוז, בצדק או בבושה; ועל רוח ה׳: לאחוז באדם ולהפעילו (שופטים ו׳, ל״ד).",
+      "senses": [
+        {
+          "id": "H3847-gcr.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לעטות בגד, שק או שריון; וגם ללכת בו",
+          "verses": [
+            "Gen.38.19",
+            "Lev.6.3",
+            "1Sam.28.8",
+            "Esth.4.1",
+            "1Sam.17.5"
+          ],
+          "sources": [
+            "BQala",
+            "BQalc",
+            "BQale"
+          ]
+        },
+        {
+          "id": "H3847-gcr.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "להתעטף או להתכסות: ה׳ בהוד ובעוז, אדם בצדק, בבושת או בחרדה, אחו בצאן",
+          "verses": [
+            "Ps.93.1",
+            "Ps.104.1",
+            "Isa.59.17",
+            "Job.8.22",
+            "Ps.65.14"
+          ],
+          "sources": [
+            "BQalb"
+          ]
+        },
+        {
+          "id": "H3847-gcr.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "על רוח ה׳: להיכנס באדם ולהניע אותו לפעול",
+          "verses": [
+            "Judg.6.34",
+            "2Chr.24.20",
+            "1Chr.12.19"
+          ],
+          "sources": [
+            "BQalf"
+          ]
+        },
+        {
+          "id": "H3847-gcr.4",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לתת בגד על אחר: הורה, מלך, משה לכוהנים",
+          "verses": [
+            "Gen.3.21",
+            "Gen.41.42",
+            "Exod.28.41",
+            "Esth.4.4"
+          ],
+          "sources": [
+            "BHi1a",
+            "BHi3"
+          ]
+        },
+        {
+          "id": "H3847-gcr.5",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "לעטוף במשהו: עור ובשר, קדרות, ישע או בושת",
+          "verses": [
+            "Job.10.11",
+            "Isa.50.3",
+            "Isa.61.10",
+            "Ps.132.18"
+          ],
+          "sources": [
+            "BHi1b"
+          ]
+        },
+        {
+          "id": "H3847-gcr.6",
+          "stem": "pual",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיות עטוי בגדי שרד",
+          "verses": [
+            "1Kgs.22.10",
+            "2Chr.5.12",
+            "Ezra.3.10"
+          ],
+          "sources": [
+            "BPu"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "שופטים ו׳, ל״ד: יש המפרשים שהרוח עטפה את גדעון כבגד, ויש המפרשים שהיא נכנסה בו כגוף בתוך בגד."
+      ],
+      "related": [
+        {
+          "strongNumber": "3848",
+          "lexiconEntryId": "onl",
+          "relation": "מקביל בארמית"
+        }
+      ],
+      "homographs": [
+        "3848|onl"
+      ],
+      "bdb": {
+        "records": [
+          "BDB04821"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסרה האחיזה של רוח ה׳ באדם (שופטים ו׳, ל״ד; דברי הימים ב׳ כ״ד, כ׳); ״להשים״ אינה צורה תקנית"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -1807,12 +1963,168 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "ok",
         "findings": [
           {
             "type": "missing-sense",
             "severity": "major",
             "what": "חסרו: לכבוש ולשלול, להביא ולהוליך, לרכוש, ליטול חיים; וכן הסתלקות אדם אל ה׳ (חנוך ואליהו)"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3956",
+      "lexiconEntryId": "ghj",
+      "headword": "לָשׁוֹן",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "common",
+      "root": {
+        "value": "לשׁן",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "האיבר הנע שבפה, המשמש לדיבור וללקיקה; ומכאן דיבור ודברים, ושפה של עם; וגם דבר מוארך בצורתו: להבת אש, מטיל זהב (יהושע ז׳, כ״א), מפרץ ים.",
+      "senses": [
+        {
+          "id": "H3956-ghj.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "האיבר הנע שבפה, של אדם או של חיה",
+          "verses": [
+            "Judg.7.5",
+            "Exod.11.7",
+            "Lam.4.4",
+            "Job.40.25",
+            "Ps.22.16"
+          ],
+          "sources": [
+            "B1a",
+            "B3"
+          ]
+        },
+        {
+          "id": "H3956-ghj.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "אותו איבר ככלי הדיבור והשיר; ומכאן הדיבור עצמו, לטוב או לרע",
+          "verses": [
+            "Exod.4.10",
+            "Prov.18.21",
+            "Ps.139.4",
+            "Ps.51.16",
+            "Jer.18.18"
+          ],
+          "sources": [
+            "B1b",
+            "B1c"
+          ]
+        },
+        {
+          "id": "H3956-ghj.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "שפתו של עם; ובספרים המאוחרים גם העם הדובר אותה",
+          "verses": [
+            "Gen.10.5",
+            "Deut.28.49",
+            "Neh.13.24",
+            "Isa.66.18",
+            "Zech.8.23"
+          ],
+          "sources": [
+            "B2"
+          ]
+        },
+        {
+          "id": "H3956-ghj.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "להבת אש מתארכת",
+          "verses": [
+            "Isa.5.24",
+            "Isa.30.27"
+          ],
+          "sources": [
+            "B4"
+          ]
+        },
+        {
+          "id": "H3956-ghj.5",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מטיל זהב מוארך",
+          "verses": [
+            "Josh.7.21",
+            "Josh.7.24"
+          ],
+          "sources": [
+            "B5"
+          ]
+        },
+        {
+          "id": "H3956-ghj.6",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מפרץ, זרוע של ים הנכנסת ביבשה",
+          "verses": [
+            "Josh.15.2",
+            "Josh.15.5",
+            "Josh.18.19",
+            "Isa.11.15"
+          ],
+          "sources": [
+            "B6"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "כבד לשון",
+          "meaning": "מתקשה בדיבור",
+          "refs": [
+            "Exod.4.10"
+          ]
+        },
+        {
+          "phrase": "איש לשון, בעל הלשון",
+          "meaning": "הראשון: דובר רע ומלשין; השני: הלוחש לנחשים",
+          "refs": [
+            "Ps.140.12",
+            "Eccl.10.11"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB04995"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסרו מטיל הזהב (יהושע ז׳, כ״א), מפרץ הים (יהושע ט״ו, ב׳), להבת האש, והדיבור עצמו כמושא לשבח ולגנאי (משלי י״ח, כ״א)"
           }
         ],
         "editoriallyApproved": false

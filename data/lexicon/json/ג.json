@@ -3,8 +3,163 @@
   "letter": "ג",
   "editoriallyApproved": false,
   "authorship": "Written and reviewed by Claude (AI) at the project owner's request; not reviewed by a human editor.",
-  "entryCount": 12,
+  "entryCount": 15,
   "entries": [
+    {
+      "strongNumber": "1350",
+      "lexiconEntryId": "cca",
+      "headword": "גָּאַל",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "גאל",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 95,
+        "niphal": 8
+      },
+      "concise": "לפדות ולשחרר כקרוב משפחה הממלא את חובת הקרבה, כגון פדיון שדה או נקמת דם; גם על האל המושיע את עמו.",
+      "senses": [
+        {
+          "id": "H1350-cca.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "למלא את חובתו של הקרוב: לקנות חזרה שדה, לפדות קרוב שנמכר לעבד, או לשאת את אלמנת הקרוב",
+          "verses": [
+            "Lev.25.25",
+            "Lev.25.48",
+            "Ruth.3.13",
+            "Ruth.4.4"
+          ],
+          "sources": [
+            "BQal1",
+            "BQal1a",
+            "BQal1b",
+            "BQal1c"
+          ]
+        },
+        {
+          "id": "H1350-cca.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בבינוני: הקרוב שהחובה מוטלת עליו; ועם ״הדם״ — קרובו של הנרצח, הנוקם את מותו",
+          "verses": [
+            "Num.5.8",
+            "Ruth.2.20",
+            "Num.35.19",
+            "Deut.19.6",
+            "2Sam.14.11"
+          ],
+          "sources": [
+            "BQal1",
+            "BQal1e"
+          ]
+        },
+        {
+          "id": "H1350-cca.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לקנות חזרה דבר שהוקדש לה׳, בתוספת חמישית",
+          "verses": [
+            "Lev.27.13",
+            "Lev.27.19",
+            "Lev.27.31"
+          ],
+          "sources": [
+            "BQal2"
+          ]
+        },
+        {
+          "id": "H1350-cca.4",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על ה׳: להושיע את ישראל ממצרים ומן הגלות, או אדם מצרה וממוות",
+          "verses": [
+            "Exod.6.6",
+            "Exod.15.13",
+            "Isa.43.1",
+            "Gen.48.16",
+            "Ps.103.4"
+          ],
+          "sources": [
+            "BQal3a",
+            "BQal3b",
+            "BQal3c"
+          ]
+        },
+        {
+          "id": "H1350-cca.5",
+          "stem": "qal",
+          "certainty": "probable",
+          "figurative": false,
+          "text": "לתבוע לעצמו כקרוב",
+          "verses": [
+            "Job.3.5"
+          ],
+          "sources": [
+            "BQal1d"
+          ]
+        },
+        {
+          "id": "H1350-cca.6",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיפדות: שדה, עבד, הקדש או ירושלים",
+          "verses": [
+            "Lev.25.30",
+            "Lev.25.49",
+            "Lev.27.20",
+            "Isa.52.3"
+          ],
+          "sources": [
+            "BNi1",
+            "BNi2a",
+            "BNi2b",
+            "BNi2c"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "איוב ג׳, ה׳ (״יגאלוהו חושך״): יש המפרשים שהחושך יתבע את היום לעצמו, ויש המפרשים מלשון טומאה, כמו הפועל בעל אותו כתיב.",
+        "איוב י״ט, כ״ה (״גואלי חי״): נחלקו אם הכוונה לה׳ או לקרוב שיעמוד לצידו."
+      ],
+      "related": [
+        {
+          "strongNumber": "1351",
+          "lexiconEntryId": "cbz",
+          "relation": "כתיב זהה: לטמא"
+        }
+      ],
+      "homographs": [
+        "1351|cbz",
+        "1352|ccb"
+      ],
+      "bdb": {
+        "records": [
+          "BDB01564"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
     {
       "strongNumber": "1366",
       "lexiconEntryId": "ccr",
@@ -792,6 +947,247 @@
         "at": "2026-12-28",
         "secondReview": null,
         "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "1431",
+      "lexiconEntryId": "cfl",
+      "headword": "גָּדַל",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "גדל",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 51,
+        "hiphil": 33,
+        "piel": 26,
+        "hithpael": 4,
+        "pual": 1
+      },
+      "concise": "להתבגר ולצמוח; לעלות בעושר, בכוח או במעמד; בפיעל: לטפח ילד או צמח, לרומם; בהפעיל: להרבות, לעשות נפלאות; ועם ״על״ — להתרברב נגד אחר.",
+      "senses": [
+        {
+          "id": "H1431-cfl.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להתבגר, לצמוח: ילד או כבש",
+          "verses": [
+            "Gen.21.8",
+            "Gen.25.27",
+            "Exod.2.10",
+            "2Sam.12.3"
+          ],
+          "sources": [
+            "BQal1a",
+            "BQal1b"
+          ]
+        },
+        {
+          "id": "H1431-cfl.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לעלות בעושר, בכוח, במעמד או בחשיבות",
+          "verses": [
+            "Gen.24.35",
+            "Gen.26.13",
+            "1Kgs.10.23",
+            "Eccl.2.9"
+          ],
+          "sources": [
+            "BQal2a",
+            "BQal2e"
+          ]
+        },
+        {
+          "id": "H1431-cfl.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להתחזק ולהתרבות: כאב, צעקה, אבל או אשמה",
+          "verses": [
+            "Gen.19.13",
+            "Job.2.13",
+            "Lam.4.6",
+            "Ezra.9.6"
+          ],
+          "sources": [
+            "BQal2c",
+            "BQal2d"
+          ]
+        },
+        {
+          "id": "H1431-cfl.4",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיות נערץ ומרומם: ה׳, שמו ומעשיו; ובעיני אחר — להיות יקר",
+          "verses": [
+            "2Sam.7.26",
+            "Ps.35.27",
+            "Ps.104.1",
+            "1Sam.26.24"
+          ],
+          "sources": [
+            "BQal2b",
+            "BQal2f",
+            "BQal3b"
+          ]
+        },
+        {
+          "id": "H1431-cfl.5",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לטפח ולחנך ילדים; להצמיח עץ או לתת לשיער לצמוח",
+          "verses": [
+            "2Kgs.10.6",
+            "Isa.1.2",
+            "Num.6.5",
+            "Isa.44.14"
+          ],
+          "sources": [
+            "BPi1"
+          ]
+        },
+        {
+          "id": "H1431-cfl.6",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לרומם אדם ולתת לו מעמד וכוח; ועל ה׳ — להלל אותו",
+          "verses": [
+            "Gen.12.2",
+            "Josh.3.7",
+            "Esth.3.1",
+            "Ps.34.4"
+          ],
+          "sources": [
+            "BPi2",
+            "BPi3b"
+          ]
+        },
+        {
+          "id": "H1431-cfl.7",
+          "stem": "pual",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיות מטופח היטב, על שתילים",
+          "verses": [
+            "Ps.144.12"
+          ],
+          "sources": [
+            "BPu"
+          ]
+        },
+        {
+          "id": "H1431-cfl.8",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להרבות, להאריך או להעצים: שמחה, חכמה, חסד, מדורה",
+          "verses": [
+            "Isa.9.2",
+            "Eccl.1.16",
+            "Gen.19.19",
+            "Ezek.24.9"
+          ],
+          "sources": [
+            "BHi1",
+            "BHi2"
+          ]
+        },
+        {
+          "id": "H1431-cfl.9",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על ה׳: לעשות מעשים נפלאים",
+          "verses": [
+            "1Sam.12.24",
+            "Ps.126.2",
+            "Joel.2.21"
+          ],
+          "sources": [
+            "BHi3a"
+          ]
+        },
+        {
+          "id": "H1431-cfl.10",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "עם ״על״, ולפעמים עם ״פה״: להתנשא ולהתרברב נגד אחר",
+          "verses": [
+            "Zeph.2.8",
+            "Ps.35.26",
+            "Jer.48.26",
+            "Job.19.5",
+            "Obad.1.12"
+          ],
+          "sources": [
+            "BHi3b"
+          ]
+        },
+        {
+          "id": "H1431-cfl.11",
+          "stem": "hithpael",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להראות את כוחו; ובגנות — להתנשא על מי שמעליו",
+          "verses": [
+            "Ezek.38.23",
+            "Isa.10.15",
+            "Dan.11.36"
+          ],
+          "sources": [
+            "BHith"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "שמואל א׳ כ׳, מ״א (״עד דוד הגדיל״): כנראה בכה יותר ויותר; הלשון קשה.",
+        "תהלים מ״א, י׳ (״הגדיל עלי עקב״): הרים עליו רגל, או התנכל לו; הביטוי אינו ברור."
+      ],
+      "related": [
+        {
+          "strongNumber": "1432",
+          "lexiconEntryId": "cfk",
+          "relation": "התואר מאותו שורש"
+        }
+      ],
+      "homographs": [
+        "1432|cfk",
+        "1433|cfm",
+        "1435|cfj"
+      ],
+      "bdb": {
+        "records": [
+          "BDB01659"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסרה המשמעות לגנאי בהפעיל, ״הגדיל על״: להתרברב נגד אחר (צפניה ב׳, ח׳; תהלים ל״ה, כ״ו), וחסרה העלייה בעושר ובמעמד"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -1696,7 +2092,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "ok",
         "findings": [
           {
             "type": "missing-sense",
@@ -1704,6 +2100,121 @@
             "what": "חסרו הניגוד והוויתור (״גם כי אלך״, תהילים כ״ג, ד׳; תהילים צ״ה, ט׳) והתגובה ההדדית (בראשית כ׳, ו׳)"
           }
         ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "1616",
+      "lexiconEntryId": "cnc",
+      "headword": "גֵּר",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "גור",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "זר החי בארץ שאינה ארצו ואין לו נחלה בה, הנתון להגנת התורה; גם על האבות בכנען.",
+      "senses": [
+        {
+          "id": "H1616-cnc.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מי שעבר לגור בארץ זרה, בלי נחלה ובלי הגנת משפחה: אברהם בחברון, משה במדיין",
+          "verses": [
+            "Gen.23.4",
+            "Exod.2.22",
+            "2Sam.1.13"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H1616-cnc.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "זר החי בקרב ישראל; חובותיו וזכויותיו קרובות לשל האזרח, והתורה מצווה להגן עליו",
+          "verses": [
+            "Exod.12.48",
+            "Exod.20.10",
+            "Lev.19.34",
+            "Deut.1.16",
+            "Deut.10.18"
+          ],
+          "sources": [
+            "B2"
+          ]
+        },
+        {
+          "id": "H1616-cnc.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בני ישראל במצרים",
+          "verses": [
+            "Gen.15.13",
+            "Exod.22.20",
+            "Deut.10.19",
+            "Lev.19.34"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H1616-cnc.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "האדם או העם לפני ה׳, שהארץ שלו; ופעם אחת ה׳ עצמו, כאורח ללילה",
+          "verses": [
+            "Lev.25.23",
+            "1Chr.29.15",
+            "Ps.39.13",
+            "Ps.119.19",
+            "Jer.14.8"
+          ],
+          "sources": [
+            "B1"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "גר ותושב",
+          "meaning": "מי שגר בארץ ואינו מאזרחיה",
+          "refs": [
+            "Gen.23.4",
+            "Lev.25.35"
+          ]
+        }
+      ],
+      "notes": [
+        "המשמעות ״מי שקיבל עליו את דת ישראל״ היא מלשון חכמים; במקרא מדובר במעמדו של זר, אף שהוא יכול להשתתף בפסח ובברית."
+      ],
+      "related": [],
+      "homographs": [
+        "1615|cnb"
+      ],
+      "bdb": {
+        "records": [
+          "BDB01736"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
         "editoriallyApproved": false
       }
     }

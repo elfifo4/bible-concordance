@@ -3,7 +3,7 @@
   "letter": "נ",
   "editoriallyApproved": false,
   "authorship": "Written and reviewed by Claude (AI) at the project owner's request; not reviewed by a human editor.",
-  "entryCount": 30,
+  "entryCount": 34,
   "entries": [
     {
       "strongNumber": "4994",
@@ -224,6 +224,156 @@
         "at": "2026-12-28",
         "secondReview": null,
         "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "5012",
+      "lexiconEntryId": "hyc",
+      "headword": "נָבָא",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "נבא",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "niphal": 86,
+        "hithpael": 28
+      },
+      "concise": "לדבר בשם ה׳ ובהשראתו; גם להתיימר לכך בשקר, או לדבר בשם הבעל; ובסיפורים הקדומים: להיות אחוז התלהבות, בשירה ובנגינה, ואף להשתולל (שמואל א׳ י״ח, י׳).",
+      "senses": [
+        {
+          "id": "H5012-hyc.1",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לומר את דבר ה׳ לעם או על העתיד, נגד מישהו או למענו",
+          "verses": [
+            "Amos.3.8",
+            "Jer.19.14",
+            "Ezek.37.7",
+            "Joel.3.1"
+          ],
+          "sources": [
+            "BNi1b"
+          ]
+        },
+        {
+          "id": "H5012-hyc.2",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לדבר בשקר בשם ה׳, או בשם הבעל",
+          "verses": [
+            "Jer.2.8",
+            "Jer.23.21",
+            "Ezek.13.2",
+            "Zech.13.3"
+          ],
+          "sources": [
+            "BNi2",
+            "BNi3"
+          ]
+        },
+        {
+          "id": "H5012-hyc.3",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיות אחוז רוח, לשיר ולנגן בהשראה",
+          "verses": [
+            "1Sam.10.11",
+            "1Sam.19.20",
+            "1Chr.25.1"
+          ],
+          "sources": [
+            "BNi1a"
+          ]
+        },
+        {
+          "id": "H5012-hyc.4",
+          "stem": "hithpael",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיות אחוז התלהבות של רוח, לרוב בקבוצה ובנגינה",
+          "verses": [
+            "Num.11.25",
+            "1Sam.10.5",
+            "1Sam.10.10"
+          ],
+          "sources": [
+            "BHith1a"
+          ]
+        },
+        {
+          "id": "H5012-hyc.5",
+          "stem": "hithpael",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להשתולל: שאול תחת רוח רעה, אנשי הבעל בכרמל, או אדם שנחשב משוגע",
+          "verses": [
+            "1Sam.18.10",
+            "1Kgs.18.29",
+            "Jer.29.26"
+          ],
+          "sources": [
+            "BHith1a",
+            "BHith2"
+          ]
+        },
+        {
+          "id": "H5012-hyc.6",
+          "stem": "hithpael",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לומר דבר בשם ה׳, באמת או בשקר",
+          "verses": [
+            "1Kgs.22.8",
+            "Ezek.37.10",
+            "Jer.14.14",
+            "Ezek.13.17"
+          ],
+          "sources": [
+            "BHith1b",
+            "BHith3"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "5013",
+          "lexiconEntryId": "opz",
+          "relation": "מקביל בארמית"
+        }
+      ],
+      "homographs": [
+        "5013|opz"
+      ],
+      "bdb": {
+        "records": [
+          "BDB06023"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסרו הדיבור בשקר ובשם הבעל (ירמיהו כ״ג, כ״א; ב׳, ח׳) וההשתוללות (שמואל א׳ י״ח, י׳), שבה אין דבר ה׳"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -491,6 +641,93 @@
       "bdb": {
         "records": [
           "BDB06022"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "5045",
+      "lexiconEntryId": "hzi",
+      "headword": "נֶ֫גֶב",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "נגב",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "הדרום; בעיקר האזור היבש שבדרום ארץ יהודה.",
+      "senses": [
+        {
+          "id": "H5045-hzi.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "חבל הארץ היבש שמדרום להרי יהודה, מחברון עד קדש, על מחוזותיו",
+          "verses": [
+            "Gen.12.9",
+            "Gen.20.1",
+            "Num.13.29",
+            "Josh.15.21",
+            "1Sam.27.10"
+          ],
+          "sources": [
+            "B1a"
+          ]
+        },
+        {
+          "id": "H5045-hzi.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "כיוון הדרום, מול צפון; הצד או הגבול הדרומי",
+          "verses": [
+            "Gen.13.14",
+            "Exod.27.9",
+            "Josh.17.10",
+            "1Kgs.7.25"
+          ],
+          "sources": [
+            "B2"
+          ]
+        },
+        {
+          "id": "H5045-hzi.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בדניאל: מצרים, מלכות בית תלמי",
+          "verses": [
+            "Dan.11.5",
+            "Dan.11.11",
+            "Dan.11.40"
+          ],
+          "sources": [
+            "B1c"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "ישעיהו כ״א, א׳ (״כסופות בנגב״): יש המפרשים את דרום הארץ, ויש המפרשים אזור שמדרום לבבל."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB06057"
         ],
         "join": "unique"
       },
@@ -1547,6 +1784,143 @@
       }
     },
     {
+      "strongNumber": "5104",
+      "lexiconEntryId": "ibn",
+      "headword": "נָהָר",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "נהר",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "זרם מים גדול וקבוע; עם ה״א הידיעה ובלי שם — לרוב הפרת (בראשית ל״א, כ״א); בשירה גם זרמי הים והתהום (יונה ב׳, ד׳), ודימוי לשפע או לשיטפון.",
+      "senses": [
+        {
+          "id": "H5104-ibn.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "זרם מים גדול וקבוע, כמו גיחון, חידקל, כבר ונהרות דמשק; ברבים גם זרועות היאור ותעלותיו",
+          "verses": [
+            "Gen.2.10",
+            "2Kgs.5.12",
+            "Ezek.1.1",
+            "Dan.10.4",
+            "Exod.7.19"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H5104-ibn.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "הפרת, גם בלי ציון שמו; גבולה הצפוני־מזרחי של הארץ",
+          "verses": [
+            "Gen.31.21",
+            "Josh.24.2",
+            "Num.22.5",
+            "Ps.72.8",
+            "Neh.2.7"
+          ],
+          "sources": [
+            "B1",
+            "OCC"
+          ]
+        },
+        {
+          "id": "H5104-ibn.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בשירה: זרמי הים והתהום, גם כאלה שמתחת לארץ, שעליהם גובר ה׳",
+          "verses": [
+            "Jonah.2.4",
+            "Ps.24.2",
+            "Ps.93.3",
+            "Job.28.11",
+            "Hab.3.8"
+          ],
+          "sources": [
+            "B2",
+            "OCC"
+          ]
+        },
+        {
+          "id": "H5104-ibn.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "דימוי לשפע שאינו פוסק, או לכוח ששוטף ומציף",
+          "verses": [
+            "Isa.48.18",
+            "Isa.66.12",
+            "Isa.59.19",
+            "Jer.46.7",
+            "Song.8.7"
+          ],
+          "sources": [
+            "B1",
+            "B3"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "עבר הנהר",
+          "meaning": "הארץ שמעבר לפרת; בימי שלטון פרס — הפחווה שממערב לו, ובה גם יהודה",
+          "refs": [
+            "Josh.24.2",
+            "1Kgs.14.15",
+            "Neh.2.7",
+            "Ezra.8.36"
+          ]
+        }
+      ],
+      "notes": [
+        "בראשית ט״ו, י״ח (״נהר מצרים״): היאור או אחד מנחלי הגבול; במקומות אחרים הגבול נקרא ״נחל מצרים״."
+      ],
+      "related": [
+        {
+          "strongNumber": "5103",
+          "lexiconEntryId": "oqo",
+          "relation": "מקביל בארמית"
+        }
+      ],
+      "homographs": [
+        "5102|ibl",
+        "5102|ibm",
+        "5103|oqo"
+      ],
+      "bdb": {
+        "records": [
+          "BDB06124"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "לא נאמר ש״הנהר״ סתם הוא הפרת (בראשית ל״א, כ״א; יהושע כ״ד, ב׳; זכריה ט׳, י׳), וחסר השימוש לזרמי הים והתהום"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
       "strongNumber": "5117",
       "lexiconEntryId": "icf",
       "headword": "נוּחַ",
@@ -2191,6 +2565,197 @@
             "type": "missing-sense",
             "severity": "major",
             "what": "חסרה משמעות העם כקניינו של ה׳ (דברים ד׳, כ׳; תהלים ל״ג, י״ב); ״בעיקר ירושה״ אינו נתמך: רוב ההיקרויות עוסקות בקניין הארץ"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "5162",
+      "lexiconEntryId": "ied",
+      "headword": "נָחַם",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "נחם",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "piel": 51,
+        "niphal": 48,
+        "hithpael": 7,
+        "pual": 2
+      },
+      "concise": "בפיעל: להקל על אבל או נדכא בדברי עידוד; בנפעל: להתחרט ולחזור בו מהחלטה, לחוס, או להתאושש מצער; וגם לפרוק כעס בנקמה (ישעיהו א׳, כ״ד).",
+      "senses": [
+        {
+          "id": "H5162-ied.1",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להקל על אבל, חולה או נדכא בדברים ובמעשים",
+          "verses": [
+            "Gen.37.35",
+            "Gen.50.21",
+            "Job.2.11",
+            "Isa.40.1",
+            "Ps.23.4"
+          ],
+          "sources": [
+            "BPi"
+          ]
+        },
+        {
+          "id": "H5162-ied.2",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להתחרט ולחזור בו ממעשה או מגזרה; נאמר גם על ה׳",
+          "verses": [
+            "Gen.6.7",
+            "Exod.13.17",
+            "Exod.32.14",
+            "1Sam.15.29",
+            "Jonah.3.10"
+          ],
+          "sources": [
+            "BNi2"
+          ]
+        },
+        {
+          "id": "H5162-ied.3",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לחוס ולהצטער על אחרים",
+          "verses": [
+            "Judg.2.18",
+            "Judg.21.6",
+            "Ps.90.13",
+            "Jer.15.6"
+          ],
+          "sources": [
+            "BNi1"
+          ]
+        },
+        {
+          "id": "H5162-ied.4",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להתאושש מאבל או מאסון, למצוא מרגוע",
+          "verses": [
+            "Gen.24.67",
+            "Gen.38.12",
+            "2Sam.13.39",
+            "Jer.31.15",
+            "Ezek.14.22"
+          ],
+          "sources": [
+            "BNi3"
+          ]
+        },
+        {
+          "id": "H5162-ied.5",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לפרוק את הכעס בנקמה",
+          "verses": [
+            "Isa.1.24"
+          ],
+          "sources": [
+            "BNi4"
+          ]
+        },
+        {
+          "id": "H5162-ied.6",
+          "stem": "hithpael",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "למצוא מרגוע בצער",
+          "verses": [
+            "Gen.37.35",
+            "Ps.119.52"
+          ],
+          "sources": [
+            "BHithpa3"
+          ]
+        },
+        {
+          "id": "H5162-ied.7",
+          "stem": "hithpael",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לחוס; ובבלעם — לחזור בו מדברו",
+          "verses": [
+            "Deut.32.36",
+            "Ps.135.14",
+            "Num.23.19"
+          ],
+          "sources": [
+            "BHithpa1",
+            "BHithpa2"
+          ]
+        },
+        {
+          "id": "H5162-ied.8",
+          "stem": "hithpael",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להשקיט את הכעס בנקמה, או במחשבה עליה",
+          "verses": [
+            "Gen.27.42",
+            "Ezek.5.13"
+          ],
+          "sources": [
+            "BHithpa4"
+          ]
+        },
+        {
+          "id": "H5162-ied.9",
+          "stem": "pual",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לקבל עידוד ומרגוע מאחר",
+          "verses": [
+            "Isa.54.11",
+            "Isa.66.13"
+          ],
+          "sources": [
+            "BPu"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "על ה׳ נאמר גם ״לא איש אל... ויתנחם״ (במדבר כ״ג, י״ט) וגם ״נחמתי כי עשיתים״ (בראשית ו׳, ז׳); המתח מופיע אף בפרק אחד (שמואל א׳ ט״ו, י״א, כ״ט)."
+      ],
+      "related": [],
+      "homographs": [
+        "5163|iec",
+        "5164|iee"
+      ],
+      "bdb": {
+        "records": [
+          "BDB:נחם"
+        ],
+        "join": "weak"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסרה פריקת הכעס בנקמה (ישעיהו א׳, כ״ד; בראשית כ״ז, מ״ב), שבלעדיה דברי עשיו מובנים הפוך"
           }
         ],
         "editoriallyApproved": false
@@ -3702,7 +4267,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "נשמת החיים של אדם וחי, ומכאן החיים עצמם; אדם, יצור חי; האדם עצמו (״אני״, ״הוא״); תשוקה, תיאבון ורגש; ולעיתים גם גופת מת (ויקרא כ״א, י״א).",
+      "concise": "נשמת החיים של אדם ובעל חיים, ומכאן החיים עצמם; אדם, יצור חי; האדם עצמו (״אני״, ״הוא״); תשוקה, תיאבון ורגש; ולעיתים גם גופת מת (ויקרא כ״א, י״א).",
       "senses": [
         {
           "id": "H5315-ikq.1",
@@ -3796,10 +4361,12 @@
             "Deut.12.20",
             "Prov.27.7",
             "Deut.23.25",
-            "Ps.107.9"
+            "Ps.107.9",
+            "Ps.63.2"
           ],
           "sources": [
             "B5a",
+            "B5b",
             "B5c",
             "B6a"
           ]
@@ -3896,8 +4463,7 @@
       ],
       "notes": [
         "״נפש מת״ (במדבר ו׳, ו׳) ו״נפש״ לבדה (ויקרא י״ט, כ״ח; במדבר ה׳, ב׳) מציינות גופת מת. המשמעות נגזרה כנראה מ״אדם״, גם לאחר מותו.",
-        "״גרון, צוואר״ (ישעיהו ה׳, י״ד; יונה ב׳, ו׳) היא הצעה של המחקר החדש, המסתמכת על ההקשר; BDB אינו מביא אותה.",
-        "אין במקרא הנגדה עקבית בין גוף לנשמה בת אלמוות; זו משמעות מאוחרת יותר."
+        "ישעיהו ה׳, י״ד; יונה ב׳, ו׳; תהילים ס״ט, ב׳: ההקשר (פה פעור, מים העולים על אדם) מתאים גם ל״גרון״ או ל״צוואר״, אך BDB מבין תיאבון בישעיהו וחיים ביונה ובתהילים."
       ],
       "related": [],
       "homographs": [
@@ -3914,7 +4480,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "fixed",
         "findings": [
           {
             "type": "missing-sense",

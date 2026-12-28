@@ -3,8 +3,336 @@
   "letter": "ט",
   "editoriallyApproved": false,
   "authorship": "Written and reviewed by Claude (AI) at the project owner's request; not reviewed by a human editor.",
-  "entryCount": 5,
+  "entryCount": 7,
   "entries": [
+    {
+      "strongNumber": "2889",
+      "lexiconEntryId": "eoy",
+      "headword": "טָהוֹר",
+      "language": "hebrew",
+      "partOfSpeech": "adjective",
+      "gender": null,
+      "root": {
+        "value": "טהר",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "שאין בו טומאה, וראוי לקודש: אדם, מקום או כלי, ובעל חיים שמותר לאכול או להקריב; גם זהב או קטורת בלי תערובת; ובהשאלה: נקי מחטא, תם בליבו.",
+      "senses": [
+        {
+          "id": "H2889-eoy.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בלי טומאה, ראוי לבוא אל הקודש או לאכול ממנו: אדם, מקום, כלי",
+          "verses": [
+            "Lev.4.12",
+            "Lev.7.19",
+            "Lev.13.17",
+            "Num.9.13",
+            "Num.19.9"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H2889-eoy.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על בהמה ועוף: מותר באכילה או בהקרבה",
+          "verses": [
+            "Gen.7.2",
+            "Gen.8.20",
+            "Lev.11.47",
+            "Deut.14.11"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H2889-eoy.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "נקי מכל תערובת או לכלוך: זהב, קטורת, צניף",
+          "verses": [
+            "Exod.25.11",
+            "Exod.30.35",
+            "Job.28.19",
+            "Zech.3.5"
+          ],
+          "sources": [
+            "B2"
+          ]
+        },
+        {
+          "id": "H2889-eoy.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "נקי מחטא וממרמה: לב, עיניים, דברי ה׳",
+          "verses": [
+            "Ps.51.12",
+            "Ps.12.7",
+            "Prov.22.11",
+            "Eccl.9.2"
+          ],
+          "sources": [
+            "B3"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "השולחן הטהור, המנורה הטהורה",
+          "meaning": "כלי המשכן, כנראה על שם הזהב הנקי שמצפה אותם",
+          "refs": [
+            "Lev.24.4",
+            "Lev.24.6",
+            "2Chr.13.11"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2891",
+          "lexiconEntryId": "epa",
+          "relation": "הפועל מאותו שורש"
+        }
+      ],
+      "homographs": [
+        "2890|eox"
+      ],
+      "bdb": {
+        "records": [
+          "BDB:טָהור"
+        ],
+        "join": "weak"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "vague",
+            "severity": "major",
+            "what": "״נקי מלכלוך או מזיהום״ אינו המשמעות הרגילה: ברוב ההיקרויות הכוונה להיעדר טומאה, למותר באכילה (בראשית ז׳, ב׳) או לזהב מזוקק"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2891",
+      "lexiconEntryId": "epa",
+      "headword": "טָהֵר",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טהר",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "piel": 39,
+        "qal": 34,
+        "hithpael": 20,
+        "pual": 1
+      },
+      "concise": "להיות בלי טומאה, ראוי לקודש; גם להירפא מצרעת; בפיעל: להסיר טומאה או חטא, לזקק מתכת, ולהכריז שאדם אינו טמא (ויקרא י״ג, ו׳); בהתפעל: להסיר טומאה מעצמו.",
+      "senses": [
+        {
+          "id": "H2891-epa.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להשתחרר מטומאה, ברחצה, בהמתנה או בקורבן, ולהיות שוב ראוי לקודש",
+          "verses": [
+            "Lev.11.32",
+            "Lev.12.7",
+            "Lev.15.13",
+            "Lev.22.7",
+            "Num.19.12"
+          ],
+          "sources": [
+            "BQal2"
+          ]
+        },
+        {
+          "id": "H2891-epa.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להירפא מצרעת ולהשתחרר מטומאתה",
+          "verses": [
+            "2Kgs.5.10",
+            "2Kgs.5.12",
+            "2Kgs.5.14"
+          ],
+          "sources": [
+            "BQal1"
+          ]
+        },
+        {
+          "id": "H2891-epa.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "להיות נקי מחטא ומעבודת אלילים",
+          "verses": [
+            "Lev.16.30",
+            "Jer.13.27",
+            "Ezek.36.25",
+            "Ps.51.9"
+          ],
+          "sources": [
+            "BQal3"
+          ]
+        },
+        {
+          "id": "H2891-epa.4",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להסיר טומאה ממקום, מאדם או ממזבח; לסלק אלילים",
+          "verses": [
+            "Num.8.6",
+            "Lev.16.19",
+            "2Chr.34.5",
+            "Neh.13.9",
+            "Ezek.39.12"
+          ],
+          "sources": [
+            "BPi1a",
+            "BPi1b"
+          ]
+        },
+        {
+          "id": "H2891-epa.5",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להכריז, כמעשה הכוהן, שאדם או דבר אינו טמא",
+          "verses": [
+            "Lev.13.6",
+            "Lev.13.13",
+            "Lev.13.17",
+            "Lev.13.23"
+          ],
+          "sources": [
+            "BPi2"
+          ]
+        },
+        {
+          "id": "H2891-epa.6",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "להסיר חטא ועוון מן האדם",
+          "verses": [
+            "Ps.51.4",
+            "Jer.33.8",
+            "Ezek.37.23",
+            "Lev.16.30"
+          ],
+          "sources": [
+            "BPi1c"
+          ]
+        },
+        {
+          "id": "H2891-epa.7",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לזקק מתכת מסיגיה",
+          "verses": [
+            "Mal.3.3"
+          ],
+          "sources": [
+            "BPi1a"
+          ]
+        },
+        {
+          "id": "H2891-epa.8",
+          "stem": "hithpael",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להסיר מעצמו את הטומאה או את החטא, לקראת מעשה קדוש",
+          "verses": [
+            "Gen.35.2",
+            "Num.8.7",
+            "Ezra.6.20",
+            "Josh.22.17"
+          ],
+          "sources": [
+            "BHith1a",
+            "BHith1b"
+          ]
+        },
+        {
+          "id": "H2891-epa.9",
+          "stem": "hithpael",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בבינוני: המצורע שנרפא ועובר את טקס ההיטהרות",
+          "verses": [
+            "Lev.14.4",
+            "Lev.14.7",
+            "Lev.14.11"
+          ],
+          "sources": [
+            "BHith2"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "יחזקאל כ״ב, כ״ד (״ארץ לא מטוהרה היא״): לפי הנוסח — ארץ שלא הוסרה טומאתה; התרגום היווני קרא ״שלא ירד בה גשם״."
+      ],
+      "related": [
+        {
+          "strongNumber": "2889",
+          "lexiconEntryId": "eoy",
+          "relation": "התואר מאותו שורש"
+        }
+      ],
+      "homographs": [
+        "2892|eoz",
+        "2892|epb"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03652"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסרה הכרזת הכוהן (ויקרא י״ג, ו׳), שבלעדיה נראה שהכוהן מרפא או מסיר טומאה; וחסרו הריפוי מצרעת וההיטהרות מחטא"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
     {
       "strongNumber": "2896",
       "lexiconEntryId": "epd",

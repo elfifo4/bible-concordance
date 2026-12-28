@@ -3,7 +3,7 @@
   "letter": "ת",
   "editoriallyApproved": false,
   "authorship": "Written and reviewed by Claude (AI) at the project owner's request; not reviewed by a human editor.",
-  "entryCount": 9,
+  "entryCount": 11,
   "entries": [
     {
       "strongNumber": "8432",
@@ -91,6 +91,113 @@
       "bdb": {
         "records": [
           "BDB10758"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "8441",
+      "lexiconEntryId": "nps",
+      "headword": "תּוֹעֵבַה",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "root": {
+        "value": "תעב",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "דבר מגונה ומשוקץ בעיני ה׳ או בני אדם, במיוחד עבודת אלילים, מנהגי טומאה ומעשים פסולים.",
+      "senses": [
+        {
+          "id": "H8441-nps.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מעשה, מאכל או קורבן שה׳ מתעב, בעיקר עבודת אלילים ועריות",
+          "verses": [
+            "Deut.7.25",
+            "Deut.14.3",
+            "Lev.18.22",
+            "2Kgs.16.3",
+            "Ezek.8.6"
+          ],
+          "sources": [
+            "B1b",
+            "B2b"
+          ]
+        },
+        {
+          "id": "H8441-nps.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מעשה לא מוסרי שה׳ או החכמים מתעבים: שקר, מרמה, גאווה",
+          "verses": [
+            "Deut.25.16",
+            "Prov.6.16",
+            "Prov.12.22",
+            "Prov.16.5"
+          ],
+          "sources": [
+            "B2b",
+            "OCC"
+          ]
+        },
+        {
+          "id": "H8441-nps.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "דבר שבני אדם סולדים ממנו, לפי מנהגם או טבעם",
+          "verses": [
+            "Gen.43.32",
+            "Gen.46.34",
+            "Prov.29.27",
+            "Ps.88.9"
+          ],
+          "sources": [
+            "B1a",
+            "B2a"
+          ]
+        },
+        {
+          "id": "H8441-nps.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "האליל או הפסל עצמו",
+          "verses": [
+            "Deut.32.16",
+            "Isa.44.19",
+            "2Kgs.23.13"
+          ],
+          "sources": [
+            "B1b",
+            "OCC"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "שמות ח׳, כ״ב (״תועבת מצרים״): קורבן שהמצרים סולדים ממנו, או כינוי גנאי לבהמות שהם מקדשים."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB10920"
         ],
         "join": "unique"
       },
@@ -471,6 +578,117 @@
             "type": "missing-sense",
             "severity": "critical",
             "what": "חסרו המשמעויות ״בתמורה, כגמול״ (עין… עין, שמות כ״א, כ״ד) ו״במקום עמידתו״ (שמות ט״ז, כ״ט), והפירוש נפתח במשמעות שאינה השכיחה"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "8548",
+      "lexiconEntryId": "ntr",
+      "headword": "תָּמִיד",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "מוד",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "בלי הפסקה, בכל עת; וגם בקביעות, שוב ושוב במועדו, כמו הנר והעולה במשכן; כשם עצם: קורבן העולה היומי של בוקר וערב (דניאל ח׳, י״א).",
+      "senses": [
+        {
+          "id": "H8548-ntr.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בלי הפסקה, בכל עת",
+          "verses": [
+            "Lev.6.6",
+            "Isa.49.16",
+            "Isa.62.6",
+            "Ps.16.8",
+            "Hos.12.7"
+          ],
+          "sources": [
+            "B1a"
+          ]
+        },
+        {
+          "id": "H8548-ntr.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בקביעות, יום יום או בכל מועד קבוע",
+          "verses": [
+            "2Sam.9.7",
+            "2Kgs.4.9",
+            "Exod.27.20",
+            "Lev.24.3",
+            "Exod.29.38"
+          ],
+          "sources": [
+            "B1b"
+          ]
+        },
+        {
+          "id": "H8548-ntr.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "אחרי שם עצם: קבוע, שאינו פוסק — עולה, לחם, ארוחה, אנשים",
+          "verses": [
+            "Num.28.6",
+            "Num.4.7",
+            "2Kgs.25.30",
+            "Ezek.39.14"
+          ],
+          "sources": [
+            "B2a",
+            "B2b"
+          ]
+        },
+        {
+          "id": "H8548-ntr.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לבדו, עם ה״א הידיעה: קורבן העולה של כל בוקר וערב",
+          "verses": [
+            "Dan.8.11",
+            "Dan.11.31",
+            "Dan.12.11"
+          ],
+          "sources": [
+            "B2c"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "שמות כ״ז, כ׳ (״להעלות נר תמיד״): לרוב מפרשים מדי ערב, לפי ״מערב עד בוקר״ (ויקרא כ״ד, ג׳), ויש המפרשים אור שאינו כבה."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB05150"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסרה המשמעות ״בקביעות, במועדו״, וכך נראה שמפיבושת אכל בלי הפסקה (שמואל ב׳ ט׳, ז׳) ושהעולה הוקרבה בלי הרף"
           }
         ],
         "editoriallyApproved": false

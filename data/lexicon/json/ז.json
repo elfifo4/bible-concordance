@@ -3,7 +3,7 @@
   "letter": "ז",
   "editoriallyApproved": false,
   "authorship": "Written and reviewed by Claude (AI) at the project owner's request; not reviewed by a human editor.",
-  "entryCount": 11,
+  "entryCount": 13,
   "entries": [
     {
       "strongNumber": "2063",
@@ -1314,6 +1314,191 @@
       }
     },
     {
+      "strongNumber": "2181",
+      "lexiconEntryId": "dju",
+      "headword": "זָנָה",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "זנה",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 79,
+        "hiphil": 9,
+        "pual": 1
+      },
+      "concise": "לקיים יחסי מין מחוץ לנישואים או תמורת תשלום; ובהשאלה, לרוב: לבגוד בה׳ ולעבוד אלוהים אחרים (שמות ל״ד, ט״ו); בבינוני: אישה העוסקת בכך למחייתה.",
+      "senses": [
+        {
+          "id": "H2181-dju.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לקיים יחסי מין אסורים, על אישה ולעיתים על איש",
+          "verses": [
+            "Gen.38.24",
+            "Lev.21.9",
+            "Deut.22.21",
+            "Num.25.1",
+            "Amos.7.17"
+          ],
+          "sources": [
+            "BQal1"
+          ]
+        },
+        {
+          "id": "H2181-dju.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בבינוני: אישה המוכרת את גופה",
+          "verses": [
+            "Gen.38.15",
+            "Josh.2.1",
+            "Judg.16.1",
+            "Prov.6.26",
+            "Deut.23.19"
+          ],
+          "sources": [
+            "BQal1"
+          ]
+        },
+        {
+          "id": "H2181-dju.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "לבגוד בה׳, לעזוב אותו וללכת אחרי אלוהים אחרים, אובות או תאוות הלב",
+          "verses": [
+            "Exod.34.15",
+            "Deut.31.16",
+            "Judg.2.17",
+            "Num.15.39",
+            "Hos.2.7"
+          ],
+          "sources": [
+            "BQal3"
+          ]
+        },
+        {
+          "id": "H2181-dju.4",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "לכרות בריתות ולסחור עם עמים זרים, במשלי הנביאים",
+          "verses": [
+            "Ezek.16.26",
+            "Ezek.23.30",
+            "Isa.23.17"
+          ],
+          "sources": [
+            "BQal2"
+          ]
+        },
+        {
+          "id": "H2181-dju.5",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "בבינוני: עיר שבגדה ביושר והתמלאה פשע",
+          "verses": [
+            "Isa.1.21"
+          ],
+          "sources": [
+            "BQal4"
+          ]
+        },
+        {
+          "id": "H2181-dju.6",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "למסור את בתו ליחסי מין כאלה",
+          "verses": [
+            "Lev.19.29"
+          ],
+          "sources": [
+            "BHi1a"
+          ]
+        },
+        {
+          "id": "H2181-dju.7",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "להסית אחרים לעבוד אלילים",
+          "verses": [
+            "Exod.34.16",
+            "2Chr.21.11",
+            "2Chr.21.13"
+          ],
+          "sources": [
+            "BHi1b"
+          ]
+        },
+        {
+          "id": "H2181-dju.8",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בהושע: לנהוג כך, בגוף או באמונה, כמו בקל",
+          "verses": [
+            "Hos.4.10",
+            "Hos.4.18",
+            "Hos.5.3"
+          ],
+          "sources": [
+            "BHi2a",
+            "BHi2b"
+          ]
+        },
+        {
+          "id": "H2181-dju.9",
+          "stem": "pual",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על הליכה אחרי מאהבים: להיעשות",
+          "verses": [
+            "Ezek.16.34"
+          ],
+          "sources": [
+            "BPu"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "שופטים י״ט, ב׳ (״ותזנה עליו פילגשו״): בהמשך נאמר שעזבה אותו והלכה לבית אביה, ולכן לא ברור אם הכוונה לבגידה או לעזיבה בכעס."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB02690"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "circular",
+            "severity": "major",
+            "what": "הפירוש הגדיר את הפועל בעצמו, ולא אמר שברוב הנבואות מדובר בעבודת אלוהים אחרים (שמות ל״ד, ט״ו; הושע ב׳, ז׳)"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
       "strongNumber": "2199",
       "lexiconEntryId": "dkm",
       "headword": "זָעַק",
@@ -1559,6 +1744,150 @@
       "bdb": {
         "records": [
           "BDB02719"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2220",
+      "lexiconEntryId": "dlj",
+      "headword": "זְרוֹעַ",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "common",
+      "root": {
+        "value": "זרע",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "האיבר שבין הכתף לכף היד; ובהשאלה כוח ועוצמה, בפרט של האל.",
+      "senses": [
+        {
+          "id": "H2220-dlj.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "האיבר שבין הכתף לכף היד; גם הכתפיים ומה שביניהן מאחור",
+          "verses": [
+            "Judg.15.14",
+            "2Sam.1.10",
+            "2Kgs.9.24",
+            "Gen.49.24",
+            "Song.8.6"
+          ],
+          "sources": [
+            "B1a"
+          ]
+        },
+        {
+          "id": "H2220-dlj.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "כוחו של ה׳ להושיע ולשפוט",
+          "verses": [
+            "Exod.6.6",
+            "Deut.4.34",
+            "Isa.51.5",
+            "Isa.53.1",
+            "Ps.89.14"
+          ],
+          "sources": [
+            "B1c",
+            "B2b"
+          ]
+        },
+        {
+          "id": "H2220-dlj.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "כוחו ועזרתו של אדם או של עם",
+          "verses": [
+            "1Sam.2.31",
+            "Job.22.8",
+            "Jer.17.5",
+            "Ps.83.9",
+            "Ezek.30.21"
+          ],
+          "sources": [
+            "B1b",
+            "B2a"
+          ]
+        },
+        {
+          "id": "H2220-dlj.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "צבאות, כוח צבאי",
+          "verses": [
+            "Dan.11.15",
+            "Dan.11.22",
+            "Dan.11.31"
+          ],
+          "sources": [
+            "B3"
+          ]
+        },
+        {
+          "id": "H2220-dlj.5",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "חלק הרגל הקדמית של הקורבן, הניתן לכוהן",
+          "verses": [
+            "Num.6.19",
+            "Deut.18.3"
+          ],
+          "sources": [
+            "B4"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "זרוע נטויה",
+          "meaning": "כוחו הגלוי של ה׳, כמו ביציאת מצרים",
+          "refs": [
+            "Exod.6.6",
+            "Deut.4.34",
+            "Jer.32.17"
+          ]
+        },
+        {
+          "phrase": "איש זרוע",
+          "meaning": "אדם אלים, תקיף",
+          "refs": [
+            "Job.22.8"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "248",
+          "lexiconEntryId": "akj",
+          "relation": "צורה אחרת, נדירה"
+        }
+      ],
+      "homographs": [
+        "2221|dlk"
+      ],
+      "bdb": {
+        "records": [
+          "BDB02759"
         ],
         "join": "unique"
       },

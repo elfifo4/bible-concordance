@@ -3,7 +3,7 @@
   "letter": "צ",
   "editoriallyApproved": false,
   "authorship": "Written and reviewed by Claude (AI) at the project owner's request; not reviewed by a human editor.",
-  "entryCount": 10,
+  "entryCount": 11,
   "entries": [
     {
       "strongNumber": "6629",
@@ -517,6 +517,176 @@
         "at": "2026-12-28",
         "secondReview": null,
         "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "6664",
+      "lexiconEntryId": "kqi",
+      "headword": "צֶ֫דֶק",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "צדק",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "יושר והגינות, בעיקר בדין ובמשקל; מה שנכון ואמיתי, גם בדיבור; ומצד ה׳ גם הצלה וניצחון, כשזכותו של הנדכא יוצאת לאור (ישעיהו ס״ב, א׳).",
+      "senses": [
+        {
+          "id": "H6664-kqi.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "יושר והגינות בדין ובשלטון, של שופט, מלך או ה׳",
+          "verses": [
+            "Lev.19.15",
+            "Deut.16.20",
+            "Ps.89.15",
+            "Isa.11.4",
+            "Prov.8.15"
+          ],
+          "sources": [
+            "B2a",
+            "B2c",
+            "B2e"
+          ]
+        },
+        {
+          "id": "H6664-kqi.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "דיוק ותקינות: משקל ומידה כנים, דרך נכונה, קורבן כהלכתו",
+          "verses": [
+            "Lev.19.36",
+            "Deut.25.15",
+            "Ps.23.3",
+            "Deut.33.19"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H6664-kqi.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "אמת בדיבור, היפוכו של שקר",
+          "verses": [
+            "Ps.52.5",
+            "Prov.12.17",
+            "Prov.8.8"
+          ],
+          "sources": [
+            "B4"
+          ]
+        },
+        {
+          "id": "H6664-kqi.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "התנהגות מוסרית טובה, דרכו של אדם הגון",
+          "verses": [
+            "Isa.51.7",
+            "Zeph.2.3",
+            "Prov.2.9",
+            "Ps.45.8"
+          ],
+          "sources": [
+            "B5"
+          ]
+        },
+        {
+          "id": "H6664-kqi.5",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "זכותו של אדם בריב או בדין",
+          "verses": [
+            "Job.6.29",
+            "Ps.7.9",
+            "Ps.35.27"
+          ],
+          "sources": [
+            "B3"
+          ]
+        },
+        {
+          "id": "H6664-kqi.6",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "הצלה, ניצחון ושגשוג שה׳ מביא לעמו, כשזכותם יוצאת לאור",
+          "verses": [
+            "Isa.41.10",
+            "Isa.45.8",
+            "Isa.51.5",
+            "Isa.62.1",
+            "Ps.132.9"
+          ],
+          "sources": [
+            "B6a",
+            "B6c"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "ה׳ צדקנו",
+          "meaning": "שמו של המלך לעתיד לבוא, ובירמיהו ל״ג שמה של ירושלים",
+          "refs": [
+            "Jer.23.6",
+            "Jer.33.16"
+          ]
+        },
+        {
+          "phrase": "זבחי צדק",
+          "meaning": "קורבנות כהלכתם, הרצויים לה׳",
+          "refs": [
+            "Deut.33.19",
+            "Ps.4.6",
+            "Ps.51.21"
+          ]
+        }
+      ],
+      "notes": [
+        "ישעיהו מ״א, ב׳ (״צדק יקראהו לרגלו״): יש המפרשים ניצחון, ויש המפרשים הגינות וזכות."
+      ],
+      "related": [
+        {
+          "strongNumber": "6663",
+          "lexiconEntryId": "kqj",
+          "relation": "הפועל מאותו שורש"
+        }
+      ],
+      "homographs": [
+        "6663|kqj"
+      ],
+      "bdb": {
+        "records": [
+          "BDB08250"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסרה המשמעות של הצלה וניצחון, הרגילה בישעיהו מ׳–ס״ו (ישעיהו מ״א, י׳; ס״ב, א׳), וחסרה האמת בדיבור"
+          }
+        ],
         "editoriallyApproved": false
       }
     },

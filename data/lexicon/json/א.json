@@ -3,7 +3,7 @@
   "letter": "א",
   "editoriallyApproved": false,
   "authorship": "Written and reviewed by Claude (AI) at the project owner's request; not reviewed by a human editor.",
-  "entryCount": 66,
+  "entryCount": 70,
   "entries": [
     {
       "strongNumber": "1",
@@ -2600,7 +2600,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "המספר 1; יחיד, ואין אחר; פלוני, איש כלשהו; ראשון, במניין ימים, חודשים ושנים (בראשית א׳, ה׳); אותו עצמו, משותף; ובנקבה גם ״פעם״. ברבים: מעטים.",
+      "concise": "המספר 1; יחיד, ואין אחר; פלוני, איש כלשהו; ראשון, במניין ימים ושנים (בראשית א׳, ה׳); אותו עצמו, משותף; ובנקבה גם ״פעם״. ברבים: מעטים.",
       "senses": [
         {
           "id": "H259-aks.1",
@@ -2677,11 +2677,12 @@
           "stem": null,
           "certainty": "certain",
           "figurative": false,
-          "text": "ראשון בסדר: יום, חודש או שנה",
+          "text": "ראשון בסדר: יום (גם יום בחודש), שנה, או הראשון ברשימה",
           "verses": [
             "Gen.1.5",
             "Exod.40.2",
             "Dan.9.1",
+            "Gen.2.11",
             "Job.42.14"
           ],
           "sources": [
@@ -2798,12 +2799,152 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "fixed",
         "findings": [
           {
             "type": "missing-sense",
             "severity": "major",
             "what": "חסרו ״מעטים״ (״ימים אחדים״, בראשית כ״ז, מ״ד), ״אותו עצמו״ ו״פעם״; ו״יחיד ומיוחד״ אינו לשון המקרא"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "269",
+      "lexiconEntryId": "ald",
+      "headword": "אָחוֹת",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "root": {
+        "value": "אחה",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "בת לאותו אב או לאותה אם; גם קרובת משפחה או בת העם, כינוי חיבה לאהובה, ומשל לערים; ״אישה אל...״ — זו אל זו, גם על יריעות וכנפיים (שמות כ״ו, ג׳).",
+      "senses": [
+        {
+          "id": "H269-ald.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בת לאותו אב, לאותה אם או לשניהם",
+          "verses": [
+            "Gen.4.22",
+            "Gen.20.12",
+            "Lev.18.9",
+            "2Sam.13.1"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H269-ald.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "קרובת משפחה, או בת אותו עם",
+          "verses": [
+            "Gen.24.60",
+            "Num.25.18"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H269-ald.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "כינוי חיבה לאהובה, לעיתים לצד ״כלה״",
+          "verses": [
+            "Song.4.9",
+            "Song.4.10",
+            "Song.5.1",
+            "Song.5.2"
+          ],
+          "sources": [
+            "B2"
+          ]
+        },
+        {
+          "id": "H269-ald.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "במשל: עיר או ממלכה הדומה לאחרת, כמו שומרון, סדום ויהודה",
+          "verses": [
+            "Jer.3.7",
+            "Ezek.16.45",
+            "Ezek.23.4"
+          ],
+          "sources": [
+            "B3"
+          ]
+        },
+        {
+          "id": "H269-ald.5",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "מי או מה שקרובים אל האדם במיוחד, כמו החכמה, או הרימה בקבר",
+          "verses": [
+            "Prov.7.4",
+            "Job.17.14"
+          ],
+          "sources": [
+            "B4"
+          ]
+        },
+        {
+          "id": "H269-ald.6",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "אחרי ״אישה״: זו אל זו, על דברים בלשון נקבה — יריעות, לולאות, כנפיים",
+          "verses": [
+            "Exod.26.3",
+            "Exod.26.5",
+            "Ezek.1.9",
+            "Ezek.1.23"
+          ],
+          "sources": [
+            "B5"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "251",
+          "lexiconEntryId": "akn",
+          "relation": "המקביל בלשון זכר"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB00349"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "wrong",
+            "severity": "major",
+            "what": "״לאותם הורים או לאותה אם״ השמיט את בת האב (ויקרא י״ח, ט׳; בראשית כ׳, י״ב), וחסר ״אישה אל אחותה״ במשמעות זו אל זו"
           }
         ],
         "editoriallyApproved": false
@@ -3322,7 +3463,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "ok",
         "findings": [
           {
             "type": "missing-sense",
@@ -4066,7 +4207,7 @@
         }
       ],
       "notes": [
-        "״ואיננו״ על חנוך (בראשית ה׳, כ״ד) אומר רק שנעלם מן העולם. אם מת או נלקח חי, הכתוב אינו מפרש, והמפרשים נחלקו בכך."
+        "״ואיננו״ על חנוך (בראשית ה׳, כ״ד): הכתוב אומר שנעלם מן העולם, ״כי לקח אותו אלהים״, ואינו אומר במפורש שמת."
       ],
       "related": [
         {
@@ -4095,7 +4236,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "fixed",
         "findings": [
           {
             "type": "missing-sense",
@@ -4821,7 +4962,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "ok",
         "findings": [
           {
             "type": "missing-sense",
@@ -6051,7 +6192,7 @@
           "stem": null,
           "certainty": "certain",
           "figurative": false,
-          "text": "תנאי: במקרה ש",
+          "text": "תנאי: במקרה ש־",
           "verses": [
             "Gen.18.26",
             "Exod.19.5",
@@ -6067,7 +6208,7 @@
           "stem": null,
           "certainty": "certain",
           "figurative": false,
-          "text": "כאשר, בכל פעם ש",
+          "text": "כאשר, בכל פעם ש־",
           "verses": [
             "Num.36.4",
             "Gen.38.9",
@@ -6084,7 +6225,7 @@
           "stem": null,
           "certainty": "certain",
           "figurative": false,
-          "text": "גם אילו, אף על פי ש",
+          "text": "גם אילו, אף על פי ש־",
           "verses": [
             "Num.22.18",
             "Isa.1.18",
@@ -6179,6 +6320,23 @@
             "B2b",
             "OCC"
           ]
+        },
+        {
+          "id": "H518-auv.9",
+          "stem": null,
+          "certainty": "probable",
+          "figurative": false,
+          "text": "משאלה: הלוואי ש־, לו רק",
+          "verses": [
+            "Ps.81.9",
+            "Ps.95.7",
+            "Ps.139.19",
+            "1Chr.4.10"
+          ],
+          "sources": [
+            "B1b",
+            "S"
+          ]
         }
       ],
       "retiredSenses": [],
@@ -6219,7 +6377,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "fixed",
         "findings": [
           {
             "type": "missing-sense",
@@ -6318,6 +6476,212 @@
         "at": "2026-12-28",
         "secondReview": null,
         "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "539",
+      "lexiconEntryId": "avu",
+      "headword": "אָמַן",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "אמן",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "hiphil": 51,
+        "niphal": 46,
+        "qal": 8
+      },
+      "concise": "לבטוח באדם או בה׳, ולקבל דבר כאמת (בהפעיל); בנפעל: להיות מהימן, יציב ומתמיד, או להתקיים כהבטחה; בקל, בבינוני: מי שמטפל בילד ומגדל אותו.",
+      "senses": [
+        {
+          "id": "H539-avu.1",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לקבל דבר או שמועה כאמת",
+          "verses": [
+            "Gen.45.26",
+            "Exod.4.1",
+            "1Kgs.10.7",
+            "Isa.53.1",
+            "Prov.14.15"
+          ],
+          "sources": [
+            "BHi2"
+          ]
+        },
+        {
+          "id": "H539-avu.2",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לבטוח באדם או בה׳ ולסמוך עליו",
+          "verses": [
+            "Gen.15.6",
+            "Exod.14.31",
+            "Exod.19.9",
+            "Num.14.11",
+            "2Chr.20.20"
+          ],
+          "sources": [
+            "BHi2"
+          ]
+        },
+        {
+          "id": "H539-avu.3",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיות מהימן, שאפשר לסמוך עליו: אדם, עד, שליח; ה׳ השומר בריתו",
+          "verses": [
+            "Num.12.7",
+            "1Sam.22.14",
+            "Deut.7.9",
+            "Prov.25.13"
+          ],
+          "sources": [
+            "BNi5"
+          ]
+        },
+        {
+          "id": "H539-avu.4",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיות יציב, קבוע ומתמשך: בית מלוכה, מקום, מים; גם מחלה",
+          "verses": [
+            "2Sam.7.16",
+            "1Sam.25.28",
+            "Isa.22.23",
+            "Isa.33.16",
+            "Deut.28.59"
+          ],
+          "sources": [
+            "BNi2",
+            "BNi3"
+          ]
+        },
+        {
+          "id": "H539-avu.5",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על דבר או הבטחה: להתברר כנכון ולהתקיים",
+          "verses": [
+            "Gen.42.20",
+            "1Kgs.8.26",
+            "1Chr.17.23",
+            "Ps.93.5"
+          ],
+          "sources": [
+            "BNi4"
+          ]
+        },
+        {
+          "id": "H539-avu.6",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להינשא בזרועות מטפלת, על בת",
+          "verses": [
+            "Isa.60.4"
+          ],
+          "sources": [
+            "BNi1"
+          ]
+        },
+        {
+          "id": "H539-avu.7",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בבינוני: מי שמגדל ילד ונושא אותו, איש או אישה",
+          "verses": [
+            "Num.11.12",
+            "Ruth.4.16",
+            "2Sam.4.4",
+            "Esth.2.7",
+            "2Kgs.10.1"
+          ],
+          "sources": [
+            "BQal1",
+            "BQal2",
+            "BQal3"
+          ]
+        },
+        {
+          "id": "H539-avu.8",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בצורת הפעול: מי שגדל על דבר, כמו ילדי העשירים על ארגמן",
+          "verses": [
+            "Lam.4.5"
+          ],
+          "sources": [
+            "BQal4a"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "לא האמין בחייו",
+          "meaning": "חי בפחד מתמיד למות",
+          "refs": [
+            "Deut.28.66",
+            "Job.24.22"
+          ]
+        }
+      ],
+      "notes": [
+        "איוב ל״ט, כ״ד (״ולא יאמין כי קול שופר״): לא יעמוד במקומו בשקט, או: לא יאמין משמחה.",
+        "ישעיהו ז׳, ט׳ (״אם לא תאמינו כי לא תאמנו״): משחק מילים בין ״לבטוח״ לבין ״להתקיים״."
+      ],
+      "related": [
+        {
+          "strongNumber": "543",
+          "lexiconEntryId": "avs",
+          "relation": "מילת האישור מאותו שורש"
+        },
+        {
+          "strongNumber": "540",
+          "lexiconEntryId": "oan",
+          "relation": "מקביל בארמית"
+        }
+      ],
+      "homographs": [
+        "529|avr",
+        "540|oan",
+        "541|avt",
+        "542|avv",
+        "543|avs",
+        "544|avw"
+      ],
+      "bdb": {
+        "records": [
+          "BDB00593"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "major",
+            "what": "הפירוש פתח ב״לתמוך ולגדל ילד״ (שמונה היקרויות בקל), וכך ברשימה הוסתרו המשמעויות הרגילות: לבטוח ולהיות מהימן"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -6758,6 +7122,56 @@
             "what": "״ובעיקר דבר נכון״ משקף את לשון ימינו; ברוב הפסוקים הכוונה לנאמנות ולמהימנות"
           }
         ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "587",
+      "lexiconEntryId": "axl",
+      "headword": "אֲנַ֫חְנוּ",
+      "language": "hebrew",
+      "partOfSpeech": "pronoun",
+      "gender": null,
+      "root": null,
+      "stems": {},
+      "concise": "כינוי הגוף המדברים ברבים, זכר ונקבה.",
+      "senses": [
+        {
+          "id": "H587-axl.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "כינוי הגוף המדברים ברבים, זכר ונקבה.",
+          "verses": [
+            "Gen.13.8",
+            "Gen.29.4",
+            "Gen.42.11",
+            "Num.9.7"
+          ],
+          "sources": [
+            "B",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB00664"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
         "editoriallyApproved": false
       }
     },
@@ -8014,6 +8428,104 @@
       }
     },
     {
+      "strongNumber": "753",
+      "lexiconEntryId": "bdu",
+      "headword": "אֹ֫רֶךְ",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "ארך",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "המידה מקצה לקצה של דבר, כבמידות המקדש; גם משך זמן רב, ובצירוף עם ״אפיים״: סבלנות.",
+      "senses": [
+        {
+          "id": "H753-bdu.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "המידה הגדולה של חפץ, של בניין או של שטח, מקצה לקצה",
+          "verses": [
+            "Gen.6.15",
+            "Gen.13.17",
+            "Exod.25.10",
+            "2Chr.3.11"
+          ],
+          "sources": [
+            "Ba"
+          ]
+        },
+        {
+          "id": "H753-bdu.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "עם ״ימים״: חיים ממושכים, או זמן רב",
+          "verses": [
+            "Deut.30.20",
+            "Job.12.12",
+            "Ps.21.5",
+            "Ps.23.6"
+          ],
+          "sources": [
+            "Bb"
+          ]
+        },
+        {
+          "id": "H753-bdu.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "עם ״אפיים״: סבלנות, איפוק מכעס",
+          "verses": [
+            "Prov.25.15"
+          ],
+          "sources": [
+            "Bc"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "748",
+          "lexiconEntryId": "bds",
+          "relation": "הפועל מאותו שורש"
+        },
+        {
+          "strongNumber": "750",
+          "lexiconEntryId": "bdr",
+          "relation": "התואר, בצירוף ״ארך אפיים״"
+        }
+      ],
+      "homographs": [
+        "748|bds",
+        "750|bdr",
+        "751|bdq",
+        "752|bdt"
+      ],
+      "bdb": {
+        "records": [
+          "BDB00842"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
       "strongNumber": "776",
       "lexiconEntryId": "bep",
       "headword": "אֶ֫רֶץ",
@@ -8743,7 +9255,7 @@
         "verdict": "ok",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "ok",
         "findings": [],
         "editoriallyApproved": false
       }
@@ -9355,7 +9867,7 @@
       "retiredSenses": [],
       "phrases": [],
       "notes": [
-        "בכמה פסוקים (שמואל א׳ כ״ד, י״ח; תהילים ו׳, ד׳; איוב א׳, י׳; קהלת ז׳, כ״ב; נחמיה ט׳, ו׳) הכתיב ״את״, והקרי מורה על הצורה המלאה של לשון זכר."
+        "בחמישה פסוקים (שמואל א׳ כ״ד, י״ט; תהילים ו׳, ד׳; איוב א׳, י׳; קהלת ז׳, כ״ב; נחמיה ט׳, ו׳) הכתיב ״את״ והקרי ״אתה״, ולכן הפנייה היא לזכר."
       ],
       "related": [
         {
@@ -9384,7 +9896,7 @@
         "verdict": "ok",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "fixed",
         "findings": [],
         "editoriallyApproved": false
       }

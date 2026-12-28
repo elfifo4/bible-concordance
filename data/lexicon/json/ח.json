@@ -3,7 +3,7 @@
   "letter": "ח",
   "editoriallyApproved": false,
   "authorship": "Written and reviewed by Claude (AI) at the project owner's request; not reviewed by a human editor.",
-  "entryCount": 34,
+  "entryCount": 38,
   "entries": [
     {
       "strongNumber": "2282",
@@ -1318,6 +1318,160 @@
       }
     },
     {
+      "strongNumber": "2416",
+      "lexiconEntryId": "dtv",
+      "headword": "חַיָּה",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "root": {
+        "value": "חיה",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "בעל נפש, ובעיקר בהמת בר שאינה מבויתת, טורפת או ניצודת; גם היצורים הנושאים את כיסא ה׳ ביחזקאל; ובשירה: נפש, קיום (איוב ל״ג, י״ח), ותיאבון.",
+      "senses": [
+        {
+          "id": "H2416-dtv.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בעל נפש שאינו אדם, מכל מין, ביבשה ובים",
+          "verses": [
+            "Gen.8.17",
+            "Lev.11.2",
+            "Lev.11.47",
+            "Ps.104.25"
+          ],
+          "sources": [
+            "B1a"
+          ]
+        },
+        {
+          "id": "H2416-dtv.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בהמת בר, לעומת בהמת הבית; גם טורפת ומסוכנת",
+          "verses": [
+            "Gen.1.24",
+            "Gen.37.20",
+            "Lev.17.13",
+            "Exod.23.11",
+            "Ezek.34.25"
+          ],
+          "sources": [
+            "B1b"
+          ]
+        },
+        {
+          "id": "H2416-dtv.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "אחד מארבעת היצורים המכונפים הנושאים את כיסא ה׳ בחזון יחזקאל",
+          "verses": [
+            "Ezek.1.5",
+            "Ezek.1.15",
+            "Ezek.3.13",
+            "Ezek.10.15"
+          ],
+          "sources": [
+            "B1c"
+          ]
+        },
+        {
+          "id": "H2416-dtv.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בשירה: נפש, קיומו של אדם",
+          "verses": [
+            "Ps.143.3",
+            "Job.33.18",
+            "Job.33.28",
+            "Job.36.14"
+          ],
+          "sources": [
+            "B2"
+          ]
+        },
+        {
+          "id": "H2416-dtv.5",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "תיאבון, רעבון של טורף",
+          "verses": [
+            "Job.38.39"
+          ],
+          "sources": [
+            "B3"
+          ]
+        },
+        {
+          "id": "H2416-dtv.6",
+          "stem": null,
+          "certainty": "probable",
+          "figurative": false,
+          "text": "כוח מחודש",
+          "verses": [
+            "Isa.57.10"
+          ],
+          "sources": [
+            "B4"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "חיה רעה",
+          "meaning": "בהמה טורפת, אחד מעונשי ה׳",
+          "refs": [
+            "Gen.37.20",
+            "Lev.26.6",
+            "Ezek.14.15"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2416",
+          "lexiconEntryId": "dtw",
+          "relation": "כתיב זהה: מחנה או קבוצת אנשים"
+        }
+      ],
+      "homographs": [
+        "2416|dtw",
+        "2421|dty",
+        "2422|dtx"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03024"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "wrong",
+            "severity": "minor",
+            "what": "״בעיקר בהמת בר הטורפת״ צמצם לטורפים; המילה כוללת גם חיות בר ניצודות ונאכלות (ויקרא י״ז, י״ג)"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
       "strongNumber": "2421",
       "lexiconEntryId": "dty",
       "headword": "חָיָה",
@@ -2140,6 +2294,138 @@
       }
     },
     {
+      "strongNumber": "2459",
+      "lexiconEntryId": "dvl",
+      "headword": "חֵ֫לֶב",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "חלב",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "השומן שבגוף האדם והבהמה; של הקורבן הועלה על המזבח ונאסר באכילה (ויקרא ג׳, י״ז); ובהשאלה: מיטב היבול (במדבר י״ח, י״ב), וסמל ללב אטום.",
+      "senses": [
+        {
+          "id": "H2459-dvl.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "השומן של הקורבן, שהכוהן מעלה על המזבח ואסור לאכול אותו",
+          "verses": [
+            "Exod.29.13",
+            "Lev.3.16",
+            "Lev.3.17",
+            "1Sam.2.15",
+            "1Kgs.8.64"
+          ],
+          "sources": [
+            "B2b"
+          ]
+        },
+        {
+          "id": "H2459-dvl.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "השומן שבגוף האדם",
+          "verses": [
+            "Judg.3.22",
+            "2Sam.1.22"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H2459-dvl.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מאכל דשן ומשובח",
+          "verses": [
+            "Deut.32.14",
+            "Ezek.39.19",
+            "Ps.63.6"
+          ],
+          "sources": [
+            "B2a"
+          ]
+        },
+        {
+          "id": "H2459-dvl.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "סמל ללב אטום ולשובע מתנשא של רשעים",
+          "verses": [
+            "Ps.17.10",
+            "Ps.119.70",
+            "Job.15.27",
+            "Ps.73.7"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H2459-dvl.5",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "מיטב היבול של הארץ: דגן, יין ושמן",
+          "verses": [
+            "Gen.45.18",
+            "Num.18.12",
+            "Num.18.29",
+            "Ps.81.17"
+          ],
+          "sources": [
+            "B3"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "יחזקאל ל״ד, ג׳ (״את החלב תאכלו״): יש הקוראים כאן את שם המשקה, הנכתב באותן אותיות."
+      ],
+      "related": [
+        {
+          "strongNumber": "2461",
+          "lexiconEntryId": "dvm",
+          "relation": "כתיב זהה: המשקה הלבן"
+        }
+      ],
+      "homographs": [
+        "2460|dvk",
+        "2461|dvm"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03066"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "״השומן שבגוף האדם והבהמה, שהוקרב על המזבח״ נקרא כאילו גם שומן אדם הוקרב; לא נאמר שנאסר באכילה, וחסר הלב האטום"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
       "strongNumber": "2472",
       "lexiconEntryId": "dwd",
       "headword": "חֲלוֹם",
@@ -2832,6 +3118,97 @@
           "BDB03927"
         ],
         "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2543",
+      "lexiconEntryId": "dzj",
+      "headword": "חֲמוֹר",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "common",
+      "root": {
+        "value": "חמר",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "בהמת משא ורכיבה ממשפחת הסוסים, הזכר.",
+      "senses": [
+        {
+          "id": "H2543-dzj.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בהמת משא ורכיבה ממשפחת הסוסים, הזכר.",
+          "verses": [
+            "Gen.22.3",
+            "Exod.13.13",
+            "Deut.22.10",
+            "Judg.15.15",
+            "Zech.9.9"
+          ],
+          "sources": [
+            "B1",
+            "B2",
+            "B3",
+            "B4"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "קבורת חמור",
+          "meaning": "השלכת הגופה בלי קבורה, בביזיון",
+          "refs": [
+            "Jer.22.19"
+          ]
+        },
+        {
+          "phrase": "חמור גרם",
+          "meaning": "דימוי ליששכר: חזק עצמות הנושא בעול",
+          "refs": [
+            "Gen.49.14"
+          ]
+        }
+      ],
+      "notes": [
+        "שופטים ט״ו, ט״ז (״חמור חמורתיים״): משחק מילים עם מילה בעלת אותו כתיב שפירושה ערימה.",
+        "שמואל ב׳ י״ט, כ״ז: ״וארכב עליה״ — כאן אולי הכוונה לנקבה."
+      ],
+      "related": [
+        {
+          "strongNumber": "860",
+          "lexiconEntryId": "bhz",
+          "relation": "הנקבה של אותה בהמה"
+        },
+        {
+          "strongNumber": "2565",
+          "lexiconEntryId": "dzh",
+          "relation": "כתיב זהה: ערימה"
+        }
+      ],
+      "homographs": [
+        "2544|dzi",
+        "2565|dzh"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03218",
+          "BDB03221",
+          "BDB03222"
+        ],
+        "join": "ambiguous"
       },
       "review": {
         "round": 2,
@@ -4174,6 +4551,128 @@
       "bdb": {
         "records": [
           "BDB03410"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2708",
+      "lexiconEntryId": "ego",
+      "headword": "חֻקָּה",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "common",
+      "root": {
+        "value": "חקק",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "תקנה ומצווה שנקבעה; גם מנהג ודרך קבועה, כגון סדרי הטבע.",
+      "senses": [
+        {
+          "id": "H2708-ego.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מצווה קבועה מאת ה׳, לרוב בענייני פולחן: פסח, פרה אדומה",
+          "verses": [
+            "Exod.12.14",
+            "Exod.12.43",
+            "Num.19.2",
+            "Lev.16.34"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H2708-ego.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "ברבים: כלל מצוותיו של ה׳, או תקנות שקבע מלך",
+          "verses": [
+            "Lev.18.5",
+            "Deut.6.2",
+            "1Kgs.11.11",
+            "1Kgs.3.3"
+          ],
+          "sources": [
+            "B2c",
+            "B2d",
+            "B2e"
+          ]
+        },
+        {
+          "id": "H2708-ego.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מנהג מושרש של עם, לרוב לגנאי: דרכי הגויים",
+          "verses": [
+            "Lev.18.3",
+            "Lev.20.23",
+            "2Kgs.17.8",
+            "Mic.6.16",
+            "Jer.10.3"
+          ],
+          "sources": [
+            "B2b"
+          ]
+        },
+        {
+          "id": "H2708-ego.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "הסדר הקבוע שה׳ נתן לשמיים, לירח ולעונות",
+          "verses": [
+            "Jer.5.24",
+            "Jer.31.35",
+            "Jer.33.25",
+            "Job.38.33"
+          ],
+          "sources": [
+            "B2a"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "חוקת עולם",
+          "meaning": "מצווה שתוקפה לכל הדורות",
+          "refs": [
+            "Exod.12.14",
+            "Lev.16.34",
+            "Num.19.10"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2706",
+          "lexiconEntryId": "egm",
+          "relation": "המקביל בלשון זכר, קרוב מאוד במשמעותו"
+        }
+      ],
+      "homographs": [
+        "2707|egn"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03411"
         ],
         "join": "unique"
       },

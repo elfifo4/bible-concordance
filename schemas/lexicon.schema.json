@@ -44,7 +44,7 @@
         "homographs": {"type": "array", "items": {"type": "string", "pattern": "^[0-9]+\\|[a-z]+$"}},
         "bdb": {"type": "object", "required": ["records", "join"], "additionalProperties": false,
                 "properties": {"records": {"type": "array", "items": {"type": "string"}},
-                               "join": {"enum": ["unique", "weak", "ambiguous", "manual", "none"]}}},
+                               "join": {"enum": ["unique", "weak", "ambiguous", "manual", "verses", "none"]}}},
         "review": {"type": "object", "required": ["round", "verdict", "by", "at", "secondReview", "findings", "editoriallyApproved"],
                    "additionalProperties": false,
                    "properties": {"round": {"type": "integer", "minimum": 2}, "verdict": {"enum": ["ok", "edit", "uncertain"]},

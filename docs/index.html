@@ -265,7 +265,7 @@ function compareOccurrences(a,b){
   return 0;
 }
 // The extended entry (docs/LEXICON_FORMAT.md): every attested sense with its verses, sources and certainty.
-const stemNames={qal:"קל",niphal:"נפעל",piel:"פיעל",pual:"פועל",hiphil:"הפעיל",hophal:"הופעל",hithpael:"התפעל",polel:"פולל",polal:"פולל (סביל)",hithpolel:"התפולל",
+const stemNames={qal:"קל",niphal:"נִפְעַל",piel:"פִּעֵל",pual:"פֻּעַל",hiphil:"הִפְעִיל",hophal:"הָפְעַל",hithpael:"הִתְפַּעֵל",polel:"פולל",polal:"פולל (סביל)",hithpolel:"התפולל",
   poel:"פועל (בניין פּוֹעֵל)",poal:"פועל (סביל)",palel:"פעלל",pulal:"פועלל","qal-passive":"קל סביל",pilpel:"פלפל",polpal:"פולפל",hithpalpel:"התפלפל",nithpael:"נתפעל",
   pealal:"פעלעל",pilel:"פילל",hothpaal:"התפעל (סביל)",tiphil:"תפעיל",hishtaphel:"השתפעל",nithpalel:"נתפלל",nithpoel:"נתפועל",hithpoel:"התפועל",
   peal:"פְּעַל",peil:"פְּעִיל",hithpeel:"התפעל (פעל)",pael:"פַּעֵל",ithpaal:"אתפַּעַל",hithpaal:"התפַּעַל",aphel:"אפעל",haphel:"הפעל",saphel:"ספעל",shaphel:"שפעל",
@@ -286,12 +286,15 @@ function verseLinks(refs){
   });
   return box;
 }
+const sourceNames={S:"Strong",OCC:"קריאת ההיקרויות",J:"ג׳סטרו",Rashi:"רש״י",Radak:"רד״ק",IbnEzra:"אבן עזרא",MetzudatZion:"מצודת ציון",MetzudatDavid:"מצודת דוד",
+  Ralbag:"רלב״ג",Malbim:"מלבי״ם",Ramban:"רמב״ן",Onkelos:"אונקלוס",Steinsaltz:"שטיינזלץ"};
+function sourceName(tag){const [who,ref]=tag.split("@");return (sourceNames[who]||(who[0]==="B"?"BDB":who))+(ref?" "+hebrewVerseRef(ref):"");}
 function senseItem(s){
   const li=node("li");
   if(certaintyNames[s.certainty])li.append(node("span",certaintyNames[s.certainty],"tag"));
   if(s.figurative)li.append(node("span","בהשאלה","tag"));
   li.append(node("span",s.text+" "),verseLinks(s.verses));
-  li.title="מקורות: "+s.sources.join(", ");
+  li.append(node("span"," ["+[...new Set(s.sources.map(sourceName))].join(", ")+"]","refs"));
   return li;
 }
 function renderLexicon(x){
@@ -319,7 +322,7 @@ function renderLexicon(x){
       a.href="?word="+encodeURIComponent(r.headword)+"&strong="+encodeURIComponent(r.strongNumber);li.append(a," – "+r.relation);ul.append(li);});
     box.append(ul);
   }
-  box.append(node("p","הערך המורחב נכתב ונבדק בידי Claude (בינה מלאכותית) לפי BDB המלא, Strong, ההיקרויות והמפרשים; טרם נבדק בידי עורך אנושי. המקורות של כל משמעות מוצגים בהצבעה עליה.","definition-source"));
+  box.append(node("p","הערך המורחב נכתב ונבדק בידי Claude (בינה מלאכותית) לפי BDB המלא, Strong, ההיקרויות והמפרשים; טרם נבדק בידי עורך אנושי.","definition-source"));
   return box;
 }
 function qereLabel(v){const words=(v.words||[]).map(w=>String(w.form||"").replace(/\//g,"")).join(" ");return words?"קרי: "+words:"כתיב ולא קרי (המילה אינה נקראת)";}

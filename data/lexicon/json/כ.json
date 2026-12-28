@@ -3,7 +3,7 @@
   "letter": "כ",
   "editoriallyApproved": false,
   "authorship": "Written and reviewed by Claude (AI) at the project owner's request; not reviewed by a human editor.",
-  "entryCount": 25,
+  "entryCount": 31,
   "entries": [
     {
       "strongNumber": "834",
@@ -139,6 +139,270 @@
             "type": "missing-sense",
             "severity": "minor",
             "what": "חסר שימוש הסיבה (במדבר כ״ז, י״ד; שמואל א׳ כ״ח, י״ח)"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3513",
+      "lexiconEntryId": "fnw",
+      "headword": "כָּבֵד",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "כבד",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "piel": 38,
+        "niphal": 30,
+        "qal": 22,
+        "hiphil": 17,
+        "pual": 3,
+        "hithpael": 3
+      },
+      "concise": "להעיק במשקל או בחומרה; להיות קהה ואטום, על לב, עין ואוזן; להיות חשוב ומוערך; בפיעל: להוקיר; בהפעיל: להטיל עול, ולהקשות את הלב (שמות ח׳, י״א).",
+      "senses": [
+        {
+          "id": "H3513-fnw.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיות מעיק, קשה או חמור: משא, עבודה, חטא, קרב, או ידו של ה׳",
+          "verses": [
+            "Exod.5.9",
+            "Gen.18.20",
+            "1Sam.5.6",
+            "Judg.20.34",
+            "Ps.38.5"
+          ],
+          "sources": [
+            "BQal1"
+          ]
+        },
+        {
+          "id": "H3513-fnw.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "להיות קהה ואטום: עיניים שאינן רואות, אוזן שאינה שומעת, לב שאינו נענה",
+          "verses": [
+            "Gen.48.10",
+            "Isa.59.1",
+            "Exod.9.7"
+          ],
+          "sources": [
+            "BQal2"
+          ]
+        },
+        {
+          "id": "H3513-fnw.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לזכות ליקר ולחשיבות",
+          "verses": [
+            "Job.14.21",
+            "Isa.66.5"
+          ],
+          "sources": [
+            "BQal3"
+          ]
+        },
+        {
+          "id": "H3513-fnw.4",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיות חשוב ומוערך; בבינוני — אדם או דבר רם מעלה",
+          "verses": [
+            "Gen.34.19",
+            "1Sam.9.6",
+            "2Sam.23.19",
+            "Isa.43.4",
+            "Ps.87.3"
+          ],
+          "sources": [
+            "BNi1b"
+          ]
+        },
+        {
+          "id": "H3513-fnw.5",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על ה׳: להראות את גדולתו ולזכות ליקר במעשה שעשה",
+          "verses": [
+            "Exod.14.4",
+            "Lev.10.3",
+            "Ezek.28.22",
+            "Isa.26.15"
+          ],
+          "sources": [
+            "BNi2"
+          ]
+        },
+        {
+          "id": "H3513-fnw.6",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להוקיר, לנהוג יקר: בהורים, במלך, בה׳; לעיתים גם לתת שכר ומתנות",
+          "verses": [
+            "Exod.20.12",
+            "Num.22.17",
+            "1Sam.2.30",
+            "Prov.3.9",
+            "Isa.58.13"
+          ],
+          "sources": [
+            "BPi2a",
+            "BPi2b",
+            "BPi2c"
+          ]
+        },
+        {
+          "id": "H3513-fnw.7",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "להקשות את הלב ולאטום אותו",
+          "verses": [
+            "1Sam.6.6"
+          ],
+          "sources": [
+            "BPi1"
+          ]
+        },
+        {
+          "id": "H3513-fnw.8",
+          "stem": "pual",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לקבל יקר מאחרים",
+          "verses": [
+            "Prov.13.18",
+            "Prov.27.18",
+            "Isa.58.13"
+          ],
+          "sources": [
+            "BPu"
+          ]
+        },
+        {
+          "id": "H3513-fnw.9",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להטיל עול או משא קשה",
+          "verses": [
+            "1Kgs.12.10",
+            "Isa.47.6",
+            "Neh.5.15",
+            "Lam.3.7"
+          ],
+          "sources": [
+            "BHi1"
+          ]
+        },
+        {
+          "id": "H3513-fnw.10",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "להקשות את הלב, או לאטום את האוזן, שלא להיענות",
+          "verses": [
+            "Exod.8.11",
+            "Exod.9.34",
+            "Exod.10.1",
+            "Isa.6.10",
+            "Zech.7.11"
+          ],
+          "sources": [
+            "BHi2"
+          ]
+        },
+        {
+          "id": "H3513-fnw.11",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לתת יקר לארץ או לעם, או לבקש יקר לעצמו",
+          "verses": [
+            "Isa.8.23",
+            "Jer.30.19",
+            "2Chr.25.19"
+          ],
+          "sources": [
+            "BHi3"
+          ]
+        },
+        {
+          "id": "H3513-fnw.12",
+          "stem": "hithpael",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להתרבות לאין מספר, כארבה",
+          "verses": [
+            "Nah.3.15"
+          ],
+          "sources": [
+            "BHith1"
+          ]
+        },
+        {
+          "id": "H3513-fnw.13",
+          "stem": "hithpael",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להתנהג כאדם חשוב",
+          "verses": [
+            "Prov.12.9"
+          ],
+          "sources": [
+            "BHith2"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "משלי ח׳, כ״ד (״מעינות נכבדי מים״): שופעי מים.",
+        "ישעיהו ח׳, כ״ג (״והאחרון הכביד״): יש המפרשים שנתן יקר לגליל, ויש המפרשים שהחמיר את מכתו."
+      ],
+      "related": [
+        {
+          "strongNumber": "3515",
+          "lexiconEntryId": "fny",
+          "relation": "התואר מאותו שורש; בחלק מן הפסוקים קשה להבחין בינו לבין הפועל"
+        }
+      ],
+      "homographs": [
+        "3514|fnz",
+        "3515|fny",
+        "3516|fnx"
+      ],
+      "bdb": {
+        "records": [
+          "BDB04343",
+          "BDB04344"
+        ],
+        "join": "ambiguous"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסרה המשמעות של לב, עין ואוזן אטומים (שמות ח׳, י״א; ט׳, ז׳; בראשית מ״ח, י׳); ו״נכבד״ חוזר על השורש המוגדר"
           }
         ],
         "editoriallyApproved": false
@@ -341,6 +605,86 @@
       }
     },
     {
+      "strongNumber": "3532",
+      "lexiconEntryId": "fou",
+      "headword": "כֶּ֫בֶשׂ",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": null,
+      "stems": {},
+      "concise": "שה צעיר, טלה זכר; לרוב כקורבן.",
+      "senses": [
+        {
+          "id": "H3532-fou.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "שה זכר צעיר, לרוב בן שנה, קורבן התמיד וקורבנות החג",
+          "verses": [
+            "Exod.29.38",
+            "Lev.14.10",
+            "Num.7.15",
+            "Num.28.3",
+            "Isa.1.11"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H3532-fou.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "שה הרועה במרעה, מקור לצמר; סמל לתמימות ולחולשה",
+          "verses": [
+            "Isa.5.17",
+            "Isa.11.6",
+            "Hos.4.16",
+            "Prov.27.26",
+            "Job.31.20"
+          ],
+          "sources": [
+            "B2",
+            "B3"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "כבש בן שנתו",
+          "meaning": "שה שטרם מלאה לו שנה, או בשנתו הראשונה",
+          "refs": [
+            "Num.6.12",
+            "Lev.12.6"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [],
+      "homographs": [
+        "3533|fov",
+        "3534|fot"
+      ],
+      "bdb": {
+        "records": [
+          "BDB04370"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
       "strongNumber": "3541",
       "lexiconEntryId": "fpf",
       "headword": "כֹּה",
@@ -483,7 +827,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "משרת המזבח והמקדש מזרע אהרן; גם משרת של אל אחר או של מקדש אחר, כמלכי־צדק ויתרו; ואולי גם שר בכיר בחצר המלך (שמואל ב׳ ח׳, י״ח).",
+      "concise": "משרת המזבח והמקדש מזרע אהרן; גם מי ששימש בקודש מחוץ לישראל, כמלכי־צדק ויתרו, או בפולחן של אלים אחרים; ואולי גם שר בכיר בחצר המלך (שמואל ב׳ ח׳, י״ח).",
       "senses": [
         {
           "id": "H3548-fpl.1",
@@ -619,7 +963,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "fixed",
         "findings": [
           {
             "type": "missing-doubt",
@@ -2698,6 +3042,158 @@
       }
     },
     {
+      "strongNumber": "3671",
+      "lexiconEntryId": "fva",
+      "headword": "כָּנָף",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "root": {
+        "value": "כנף",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "איבר התעופה של עוף; ובהשאלה קצה של בגד או של הארץ.",
+      "senses": [
+        {
+          "id": "H3671-fva.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "איבר התעופה של עוף, וגם של הכרובים, השרפים והחיות שבחזון",
+          "verses": [
+            "Gen.1.21",
+            "Lev.1.17",
+            "Exod.25.20",
+            "1Kgs.6.24",
+            "Isa.6.2"
+          ],
+          "sources": [
+            "B1a",
+            "B1c",
+            "B1d"
+          ]
+        },
+        {
+          "id": "H3671-fva.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "מחסה והגנה של ה׳, כציפור על גוזליה",
+          "verses": [
+            "Ps.17.8",
+            "Ps.91.4",
+            "Ruth.2.12",
+            "Exod.19.4"
+          ],
+          "sources": [
+            "B1h",
+            "B1a"
+          ]
+        },
+        {
+          "id": "H3671-fva.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "תיאור לרוח, לשחר ולשמש, הנעים במהירות או מאירים",
+          "verses": [
+            "Ps.18.11",
+            "Ps.104.3",
+            "Ps.139.9",
+            "Mal.3.20"
+          ],
+          "sources": [
+            "B1f",
+            "B1g"
+          ]
+        },
+        {
+          "id": "H3671-fva.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "שולי הבגד או פינתו",
+          "verses": [
+            "Num.15.38",
+            "1Sam.15.27",
+            "1Sam.24.5",
+            "Hag.2.12"
+          ],
+          "sources": [
+            "B2a"
+          ]
+        },
+        {
+          "id": "H3671-fva.5",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "קצה הארץ",
+          "verses": [
+            "Isa.11.12",
+            "Isa.24.16",
+            "Ezek.7.2",
+            "Job.37.3"
+          ],
+          "sources": [
+            "B2b"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "פרש כנף על אישה",
+          "meaning": "לקח אותה לאישה",
+          "refs": [
+            "Ruth.3.9",
+            "Ezek.16.8"
+          ]
+        },
+        {
+          "phrase": "גילה כנף אביו",
+          "meaning": "שכב עם אשת אביו",
+          "refs": [
+            "Deut.23.1",
+            "Deut.27.20"
+          ]
+        },
+        {
+          "phrase": "ארבע כנפות הארץ",
+          "meaning": "כל קצות הארץ, ארבע רוחות השמיים",
+          "refs": [
+            "Isa.11.12",
+            "Ezek.7.2"
+          ]
+        }
+      ],
+      "notes": [
+        "דניאל ט׳, כ״ז (״ועל כנף שיקוצים משומם״): הלשון סתומה, ומשמעות המילה שם אינה ידועה.",
+        "ישעיהו י״ח, א׳ (״צלצל כנפיים״): יש המפרשים זמזום חרקים, ויש המפרשים צל או מפרשי ספינות."
+      ],
+      "related": [],
+      "homographs": [
+        "3670|fuz"
+      ],
+      "bdb": {
+        "records": [
+          "BDB04582"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
       "strongNumber": "3678",
       "lexiconEntryId": "fvg",
       "headword": "כִּסֵּא",
@@ -3424,6 +3920,436 @@
             "what": "הכלי מכונה ״מחתה קטנה״, אך המחתה היא כלי אחר (במדבר ד׳, ט׳); וחסרו ״שליטה, אחיזה״ (״מכף אויב״) ושקע הירך"
           }
         ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3722",
+      "lexiconEntryId": "fxa",
+      "headword": "כִּפֶּר",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "כפר",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "piel": 92,
+        "pual": 7,
+        "hithpael": 1,
+        "nithpael": 1
+      },
+      "concise": "להסיר עוון ואשמה בקורבן, בדם או בתשלום; על ה׳: לסלוח; לטהר מזבח או מקדש; לפייס אדם כועס (בראשית ל״ב, כ״א); בסביל: להימחל, ועל ברית — להתבטל.",
+      "senses": [
+        {
+          "id": "H3722-fxa.1",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להסיר את עוונו או טומאתו של אדם לפני ה׳, מעשה הכוהן בקורבן ובדם",
+          "verses": [
+            "Lev.4.20",
+            "Lev.16.30",
+            "Lev.17.11",
+            "Exod.32.30",
+            "Num.15.25"
+          ],
+          "sources": [
+            "S",
+            "OCC"
+          ]
+        },
+        {
+          "id": "H3722-fxa.2",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לטהר מזבח, מקדש או בית מטומאה",
+          "verses": [
+            "Exod.29.36",
+            "Lev.16.16",
+            "Lev.16.18",
+            "Ezek.43.20",
+            "Lev.14.53"
+          ],
+          "sources": [
+            "S",
+            "OCC"
+          ]
+        },
+        {
+          "id": "H3722-fxa.3",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על ה׳: לסלוח לחטא ולמחול עליו",
+          "verses": [
+            "Deut.21.8",
+            "Ps.65.4",
+            "Ps.78.38",
+            "Ps.79.9",
+            "Jer.18.23"
+          ],
+          "sources": [
+            "S",
+            "OCC"
+          ]
+        },
+        {
+          "id": "H3722-fxa.4",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לפייס אדם כועס או נפגע, במתנה, בתשלום או בחוכמה",
+          "verses": [
+            "Gen.32.21",
+            "Prov.16.14",
+            "2Sam.21.3"
+          ],
+          "sources": [
+            "S",
+            "OCC"
+          ]
+        },
+        {
+          "id": "H3722-fxa.5",
+          "stem": "piel",
+          "certainty": "probable",
+          "figurative": false,
+          "text": "למנוע פורענות בתשלום",
+          "verses": [
+            "Isa.47.11"
+          ],
+          "sources": [
+            "S",
+            "OCC"
+          ]
+        },
+        {
+          "id": "H3722-fxa.6",
+          "stem": "pual",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על עוון: להימחל ולסור",
+          "verses": [
+            "Isa.6.7",
+            "Isa.22.14",
+            "Prov.16.6",
+            "Num.35.33"
+          ],
+          "sources": [
+            "OCC"
+          ]
+        },
+        {
+          "id": "H3722-fxa.7",
+          "stem": "pual",
+          "certainty": "probable",
+          "figurative": false,
+          "text": "על ברית: להתבטל",
+          "verses": [
+            "Isa.28.18"
+          ],
+          "sources": [
+            "S",
+            "OCC"
+          ]
+        },
+        {
+          "id": "H3722-fxa.8",
+          "stem": "hithpael",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על עוון: להימחל",
+          "verses": [
+            "1Sam.3.14"
+          ],
+          "sources": [
+            "OCC"
+          ]
+        },
+        {
+          "id": "H3722-fxa.9",
+          "stem": "nithpael",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על אשמת דם: להימחל",
+          "verses": [
+            "Deut.21.8"
+          ],
+          "sources": [
+            "OCC"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "מקור הפועל אינו ודאי: יש הגוזרים אותו מכיסוי, ויש הגוזרים אותו ממחיקה ומטיהור."
+      ],
+      "related": [
+        {
+          "strongNumber": "3724",
+          "lexiconEntryId": "fxf",
+          "relation": "שם העצם: מחיר פדיון"
+        }
+      ],
+      "homographs": [
+        "3722|fxb",
+        "3723|fxc",
+        "3724|fxd",
+        "3724|fxe",
+        "3724|fxf",
+        "3724|fxg"
+      ],
+      "bdb": {
+        "records": [
+          "BDB:כִּפֶּר"
+        ],
+        "join": "verses"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "unsupported",
+            "severity": "major",
+            "what": "״לכסות על חטא״ הציג השערה על מקור המילה כאילו היא המשמעות, וחסרו הסליחה מאת ה׳ (תהלים ע״ח, ל״ח) וביטול הברית (ישעיהו כ״ח, י״ח)"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3742",
+      "lexiconEntryId": "fyd",
+      "headword": "כְּרוּב",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": null,
+      "stems": {},
+      "concise": "יצור מכונף שמשמר את גן עדן ונושא את מרכבת האל; דמויות זהב על הכפורת.",
+      "senses": [
+        {
+          "id": "H3742-fyd.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "יצור שמיימי מכונף, השומר את הדרך אל עץ החיים",
+          "verses": [
+            "Gen.3.24"
+          ],
+          "sources": [
+            "B2"
+          ]
+        },
+        {
+          "id": "H3742-fyd.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "היצורים הנושאים את ה׳ או את כיסאו",
+          "verses": [
+            "Ps.18.11",
+            "1Sam.4.4",
+            "2Kgs.19.15",
+            "Ezek.10.1",
+            "Ps.99.1"
+          ],
+          "sources": [
+            "B1",
+            "B3",
+            "B6a"
+          ]
+        },
+        {
+          "id": "H3742-fyd.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "דמויות זהב מכונפות: שתיים על הכפורת, ושתיים גדולות בקודש הקודשים של שלמה",
+          "verses": [
+            "Exod.25.18",
+            "Exod.37.7",
+            "Num.7.89",
+            "1Kgs.6.23",
+            "2Chr.3.10"
+          ],
+          "sources": [
+            "B4a",
+            "B5a"
+          ]
+        },
+        {
+          "id": "H3742-fyd.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "דמותם ארוגה ביריעות ובפרוכת, או מגולפת בקירות ובדלתות",
+          "verses": [
+            "Exod.26.1",
+            "Exod.26.31",
+            "1Kgs.6.29",
+            "Ezek.41.18"
+          ],
+          "sources": [
+            "B4b",
+            "B5b",
+            "B6b"
+          ]
+        },
+        {
+          "id": "H3742-fyd.5",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "כינוי למלך צור בתפארתו, לפני נפילתו",
+          "verses": [
+            "Ezek.28.14",
+            "Ezek.28.16"
+          ],
+          "sources": [
+            "B6a"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "יושב הכרובים",
+          "meaning": "כינוי לה׳, שכיסאו מעל הארון",
+          "refs": [
+            "1Sam.4.4",
+            "2Sam.6.2",
+            "Ps.80.2",
+            "Ps.99.1"
+          ]
+        }
+      ],
+      "notes": [
+        "צורתם שונה ממקום למקום: במקדש כנף לכל צד, וביחזקאל ארבע פנים וארבע כנפיים. משמעות השם אינה ידועה."
+      ],
+      "related": [],
+      "homographs": [
+        "3743|fyc"
+      ],
+      "bdb": {
+        "records": [
+          "BDB04677"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3754",
+      "lexiconEntryId": "fyo",
+      "headword": "כֶּרֶם",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "common",
+      "root": {
+        "value": "כרם",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "מטע גפנים, ולעתים גם מטע זיתים.",
+      "senses": [
+        {
+          "id": "H3754-fyo.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "שטח שנטעו בו גפנים; ולפי שופטים ט״ו, ה׳ אולי גם זיתים",
+          "verses": [
+            "Gen.9.20",
+            "Exod.22.4",
+            "Deut.28.30",
+            "1Kgs.21.7",
+            "Judg.15.5"
+          ],
+          "sources": [
+            "B"
+          ]
+        },
+        {
+          "id": "H3754-fyo.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "משל לישראל, שה׳ נטע וטיפח",
+          "verses": [
+            "Isa.5.1",
+            "Isa.5.7",
+            "Isa.3.14",
+            "Isa.27.2",
+            "Jer.12.10"
+          ],
+          "sources": [
+            "B"
+          ]
+        },
+        {
+          "id": "H3754-fyo.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "בשיר השירים: האהובה, גופה ויופייה",
+          "verses": [
+            "Song.1.6",
+            "Song.8.12"
+          ],
+          "sources": [
+            "B"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "כרם זית",
+          "meaning": "מטע זיתים",
+          "refs": [
+            "Judg.15.5"
+          ]
+        }
+      ],
+      "notes": [
+        "שופטים ט״ו, ה׳ (״ועד כרם זית״): יש המפרשים מטע זיתים, ויש הקוראים שני דברים, גפנים וזיתים."
+      ],
+      "related": [],
+      "homographs": [
+        "3755|fyp"
+      ],
+      "bdb": {
+        "records": [
+          "BDB04688"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
         "editoriallyApproved": false
       }
     },

@@ -3,7 +3,7 @@
   "letter": "ד",
   "editoriallyApproved": false,
   "authorship": "Written and reviewed by Claude (AI) at the project owner's request; not reviewed by a human editor.",
-  "entryCount": 9,
+  "entryCount": 10,
   "entries": [
     {
       "strongNumber": "1696",
@@ -1101,6 +1101,150 @@
       }
     },
     {
+      "strongNumber": "1847",
+      "lexiconEntryId": "cvy",
+      "headword": "דַּ֫עַת",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "root": {
+        "value": "ידע",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 2
+      },
+      "concise": "הכרה, הבנה ותבונה; גם מיומנות במלאכה, והכרת ה׳ ודרכיו.",
+      "senses": [
+        {
+          "id": "H1847-cvy.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "תפיסה והבנה של דברים, חוכמת חיים; היפוכה של איוולת",
+          "verses": [
+            "Prov.1.4",
+            "Prov.12.23",
+            "Prov.15.2",
+            "Job.33.3",
+            "Eccl.1.16"
+          ],
+          "sources": [
+            "B2a",
+            "B2c",
+            "B2d"
+          ]
+        },
+        {
+          "id": "H1847-cvy.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "הכרת ה׳ ודרכיו, הכוללת נאמנות וציות",
+          "verses": [
+            "Hos.4.1",
+            "Hos.6.6",
+            "Isa.11.2",
+            "Prov.2.5"
+          ],
+          "sources": [
+            "B2b"
+          ]
+        },
+        {
+          "id": "H1847-cvy.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מיומנות ואומנות של בעל מלאכה",
+          "verses": [
+            "Exod.31.3",
+            "Exod.35.31",
+            "1Kgs.7.14"
+          ],
+          "sources": [
+            "B1b"
+          ]
+        },
+        {
+          "id": "H1847-cvy.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "ההבחנה בין טוב לרע",
+          "verses": [
+            "Gen.2.9",
+            "Gen.2.17"
+          ],
+          "sources": [
+            "B1d"
+          ]
+        },
+        {
+          "id": "H1847-cvy.5",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מה שגלוי לה׳, והוא מלמד או מגלה לאדם ולנביא",
+          "verses": [
+            "Num.24.16",
+            "Ps.139.6",
+            "Ps.94.10",
+            "Prov.3.20"
+          ],
+          "sources": [
+            "B1c",
+            "B1e"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "בבלי דעת, מבלי דעת",
+          "meaning": "בלי כוונה, בשגגה; ובישעיהו ה׳, י״ג: בלי הבנה או בפתאומיות",
+          "refs": [
+            "Deut.4.42",
+            "Deut.19.4",
+            "Josh.20.3",
+            "Isa.5.13"
+          ]
+        },
+        {
+          "phrase": "דעת רוח",
+          "meaning": "חוכמה ריקה, דברי הבל",
+          "refs": [
+            "Job.15.2"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "3045",
+          "lexiconEntryId": "euy",
+          "relation": "הפועל מאותו שורש"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB03841"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
       "strongNumber": "1869",
       "lexiconEntryId": "cwy",
       "headword": "דָּרַךְ",
@@ -1310,10 +1454,11 @@
             "Num.9.10",
             "Gen.30.36",
             "1Kgs.19.7",
-            "1Kgs.18.27"
+            "1Sam.15.18"
           ],
           "sources": [
-            "B2"
+            "B2",
+            "OCC"
           ]
         },
         {
@@ -1481,7 +1626,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "fixed",
         "findings": [
           {
             "type": "missing-sense",
