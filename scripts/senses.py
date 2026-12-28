@@ -4,12 +4,14 @@
   tasks KEY...     build/lexicon/senses/<strong>-<lexId>.txt: the senses and every occurrence with its verse
   score KEY...     compare two independent annotations with each other and with BDB, write data/senses/*.tsv
                    (only what both annotators agree on; everything else stays unresolved) and print the numbers
+  judge NAME KEY.. a sheet for a third, blind reader: random agreed assignments of each word (NAME.txt)
+  judged NAME      the count of the reader's verdicts (NAME.out.txt: <key>|<line>|Y, P or N|<better senses>|<why>)
 
 An annotation file (build/lexicon/senses/<strong>-<lexId>.<A|B>.txt) has one line per occurrence:
   <line number>|<sense number, or 2,5 when the verse really allows both, or ? when it cannot be decided>|<h|m|l>
 BDB lists verses under its senses. Those lists were never shown to the annotators, so they are an outside check.
 """
-import argparse, json, sys
+import argparse, json, random, sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -104,9 +106,29 @@ def cmd_score(args):
     print("| " + " | ".join(head) + " |\n|" + "---|" * len(head)); [print("| " + " | ".join(map(str, r)) + " |") for r in rows]
     return 1 if bad else 0
 
+def cmd_judge(args):
+    index = lexicon.load_index(); blocks, _ = lexicon.load_lexicon_source(); out = ["# For each line: does the sense written after => fit the marked word «» in this verse?"]
+    for key in args.keys:
+        sheet = (WORK / f"{slug(key)}.txt").read_text(encoding="utf-8").splitlines()
+        rows = [l.split("\t") for l in (OUT / f"{slug(key)}.tsv").read_text(encoding="utf-8").splitlines()[1:]]
+        lines = {int(l.split("|")[0]): l for l in sheet if l.split("|")[0].isdigit()}
+        ok = [i for i, r in enumerate(rows, 1) if r[2]]; pick = random.Random(f"{args.name} {key}").sample(ok, min(args.n, len(ok)))
+        out += ["", f"## {key} {index[key]['headword']}"] + [l for l in sheet if l.startswith("S")] + [""]
+        out += [f"{key}|{lines[i]} => " + ",".join("S" + x.rsplit(".", 1)[1] for x in rows[i - 1][2].split(",")) for i in pick]
+    (WORK / f"{args.name}.txt").write_text("\n".join(out) + "\n", encoding="utf-8"); print(sum(" => " in l for l in out), "assignments")
+
+def cmd_judged(args):
+    got = defaultdict(Counter)
+    for l in (WORK / f"{args.name}.out.txt").read_text(encoding="utf-8").splitlines():
+        p = l.split("|")
+        if len(p) >= 4 and p[3] in ("Y", "P", "N"): got["|".join(p[:2])][p[3]] += 1; got["all"][p[3]] += 1
+    for k, c in got.items(): print(k, dict(c))
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
     for name, fn in (("tasks", cmd_tasks), ("score", cmd_score)):
         c = sub.add_parser(name); c.add_argument("keys", nargs="+"); c.set_defaults(fn=fn)
+    c = sub.add_parser("judge"); c.add_argument("name"); c.add_argument("keys", nargs="+"); c.add_argument("-n", type=int, default=30); c.set_defaults(fn=cmd_judge)
+    c = sub.add_parser("judged"); c.add_argument("name"); c.set_defaults(fn=cmd_judged)
     a = ap.parse_args(); sys.exit(a.fn(a) or 0)
