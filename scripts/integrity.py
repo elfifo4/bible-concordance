@@ -26,6 +26,7 @@ CHECKS = {
     "root-mismatch": "עיצורי השורש אינם מתיישבים עם צורת היסוד",
     "mixed-language": "היקרויות עבריות וארמיות באותו ערך",
     "aramaic-label": "ערך ארמי שפירושו אינו נפתח ב״בארמית״, או להפך",
+    "bdb-other-entry": "פסוק ש-BDB מביא בערך זה, ובמאגר הוא משויך להומוגרף",
     "bdb-none": "אין מאמר מתאים ב-BDB המלא",
     "unresolved-lemma": "הפניית Strong שאינה משויכת לשום ערך",
     "qere-only": "מילה שקיימת רק בקרי, ולכן אין לה ערך",
@@ -44,6 +45,23 @@ def weak_root_fits(root, headword):
     strong = [c for c in root if c not in "אהוינ"]
     it = iter(head)
     return all(c in it for c in strong) if strong else True
+
+def other_entry(index, recs, m):
+    """Verses that BDB cites under this entry, that the entry does not have and a homograph does (and BDB does not
+    cite there): either BDB parses the word differently, or MorphHB tagged the wrong homograph."""
+    norm = lambda k: consonants(index[k]["headword"]).translate(FINALS)
+    same, cited = defaultdict(list), {}
+    for k in index:
+        same[norm(k)].append(k)
+        if m[k]["join"] in ("unique", "manual"):
+            cited[k] = set()
+            for _, html in lexicon.bdb_senses(recs[m[k]["rids"][0]]):
+                bdb_full.plain(html, lambda v, k=k: (cited[k].add(v), "")[1])
+    for k, verses in cited.items():
+        for v in sorted(verses - set(index[k]["verses"]) - set(index[k]["qere"])):
+            for s in same[norm(k)]:
+                if s != k and s in cited and v in index[s]["verses"] and v not in cited[s]:
+                    yield k, f"{v} is under {s} {index[s]['headword']}"
 
 def main():
     index, recs, m = lexicon.load_index(), bdb_full.load_records(), lexicon.load_map()
@@ -68,6 +86,8 @@ def main():
         he, arc = x["langs"].get("H", 0), x["langs"].get("A", 0)
         if he and arc: add("mixed-language", k, f"hebrew {he}, aramaic {arc}")
         if (arc > he) != x["gloss"].startswith("בארמית"): add("aramaic-label", k, x["gloss"][:60])
+    for k, detail in other_entry(index, recs, m):
+        add("bdb-other-entry", k, detail)
     for ks in by_lex.values():
         if len(ks) > 1:
             for k in ks: add("same-lexeme-two-strong", k, " ".join(o for o in ks if o != k))

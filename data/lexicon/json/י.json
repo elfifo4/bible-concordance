@@ -1,0 +1,4733 @@
+{
+  "format": "bible-concordance-lexicon/1",
+  "letter": "י",
+  "editoriallyApproved": false,
+  "authorship": "Written and reviewed by Claude (AI) at the project owner's request; not reviewed by a human editor.",
+  "entryCount": 25,
+  "entries": [
+    {
+      "strongNumber": "3001",
+      "lexiconEntryId": "eth",
+      "headword": "יָבֵשׁ",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "יבשׁ",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 40,
+        "hiphil": 29,
+        "piel": 3,
+        "niphal": 1
+      },
+      "concise": "להיות חרב ובלי לחות, לקמול ולנבול; בפיעל ובהפעיל: להחריב מים או צמחים. בחלק מהיקרויות ההפעיל: להיות מבויש, או לבייש (ירמיהו מ״ח, א׳).",
+      "senses": [
+        {
+          "id": "H3001-eth.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לאבד לחות: לחם, אדמה, נחל או ים",
+          "verses": [
+            "Josh.9.5",
+            "Gen.8.14",
+            "1Kgs.17.7",
+            "Gen.8.7"
+          ],
+          "sources": [
+            "BQal1a",
+            "BQal1b",
+            "BQal1c",
+            "BQal2"
+          ]
+        },
+        {
+          "id": "H3001-eth.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לקמול ולנבול: עשב, גפן או שורש",
+          "verses": [
+            "Isa.15.6",
+            "Isa.19.7",
+            "Jer.12.4"
+          ],
+          "sources": [
+            "BQal1d"
+          ]
+        },
+        {
+          "id": "H3001-eth.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "יד, כוח או עצמות: לאבד חיות וכושר תנועה",
+          "verses": [
+            "1Kgs.13.4",
+            "Zech.11.17",
+            "Ps.22.16",
+            "Lam.4.8"
+          ],
+          "sources": [
+            "BQal1e"
+          ]
+        },
+        {
+          "id": "H3001-eth.4",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להחריב ים, ענף או עצמות",
+          "verses": [
+            "Nah.1.4",
+            "Job.15.30",
+            "Prov.17.22"
+          ],
+          "sources": [
+            "BPi"
+          ]
+        },
+        {
+          "id": "H3001-eth.5",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על ה׳ או על הרוח: להחריב מים; לגרום לצמחים לנבול",
+          "verses": [
+            "Josh.2.10",
+            "Josh.4.23",
+            "Ps.74.15",
+            "Ezek.19.12",
+            "Isa.42.15"
+          ],
+          "sources": [
+            "BHi1",
+            "BHi2"
+          ]
+        },
+        {
+          "id": "H3001-eth.6",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיות מבויש ומאוכזב; לנהוג בדרך מבישה; לבייש אחר",
+          "verses": [
+            "2Sam.19.6",
+            "Hos.2.7",
+            "Jer.6.15",
+            "Jer.48.1",
+            "Jer.46.24"
+          ],
+          "sources": [
+            "S",
+            "OCC"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "הצורות מן הסוג השישי נגזרות, לפי BDB ואחרים, מן הפועל שעניינו בושה, אך בנתונים הן רשומות כאן.",
+        "יואל א׳, י׳–י״ב: הצורות משמשות בלשון נופל על לשון; אפשר לפרש נבילה ואפשר לפרש בושה."
+      ],
+      "related": [
+        {
+          "strongNumber": "954",
+          "lexiconEntryId": "bmf",
+          "relation": "הפועל שממנו נגזרות כנראה צורות הבושה"
+        },
+        {
+          "strongNumber": "3002",
+          "lexiconEntryId": "eti",
+          "relation": "אותו שורש: שם התואר"
+        }
+      ],
+      "homographs": [
+        "3002|eti",
+        "3003|etj"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03782"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "critical",
+            "what": "כמחצית מהיקרויות ההפעיל הרשומות כאן עניינן בושה (שמואל ב׳ י״ט, ו׳; ירמיהו מ״ח, א׳), והפירוש הזכיר רק יובש"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3027",
+      "lexiconEntryId": "eug",
+      "headword": "יָד",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "common",
+      "root": null,
+      "stems": {},
+      "concise": "האבר שבקצה הזרוע; בהשאלה כוח, שליטה ורשות; עם ב׳ — גם באמצעות, בשליחות; וגם צד ומקום, מצבת זיכרון, חלק, פעם, ותמוכה במבנה.",
+      "senses": [
+        {
+          "id": "H3027-eug.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "האבר שבקצה הזרוע, ולעיתים פרק הזרוע או האצבע; גם על ה׳ ועל כרובים",
+          "verses": [
+            "Gen.3.22",
+            "Gen.8.9",
+            "Gen.38.28",
+            "1Kgs.13.4",
+            "Ezek.10.8"
+          ],
+          "sources": [
+            "B1",
+            "B1b",
+            "OCC"
+          ]
+        },
+        {
+          "id": "H3027-eug.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "כוח, גבורה, יכולת; גם היכולת לשלם",
+          "verses": [
+            "Deut.8.17",
+            "Exod.14.31",
+            "Josh.8.20",
+            "Lev.14.21"
+          ],
+          "sources": [
+            "B1e",
+            "B2"
+          ]
+        },
+        {
+          "id": "H3027-eug.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "שליטה, רשות, אחריות: בידיו של אדם, תחתיו, או הצלה מידיו",
+          "verses": [
+            "Gen.16.6",
+            "Gen.16.9",
+            "Judg.2.14",
+            "Exod.18.9"
+          ],
+          "sources": [
+            "B5b",
+            "B5c",
+            "B5g",
+            "B5i"
+          ]
+        },
+        {
+          "id": "H3027-eug.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "עם ב׳: באמצעותו, בשליחותו; כך על נביא שמוסר את דבר ה׳",
+          "verses": [
+            "Exod.9.35",
+            "Lev.8.36",
+            "1Kgs.16.12",
+            "2Sam.12.25"
+          ],
+          "sources": [
+            "B5d"
+          ]
+        },
+        {
+          "id": "H3027-eug.5",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "צד, גדה, סמיכות; מקומו של אדם; וגם מקום שמחוץ למחנה",
+          "verses": [
+            "Exod.2.5",
+            "Gen.34.21",
+            "Num.2.17",
+            "Deut.23.13"
+          ],
+          "sources": [
+            "B3c",
+            "B3d",
+            "B3e",
+            "B5h"
+          ]
+        },
+        {
+          "id": "H3027-eug.6",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מצבת זיכרון, ציון דרך",
+          "verses": [
+            "1Sam.15.12",
+            "2Sam.18.18",
+            "Isa.56.5",
+            "Ezek.21.24"
+          ],
+          "sources": [
+            "B4a"
+          ]
+        },
+        {
+          "id": "H3027-eug.7",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "חלק, מנה; ובספירה — פעם, פי",
+          "verses": [
+            "Gen.47.24",
+            "2Sam.19.44",
+            "Gen.43.34",
+            "Dan.1.20"
+          ],
+          "sources": [
+            "B4b",
+            "B4c"
+          ]
+        },
+        {
+          "id": "H3027-eug.8",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "ברבים, באדריכלות: שן בקצה קרש, תמוכה, ציר או משענת",
+          "verses": [
+            "Exod.26.17",
+            "1Kgs.7.32",
+            "1Kgs.7.35",
+            "1Kgs.10.19"
+          ],
+          "sources": [
+            "B4d",
+            "B4e",
+            "B4f"
+          ]
+        },
+        {
+          "id": "H3027-eug.9",
+          "stem": null,
+          "certainty": "disputed",
+          "figurative": false,
+          "text": "אולי, בלשון נקייה, אבר המין של הגבר; רד״ק מפרש מקום, ויש המפרשים תנועת רמז להתקרב",
+          "verses": [
+            "Isa.57.8"
+          ],
+          "sources": [
+            "B4g",
+            "Radak"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "מילא יד",
+          "meaning": "הסמיך לכהונה; ועל מביא מנחה — הקדיש, התנדב",
+          "refs": [
+            "Exod.28.41",
+            "Judg.17.5",
+            "1Chr.29.5"
+          ]
+        },
+        {
+          "phrase": "נשא יד",
+          "meaning": "נשבע; ולעיתים התפלל, או פעל בכוח",
+          "refs": [
+            "Exod.6.8",
+            "Num.14.30",
+            "Ezek.20.5",
+            "Ps.28.2",
+            "Ps.10.12"
+          ]
+        },
+        {
+          "phrase": "יד ה׳",
+          "meaning": "כוחו הפועל: מכה באויב ובמגפה; ועל נביא — התעוררות הנבואה",
+          "refs": [
+            "Exod.9.3",
+            "1Sam.5.6",
+            "Ezek.1.3",
+            "2Kgs.3.15"
+          ]
+        },
+        {
+          "phrase": "ביד רמה",
+          "meaning": "בגלוי ובעוז; ועל חוטא — בזדון, במרד גלוי",
+          "refs": [
+            "Exod.14.8",
+            "Num.33.3",
+            "Num.15.30"
+          ]
+        },
+        {
+          "phrase": "השיגה ידו",
+          "meaning": "יש לו די רכוש, הוא יכול להרשות לעצמו",
+          "refs": [
+            "Lev.14.21",
+            "Lev.25.26",
+            "Num.6.21"
+          ]
+        }
+      ],
+      "notes": [
+        "ישעיהו נ״ז, ח׳ (״יד חזית״): ההקשר, משכבה של הזונה, מצדד בלשון נקייה; אין למשמעות זו סיוע ודאי במקום אחר במקרא."
+      ],
+      "related": [
+        {
+          "strongNumber": "3709",
+          "lexiconEntryId": "fwl",
+          "relation": "מילה קרובה: החלק השקוע שבפנים"
+        },
+        {
+          "strongNumber": "3028",
+          "lexiconEntryId": "okt",
+          "relation": "מקביל בארמית"
+        }
+      ],
+      "homographs": [
+        "3028|okt"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03814"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסרה המשמעות ״באמצעות, בשליחות״ (״ביד משה״)"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3045",
+      "lexiconEntryId": "euy",
+      "headword": "יָדַע",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "ידע",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 819,
+        "hiphil": 71,
+        "niphal": 41,
+        "pual": 8,
+        "hithpael": 2,
+        "hophal": 2,
+        "poel": 1,
+        "piel": 1
+      },
+      "concise": "להכיר, להבין ולהבחין; להיות מיומן; לקיים יחסי אישות (בראשית ד׳, א׳); ועל ה׳ גם לבחור באדם ולדאוג לו (עמוס ג׳, ב׳). בהפעיל: לגלות לאחרים, ללמד; בנפעל: להתגלות.",
+      "senses": [
+        {
+          "id": "H3045-euy.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להכיר עובדה, להבין, להיות מודע",
+          "verses": [
+            "Gen.12.11",
+            "Gen.19.33",
+            "1Sam.28.9",
+            "Gen.39.6"
+          ],
+          "sources": [
+            "BQal1a",
+            "BQal1b",
+            "OCC"
+          ]
+        },
+        {
+          "id": "H3045-euy.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להבחין בין דברים",
+          "verses": [
+            "Gen.3.22",
+            "Deut.1.39",
+            "2Sam.19.36",
+            "Jonah.4.11"
+          ],
+          "sources": [
+            "BQal1a",
+            "BQal1d"
+          ]
+        },
+        {
+          "id": "H3045-euy.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להכיר אדם או מקום; ובשלילה: להיות זר לו",
+          "verses": [
+            "Gen.29.5",
+            "Exod.1.8",
+            "Deut.11.28",
+            "Job.42.11"
+          ],
+          "sources": [
+            "BQal2"
+          ]
+        },
+        {
+          "id": "H3045-euy.4",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להכיר בה׳ ולעבוד אותו",
+          "verses": [
+            "Exod.5.2",
+            "1Sam.2.12",
+            "Hos.2.22",
+            "Judg.2.10"
+          ],
+          "sources": [
+            "BQal2"
+          ]
+        },
+        {
+          "id": "H3045-euy.5",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על ה׳: לבחור באדם או בעם, לשים לב אליו ולדאוג לו",
+          "verses": [
+            "Gen.18.19",
+            "Exod.33.12",
+            "Amos.3.2",
+            "Nah.1.7",
+            "Ps.1.6"
+          ],
+          "sources": [
+            "BQal2"
+          ]
+        },
+        {
+          "id": "H3045-euy.6",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לקיים יחסי מין",
+          "verses": [
+            "Gen.4.1",
+            "Gen.19.5",
+            "Gen.24.16",
+            "Num.31.17",
+            "1Sam.1.19"
+          ],
+          "sources": [
+            "BQal3",
+            "OCC"
+          ]
+        },
+        {
+          "id": "H3045-euy.7",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיות מיומן במלאכה או באומנות; להיות חכם",
+          "verses": [
+            "Gen.25.27",
+            "1Kgs.9.27",
+            "Isa.29.11",
+            "Amos.5.16",
+            "Eccl.9.11"
+          ],
+          "sources": [
+            "BQal4a",
+            "BQal4b",
+            "BQal5"
+          ]
+        },
+        {
+          "id": "H3045-euy.8",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "ללמוד על בשרו, מניסיון או מעונש",
+          "verses": [
+            "Num.14.34",
+            "Hos.9.7",
+            "Isa.9.8",
+            "Ezek.25.14"
+          ],
+          "sources": [
+            "BQal1e",
+            "OCC"
+          ]
+        },
+        {
+          "id": "H3045-euy.9",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להודות באשמה",
+          "verses": [
+            "Jer.3.13",
+            "Jer.14.20",
+            "Isa.59.12",
+            "Ps.51.5"
+          ],
+          "sources": [
+            "BQal1f"
+          ]
+        },
+        {
+          "id": "H3045-euy.10",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להתגלות, להיחשף, להתפרסם",
+          "verses": [
+            "Exod.2.14",
+            "Exod.6.3",
+            "Ruth.3.3",
+            "Ezek.20.5",
+            "Ps.76.2"
+          ],
+          "sources": [
+            "BNi1",
+            "BNi2"
+          ]
+        },
+        {
+          "id": "H3045-euy.11",
+          "stem": "pual",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בצורת הבינוני: קרוב, מכר ורע",
+          "verses": [
+            "2Kgs.10.11",
+            "Ps.55.14",
+            "Ps.88.9",
+            "Job.19.14"
+          ],
+          "sources": [
+            "BPu"
+          ]
+        },
+        {
+          "id": "H3045-euy.12",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לגלות לאחרים, לבשר, ללמד",
+          "verses": [
+            "Ps.98.2",
+            "Ps.103.7",
+            "Exod.18.20",
+            "1Sam.16.3"
+          ],
+          "sources": [
+            "BHi",
+            "OCC"
+          ]
+        },
+        {
+          "id": "H3045-euy.13",
+          "stem": "hithpael",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לגלות לאחרים מי הוא",
+          "verses": [
+            "Gen.45.1",
+            "Num.12.6"
+          ],
+          "sources": [
+            "BHith"
+          ]
+        },
+        {
+          "id": "H3045-euy.14",
+          "stem": "poel",
+          "certainty": "probable",
+          "figurative": false,
+          "text": "להפנות אנשים אל מקום קבוע",
+          "verses": [
+            "1Sam.21.3"
+          ],
+          "sources": [
+            "BPo"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "מי יודע",
+          "meaning": "אולי; לשון תקווה זהירה",
+          "refs": [
+            "2Sam.12.22",
+            "Joel.2.14",
+            "Jonah.3.9",
+            "Esth.4.14"
+          ]
+        },
+        {
+          "phrase": "ידע ספר",
+          "meaning": "קרא וכתב",
+          "refs": [
+            "Isa.29.11",
+            "Isa.29.12"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "3046",
+          "lexiconEntryId": "okv",
+          "relation": "מקביל בארמית"
+        }
+      ],
+      "homographs": [
+        "3046|okv",
+        "3047|euz"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03837"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסרה המשמעות ״לבחור ולדאוג״, כשה׳ הוא הנושא (עמוס ג׳, ב׳; בראשית י״ח, י״ט), וחסרו ההפעיל והנפעל"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3064",
+      "lexiconEntryId": "evo",
+      "headword": "יְהוּדִי",
+      "language": "hebrew",
+      "partOfSpeech": "gentilic",
+      "gender": null,
+      "root": {
+        "value": "יהד",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "איש ממלכת הדרום, וגם מי שגלה ממנה או נותר בה; ובספרי הבית השני, ובעיקר באסתר — בן לעם ישראל בכל מקום.",
+      "senses": [
+        {
+          "id": "H3064-evo.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "איש ממלכת הדרום, גולֶה או שארית שנותרה בארץ",
+          "verses": [
+            "2Kgs.16.6",
+            "2Kgs.25.25",
+            "Jer.40.11",
+            "Jer.43.9",
+            "Jer.52.28"
+          ],
+          "sources": [
+            "B",
+            "OCC"
+          ]
+        },
+        {
+          "id": "H3064-evo.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בן לעם ישראל, בתפוצות מלכות פרס ובארצו",
+          "verses": [
+            "Esth.3.4",
+            "Esth.2.5",
+            "Neh.1.2",
+            "Zech.8.23"
+          ],
+          "sources": [
+            "B"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "3063",
+          "lexiconEntryId": "evn",
+          "relation": "השבט והממלכה שמהם נגזר הכינוי"
+        },
+        {
+          "strongNumber": "3062",
+          "lexiconEntryId": "oky",
+          "relation": "מקביל בארמית"
+        }
+      ],
+      "homographs": [
+        "3062|oky",
+        "3065|evp"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03861"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "wrong",
+            "severity": "minor",
+            "what": "המשמעות הראשונה, איש ממלכת הדרום, צומצמה למלכים ב׳ ט״ז, אף שכך גם במלכים ב׳ כ״ה ובכל ספר ירמיהו"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3117",
+      "lexiconEntryId": "exs",
+      "headword": "יוֹם",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": null,
+      "stems": {},
+      "concise": "שעות האור, לעומת הלילה; או יממה שלמה; זמן ותקופה. ברבים גם משך החיים, ולעיתים שנה (ויקרא כ״ה, כ״ט); עם שם ה׳ — עת משפטו; ועם כינוי — שעת אסונו של אדם.",
+      "senses": [
+        {
+          "id": "H3117-exs.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "שעות האור, מן הזריחה עד השקיעה",
+          "verses": [
+            "Gen.1.5",
+            "Gen.8.22",
+            "Gen.31.40",
+            "Exod.24.18"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H3117-exs.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "יממה, יחידה למניין הזמן, לתאריך ולמרחק הליכה",
+          "verses": [
+            "Gen.7.4",
+            "Gen.7.11",
+            "Gen.30.36",
+            "Exod.20.9"
+          ],
+          "sources": [
+            "B2a",
+            "B2b",
+            "B2c",
+            "B2d",
+            "B2e"
+          ]
+        },
+        {
+          "id": "H3117-exs.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מועד מסוים בשנה או בחיים: שבת, חג, לידה, או אירוע שזוכרים",
+          "verses": [
+            "Exod.20.8",
+            "Deut.5.12",
+            "Gen.40.20",
+            "Hos.2.2"
+          ],
+          "sources": [
+            "B2f",
+            "B2g",
+            "B2i"
+          ]
+        },
+        {
+          "id": "H3117-exs.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "זמן, עת, ימי שלטון או עונה; ולפני פועל — כאשר, בשעה שֶ־",
+          "verses": [
+            "Gen.2.4",
+            "Judg.5.6",
+            "Prov.25.13",
+            "Josh.3.15"
+          ],
+          "sources": [
+            "B4b",
+            "B6a",
+            "B7d"
+          ]
+        },
+        {
+          "id": "H3117-exs.5",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "ברבים: משך חייו של אדם, גילו",
+          "verses": [
+            "Gen.6.3",
+            "Deut.22.19",
+            "Job.7.6",
+            "Ps.90.10"
+          ],
+          "sources": [
+            "B4a"
+          ]
+        },
+        {
+          "id": "H3117-exs.6",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "ברבים: זמן לא מוגדר, קצר או ארוך; תקופה בעבר או בעתיד",
+          "verses": [
+            "Gen.27.44",
+            "Gen.40.4",
+            "Num.9.22",
+            "Deut.32.7"
+          ],
+          "sources": [
+            "B5a",
+            "B5b",
+            "B5c"
+          ]
+        },
+        {
+          "id": "H3117-exs.7",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "ברבים: שנה תמימה",
+          "verses": [
+            "Lev.25.29",
+            "1Sam.27.7",
+            "Judg.17.10",
+            "1Sam.1.21"
+          ],
+          "sources": [
+            "B6c"
+          ]
+        },
+        {
+          "id": "H3117-exs.8",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "עם כינוי (״יומו״): שעת מותו או אסונו של אדם",
+          "verses": [
+            "1Sam.26.10",
+            "Jer.50.31",
+            "Ps.37.13",
+            "Job.18.20"
+          ],
+          "sources": [
+            "B2h"
+          ]
+        },
+        {
+          "id": "H3117-exs.9",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "עם שם ה׳: העת שבה ישפוט את הרשעים ואת העמים, ולעיתים יושיע את נאמניו",
+          "verses": [
+            "Amos.5.18",
+            "Isa.2.12",
+            "Zeph.1.7",
+            "Joel.2.1"
+          ],
+          "sources": [
+            "B3"
+          ]
+        },
+        {
+          "id": "H3117-exs.10",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מיודע, כתואר הפועל: בזמן הזה, עכשיו, לעומת אתמול ומחר",
+          "verses": [
+            "Gen.4.14",
+            "Exod.13.4",
+            "Exod.19.10"
+          ],
+          "sources": [
+            "B7a"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "כל הימים",
+          "meaning": "תמיד, כל הזמן",
+          "refs": [
+            "Gen.43.9",
+            "Deut.4.40",
+            "1Kgs.9.3"
+          ]
+        },
+        {
+          "phrase": "מימים ימימה",
+          "meaning": "משנה לשנה",
+          "refs": [
+            "Exod.13.10",
+            "Judg.11.40",
+            "1Sam.1.3"
+          ]
+        },
+        {
+          "phrase": "אחרית הימים",
+          "meaning": "העתיד הרחוק, סופה של תקופה",
+          "refs": [
+            "Gen.49.1",
+            "Isa.2.2"
+          ]
+        },
+        {
+          "phrase": "חודש ימים",
+          "meaning": "חודש שלם; כך גם ״שנתיים ימים״",
+          "refs": [
+            "Gen.29.14",
+            "Deut.21.13",
+            "Gen.41.1"
+          ]
+        },
+        {
+          "phrase": "לרוח היום",
+          "meaning": "לעת ערב, כשהרוח מצננת את החום",
+          "refs": [
+            "Gen.3.8"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "3118",
+          "lexiconEntryId": "okz",
+          "relation": "מקביל בארמית"
+        },
+        {
+          "strongNumber": "3119",
+          "lexiconEntryId": "ext",
+          "relation": "תואר הפועל: בשעות האור"
+        }
+      ],
+      "homographs": [
+        "3118|okz"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03880"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסרו ברבים ״שנה״ (ויקרא כ״ה, כ״ט; שמואל א׳ כ״ז, ז׳) ו״משך החיים״, וכן שעת האסון (״בא יומו״)"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3196",
+      "lexiconEntryId": "fay",
+      "headword": "יַ֫יִן",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "יין",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "משקה משכר העשוי מענבים תוססים; גם השכרות הנגרמת ממנו.",
+      "senses": [
+        {
+          "id": "H3196-fay.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "משקה הענבים התוסס: לשתייה, למסחר, למשתה",
+          "verses": [
+            "Gen.14.18",
+            "Gen.27.25",
+            "Judg.19.19",
+            "Amos.9.14",
+            "2Sam.16.2"
+          ],
+          "sources": [
+            "Ba"
+          ]
+        },
+        {
+          "id": "H3196-fay.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "אותו משקה בעבודת ה׳: נסך על המזבח; אסור לנזיר ולכוהן בעת עבודתו",
+          "verses": [
+            "Exod.29.40",
+            "Lev.23.13",
+            "Num.15.5",
+            "Num.6.3",
+            "Lev.10.9"
+          ],
+          "sources": [
+            "Bb",
+            "Bc"
+          ]
+        },
+        {
+          "id": "H3196-fay.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "השכרות הבאה ממנו",
+          "verses": [
+            "Gen.9.24",
+            "1Sam.1.14",
+            "1Sam.25.37"
+          ],
+          "sources": [
+            "Bc"
+          ]
+        },
+        {
+          "id": "H3196-fay.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "משל: כוס חמתו של ה׳ והמבוכה שהוא מביא; סעודתה של החוכמה; וקנה המידה לעונג האהבה",
+          "verses": [
+            "Jer.25.15",
+            "Ps.60.5",
+            "Ps.75.9",
+            "Prov.9.5",
+            "Song.5.1"
+          ],
+          "sources": [
+            "Be"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "8492",
+          "lexiconEntryId": "nrp",
+          "relation": "מיץ ענבים חדש, הבא לא פעם לצידו"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB03946"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3201",
+      "lexiconEntryId": "fbf",
+      "headword": "יָכֹל",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "יכל",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 193
+      },
+      "concise": "להיות בכוחו לעשות דבר, להצליח בו; לגבור על אחר; לשאת ולסבול; ובשלילה גם: להיות אסור במעשה (דברים י״ב, י״ז).",
+      "senses": [
+        {
+          "id": "H3201-fbf.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיות בעל כוח, אפשרות או רשות לעשות דבר",
+          "verses": [
+            "Gen.13.16",
+            "Gen.45.1",
+            "Exod.2.3",
+            "Exod.7.21",
+            "Num.14.16"
+          ],
+          "sources": [
+            "BQal1",
+            "BQal1a",
+            "BQal1b"
+          ]
+        },
+        {
+          "id": "H3201-fbf.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בשלילה: להיות אסור או בלתי ראוי, לפי חוק, מנהג או שבועה",
+          "verses": [
+            "Gen.43.32",
+            "Deut.12.17",
+            "Deut.16.5",
+            "Deut.17.15",
+            "Judg.21.18"
+          ],
+          "sources": [
+            "BQal1d"
+          ]
+        },
+        {
+          "id": "H3201-fbf.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לגבור על יריב, לנצחו; להצליח במזימה או במאבק",
+          "verses": [
+            "Gen.30.8",
+            "Gen.32.26",
+            "Num.13.30",
+            "Judg.16.5",
+            "Jer.1.19"
+          ],
+          "sources": [
+            "BQal2a",
+            "BQal2b"
+          ]
+        },
+        {
+          "id": "H3201-fbf.4",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בשלילה: לא לשאת, לא להשלים עם דבר או עם אדם",
+          "verses": [
+            "Isa.1.13",
+            "Ps.101.5",
+            "Job.31.23"
+          ],
+          "sources": [
+            "BQal1h",
+            "BQal3"
+          ]
+        },
+        {
+          "id": "H3201-fbf.5",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להשיג דבר שהוא מעבר להישג היד",
+          "verses": [
+            "Hos.8.5",
+            "Ps.139.6"
+          ],
+          "sources": [
+            "BQal1g",
+            "BQal1i"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "3202",
+          "lexiconEntryId": "old",
+          "relation": "מקביל בארמית"
+        }
+      ],
+      "homographs": [
+        "3202|old"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03951"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "לא הובהר ש״לא תוכל״ בלשון החוק פירושו איסור ולא חוסר כוח (דברים י״ב, י״ז; ט״ז, ה׳)"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3205",
+      "lexiconEntryId": "fbi",
+      "headword": "יָלַד",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "ילד",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 238,
+        "hiphil": 176,
+        "niphal": 37,
+        "pual": 25,
+        "piel": 10,
+        "hophal": 3,
+        "qal-passive": 2,
+        "hithpael": 1
+      },
+      "concise": "להביא לעולם צאצא, האם וגם האב; בנפעל ובפועל: לבוא לעולם; בפיעל: לסייע לאישה בהבאת תינוק לעולם.",
+      "senses": [
+        {
+          "id": "H3205-fbi.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על אם או נקבה: להביא צאצא לעולם; גם על תהליך הלידה וכאביו",
+          "verses": [
+            "Gen.3.16",
+            "Gen.4.1",
+            "1Kgs.3.17",
+            "1Kgs.3.18"
+          ],
+          "sources": [
+            "BQal1a"
+          ]
+        },
+        {
+          "id": "H3205-fbi.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על אב: להעמיד צאצא; ברשימות הייחוס גם על אבות של עמים",
+          "verses": [
+            "Gen.4.18",
+            "Gen.10.8",
+            "Gen.10.13",
+            "Gen.10.15"
+          ],
+          "sources": [
+            "BQal2a"
+          ]
+        },
+        {
+          "id": "H3205-fbi.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "לגרום לדבר שיתרחש או שייווצר: רוע, תקוות שווא, כפור, אירועי היום",
+          "verses": [
+            "Ps.7.15",
+            "Job.15.35",
+            "Isa.33.11",
+            "Job.38.29",
+            "Prov.27.1"
+          ],
+          "sources": [
+            "BQal1c"
+          ]
+        },
+        {
+          "id": "H3205-fbi.4",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "על ה׳: לקבל את המלך כבן, או להקים את ישראל לעם",
+          "verses": [
+            "Ps.2.7",
+            "Deut.32.18"
+          ],
+          "sources": [
+            "BQal2b",
+            "BQal1c"
+          ]
+        },
+        {
+          "id": "H3205-fbi.5",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לצאת לאוויר העולם",
+          "verses": [
+            "Gen.4.18",
+            "Gen.17.17",
+            "Gen.21.5",
+            "Eccl.7.1",
+            "Isa.66.8"
+          ],
+          "sources": [
+            "BNi"
+          ]
+        },
+        {
+          "id": "H3205-fbi.6",
+          "stem": "pual",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לצאת לאוויר העולם, להימנות כבן לאב או למשפחה",
+          "verses": [
+            "Gen.4.26",
+            "Gen.41.50",
+            "Judg.18.29",
+            "Job.5.7"
+          ],
+          "sources": [
+            "BPu"
+          ]
+        },
+        {
+          "id": "H3205-fbi.7",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לסייע לאישה בעת הלידה; הבינוני משמש כשם המקצוע",
+          "verses": [
+            "Exod.1.15",
+            "Exod.1.16",
+            "Gen.35.17",
+            "Gen.38.28"
+          ],
+          "sources": [
+            "BPi"
+          ]
+        },
+        {
+          "id": "H3205-fbi.8",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על אב: להעמיד צאצאים; ובהשאלה: להצמיח יבול או להפיק עוול",
+          "verses": [
+            "Gen.5.3",
+            "Gen.11.27",
+            "Lev.25.45",
+            "Isa.55.10",
+            "Isa.59.4"
+          ],
+          "sources": [
+            "BHi1",
+            "BHi2"
+          ]
+        },
+        {
+          "id": "H3205-fbi.9",
+          "stem": "hophal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לצאת לאוויר העולם; נאמר רק על היום שבו זה קרה",
+          "verses": [
+            "Gen.40.20",
+            "Ezek.16.4",
+            "Ezek.16.5"
+          ],
+          "sources": [
+            "BHo"
+          ]
+        },
+        {
+          "id": "H3205-fbi.10",
+          "stem": "hithpael",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להירשם במפקד לפי המשפחה והייחוס",
+          "verses": [
+            "Num.1.18"
+          ],
+          "sources": [
+            "BHith"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "ילד על ברכיו",
+          "meaning": "הביא צאצא שאדם אחר מכיר בו כשלו",
+          "refs": [
+            "Gen.30.3",
+            "Gen.50.23"
+          ]
+        },
+        {
+          "phrase": "ילוד אישה",
+          "meaning": "אדם, בן תמותה",
+          "refs": [
+            "Job.14.1",
+            "Job.15.14",
+            "Job.25.4"
+          ]
+        },
+        {
+          "phrase": "כיולדה",
+          "meaning": "במשל: בכאב ובאימה פתאומיים",
+          "refs": [
+            "Isa.13.8",
+            "Jer.6.24",
+            "Mic.4.9"
+          ]
+        }
+      ],
+      "notes": [
+        "תהילים ב׳, ז׳: מקובל לראות בפסוק לשון הכתרה — המלך נחשב לבן ה׳ מיום מלכותו — ולא לידה ממש."
+      ],
+      "related": [
+        {
+          "strongNumber": "3206",
+          "lexiconEntryId": "fbh",
+          "relation": "שם העצם מאותו שורש"
+        }
+      ],
+      "homographs": [
+        "3206|fbh"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03955"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3206",
+      "lexiconEntryId": "fbh",
+      "headword": "יֶ֫לֶד",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "ילד",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "תינוק או נער, צאצא צעיר; גם בחור צעיר.",
+      "senses": [
+        {
+          "id": "H3206-fbh.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "תינוק או נער, בן או בת קטנים",
+          "verses": [
+            "Gen.21.8",
+            "Gen.21.14",
+            "Exod.2.3",
+            "1Sam.1.2"
+          ],
+          "sources": [
+            "Ba",
+            "Bb"
+          ]
+        },
+        {
+          "id": "H3206-fbh.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בחור צעיר; במלכים א׳ י״ב — בני דורו של רחבעם, בניגוד לזקנים",
+          "verses": [
+            "Gen.4.23",
+            "1Kgs.12.8",
+            "1Kgs.12.10"
+          ],
+          "sources": [
+            "Bd"
+          ]
+        },
+        {
+          "id": "H3206-fbh.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "גור של בעל חיים או גוזל של עוף",
+          "verses": [
+            "Job.38.41",
+            "Job.39.3",
+            "Isa.11.7"
+          ],
+          "sources": [
+            "Ba"
+          ]
+        },
+        {
+          "id": "H3206-fbh.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "צאצאים, בני הדורות הבאים",
+          "verses": [
+            "Isa.29.23"
+          ],
+          "sources": [
+            "Bc"
+          ]
+        },
+        {
+          "id": "H3206-fbh.5",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "בני עם או קבוצה לפי אופיים או מוצאם, כמו חוטאים או נוכרים",
+          "verses": [
+            "Isa.57.4",
+            "Isa.2.6"
+          ],
+          "sources": [
+            "Be",
+            "Bc"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [
+        "3205|fbi"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03957"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3212",
+      "lexiconEntryId": "fbo",
+      "headword": "יָלַךְ",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "הלך",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 998,
+        "hiphil": 45
+      },
+      "concise": "לנוע ממקום למקום, לצעוד, לצאת לדרך ולעזוב; לחיות ולנהוג בדרך מסוימת; לדבוק באל ולעבדו; למות; בציווי גם לשון זירוז: הבה. בהפעיל: להוביל, לשאת ולהביא.",
+      "senses": [
+        {
+          "id": "H3212-fbo.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לנוע ממקום למקום: לצעוד, לנסוע, לצאת לדרך",
+          "verses": [
+            "Gen.12.4",
+            "Gen.22.6",
+            "Gen.24.10",
+            "Amos.3.3"
+          ],
+          "sources": [
+            "BQalI1a",
+            "BQalI1d"
+          ]
+        },
+        {
+          "id": "H3212-fbo.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לעזוב, להסתלק",
+          "verses": [
+            "Gen.18.33",
+            "Gen.26.16",
+            "1Sam.15.27"
+          ],
+          "sources": [
+            "BQalI1b"
+          ]
+        },
+        {
+          "id": "H3212-fbo.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לבוא אל מי שקורא",
+          "verses": [
+            "Num.22.6",
+            "1Sam.17.44",
+            "Isa.55.1"
+          ],
+          "sources": [
+            "BQalI1c"
+          ]
+        },
+        {
+          "id": "H3212-fbo.4",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על דברים: לשוט, לזרום, להימשך או להתפשט (תיבה, מים, גבול, שמועה)",
+          "verses": [
+            "Gen.7.18",
+            "1Kgs.18.35",
+            "Joel.4.18",
+            "Josh.16.8",
+            "2Chr.26.8"
+          ],
+          "sources": [
+            "BQalI3"
+          ]
+        },
+        {
+          "id": "H3212-fbo.5",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "לחיות ולנהוג בדרך מסוימת, טובה או רעה",
+          "verses": [
+            "Deut.8.6",
+            "Lev.18.3",
+            "Isa.2.3",
+            "Ps.26.11",
+            "1Kgs.15.3"
+          ],
+          "sources": [
+            "BQalII3a",
+            "BQalII3e"
+          ]
+        },
+        {
+          "id": "H3212-fbo.6",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "עם ״אחרי״: לדבוק בה׳ או באלוהים אחרים ולעבדם",
+          "verses": [
+            "Deut.13.5",
+            "Deut.6.14",
+            "Judg.2.12",
+            "Jer.2.2"
+          ],
+          "sources": [
+            "BQalII3d"
+          ]
+        },
+        {
+          "id": "H3212-fbo.7",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "למות, להיפרד מן העולם",
+          "verses": [
+            "Ps.39.14",
+            "Job.10.21",
+            "1Chr.17.11"
+          ],
+          "sources": [
+            "BQalII1",
+            "OCC"
+          ]
+        },
+        {
+          "id": "H3212-fbo.8",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לפני פועל או תואר נוסף: תהליך שנמשך ומתחזק בהדרגה",
+          "verses": [
+            "Gen.26.13",
+            "Judg.4.24",
+            "1Sam.14.19",
+            "2Sam.5.10"
+          ],
+          "sources": [
+            "BQalI4c"
+          ]
+        },
+        {
+          "id": "H3212-fbo.9",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בציווי, לפני פועל אחר: לשון זירוז, הבה",
+          "verses": [
+            "Gen.19.32",
+            "Gen.31.44",
+            "Gen.37.27",
+            "Isa.1.18"
+          ],
+          "sources": [
+            "BQalI5f"
+          ]
+        },
+        {
+          "id": "H3212-fbo.10",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להוביל אדם או עם, גם לגלות; ובהשאלה להשפיע על דרכו",
+          "verses": [
+            "Deut.8.2",
+            "Jer.2.6",
+            "Hos.2.16",
+            "2Kgs.24.15",
+            "Prov.16.29"
+          ],
+          "sources": [
+            "BHi1a",
+            "BHi1c",
+            "BHi1d",
+            "BHi4"
+          ]
+        },
+        {
+          "id": "H3212-fbo.11",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לשאת דבר או תינוק ולקחתו למקום אחר",
+          "verses": [
+            "Exod.2.9",
+            "2Sam.13.13",
+            "Zech.5.10",
+            "Eccl.10.20"
+          ],
+          "sources": [
+            "BHi3a",
+            "BHi3b"
+          ]
+        },
+        {
+          "id": "H3212-fbo.12",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להזיז מים: להסיג את הים, להזרים נהר",
+          "verses": [
+            "Exod.14.21",
+            "Ezek.32.14"
+          ],
+          "sources": [
+            "BHi5b",
+            "BHi5c"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "דברי הימים ב׳ כ״א, כ׳ (״וילך בלא חמדה״): יש המפרשים שמת בלי שהצטערו עליו, ויש המפרשים שחי בדרך שאינה רצויה."
+      ],
+      "related": [
+        {
+          "strongNumber": "1980",
+          "lexiconEntryId": "dbi",
+          "relation": "אותו פועל בצורותיו האחרות: עבר, בינוני, פיעל והתפעל"
+        },
+        {
+          "strongNumber": "1981",
+          "lexiconEntryId": "ogw",
+          "relation": "מקביל בארמית"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB02413"
+        ],
+        "join": "weak"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסרו העזיבה, המוות (תהלים ל״ט, י״ד), עבודת אלוהים אחרים (״אחרי״) ולשון הזירוז ״לכה״, ״לכו״"
+          },
+          {
+            "type": "wrong",
+            "severity": "minor",
+            "what": "״ברגליים״ מצמצם: הפועל נאמר גם ברכיבה, ועל תיבה, מים ושמועה"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3220",
+      "lexiconEntryId": "fby",
+      "headword": "יָם",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "ימם",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "מקווה רחב ועמוק של מי מלח, וגם אגם מתוק (כינרת); צד מערב (בראשית י״ג, י״ד); נהר גדול, כגון הנילוס או הפרת; ובבית ה׳ בירושלים — כיור הנחושת הגדול.",
+      "senses": [
+        {
+          "id": "H3220-fby.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "המקווה הגדול שסביב היבשה ומתחתיה, לעומת הארץ והרקיע",
+          "verses": [
+            "Gen.1.10",
+            "Gen.1.26",
+            "Exod.20.11",
+            "Ps.24.2",
+            "Hag.2.6"
+          ],
+          "sources": [
+            "B5",
+            "OCC"
+          ]
+        },
+        {
+          "id": "H3220-fby.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מקווה מסוים: התיכון (״הגדול״, ״האחרון״), סוף, המלח (״הערבה״, ״הקדמוני״) או אגם כינרת",
+          "verses": [
+            "Num.34.6",
+            "Exod.13.18",
+            "Gen.14.3",
+            "Num.34.11",
+            "Joel.2.20"
+          ],
+          "sources": [
+            "B1",
+            "B2",
+            "B3",
+            "B4",
+            "OCC"
+          ]
+        },
+        {
+          "id": "H3220-fby.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "צד מערב, שבו נמצא התיכון; גם רוח מערבית",
+          "verses": [
+            "Gen.12.8",
+            "Gen.13.14",
+            "Exod.10.19",
+            "Exod.26.22",
+            "Num.35.5"
+          ],
+          "sources": [
+            "B9"
+          ]
+        },
+        {
+          "id": "H3220-fby.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "נהר גדול: הנילוס, וכנראה גם הפרת",
+          "verses": [
+            "Isa.19.5",
+            "Nah.3.8",
+            "Ezek.32.2",
+            "Jer.51.36"
+          ],
+          "sources": [
+            "B6"
+          ]
+        },
+        {
+          "id": "H3220-fby.5",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "כיור הנחושת הענק שעמד בחצר בית ה׳, לרחצת הכוהנים",
+          "verses": [
+            "1Kgs.7.23",
+            "1Kgs.7.24",
+            "2Kgs.25.13",
+            "2Chr.4.2",
+            "Jer.52.17"
+          ],
+          "sources": [
+            "B7"
+          ]
+        },
+        {
+          "id": "H3220-fby.6",
+          "stem": null,
+          "certainty": "probable",
+          "figurative": true,
+          "text": "בשירה: כוח סוער ומאיים, שה׳ מכניע וקובע לו גבול",
+          "verses": [
+            "Job.7.12",
+            "Job.26.12",
+            "Ps.74.13",
+            "Ps.89.10",
+            "Isa.51.10"
+          ],
+          "sources": [
+            "OCC"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "מים עד ים",
+          "meaning": "מקצה הארץ ועד קצה",
+          "refs": [
+            "Amos.8.12",
+            "Zech.9.10",
+            "Ps.72.8"
+          ]
+        },
+        {
+          "phrase": "חול הים",
+          "meaning": "משל לריבוי שאין לספור אותו",
+          "refs": [
+            "Gen.32.13",
+            "Gen.41.49",
+            "Hos.2.1"
+          ]
+        }
+      ],
+      "notes": [
+        "תהילים ק״ז, ג׳ (״מצפון ו…״): כיוון שהמערב כבר נזכר, יש המפרשים את דרום, ויש המשערים שיש לקרוא ״ומימין״.",
+        "לא ברור אם ״סוף״ בשמות מציין תמיד אותו מקווה; במלכים א׳ ט׳, כ״ו מדובר במפרץ אילת."
+      ],
+      "related": [
+        {
+          "strongNumber": "3221",
+          "lexiconEntryId": "ole",
+          "relation": "מקביל בארמית"
+        }
+      ],
+      "homographs": [
+        "3221|ole"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03980"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "wrong",
+            "severity": "minor",
+            "what": "״מקווה מלוח״ אינו מתאים לכינרת (במדבר ל״ד, י״א), שגם היא נקראת בשם זה"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3225",
+      "lexiconEntryId": "fcb",
+      "headword": "יָמִין",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "root": {
+        "value": "ימן",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "צד הגוף שמנגד לשמאל, והזרוע שבו, סמל לכוח ולכבוד; גם כיוון, ובפנייה מזרחה: דרום.",
+      "senses": [
+        {
+          "id": "H3225-fcb.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "היד החזקה, שבה מברכים, נשבעים ואוחזים",
+          "verses": [
+            "Gen.48.14",
+            "Gen.48.18",
+            "Judg.5.26",
+            "Dan.12.7"
+          ],
+          "sources": [
+            "B1a"
+          ]
+        },
+        {
+          "id": "H3225-fcb.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "ידו של ה׳, המושיעה את עמו, מכה את אויביו ונשבעת",
+          "verses": [
+            "Exod.15.6",
+            "Exod.15.12",
+            "Ps.77.11",
+            "Ps.98.1"
+          ],
+          "sources": [
+            "B1c"
+          ]
+        },
+        {
+          "id": "H3225-fcb.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "הצד שמנגד לשמאל, והפנייה אליו",
+          "verses": [
+            "Gen.13.9",
+            "Exod.14.22",
+            "Num.20.17",
+            "1Sam.6.12"
+          ],
+          "sources": [
+            "B2a",
+            "B2b"
+          ]
+        },
+        {
+          "id": "H3225-fcb.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מקום הכבוד, או מקומו של העוזר והמגן, לצד אדם",
+          "verses": [
+            "1Kgs.2.19",
+            "Ps.110.1",
+            "Ps.45.10",
+            "Ps.109.31",
+            "Ps.16.8"
+          ],
+          "sources": [
+            "B2a"
+          ]
+        },
+        {
+          "id": "H3225-fcb.5",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לפני שם של איבר: העין, השוק או הירך שבצד הזה",
+          "verses": [
+            "Exod.29.22",
+            "1Sam.11.2",
+            "Judg.3.16",
+            "Zech.11.17"
+          ],
+          "sources": [
+            "B3"
+          ]
+        },
+        {
+          "id": "H3225-fcb.6",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "דרום, הכיוון שמצד זה למי שפונה מזרחה",
+          "verses": [
+            "1Sam.23.19",
+            "Ezek.16.46",
+            "Ps.89.13"
+          ],
+          "sources": [
+            "B4"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "סר ימין ושמאל",
+          "meaning": "סטה מן הדרך הישרה",
+          "refs": [
+            "Deut.5.32",
+            "Deut.17.11",
+            "Josh.1.7"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [],
+      "homographs": [
+        "3226|fcc"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03983"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3240",
+      "lexiconEntryId": "fcw",
+      "headword": "יָנַח",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "נוח",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "hiphil": 71,
+        "hophal": 4
+      },
+      "concise": "לשים דבר במקום; להשאיר, לעזוב או לנטוש; להרפות ממישהו ולא להפריע לו; וגם לאפשר ולהרשות (תהלים ק״ה, י״ד).",
+      "senses": [
+        {
+          "id": "H3240-fcw.1",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לשים ולהעמיד דבר או אדם במקום",
+          "verses": [
+            "Gen.2.15",
+            "Josh.4.3",
+            "1Kgs.8.9",
+            "Lev.16.23",
+            "Deut.26.4"
+          ],
+          "sources": [
+            "BHiB1"
+          ]
+        },
+        {
+          "id": "H3240-fcw.2",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להשאיר דבר או אדם במקומו או במצבו; להוריש",
+          "verses": [
+            "Gen.42.33",
+            "Lev.7.15",
+            "Judg.3.1",
+            "2Sam.16.21",
+            "Eccl.2.18"
+          ],
+          "sources": [
+            "BHiB2"
+          ]
+        },
+        {
+          "id": "H3240-fcw.3",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לעזוב מקום, או לנטוש אדם בצרתו",
+          "verses": [
+            "Eccl.10.4",
+            "Jer.14.9",
+            "Ps.119.121"
+          ],
+          "sources": [
+            "BHiB3",
+            "BHiB4"
+          ]
+        },
+        {
+          "id": "H3240-fcw.4",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להרפות ממישהו, לא להתערב במעשיו",
+          "verses": [
+            "Exod.32.10",
+            "Hos.4.17",
+            "2Sam.16.11",
+            "2Kgs.23.18"
+          ],
+          "sources": [
+            "BHiB5"
+          ]
+        },
+        {
+          "id": "H3240-fcw.5",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לאפשר, להרשות",
+          "verses": [
+            "Judg.16.26",
+            "Ps.105.14",
+            "1Chr.16.21",
+            "Eccl.5.11"
+          ],
+          "sources": [
+            "BHiB6"
+          ]
+        },
+        {
+          "id": "H3240-fcw.6",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להפיל לארץ בכוח",
+          "verses": [
+            "Isa.28.2",
+            "Amos.5.7"
+          ],
+          "sources": [
+            "BHiB1"
+          ]
+        },
+        {
+          "id": "H3240-fcw.7",
+          "stem": "hophal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מקום שהושאר פנוי בבניין המקדש; בזכריה — להיות מוצב במקומו",
+          "verses": [
+            "Ezek.41.9",
+            "Ezek.41.11",
+            "Zech.5.11"
+          ],
+          "sources": [
+            "BHoB",
+            "BHoA"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "5117",
+          "lexiconEntryId": "icf",
+          "relation": "אותו שורש לפי BDB: לשבות ולשקוט"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB06150"
+        ],
+        "join": "manual"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "major",
+            "what": "הפירוש הוקדש בחלקו לפסוק אחד, וחסרו ההשארה, העזיבה וההרשאה כמשמעויות כלליות"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3254",
+      "lexiconEntryId": "fdk",
+      "headword": "יָסַף",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "יסף",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "hiphil": 173,
+        "qal": 30,
+        "niphal": 6
+      },
+      "concise": "לצרף עוד ולהגדיל כמות; ובצירוף עם פועל אחר: לעשות שוב, להמשיך לעשות.",
+      "senses": [
+        {
+          "id": "H3254-fdk.1",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לצרף עוד על הקיים, להגדיל כמות, מידה או משך",
+          "verses": [
+            "Lev.5.16",
+            "Lev.27.31",
+            "2Kgs.20.6",
+            "Prov.10.27",
+            "Deut.4.2"
+          ],
+          "sources": [
+            "BHi1"
+          ]
+        },
+        {
+          "id": "H3254-fdk.2",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "עם פועל אחר: לעשות את הדבר פעם נוספת או להמשיך בו",
+          "verses": [
+            "Gen.4.2",
+            "Gen.8.21",
+            "Gen.25.1",
+            "Exod.10.29",
+            "Isa.7.10"
+          ],
+          "sources": [
+            "BHi2a",
+            "BHi2b",
+            "BHi2c"
+          ]
+        },
+        {
+          "id": "H3254-fdk.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לצרף עוד על הקיים; ועם פועל אחר: לשוב ולעשות",
+          "verses": [
+            "Gen.8.12",
+            "Gen.38.26",
+            "Lev.22.14",
+            "Deut.19.9",
+            "2Kgs.19.30"
+          ],
+          "sources": [
+            "BQal"
+          ]
+        },
+        {
+          "id": "H3254-fdk.4",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להצטרף אל דבר או להתרבות",
+          "verses": [
+            "Exod.1.10",
+            "Num.36.3",
+            "Jer.36.32",
+            "Prov.11.24"
+          ],
+          "sources": [
+            "BNi1",
+            "BNi2"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "כה יעשה אלהים וכה יוסיף",
+          "meaning": "לשון שבועה: יבוא עליי עונש כבד, ואף יותר ממנו, אם לא אקיים",
+          "refs": [
+            "1Sam.3.17",
+            "1Sam.14.44",
+            "2Sam.3.35",
+            "Ruth.1.17"
+          ]
+        }
+      ],
+      "notes": [
+        "״ולא יספו״ (במדבר י״א, כ״ה) ו״קול גדול ולא יסף״ (דברים ה׳): שנוי במחלוקת אם לא חזרו על כך שוב, או להפך — לא פסקו.",
+        "ישעיהו ט״ו, ט׳: ״נוספות״ — צרות נוספות שיבואו על מואב."
+      ],
+      "related": [
+        {
+          "strongNumber": "3255",
+          "lexiconEntryId": "olf",
+          "relation": "מקביל בארמית"
+        }
+      ],
+      "homographs": [
+        "3255|olf"
+      ],
+      "bdb": {
+        "records": [
+          "BDB04017"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3289",
+      "lexiconEntryId": "fet",
+      "headword": "יָעַץ",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "יעץ",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 56,
+        "niphal": 22,
+        "hithpael": 1
+      },
+      "concise": "לומר לאדם או למלך מה כדאי לו לעשות; גם לתכנן ולהחליט, בעיקר על ה׳. בנפעל: להחליף דעות ולהחליט יחד; בהתפעל: לזמום יחד.",
+      "senses": [
+        {
+          "id": "H3289-fet.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לומר לאדם או למלך כיצד כדאי לנהוג",
+          "verses": [
+            "Exod.18.19",
+            "1Kgs.1.12",
+            "2Sam.17.7",
+            "1Kgs.12.8",
+            "Ps.16.7"
+          ],
+          "sources": [
+            "BQal"
+          ]
+        },
+        {
+          "id": "H3289-fet.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בבינוני: מי שמסייע למלך בהחלטותיו; גם תואר של שר לעתיד",
+          "verses": [
+            "2Sam.15.12",
+            "1Chr.27.33",
+            "Isa.9.5",
+            "Prov.11.14"
+          ],
+          "sources": [
+            "BQal"
+          ]
+        },
+        {
+          "id": "H3289-fet.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לתכנן ולגזור: ה׳ על עמים, ובני אדם במזימתם",
+          "verses": [
+            "Isa.14.24",
+            "Isa.14.27",
+            "Isa.23.9",
+            "Isa.7.5",
+            "Nah.1.11"
+          ],
+          "sources": [
+            "BQal"
+          ]
+        },
+        {
+          "id": "H3289-fet.4",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להחליף דעות עם אחרים ולהגיע להחלטה",
+          "verses": [
+            "1Kgs.12.6",
+            "Isa.40.14",
+            "Ps.71.10",
+            "Ps.83.6"
+          ],
+          "sources": [
+            "BNi"
+          ]
+        },
+        {
+          "id": "H3289-fet.5",
+          "stem": "hithpael",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לזמום יחד על אדם",
+          "verses": [
+            "Ps.83.4"
+          ],
+          "sources": [
+            "BHith"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "במדבר כ״ד, י״ד: ״איעצך אשר יעשה״ — בלעם מודיע את העתיד; יש המפרשים שהציע לבלק תחבולה."
+      ],
+      "related": [
+        {
+          "strongNumber": "6098",
+          "lexiconEntryId": "jrz",
+          "relation": "אותו שורש: שם העצם"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB04066"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסרה משמעות התכנון והגזירה, הרווחת על ה׳ (״ה׳ צבאות יעץ ומי יפר״, ישעיהו י״ד, כ״ז)"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3318",
+      "lexiconEntryId": "fga",
+      "headword": "יָצָא",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "יצא",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 786,
+        "hiphil": 277,
+        "hophal": 5
+      },
+      "concise": "לעזוב מקום ולנוע החוצה; להיוולד, לצמוח ולנבוע; להשתחרר מעבדות; לעלות על שדה הקרב; לזרוח, על השמש; להתפרסם. בהפעיל: להביא החוצה, לשחרר, להפיץ דיבה, לשלם.",
+      "senses": [
+        {
+          "id": "H3318-fga.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לעזוב בית, עיר, ארץ או אדם ולנוע החוצה",
+          "verses": [
+            "Gen.8.7",
+            "Gen.27.3",
+            "Exod.13.3",
+            "Josh.2.19"
+          ],
+          "sources": [
+            "BQal1a",
+            "BQal1b",
+            "BQal2a"
+          ]
+        },
+        {
+          "id": "H3318-fga.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לעלות על שדה הקרב, למסע מלחמה",
+          "verses": [
+            "Deut.20.1",
+            "Judg.4.14",
+            "1Sam.8.20",
+            "1Sam.17.20"
+          ],
+          "sources": [
+            "BQal2c",
+            "OCC"
+          ]
+        },
+        {
+          "id": "H3318-fga.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להשתחרר מעבדות, ועל קרקע — לחזור לבעליה ביובל; ועל אישה — לעזוב את בית בעלה בגירושין",
+          "verses": [
+            "Exod.21.2",
+            "Exod.21.7",
+            "Lev.25.28",
+            "Deut.24.2"
+          ],
+          "sources": [
+            "BQal1c"
+          ]
+        },
+        {
+          "id": "H3318-fga.4",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיוולד, להיות צאצא של",
+          "verses": [
+            "Gen.25.25",
+            "Gen.35.11",
+            "Gen.46.26",
+            "Job.1.21"
+          ],
+          "sources": [
+            "BQal1h"
+          ]
+        },
+        {
+          "id": "H3318-fga.5",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לנבוע, על מים; לצמוח",
+          "verses": [
+            "Gen.2.10",
+            "Exod.17.6",
+            "1Kgs.5.13",
+            "Isa.11.1"
+          ],
+          "sources": [
+            "BQal1f",
+            "BQal1g",
+            "BQal1h"
+          ]
+        },
+        {
+          "id": "H3318-fga.6",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לזרוח, על השמש והכוכבים",
+          "verses": [
+            "Gen.19.23",
+            "Judg.5.31",
+            "Neh.4.15"
+          ],
+          "sources": [
+            "BQal1f"
+          ]
+        },
+        {
+          "id": "H3318-fga.7",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיאמר, להתפרסם, להישלח, על דיבור, ציווי או פסק",
+          "verses": [
+            "Gen.24.50",
+            "Isa.2.3",
+            "Isa.55.11",
+            "Esth.1.17"
+          ],
+          "sources": [
+            "BQal1g"
+          ]
+        },
+        {
+          "id": "H3318-fga.8",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להסתלק, לפוג: הנשמה במוות, השכרות, האומץ; ועל זמן — להסתיים",
+          "verses": [
+            "Gen.35.18",
+            "1Sam.25.37",
+            "Gen.42.28",
+            "Exod.23.16"
+          ],
+          "sources": [
+            "BQal1e",
+            "OCC"
+          ]
+        },
+        {
+          "id": "H3318-fga.9",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להינצל מצרה, להיחלץ",
+          "verses": [
+            "1Sam.14.41",
+            "Jer.11.11",
+            "Eccl.7.18"
+          ],
+          "sources": [
+            "BQal1d"
+          ]
+        },
+        {
+          "id": "H3318-fga.10",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על גבול: להימשך בכיוון מסוים; ועל גורל — לעלות בחלקו של שבט",
+          "verses": [
+            "Num.34.4",
+            "Josh.15.3",
+            "Josh.16.1"
+          ],
+          "sources": [
+            "BQal1h",
+            "BQal1f"
+          ]
+        },
+        {
+          "id": "H3318-fga.11",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להביא החוצה אדם, חי או חפץ; בפרט על ה׳ ששחרר את ישראל ממצרים",
+          "verses": [
+            "Gen.14.18",
+            "Gen.19.12",
+            "Exod.32.11",
+            "Gen.8.17",
+            "Deut.4.20"
+          ],
+          "sources": [
+            "BHi1a",
+            "BHi3",
+            "BHi4a",
+            "BHi4e",
+            "OCC"
+          ]
+        },
+        {
+          "id": "H3318-fga.12",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "לחלץ מצרה",
+          "verses": [
+            "Ps.25.17",
+            "Ps.107.28",
+            "Ps.142.8"
+          ],
+          "sources": [
+            "BHi2"
+          ]
+        },
+        {
+          "id": "H3318-fga.13",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להצמיח, להוליד",
+          "verses": [
+            "Gen.1.12",
+            "Gen.1.24",
+            "Isa.61.11"
+          ],
+          "sources": [
+            "BHi4j"
+          ]
+        },
+        {
+          "id": "H3318-fga.14",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להשמיע דברים, להפיץ דיבה או תורה",
+          "verses": [
+            "Num.13.32",
+            "Deut.22.14",
+            "Prov.10.18",
+            "Isa.42.1"
+          ],
+          "sources": [
+            "BHi4j",
+            "BHi5"
+          ]
+        },
+        {
+          "id": "H3318-fga.15",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לשלם כסף, או לגבותו",
+          "verses": [
+            "2Kgs.12.12",
+            "2Kgs.15.20"
+          ],
+          "sources": [
+            "BHi4g"
+          ]
+        },
+        {
+          "id": "H3318-fga.16",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לגרש אישה מן הבית",
+          "verses": [
+            "Ezra.10.3",
+            "Ezra.10.19"
+          ],
+          "sources": [
+            "BHi1f"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "יצא ובא",
+          "meaning": "לנהל את ענייניו; ועל מנהיג — להוביל את העם, בעיקר בקרב",
+          "refs": [
+            "Num.27.17",
+            "1Sam.18.16",
+            "Deut.31.2",
+            "1Kgs.3.7"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB04098"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסרו: זריחת השמש, לידה, עלייה לקרב והתפרסמות; ובהפעיל — הפצת דיבה, תשלום וגירושין"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3335",
+      "lexiconEntryId": "fgq",
+      "headword": "יָצַר",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "יצר",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 53,
+        "niphal": 1,
+        "hophal": 1,
+        "pual": 1
+      },
+      "concise": "לעצב צורה, כקדר המעצב חומר; ובהשאלה: לברוא, וגם לתכנן ולקבוע מראש.",
+      "senses": [
+        {
+          "id": "H3335-fgq.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לעצב חומר בידיים: קדר בטיט, אומן במתכת או בעץ",
+          "verses": [
+            "Isa.29.16",
+            "Jer.18.4",
+            "Isa.44.9",
+            "Isa.44.12",
+            "Hab.2.18"
+          ],
+          "sources": [
+            "BQal1a",
+            "BQal1b"
+          ]
+        },
+        {
+          "id": "H3335-fgq.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בצורת הבינוני כשם עצם: קדר",
+          "verses": [
+            "Jer.18.6",
+            "Ps.2.9",
+            "1Chr.4.23",
+            "2Sam.17.28",
+            "Lam.4.2"
+          ],
+          "sources": [
+            "BQal1a"
+          ]
+        },
+        {
+          "id": "H3335-fgq.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "על ה׳: לברוא את האדם, את בעלי החיים, את העולם ואת ישראל",
+          "verses": [
+            "Gen.2.7",
+            "Gen.2.19",
+            "Isa.43.1",
+            "Isa.45.18",
+            "Ps.94.9",
+            "Jer.1.5"
+          ],
+          "sources": [
+            "BQal2a"
+          ]
+        },
+        {
+          "id": "H3335-fgq.4",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "לתכנן ולקבוע מראש: ה׳ את מהלך הדברים, אדם רשע את מזימתו",
+          "verses": [
+            "Isa.22.11",
+            "Isa.37.26",
+            "Isa.46.11",
+            "Ps.94.20"
+          ],
+          "sources": [
+            "BQal2b",
+            "BQal1c"
+          ]
+        },
+        {
+          "id": "H3335-fgq.5",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיברא",
+          "verses": [
+            "Isa.43.10"
+          ],
+          "sources": [
+            "BNi"
+          ]
+        },
+        {
+          "id": "H3335-fgq.6",
+          "stem": "pual",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על ימי האדם: להיקבע מראש",
+          "verses": [
+            "Ps.139.16"
+          ],
+          "sources": [
+            "BPu"
+          ]
+        },
+        {
+          "id": "H3335-fgq.7",
+          "stem": "hophal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על כלי נשק: להיעשות, להתחשל",
+          "verses": [
+            "Isa.54.17"
+          ],
+          "sources": [
+            "BHo"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "זכריה י״א, י״ג (״השליכהו אל היוצר״): יש המפרשים אל הקדר, ויש המפרשים אל אוצר המקדש."
+      ],
+      "related": [
+        {
+          "strongNumber": "3336",
+          "lexiconEntryId": "fgo",
+          "relation": "שם העצם מאותו שורש"
+        }
+      ],
+      "homographs": [
+        "3334|fgr",
+        "3336|fgo",
+        "3337|fgp"
+      ],
+      "bdb": {
+        "records": [
+          "BDB04116"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3372",
+      "lexiconEntryId": "fhz",
+      "headword": "יָרֵא",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "ירא",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 269,
+        "niphal": 45,
+        "piel": 5
+      },
+      "concise": "לפחד ולחשוש; לכבד אדם או מקום קדוש מתוך רתיעה; לכבד את ה׳, לעבדו ולשמור את מצוותיו. בנפעל: לעורר אימה, רתיעה או השתאות; בפיעל: להפחיד.",
+      "senses": [
+        {
+          "id": "H3372-fhz.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לפחד מאדם, מסכנה או מרעה העתידה לבוא; להימנע ממעשה מתוך חשש",
+          "verses": [
+            "Gen.3.10",
+            "Gen.32.8",
+            "Exod.14.10",
+            "Gen.26.7",
+            "Deut.7.18"
+          ],
+          "sources": [
+            "BQal1a",
+            "BQal1b",
+            "BQal1c",
+            "BQal1d"
+          ]
+        },
+        {
+          "id": "H3372-fhz.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לנהוג בכבוד וברתיעה כלפי הורה, מנהיג, מקדש או שבועה",
+          "verses": [
+            "Lev.19.3",
+            "Lev.19.30",
+            "Josh.4.14",
+            "1Sam.14.26",
+            "1Kgs.3.28"
+          ],
+          "sources": [
+            "BQal2",
+            "BQal3"
+          ]
+        },
+        {
+          "id": "H3372-fhz.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לכבד את ה׳, לעבדו ולציית לו; וכן לעבוד אלוהים אחרים",
+          "verses": [
+            "Exod.1.17",
+            "Deut.6.13",
+            "1Sam.12.24",
+            "Job.1.9",
+            "2Kgs.17.35"
+          ],
+          "sources": [
+            "BQal3",
+            "BQal3b"
+          ]
+        },
+        {
+          "id": "H3372-fhz.4",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על ארץ, מדבר או עם: לעורר אימה",
+          "verses": [
+            "Deut.1.19",
+            "Deut.8.15",
+            "Isa.18.2",
+            "Hab.1.7"
+          ],
+          "sources": [
+            "BNi1"
+          ]
+        },
+        {
+          "id": "H3372-fhz.5",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על ה׳, שמו, מעשיו או מקום קדוש: לעורר רתיעה, כבוד והשתאות",
+          "verses": [
+            "Gen.28.17",
+            "Exod.15.11",
+            "Deut.7.21",
+            "Judg.13.6",
+            "Ps.66.3"
+          ],
+          "sources": [
+            "BNi2",
+            "BNi3",
+            "BNi3a",
+            "BNi3c"
+          ]
+        },
+        {
+          "id": "H3372-fhz.6",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להפחיד אדם, לאיים עליו",
+          "verses": [
+            "2Sam.14.15",
+            "Neh.6.9",
+            "Neh.6.14",
+            "2Chr.32.18"
+          ],
+          "sources": [
+            "BPi"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "נוראות",
+          "meaning": "מעשים גדולים ומופלאים, לרוב של ה׳",
+          "refs": [
+            "Deut.10.21",
+            "2Sam.7.23",
+            "Isa.64.2",
+            "Ps.145.6"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "3373",
+          "lexiconEntryId": "fia",
+          "relation": "תואר מאותו שורש"
+        },
+        {
+          "strongNumber": "3374",
+          "lexiconEntryId": "fic",
+          "relation": "שם עצם מאותו שורש"
+        },
+        {
+          "strongNumber": "1763",
+          "lexiconEntryId": "ofn",
+          "relation": "פועל מקביל במשמעו בארמית"
+        }
+      ],
+      "homographs": [
+        "3373|fia",
+        "3384|fib"
+      ],
+      "bdb": {
+        "records": [
+          "BDB04152",
+          "BDB04153"
+        ],
+        "join": "ambiguous"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "minor",
+            "what": "חסר הפיעל (״מיראים אותנו״, נחמיה ו׳, ט׳), ולא נאמר שהנפעל מביע גם כבוד ורתיעה מפני הקדוש ולא רק פחד"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3381",
+      "lexiconEntryId": "fik",
+      "headword": "יָרַד",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "ירד",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 306,
+        "hiphil": 67,
+        "hophal": 6
+      },
+      "concise": "לנוע מן הגבוה אל הנמוך: מהר לעמק, מארץ ישראל למצרים, מן השמיים או אל השאול; לזרום, לשקוע ולקרוס; לאבד מעמד. בהפעיל: להביא, להניח או להפיל מטה.",
+      "senses": [
+        {
+          "id": "H3381-fik.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לנוע ממקום גבוה לנמוך: מן ההר, אל המעיין, הגורן או שדה הקרב",
+          "verses": [
+            "Exod.19.14",
+            "Gen.24.16",
+            "Ruth.3.3",
+            "Judg.7.24",
+            "1Sam.17.8"
+          ],
+          "sources": [
+            "BQal1a",
+            "BQal1b",
+            "BQal1c",
+            "BQal1g"
+          ]
+        },
+        {
+          "id": "H3381-fik.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לצאת מארץ ישראל למצרים, או מן ההר אל ערי הפלשתים",
+          "verses": [
+            "Gen.12.10",
+            "Gen.42.3",
+            "Gen.46.3",
+            "Judg.14.1"
+          ],
+          "sources": [
+            "BQal1d"
+          ]
+        },
+        {
+          "id": "H3381-fik.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לעזוב מושב מוגבה ולעמוד על הקרקע: מעל מרכבה, חמור, מיטה, כיסא או מזבח",
+          "verses": [
+            "Judg.4.15",
+            "1Sam.25.23",
+            "Lev.9.22",
+            "Isa.47.1"
+          ],
+          "sources": [
+            "BQal1f"
+          ]
+        },
+        {
+          "id": "H3381-fik.4",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על ה׳, מלאכיו או עמוד הענן: לבוא מן השמיים אל הארץ, להתגלות, להציל או לשפוט",
+          "verses": [
+            "Gen.11.5",
+            "Gen.28.12",
+            "Exod.3.8",
+            "Exod.19.20",
+            "Num.11.25"
+          ],
+          "sources": [
+            "BQal2"
+          ]
+        },
+        {
+          "id": "H3381-fik.5",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לבוא אל השאול או אל הבור: למות",
+          "verses": [
+            "Gen.37.35",
+            "Num.16.33",
+            "Ezek.31.15",
+            "Ps.55.16"
+          ],
+          "sources": [
+            "BQal1i"
+          ]
+        },
+        {
+          "id": "H3381-fik.6",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על גשם, טל, מן, אש, נחל, דמעות או שמן: ליפול או לזרום אל מקום נמוך",
+          "verses": [
+            "Deut.9.21",
+            "Josh.3.16",
+            "Isa.55.10",
+            "2Kgs.1.10",
+            "Lam.3.48",
+            "Ps.133.2"
+          ],
+          "sources": [
+            "BQal3a",
+            "BQal3b",
+            "BQal3c",
+            "BQal3d"
+          ]
+        },
+        {
+          "id": "H3381-fik.7",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לצלול אל מעמקי המים",
+          "verses": [
+            "Exod.15.5",
+            "Jonah.2.7"
+          ],
+          "sources": [
+            "BQal1h"
+          ]
+        },
+        {
+          "id": "H3381-fik.8",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "לקרוס או ליפול: חומה, עיר, יער או לוחמים; ובהשאלה לאבד מעמד וגאווה",
+          "verses": [
+            "Deut.20.20",
+            "Deut.28.43",
+            "Isa.32.19",
+            "Zech.11.2",
+            "Hag.2.22",
+            "Ezek.30.6"
+          ],
+          "sources": [
+            "BQal1k",
+            "BQal3h"
+          ]
+        },
+        {
+          "id": "H3381-fik.9",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על קו גבול: להימשך אל אזור נמוך; ועל צל: לנוע לאורך המעלות",
+          "verses": [
+            "Num.34.11",
+            "Josh.16.3",
+            "2Kgs.20.11"
+          ],
+          "sources": [
+            "BQal3e",
+            "BQal3f"
+          ]
+        },
+        {
+          "id": "H3381-fik.10",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להוליך אדם או משא ממקום גבוה לנמוך, ובפרט למצרים",
+          "verses": [
+            "Gen.37.25",
+            "Gen.39.1",
+            "Gen.45.13",
+            "Judg.7.4",
+            "1Kgs.1.33"
+          ],
+          "sources": [
+            "BHi1a"
+          ]
+        },
+        {
+          "id": "H3381-fik.11",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להסיר ולהניח מטה: תכשיט, גווייה, פרוכת או כד; ולשלשל אדם בחבל",
+          "verses": [
+            "Exod.33.5",
+            "Josh.8.29",
+            "Num.4.5",
+            "Gen.24.18",
+            "Josh.2.15"
+          ],
+          "sources": [
+            "BHi2",
+            "BHi3"
+          ]
+        },
+        {
+          "id": "H3381-fik.12",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להזרים או להזיל: גשם, מים, דמעות או ריר",
+          "verses": [
+            "Joel.2.23",
+            "Ezek.34.26",
+            "Ps.78.16",
+            "Lam.2.18",
+            "1Sam.21.14"
+          ],
+          "sources": [
+            "BHi1b"
+          ]
+        },
+        {
+          "id": "H3381-fik.13",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "להפיל ולהכניע עם, שליט או מבצר; וגם להביא אדם אל השאול, להמיתו",
+          "verses": [
+            "2Sam.22.48",
+            "Isa.10.13",
+            "Amos.3.11",
+            "1Sam.2.6",
+            "1Kgs.2.9"
+          ],
+          "sources": [
+            "BHi1c",
+            "BHi1d"
+          ]
+        },
+        {
+          "id": "H3381-fik.14",
+          "stem": "hophal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיות מובא בכוח למצרים או אל השאול; על המשכן: להיות מפורק למסע",
+          "verses": [
+            "Gen.39.1",
+            "Isa.14.15",
+            "Num.10.17"
+          ],
+          "sources": [
+            "BHo1",
+            "BHo2"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "יורדי בור",
+          "meaning": "המתים, או מי שקרובים למוות",
+          "refs": [
+            "Ezek.26.20",
+            "Ps.28.1",
+            "Ps.88.5"
+          ]
+        },
+        {
+          "phrase": "יורדי הים",
+          "meaning": "מפליגים בספינות",
+          "refs": [
+            "Isa.42.10",
+            "Ps.107.23"
+          ]
+        },
+        {
+          "phrase": "יורד בבכי",
+          "meaning": "נמס בדמעות",
+          "refs": [
+            "Isa.15.3"
+          ]
+        }
+      ],
+      "notes": [
+        "שופטים י״א, ל״ז (״וירדתי על ההרים״): הפועל קשה, שהרי להר עולים. יש המשערים שהוא מעניין נדודים (רו״ד), ובמקרה זה הנוסח שונה."
+      ],
+      "related": [],
+      "homographs": [
+        "3382|fij"
+      ],
+      "bdb": {
+        "records": [
+          "BDB04163"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסרו ההפעיל (להביא, להניח ולהפיל), התגלות ה׳ מן השמיים, זרימת מים ודמעות וקריסת חומה או עיר"
+          },
+          {
+            "type": "unsupported",
+            "severity": "minor",
+            "what": "״להתמעט״ אינו עולה מן המקורות; בדברים כ״ח, מ״ג מדובר באובדן מעמד"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3384",
+      "lexiconEntryId": "fin",
+      "headword": "יָרָה",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "ירה",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "hiphil": 59,
+        "qal": 14,
+        "niphal": 1
+      },
+      "concise": "להשליך, ובעיקר לשלח חצים אל מטרה; גם להניח אבן יסוד ולהמטיר גשם. בהפעיל, ברוב ההיקרויות: להצביע על הדרך, להדריך וללמד.",
+      "senses": [
+        {
+          "id": "H3384-fin.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להשליך: גורל, או צבא אל הים",
+          "verses": [
+            "Josh.18.6",
+            "Exod.15.4"
+          ],
+          "sources": [
+            "BQal1"
+          ]
+        },
+        {
+          "id": "H3384-fin.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לשלח חצים; בבינוני — קשתים",
+          "verses": [
+            "1Sam.20.36",
+            "2Kgs.13.17",
+            "Ps.11.2",
+            "2Chr.35.23"
+          ],
+          "sources": [
+            "BQal3"
+          ]
+        },
+        {
+          "id": "H3384-fin.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להניח אבן יסוד או להקים מצבה",
+          "verses": [
+            "Job.38.6",
+            "Gen.31.51"
+          ],
+          "sources": [
+            "BQal2"
+          ]
+        },
+        {
+          "id": "H3384-fin.4",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיות מומת בחצים",
+          "verses": [
+            "Exod.19.13"
+          ],
+          "sources": [
+            "BNi"
+          ]
+        },
+        {
+          "id": "H3384-fin.5",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לשלח חצים; פעם אחת — להשליך אדם אל הטיט",
+          "verses": [
+            "1Sam.20.20",
+            "1Sam.31.3",
+            "2Kgs.19.32",
+            "Job.30.19"
+          ],
+          "sources": [
+            "BHi1",
+            "BHi2"
+          ]
+        },
+        {
+          "id": "H3384-fin.6",
+          "stem": "hiphil",
+          "certainty": "probable",
+          "figurative": false,
+          "text": "על ה׳ או על הגשם: להמטיר ולהרוות את הארץ",
+          "verses": [
+            "Hos.6.3",
+            "Hos.10.12"
+          ],
+          "sources": [
+            "BHi3",
+            "BQal4"
+          ]
+        },
+        {
+          "id": "H3384-fin.7",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להצביע על דבר או על דרך",
+          "verses": [
+            "Gen.46.28",
+            "Exod.15.25",
+            "Prov.6.13"
+          ],
+          "sources": [
+            "BHi4"
+          ]
+        },
+        {
+          "id": "H3384-fin.8",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "ללמד ולהדריך: אב, חכם, או ה׳ בדרכיו",
+          "verses": [
+            "Prov.4.4",
+            "Job.8.10",
+            "Exod.4.12",
+            "Ps.119.102",
+            "Isa.28.26"
+          ],
+          "sources": [
+            "BHi5a",
+            "BHi5c"
+          ]
+        },
+        {
+          "id": "H3384-fin.9",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על הכוהנים: לפסוק לעם בדיני הקודש והטהרה",
+          "verses": [
+            "Deut.33.10",
+            "Deut.17.10",
+            "Deut.24.8",
+            "Ezek.44.23",
+            "Lev.10.11"
+          ],
+          "sources": [
+            "BHi5b"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "הושע י׳, י״ב (״ויורה צדק לכם״): יש המפרשים ימטיר צדק, ויש המפרשים ילמד צדק."
+      ],
+      "related": [
+        {
+          "strongNumber": "8451",
+          "lexiconEntryId": "nqc",
+          "relation": "אותו שורש: הדרכה וחוק"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB04167"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "circular",
+            "severity": "major",
+            "what": "הפירוש השתמש בפועל עצמו (״לירות חצים״), והציג כתוספת שולית את ההדרכה והלימוד, שהם רוב ההיקרויות"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3423",
+      "lexiconEntryId": "fka",
+      "headword": "יָרַשׁ",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "ירשׁ",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 161,
+        "hiphil": 65,
+        "niphal": 4,
+        "piel": 1
+      },
+      "concise": "לכבוש ארץ או נחלה ולהתיישב בה במקום הקודמים; גם לזכות בנכסי אדם לאחר מותו; בנפעל: לרדת מנכסיו ולהיות עני; בהפעיל: לגרש ולנשל.",
+      "senses": [
+        {
+          "id": "H3423-fka.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לכבוש ארץ, עיר או נחלה ולהחזיק בהן",
+          "verses": [
+            "Gen.15.7",
+            "Num.13.30",
+            "Num.21.24",
+            "Josh.18.3"
+          ],
+          "sources": [
+            "BQal1a"
+          ]
+        },
+        {
+          "id": "H3423-fka.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לבוא במקומו של עם אחר לאחר שגורש או הושמד",
+          "verses": [
+            "Deut.2.12",
+            "Deut.2.21",
+            "Deut.9.1",
+            "Deut.12.2"
+          ],
+          "sources": [
+            "BQal1b"
+          ]
+        },
+        {
+          "id": "H3423-fka.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לזכות ברכוש אדם אחרי מותו, לבוא במקומו",
+          "verses": [
+            "Gen.15.3",
+            "Gen.15.4",
+            "2Sam.14.7",
+            "Jer.49.1"
+          ],
+          "sources": [
+            "BQal2"
+          ]
+        },
+        {
+          "id": "H3423-fka.4",
+          "stem": "qal",
+          "certainty": "disputed",
+          "figurative": false,
+          "text": "לרושש אדם, לקחת את רכושו",
+          "verses": [
+            "Judg.14.15"
+          ],
+          "sources": [
+            "BQal3"
+          ]
+        },
+        {
+          "id": "H3423-fka.5",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לרדת מנכסיו, להיות עני",
+          "verses": [
+            "Gen.45.11",
+            "Prov.20.13",
+            "Prov.23.21",
+            "Prov.30.9"
+          ],
+          "sources": [
+            "BNi"
+          ]
+        },
+        {
+          "id": "H3423-fka.6",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על חרק: להשתלט על היבול ולכלות אותו",
+          "verses": [
+            "Deut.28.42"
+          ],
+          "sources": [
+            "BPi"
+          ]
+        },
+        {
+          "id": "H3423-fka.7",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לגרש עם או תושבים מאדמתם",
+          "verses": [
+            "Judg.1.27",
+            "Judg.1.29",
+            "Josh.3.10",
+            "Josh.13.13",
+            "Ps.44.3"
+          ],
+          "sources": [
+            "BHi2a"
+          ]
+        },
+        {
+          "id": "H3423-fka.8",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לתת לאדם נחלה, להשאיר אותה לבניו; פעם אחת, על עוונות הנעורים: לזקוף אותם לחובת אדם",
+          "verses": [
+            "2Chr.20.11",
+            "Ezra.9.12",
+            "Judg.11.24",
+            "Job.13.26"
+          ],
+          "sources": [
+            "BHi1"
+          ]
+        },
+        {
+          "id": "H3423-fka.9",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לרושש, לשלול את עושרו של אדם",
+          "verses": [
+            "1Sam.2.7",
+            "Zech.9.4"
+          ],
+          "sources": [
+            "BHi3"
+          ]
+        },
+        {
+          "id": "H3423-fka.10",
+          "stem": "hiphil",
+          "certainty": "probable",
+          "figurative": false,
+          "text": "להשמיד, לכלות",
+          "verses": [
+            "Exod.15.9",
+            "Num.14.12"
+          ],
+          "sources": [
+            "BHi4"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "שופטים י״ד, ט״ו (״הלירשנו קראתם לנו״): הכוונה לנטילת הרכוש; יש הקוראים את הצורה כפיעל."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB04209"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסר הנפעל, לרדת מנכסיו (״פן תורש״, בראשית מ״ה, י״א), ולצדו ההפעיל לרושש (שמואל א׳ ב׳, ז׳), שבלעדיהם הפסוקים מובנים הפוך"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3426",
+      "lexiconEntryId": "fkd",
+      "headword": "יֵשׁ",
+      "language": "hebrew",
+      "partOfSpeech": "particle",
+      "gender": null,
+      "root": {
+        "value": "ישׂם",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "מילה המציינת קיום ונוכחות: קיים, נמצא, מצוי; גם רכוש ונכסים.",
+      "senses": [
+        {
+          "id": "H3426-fkd.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "קיים, נמצא במקום",
+          "verses": [
+            "Gen.18.24",
+            "Gen.28.16",
+            "Gen.42.1",
+            "Exod.17.7",
+            "2Kgs.5.8"
+          ],
+          "sources": [
+            "B2a",
+            "B2b"
+          ]
+        },
+        {
+          "id": "H3426-fkd.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "עם ל־: בבעלותו או ברשותו של אדם",
+          "verses": [
+            "Gen.33.9",
+            "Gen.33.11",
+            "Gen.43.7",
+            "Gen.44.20"
+          ],
+          "sources": [
+            "B2c"
+          ]
+        },
+        {
+          "id": "H3426-fkd.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "עם סיומת גוף ובינוני: אם אכן מתכוון אתה לעשות",
+          "verses": [
+            "Gen.24.42",
+            "Gen.24.49",
+            "Gen.43.4",
+            "Judg.6.36"
+          ],
+          "sources": [
+            "B2c"
+          ]
+        },
+        {
+          "id": "H3426-fkd.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "כשם עצם: רכוש, הון",
+          "verses": [
+            "Prov.8.21"
+          ],
+          "sources": [
+            "B1"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "יש לאל ידי",
+          "meaning": "בכוחי, ביכולתי",
+          "refs": [
+            "Gen.31.29"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB04223"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3427",
+      "lexiconEntryId": "fke",
+      "headword": "יָשַׁב",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "ישׁב",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 1033,
+        "hiphil": 37,
+        "niphal": 8,
+        "hophal": 2,
+        "piel": 1
+      },
+      "concise": "להניח את הגוף על כיסא או על הארץ; להישאר במקום; להתגורר, ועל ארץ — להיות מאוכלסת; למלוך או לדון. בהפעיל: לשכן במקום, ובעזרא ובנחמיה גם לשאת אישה נוכרייה.",
+      "senses": [
+        {
+          "id": "H3427-fke.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להניח את הגוף על כיסא, אבן, מיטה או קרקע",
+          "verses": [
+            "Gen.31.34",
+            "Exod.17.12",
+            "1Sam.20.25",
+            "Ruth.4.1"
+          ],
+          "sources": [
+            "BQal1a",
+            "BQal1b"
+          ]
+        },
+        {
+          "id": "H3427-fke.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "למלוך, לשפוט או לעמוד בראש, על כס או במקום המשפט; כך גם על ה׳",
+          "verses": [
+            "Exod.18.13",
+            "1Kgs.1.13",
+            "Ps.2.4",
+            "Ps.9.5"
+          ],
+          "sources": [
+            "BQal1a"
+          ]
+        },
+        {
+          "id": "H3427-fke.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להישאר במקום, להתעכב, להמתין",
+          "verses": [
+            "Gen.24.55",
+            "Gen.27.44",
+            "Gen.22.5",
+            "1Kgs.22.1"
+          ],
+          "sources": [
+            "BQal2a",
+            "BQal2b"
+          ]
+        },
+        {
+          "id": "H3427-fke.4",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להתגורר במקום בקביעות",
+          "verses": [
+            "Gen.4.16",
+            "Gen.13.12",
+            "Gen.19.29",
+            "Gen.24.37"
+          ],
+          "sources": [
+            "BQal3"
+          ]
+        },
+        {
+          "id": "H3427-fke.5",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על עיר או ארץ: להיות מאוכלסת, לעמוד על מקומה",
+          "verses": [
+            "Isa.13.20",
+            "Jer.17.6",
+            "Jer.50.13",
+            "Ezek.26.20"
+          ],
+          "sources": [
+            "BQal4"
+          ]
+        },
+        {
+          "id": "H3427-fke.6",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בלשון נקייה: לעשות צרכים מחוץ למחנה",
+          "verses": [
+            "Deut.23.14"
+          ],
+          "sources": [
+            "BQal1c"
+          ]
+        },
+        {
+          "id": "H3427-fke.7",
+          "stem": "qal",
+          "certainty": "probable",
+          "figurative": false,
+          "text": "להמתין במסתור כדי לתקוף",
+          "verses": [
+            "Judg.16.9",
+            "Ps.10.8"
+          ],
+          "sources": [
+            "S",
+            "OCC"
+          ]
+        },
+        {
+          "id": "H3427-fke.8",
+          "stem": "qal",
+          "certainty": "disputed",
+          "figurative": false,
+          "text": "על עיניים שנמשלו ליונים: להיות קבועות במקומן, כאבן במשבצת",
+          "verses": [
+            "Song.5.12"
+          ],
+          "sources": [
+            "BQal1d"
+          ]
+        },
+        {
+          "id": "H3427-fke.9",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיות מאוכלס בבני אדם",
+          "verses": [
+            "Exod.16.35",
+            "Jer.6.8",
+            "Ezek.36.10"
+          ],
+          "sources": [
+            "BNi"
+          ]
+        },
+        {
+          "id": "H3427-fke.10",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להעמיד אדם במקום כבוד או תפקיד: על כס, בראש העם",
+          "verses": [
+            "1Kgs.2.24",
+            "1Kgs.21.9",
+            "Job.36.7"
+          ],
+          "sources": [
+            "BHi1"
+          ]
+        },
+        {
+          "id": "H3427-fke.11",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לשכן אדם או עם בארץ; לאכלס ערים חרבות",
+          "verses": [
+            "Gen.47.11",
+            "Lev.23.43",
+            "2Kgs.17.6",
+            "Ezek.36.33"
+          ],
+          "sources": [
+            "BHi3a",
+            "BHi3b"
+          ]
+        },
+        {
+          "id": "H3427-fke.12",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לשאת אישה, רק על נישואים עם נוכריות",
+          "verses": [
+            "Ezra.10.2",
+            "Ezra.10.10",
+            "Neh.13.23"
+          ],
+          "sources": [
+            "BHi4",
+            "OCC"
+          ]
+        },
+        {
+          "id": "H3427-fke.13",
+          "stem": "piel",
+          "certainty": "probable",
+          "figurative": false,
+          "text": "להקים מחנה אוהלים",
+          "verses": [
+            "Ezek.25.4"
+          ],
+          "sources": [
+            "BPi"
+          ]
+        },
+        {
+          "id": "H3427-fke.14",
+          "stem": "hophal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להישאר לבד בארץ; ועל ירושלים — להתאכלס שנית",
+          "verses": [
+            "Isa.5.8",
+            "Isa.44.26"
+          ],
+          "sources": [
+            "BHo"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "יושב הכרובים",
+          "meaning": "תואר לה׳, שכיסאו מעל הכרובים",
+          "refs": [
+            "1Sam.4.4",
+            "2Sam.6.2",
+            "2Kgs.19.15"
+          ]
+        }
+      ],
+      "notes": [
+        "יחזקאל ל״ה, ט׳: בכתיב ״תישבנה״ (ישוב הערים), בקרי מן השורש שו״ב (חזרתן לקדמותן)."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB04224"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסרו ההפעיל (לשכן; ובעזרא ובנחמיה לשאת אישה נוכרייה) והשימוש על ארץ או עיר מאוכלסת"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3444",
+      "lexiconEntryId": "fkv",
+      "headword": "יְשׁוּעָה",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "root": {
+        "value": "ישׁע",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "הצלה וחילוץ מצרה, עזרה וניצחון, בייחוד הצלה הבאה מן האל; גם שלום ורווחה.",
+      "senses": [
+        {
+          "id": "H3444-fkv.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "הצלה מצרה ומאויבים, בייחוד מידי ה׳",
+          "verses": [
+            "Gen.49.18",
+            "Isa.52.7",
+            "Jonah.2.10",
+            "Ps.3.3"
+          ],
+          "sources": [
+            "B3"
+          ]
+        },
+        {
+          "id": "H3444-fkv.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "ניצחון במלחמה",
+          "verses": [
+            "1Sam.14.45",
+            "Exod.15.2",
+            "Ps.18.51",
+            "2Chr.20.17"
+          ],
+          "sources": [
+            "B4"
+          ]
+        },
+        {
+          "id": "H3444-fkv.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מצב של שלום ורווחה",
+          "verses": [
+            "Job.30.15"
+          ],
+          "sources": [
+            "B1"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "3467",
+          "lexiconEntryId": "flu",
+          "relation": "אותו שורש: הפועל"
+        },
+        {
+          "strongNumber": "3468",
+          "lexiconEntryId": "flt",
+          "relation": "אותו שורש: שם עצם קרוב במשמעותו"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB04266"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "3467",
+      "lexiconEntryId": "flu",
+      "headword": "יָשַׁע",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "ישׁע",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "hiphil": 184,
+        "niphal": 21
+      },
+      "concise": "להציל ולחלץ מצרה, לתת עזרה וניצחון; בנפעל: להינצל ולנצח בקרב.",
+      "senses": [
+        {
+          "id": "H3467-flu.1",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לחלץ אדם או עם מאויב, מצרה או מעוול; לבוא לעזרתו",
+          "verses": [
+            "Exod.2.17",
+            "Exod.14.30",
+            "Judg.3.9",
+            "1Sam.23.5",
+            "Ps.34.7"
+          ],
+          "sources": [
+            "BHi1",
+            "BHi1a",
+            "BHi1b"
+          ]
+        },
+        {
+          "id": "H3467-flu.2",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לתת ניצחון, או לנצח בכוח עצמו",
+          "verses": [
+            "Judg.7.2",
+            "1Sam.14.6",
+            "1Chr.18.6",
+            "Ps.98.1",
+            "Isa.59.16"
+          ],
+          "sources": [
+            "BHi3a",
+            "BHi3b"
+          ]
+        },
+        {
+          "id": "H3467-flu.3",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לטהר מחטא ומטומאה",
+          "verses": [
+            "Ezek.36.29",
+            "Ezek.37.23"
+          ],
+          "sources": [
+            "BHi2"
+          ]
+        },
+        {
+          "id": "H3467-flu.4",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיחלץ מצרה, לזכות לעזרת ה׳",
+          "verses": [
+            "Num.10.9",
+            "Isa.45.22",
+            "Jer.8.20",
+            "Ps.80.4",
+            "Prov.28.18"
+          ],
+          "sources": [
+            "BNi1"
+          ]
+        },
+        {
+          "id": "H3467-flu.5",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לצאת מן הקרב כשיד ה׳ או כוחו עמו, לנצח",
+          "verses": [
+            "Deut.33.29",
+            "Ps.33.16",
+            "Zech.9.9"
+          ],
+          "sources": [
+            "BNi2"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "הושיעה ידו לו",
+          "meaning": "השיג את מבוקשו בכוחו שלו, או עשה דין לעצמו",
+          "refs": [
+            "Judg.7.2",
+            "1Sam.25.26",
+            "1Sam.25.33",
+            "Job.40.14"
+          ]
+        },
+        {
+          "phrase": "הושיעה המלך",
+          "meaning": "קריאת עזרה של נתין אל המלך כשופט",
+          "refs": [
+            "2Sam.14.4",
+            "2Kgs.6.26"
+          ]
+        }
+      ],
+      "notes": [
+        "זכריה ט׳, ט׳: ״צדיק ונושע״ — מי שה׳ נתן לו ניצחון; יש מפרשים שהכוונה למי שמביא עזרה לאחרים."
+      ],
+      "related": [
+        {
+          "strongNumber": "3468",
+          "lexiconEntryId": "flt",
+          "relation": "שם עצם מאותו שורש"
+        }
+      ],
+      "homographs": [
+        "3468|flt"
+      ],
+      "bdb": {
+        "records": [
+          "BDB04264"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": null,
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    }
+  ]
+}

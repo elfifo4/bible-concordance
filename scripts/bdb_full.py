@@ -230,7 +230,18 @@ def bdb_xml_opening(sources, lex_id):
 
 # Read by hand on 2026-12-28: BDB files these under another headword, so no automatic key finds them.
 OVERRIDES = {"3240|fcw": ["BDB06150"],                          # יָנַח: BDB treats הִנִּיחַ under נוּחַ, Hiph. B
-             "3187|faq": ["BDB:יַ֫חַשׂ", "BDB:יחשׂ"], "4394|gyw": ["BDB:מִלּוּא"], "599|axw": ["BDB:אָנֵף"]}
+             "3187|faq": ["BDB:יַ֫חַשׂ", "BDB:יחשׂ"], "4394|gyw": ["BDB:מִלּוּא"], "599|axw": ["BDB:אָנֵף"],
+             # the homonym that the Strong number of the record points at is a name (or the reverse)
+             "203|aio": ["BDB:אוֹן²"], "420|ard": ["BDB:אֶלְדָּעָה"], "869|bim": ["BDB00974"], "1282|bzb": ["BDB01466"],
+             "1293|bzm": ["BDB:בִּרָכָה"], "1300|bzs": ["BDB01492"], "1449|cga": ["BDB:גְּדֵרָה²"], "4088|gmo": ["BDB:מַדְמנָה"],
+             "6388|kes": ["BDB:פֶּ֫לג"], "6569|kmb": ["BDB:פֶּ֫רֶש"], "7161|lne": ["BDB:קַרְנַ֫יִם"], "7529|mcz": ["BDB:רצף"],
+             # the headword itself is a record of its own; the join had gone to a neighbour of the same root
+             "2416|dub": ["BDB:חַיִּים"], "738|bdk": ["BDB:אַרְיֵה"], "741|bbm": ["BDB:אֲרִאֵיל"], "1266|byl": ["BDB:בְּרוֹת"],
+             "640|azi": ["BDB:אָפַד"], "1664|cpe": ["BDB:גִּתָּ֑יִם"], "1858|cwk": ["BDB:דַּר²"], "1888|ogm": ["BDBA0230"],
+             "1933|czm": ["BDB:הָוָא"], "371|apd": ["BDB:אִין"], "2678|efc": ["BDB:חֵ֫צִי"], "2712|egs": ["BDB:חֻקֹֿק"],
+             "1754|fpb": ["BDB:כַּדּוּר"], "3733|fxu": ["BDB:כָּר"], "1688|gcu": ["BDB:לִדְבִר"], "227|gih": ["BDB:מֵאָז"],
+             "4257|gtp": ["BDB:מַחֲלַת"], "4365|gxv": ["BDB04550"], "4880|hsl": ["BDB:מִשּׁוֹט"], "6595|kno": ["BDB:פָּתוֹת²"],
+             "7754|mms": ["BDB09637"], "7933|mud": ["BDB:שֵׁ֫כֶן"], "4135|haz": ["BDB05471"]}
 
 def cmd_map(args):
     from scripts.concordance import Sources, entry_pos
@@ -253,10 +264,10 @@ def cmd_map(args):
     for letter in LETTERS:
         for e in read_json(letter_path(letter))["entries"]:
             key = f"{e['strongNumber']}|{e['lexiconEntryId']}"
-            if key in frozen and previous.get(key, {}).get("rids"):
-                out[key] = previous[key]; stats["kept"] += 1; continue
             if key in OVERRIDES and all(r in recs for r in OVERRIDES[key]):
                 out[key] = {"rids": OVERRIDES[key], "join": "manual"}; stats["manual"] += 1; continue
+            if key in frozen and previous.get(key, {}).get("rids"):
+                out[key] = previous[key]; stats["kept"] += 1; continue
             arc = entry_pos(e).startswith("A:")
             lang = "arc" if arc else "he"
             li = index.get(e["lexiconEntryId"], {})

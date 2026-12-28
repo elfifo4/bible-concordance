@@ -38,6 +38,8 @@ Sub-commands
   export-app      data/alphabet -> build/app/{entries.json,occurrences.bin}, the small
                   offline files the "הראשון בחידון" app ships, in the app text's own
                   coordinates (see docs/APP_EXPORT.md)
+  export-app-lexicon  data/lexicon/json -> build/app/lexicon.json, the extended entries
+                  for a future app version; not published, app/v1 is not touched
   publish-app     export-app, then app/v1/{entries.json,manifest.json} with the next
                   dataVersion: what the app downloads to update its definitions
                   without a release (pages.yml serves it)
@@ -1325,14 +1327,34 @@ def site_excerpts(e):
         out["bdb"] = {"entryId": oe["bdb"].get("entryId", ""), "text": xml_plain(oe["bdb"].get("entryBodyXml", ""))}
     return out
 
-def build_site(alphabet_dir, out_dir):
+SITE_LEXICON_FIELDS = ("language", "partOfSpeech", "gender", "root", "stems", "senses", "phrases", "notes")
+
+def site_lexicon(lexicon_dir, letter, headwords):
+    """The extended entries of one letter (data/lexicon/json, docs/LEXICON_FORMAT.md) for the shards; {} when not built."""
+    path = Path(lexicon_dir) / f"{letter}.json" if lexicon_dir else None
+    if not path or not path.exists():
+        return {}
+    out = {}
+    for x in read_json(path)["entries"]:
+        row = {k: x[k] for k in SITE_LEXICON_FIELDS if x.get(k)}
+        row["related"] = [dict(r, headword=headwords.get((r["strongNumber"], r["lexiconEntryId"]), "")) for r in x["related"]]
+        out[(x["strongNumber"], x["lexiconEntryId"])] = row
+    return out
+
+def build_site(alphabet_dir, out_dir, lexicon_dir=None):
     out_dir = Path(out_dir)
     totals = Counter()
+    headwords = {}
+    if lexicon_dir:
+        for letter in LETTERS:
+            headwords.update({(e["strongNumber"], e["lexiconEntryId"]): e["headword"]
+                              for e in read_json(Path(alphabet_dir) / f"{letter}.json")["entries"]})
     for letter in LETTERS:
         d = read_json(Path(alphabet_dir) / f"{letter}.json")
         ldir = out_dir / letter
         ldir.mkdir(parents=True, exist_ok=True)
         wanted = set()
+        lexicon = site_lexicon(lexicon_dir, letter, headwords)
         index = {k: d[k] for k in SITE_LETTER_FIELDS if k in d}
         index["entries"] = []
         for e in d["entries"]:
@@ -1348,6 +1370,10 @@ def build_site(alphabet_dir, out_dir):
                      "occurrences": e.get("occurrences") or [], "excerpts": site_excerpts(e)}
             if e.get("qereVariants"):
                 shard["qereVariants"] = e["qereVariants"]
+            extended = lexicon.get((e["strongNumber"], e["lexiconEntryId"]))
+            if extended:
+                shard["lexicon"] = extended
+                totals["extended"] += 1
             wanted.add(row["shard"])
             totals["shardBytes"] += len(write_compact(ldir / row["shard"], shard))
         totals["indexBytes"] += len(write_compact(ldir / "index.json", index))
@@ -1366,9 +1392,9 @@ def write_compact(path, obj):
     return text.encode("utf-8")
 
 def cmd_build_site(args):
-    t = build_site(ROOT / "data" / "alphabet", args.out)
+    t = build_site(ROOT / "data" / "alphabet", args.out, ROOT / "data" / "lexicon" / "json")
     log(f"{args.out}: 22 letter indexes ({t['indexBytes'] / 1e6:.2f} MB, largest {t['maxIndexBytes'] / 1e3:.0f} KB), "
-        f"{t['entries']} entry shards ({t['shardBytes'] / 1e6:.2f} MB)")
+        f"{t['entries']} entry shards ({t['shardBytes'] / 1e6:.2f} MB), {t['extended']} with an extended entry")
 
 # ----------------------------------------------------------- app export
 DEFAULT_APP_TEXT = Path.home() / "AndroidStudioProjects/BibleContestMultiPlatformApp/shared/src/commonMain/moko-resources/assets/allChapters"
@@ -1382,6 +1408,15 @@ def cmd_export_app(args):
         f"({s['unplaced']} not in the app text, {s['joinedSameEntry']} joined into one app word)")
     for name, f in s["files"].items():
         log(f"  {name}: {f['bytes'] / 1e6:.2f} MB ({f['gzipBytes'] / 1e6:.2f} MB gzip)")
+
+def cmd_export_app_lexicon(args):
+    """The extended entries for a future app version: build/app/lexicon.json. Never touches app/v1."""
+    p = paths(args.build)
+    if not p["tokens"].exists():
+        log(f"missing {p['tokens']}; run fetch-sources and import first"); return 2
+    s = app_export.export_lexicon(ROOT / "data" / "lexicon" / "json", ROOT / "data" / "alphabet", p["tokens"], args.app_text, args.out)
+    log(f"{args.out}/lexicon.json: {s['entries']} entries, {s['senses']} senses, {s['bytes'] / 1e6:.2f} MB "
+        f"({s['gzipBytes'] / 1e6:.2f} MB gzip); {s['unplacedVerses']} cited verses are not in the app's text")
 
 def cmd_publish_app(args):
     """export-app, then put entries.json under app/v1/ with the next dataVersion (see docs/APP_EXPORT.md)."""
@@ -1458,6 +1493,10 @@ def main(argv=None):
     s.add_argument("--out", default=str(ROOT / "build" / "app"), help="output directory")
     s.add_argument("--app-text", default=str(DEFAULT_APP_TEXT), help="the app's allChapters directory")
     s.set_defaults(fn=cmd_export_app)
+    s = sub.add_parser("export-app-lexicon", help="write lexicon.json (the extended entries) for a future app version")
+    s.add_argument("--out", default=str(ROOT / "build" / "app"), help="output directory")
+    s.add_argument("--app-text", default=str(DEFAULT_APP_TEXT), help="the app's allChapters directory")
+    s.set_defaults(fn=cmd_export_app_lexicon)
     s = sub.add_parser("publish-app", help="export-app, then app/v1/{entries,manifest}.json with the next dataVersion")
     s.add_argument("--out", default=str(ROOT / "build" / "app"), help="export directory")
     s.add_argument("--app-text", default=str(DEFAULT_APP_TEXT), help="the app's allChapters directory")

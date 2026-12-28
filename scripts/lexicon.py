@@ -715,7 +715,7 @@ def cmd_apply(args):
             cited = list(dict.fromkeys(c for s in b["senses"] for c in s["sources"]))
             mark_ai_decided(e, {"decision": "edit", "by": BY, "at": WHEN, "requestedBy": "project owner", "round": 2,
                                 "sources": "BDB 1906 full text, Strong, occurrences: " + " ".join(cited[:12]),
-                                "note": "; ".join(w["what"] for w in b["findings"])[:400] or "lexicon review, round 2"})
+                                "replaced": "; ".join(w["what"] for w in b["findings"])[:400] or "wording"})
             update_draft_line(ROOT / "data" / "drafts" / f"{letter}.txt", (e["strongNumber"], e["lexiconEntryId"]), b["gloss"])
             total["edited"] += 1
         assert json.dumps([e["occurrences"] for e in d["entries"]], ensure_ascii=False) == before
