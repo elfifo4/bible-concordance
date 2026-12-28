@@ -796,7 +796,9 @@ def repeats_headword(gloss, headword):
     for word in re.findall(r"[֐-׿]+", gloss):
         w = norm_cons(word)
         cands = {w}
-        while len(w) > len(head) and w[0] in PREFIXES:
+        # A two-letter headword is hidden inside unrelated words (ים in מים, שמים, מלכים): strip fewer letters for it.
+        prefixes = PREFIXES if len(head) > 2 else "והבכל"
+        while len(w) > len(head) and w[0] in prefixes:
             w = w[1:]
             cands.add(w)
         if head in cands:

@@ -533,6 +533,82 @@ def cmd_collect2(args):
     print(f"second review: ok {n_ok}, fixed {n_fix}; refused {len(refused)}")
     for r in refused[:args.max]: print("  " + r)
 
+def cmd_dossier2(args):
+    """Second-review batches: every entry whose gloss or verdict changed, plus a fixed sample of the 'ok' ones."""
+    import hashlib
+    ctx, ledger = context(), load_ledger(); blocks, _ = load_lexicon_source()
+    out, mf = BUILD / "batches2", BUILD / "batches2.json"
+    out.mkdir(parents=True, exist_ok=True)
+    manifest = read_json(mf) if mf.exists() else {}
+    taken = {k for ks in manifest.values() for k in ks}
+    def sampled(k): return int(hashlib.sha1(k.encode()).hexdigest()[:8], 16) % 100 < args.sample
+    todo = [k for k in ctx["index"] if k in blocks and k not in taken and not ledger[k]["second"]
+            and (blocks[k]["verdict"] != "ok" or sampled(k))]
+    todo.sort(key=lambda k: (tier(k, ctx["index"][k], ctx["shared"]), -ctx["index"][k]["count"]))
+    i = 1 + max([int(b.split("-")[1]) for b in manifest] or [0]); batch, size, first = [], 0, i
+    def flush():
+        nonlocal batch, size, i
+        if batch:
+            (out / f"second-{i:03d}.txt").write_text("\n\n".join(t for _, t in batch) + "\n", encoding="utf-8")
+            manifest[f"second-{i:03d}"] = [k for k, _ in batch]; batch, size, i = [], 0, i + 1
+    for k in todo:
+        x = ctx["index"][k]
+        d = dossier(k, dict(x, gloss=ledger[k]["old"]), ctx)
+        d = d.replace("\nG: ", "\nOLD: ", 1)
+        if len(d) > args.cap: d = d[:args.cap] + f"\n[cut; the rest: python3 scripts/lexicon.py bdb \"{k}\"]"
+        t = d + "\n--- entry under review ---\n" + render_block(k, blocks[k])
+        if batch and (len(batch) >= 60 or size + len(t) > 50000): flush()
+        batch.append((k, t)); size += len(t)
+    flush(); write_json_if_changed(mf, manifest)
+    print(f"{len(todo)} entries, batches {first:03d}-{i - 1:03d}")
+
+def cmd_report(args):
+    from datetime import datetime
+    ctx = build_context(); index, ledger = ctx["index"], ctx["ledger"]; blocks, _ = load_lexicon_source()
+    T = lambda rows: "\n".join("| " + " | ".join(str(c) for c in r) + " |" for r in [rows[0], ["---"] * len(rows[0])] + rows[1:])
+    names = {"1-frequent": "שכיחות מאוד (300+)", "2-common": "נפוצות (60–299)", "3-verbs": "פעלים בכמה בניינים", "4-homographs": "הומוגרפים",
+             "5-regular": "רגילות", "6-names": "שמות", "7-aramaic": "ארמית", "8-rare": "נדירות ויחידאיות"}
+    groups = defaultdict(list)
+    for k, x in index.items(): groups[tier(k, x, ctx["shared"])].append(k)
+    changed = [k for k in blocks if blocks[k]["gloss"] and blocks[k]["gloss"] != ledger.get(k, {}).get("old")]
+    done = lambda ks: [k for k in ks if k in blocks]
+    n_s = lambda ks: sum(len(blocks[k]["senses"]) for k in ks)
+    rows = [["קבוצה", "ערכים", "נבדקו", "פירוש תמציתי שונה", "משמעות לא ידועה", "משמעויות מתועדות", "נבדקו שוב", "תוקנו בבדיקה השנייה"]]
+    for g in sorted(groups):
+        ks = done(groups[g])
+        rows.append([names[g], len(groups[g]), len(ks), sum(k in set(changed) for k in ks), sum(blocks[k]["verdict"] == "uncertain" for k in ks), n_s(ks),
+                     sum(bool(ledger[k]["second"]) for k in ks), sum(ledger[k]["second"] == "fixed" for k in ks)])
+    rows.append(["**סך הכול**"] + [f"**{sum(r[i] for r in rows[1:]):,}**" for i in range(1, 8)])
+    kinds = {"wrong": "שגוי", "missing-sense": "חסרה משמעות", "vague": "מעורפל או כללי מדי", "circular": "מעגלי", "modern": "משמעות מודרנית",
+             "unsupported": "טענה בלי מקור", "missing-doubt": "ספק שלא צוין", "unclear": "לא ברור לקורא", "grammar": "דקדוק", "other": "אחר"}
+    f = Counter((w["type"], w["severity"]) for b in blocks.values() for w in b["findings"])
+    ftab = [["סוג הליקוי", "קריטי", "מהותי", "קל", "סך הכול"]] + [[he] + [f[(t, s)] for s in SEVERITIES] + [sum(f[(t, s)] for s in SEVERITIES)] for t, he in kinds.items()]
+    ftab.append(["**סך הכול**"] + [f"**{sum(r[i] for r in ftab[1:])}**" for i in range(1, 5)])
+    crit = sorted((k for k in changed if any(w["severity"] == "critical" for w in blocks[k]["findings"])), key=lambda k: -index[k]["count"])
+    ex = [["ערך", "היקרויות", "לפני", "אחרי", "מה היה פגום"]] + [[index[k]["headword"], index[k]["count"], ledger[k]["old"], blocks[k]["gloss"],
+          "; ".join(w["what"] for w in blocks[k]["findings"])[:260]] for k in crit[:args.examples]]
+    dis = Counter(CERTAINTY[s["flags"][0]] for b in blocks.values() for s in b["senses"])
+    text = f"""# התקדמות הביקורת המילונית (סבב 2)
+
+נוצר על ידי `python3 scripts/lexicon.py report` ({datetime.now():%d.%m.%Y %H:%M}). אין לערוך ידנית.
+
+> כל המספרים כאן מתארים ביקורת של Claude (AI). אף עורך אנושי לא בדק ערכים, אף ערך אינו `editoriallyApproved`, ואין כאן מדידת דיוק אנושית.
+
+{T(rows)}
+
+ודאות המשמעויות: בטוחה {dis['certain']:,}, סבירה {dis['probable']:,}, שנויה במחלוקת {dis['disputed']:,}. צירופים: {sum(len(b['phrases']) for b in blocks.values()):,}. הערות על ספק או מחלוקת: {sum(len(b['notes']) for b in blocks.values()):,}.
+
+## ליקויים שנמצאו בפירושים הקודמים
+{T(ftab)}
+
+## דוגמאות: תיקונים קריטיים, מהשכיח לנדיר
+{T(ex)}
+
+הרשימה המלאה: `reviews/lexicon-2/ledger.tsv` (כל ערך, הפירוש הקודם וההכרעות) ושורות `W|` ב-`data/lexicon/<אות>.txt`.
+"""
+    write_text_if_changed(ROOT / "docs" / "LEXICON_PROGRESS.md", text)
+    print("\n".join(" ".join(str(c) for c in r) for r in rows)); print(f"critical {len(crit)}, changed glosses {len(changed)}")
+
 ISSUE_POS = {"N": "noun", "V": "verb", "A": "adjective", "R": "preposition", "D": "adverb", "C": "conjunction", "P": "pronoun",
              "T": "particle", "S": "suffix"}
 
@@ -685,6 +761,9 @@ def main(argv=None):
     for name, fn in (("collect", cmd_collect), ("check2", cmd_check2), ("collect2", cmd_collect2)):
         c = sub.add_parser(name); c.add_argument("files", nargs="+"); c.add_argument("--max", type=int, default=25)
         c.add_argument("--replace", action="store_true"); c.set_defaults(fn=fn)
+    c = sub.add_parser("dossier2"); c.add_argument("--sample", type=int, default=12, help="percent of the ok entries"); c.add_argument("--cap", type=int, default=5200)
+    c.set_defaults(fn=cmd_dossier2)
+    c = sub.add_parser("report"); c.add_argument("--examples", type=int, default=25); c.set_defaults(fn=cmd_report)
     sub.add_parser("build").set_defaults(fn=cmd_build)
     sub.add_parser("apply").set_defaults(fn=cmd_apply)
     c = sub.add_parser("bdb"); c.add_argument("key"); c.set_defaults(fn=cmd_bdb)
