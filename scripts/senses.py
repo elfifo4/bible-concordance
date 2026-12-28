@@ -75,8 +75,17 @@ def kappa(pairs):
     pe = sum(ca[c] * cb[c] for c in ca) / n / n
     return (po - pe) / (1 - pe) if pe < 1 else 1.0
 
+def third_reader():
+    """{(key, line): senses} where the blind reader called the agreed sense only defensible (P) or wrong (N)."""
+    out = {}
+    for f in sorted(WORK.glob("judge*.out.txt")):
+        for l in f.read_text(encoding="utf-8").splitlines():
+            p = l.split("|")
+            if len(p) >= 5 and p[3] in "PN": out["|".join(p[:2]), int(p[2])] = (p[3], p[4])
+    return out
+
 def cmd_score(args):
-    index = lexicon.load_index(); blocks, _ = lexicon.load_lexicon_source(); rows, bad = [], 0
+    index = lexicon.load_index(); blocks, _ = lexicon.load_lexicon_source(); rows, bad, third = [], 0, third_reader()
     for key in args.keys:
         b, occ = blocks[key], occurrences(key, index)
         valid = {s["n"] for s in b["senses"]}; stem_of_sense = {s["n"]: s["stem"] for s in b["senses"]}
@@ -90,9 +99,13 @@ def cmd_score(args):
             (sa, ca), (sb, cb) = A[i], B[i]
             agreed = sa == sb and sa
             conf = "high" if agreed and ca == cb == "h" else "medium" if agreed and "l" not in (ca, cb) else "low" if agreed else ""
+            verdict, better = third.get((key, i), ("", ""))
+            if agreed and verdict == "N": agreed = conf = ""
+            elif agreed and verdict: conf = "low"
+            note = "" if agreed else f"A:{','.join(map(str, sorted(sa))) or '?'} B:{','.join(map(str, sorted(sb))) or '?'}"
+            if verdict: note = f"{note} C:{better}".strip()
             if agreed: resolved += 1; multi += len(sa) > 1
-            lines.append("\t".join([tok, v, ",".join(lexicon.sense_id(key, n) for n in sorted(sa)) if agreed else "", conf or "unresolved",
-                                    "" if agreed else f"A:{','.join(map(str, sorted(sa))) or '?'} B:{','.join(map(str, sorted(sb))) or '?'}"]))
+            lines.append("\t".join([tok, v, ",".join(lexicon.sense_id(key, n) for n in sorted(sa)) if agreed else "", conf or "unresolved", note]))
             g = gold.get(v)
             if g and per_verse[v] == 1 and all(stem_of_sense[n] in (None, stem) for n in g):   # one occurrence in the verse: the list speaks of it
                 for s in (sa, sb): single += 1; single_hit += bool(s & g)
@@ -115,7 +128,7 @@ def cmd_judge(args):
         ok = [i for i, r in enumerate(rows, 1) if r[2]]; pick = random.Random(f"{args.name} {key}").sample(ok, min(args.n, len(ok)))
         out += ["", f"## {key} {index[key]['headword']}"] + [l for l in sheet if l.startswith("S")] + [""]
         out += [f"{key}|{lines[i]} => " + ",".join("S" + x.rsplit(".", 1)[1] for x in rows[i - 1][2].split(",")) for i in pick]
-    (WORK / f"{args.name}.txt").write_text("\n".join(out) + "\n", encoding="utf-8"); print(sum(" => " in l for l in out), "assignments")
+    (WORK / f"{args.name}.txt").write_text("\n".join(out) + "\n", encoding="utf-8"); print(sum(" => S" in l for l in out), "assignments")
 
 def cmd_judged(args):
     got = defaultdict(Counter)
