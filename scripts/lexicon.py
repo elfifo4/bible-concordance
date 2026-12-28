@@ -568,7 +568,8 @@ def cmd_dossier2(args):
     def sampled(k): return int(hashlib.sha1(k.encode()).hexdigest()[:8], 16) % 100 < args.sample
     todo = [k for k in ctx["index"] if k in blocks and k not in taken and not ledger[k]["second"]
             and (blocks[k]["verdict"] != "ok" or sampled(k) or k in rejoined or flags(k, blocks[k], ctx["index"][k], ledger[k]["old"]))]
-    if args.flagged: todo = [k for k in ctx["index"] if ledger[k]["second"] and flags(k, blocks[k], ctx["index"][k], ledger[k]["old"])]
+    if args.flagged: todo = [k for k in ctx["index"] if ledger[k]["second"]      # a stem without a line was settled in the second review
+                               and any(not f.startswith("stems ") for f in flags(k, blocks[k], ctx["index"][k], ledger[k]["old"]))]
     if args.tiers: todo = [k for k in todo if tier(k, ctx["index"][k], ctx["shared"])[0] in args.tiers]
     todo.sort(key=lambda k: (tier(k, ctx["index"][k], ctx["shared"]), -ctx["index"][k]["count"]))
     i = 1 + max([int(b.split("-")[1]) for b in manifest] or [0]); batch, size, first = [], 0, i
