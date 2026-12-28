@@ -242,7 +242,15 @@ OVERRIDES = {"3240|fcw": ["BDB06150"],                          # יָנַח: BD
              "1754|fpb": ["BDB:כַּדּוּר"], "3733|fxu": ["BDB:כָּר"], "1688|gcu": ["BDB:לִדְבִר"], "227|gih": ["BDB:מֵאָז"],
              "4257|gtp": ["BDB:מַחֲלַת"], "4365|gxv": ["BDB04550"], "4880|hsl": ["BDB:מִשּׁוֹט"], "6595|kno": ["BDB:פָּתוֹת²"],
              "7754|mms": ["BDB09637"], "7933|mud": ["BDB:שֵׁ֫כֶן"], "4135|haz": ["BDB05471"],
-             "4808|hpp": ["BDB09314", "BDB09315"], "2560|eaf": ["BDB:חמר²"], "7786|moi": ["BDB09826", "BDB09645"]}
+             "4808|hpp": ["BDB09314", "BDB09315"], "2560|eaf": ["BDB:חמר²"], "7786|moi": ["BDB09826", "BDB09645"],
+             # none of the cited verses is ours; [] = BDB has no record for this word, only for a homonym
+             "541|avt": ["BDB:יָמַן"], "726|bcu": ["BDB00849"], "1274|byu": ["BDB01443", "BDB:בִּרְיָה"],
+             "3249|fdf": ["BDB:סִרָה"], "3571|fql": ["BDB:כּוּשָׁי"], "3889|gen": ["BDB04930"], "4146|gox": ["BDB:מוֹסָד"],
+             "4593|hgs": ["BDB:מָרַט"], "5683|jai": ["BDB06950"], "5887|jjc": ["BDB06427"], "6331|kcg": ["BDB08112"],
+             "6288|kck": ["BDB07772"], "6679|kra": ["BDB08288"], "8009|mxc": ["BDB:שַׂלמוֹן"], "8284|nja": ["BDB10080"],
+             "8565|nuk": ["BDB10915", "BDB10914"], "8599|nvx": ["BDB06427"], "6827|kyi": ["BDB08514"],
+             "7465|mak": ["BDB09469"], "4077|oob": ["BDB Aramaic:מדיא"], "169|agw": [], "1180|bve": [], "1222|bwo": [],
+             "1070|bqt": [], "6159|jut": []}
 
 # Records that BDB files under one noun or name although our entry is another part of speech, and it still cites its verses.
 KEEP_JOIN = {"8076|mzv", "5917|jkn", "2661|eeg", "7955|paf"}

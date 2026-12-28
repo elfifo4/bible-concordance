@@ -533,6 +533,17 @@ def cmd_collect2(args):
     print(f"second review: ok {n_ok}, fixed {n_fix}; refused {len(refused)}")
     for r in refused[:args.max]: print("  " + r)
 
+def flags(k, block, x, old):
+    """Mechanical signs of a defect that a reviewer must settle: a stem without a sense, a source's name inside the gloss, a misleading stem name."""
+    out, gloss = [], block["gloss"] or old
+    have = {s["stem"] for s in block["senses"]}
+    if x["stems"] and not have & {None, "", "-"}:
+        miss = {st: n for st, n in x["stems"].items() if st not in have}
+        if miss: out.append("stems with occurrences and no sense line: " + ", ".join(f"{st} {n}" for st, n in miss.items())
+                             + " (a passive or reflexive that follows wholly from a listed sense may stay without a line)")
+    if re.search(r"Strong|BDB|סטרונג", gloss): out.append("the concise gloss names a dictionary (Strong/BDB); app readers do not know it: say what is doubtful in plain Hebrew, the source goes to S/N")
+    return out
+
 def cmd_dossier2(args):
     """Second-review batches: every entry whose gloss or verdict changed, plus a fixed sample of the 'ok' ones."""
     import hashlib
@@ -544,7 +555,7 @@ def cmd_dossier2(args):
     rf = BUILD / "rejoined.json"; rejoined = set(read_json(rf)) if rf.exists() else set()   # BDB join corrected after round one
     def sampled(k): return int(hashlib.sha1(k.encode()).hexdigest()[:8], 16) % 100 < args.sample
     todo = [k for k in ctx["index"] if k in blocks and k not in taken and not ledger[k]["second"]
-            and (blocks[k]["verdict"] != "ok" or sampled(k) or k in rejoined)]
+            and (blocks[k]["verdict"] != "ok" or sampled(k) or k in rejoined or flags(k, blocks[k], ctx["index"][k], ledger[k]["old"]))]
     todo.sort(key=lambda k: (tier(k, ctx["index"][k], ctx["shared"]), -ctx["index"][k]["count"]))
     i = 1 + max([int(b.split("-")[1]) for b in manifest] or [0]); batch, size, first = [], 0, i
     def flush():
@@ -557,7 +568,8 @@ def cmd_dossier2(args):
         d = dossier(k, dict(x, gloss=ledger[k]["old"]), ctx)
         d = d.replace("\nG: ", "\nOLD: ", 1)
         if len(d) > args.cap: d = d[:args.cap] + f"\n[cut; the rest: python3 scripts/lexicon.py bdb \"{k}\"]"
-        t = d + "\n--- entry under review ---\n" + render_block(k, blocks[k])
+        fl = flags(k, blocks[k], x, ledger[k]["old"])
+        t = d + "\n--- entry under review ---\n" + "".join(f"FLAG: {f}\n" for f in fl) + render_block(k, blocks[k])
         if batch and (len(batch) >= 60 or size + len(t) > 50000): flush()
         batch.append((k, t)); size += len(t)
     flush(); write_json_if_changed(mf, manifest)
@@ -752,6 +764,23 @@ def cmd_verse(args):
     for r in args.refs:
         print(f"{r}: {v.get(r, 'no such verse')}")
 
+def cmd_comm(args):
+    """What the commentators say on a verse (Sefaria, cached under build/sefaria); --word keeps the part around a word."""
+    import urllib.parse
+    from scripts import sefaria_research as S
+    for r in args.refs:
+        links = S.get(S.API + "links/" + urllib.parse.quote(S.sefaria_ref(r).replace(" ", "_")) + "?with_text=1")
+        if not isinstance(links, list): print(f"{r}: not available (the request failed)"); continue
+        print(f"== {r}: {verse_texts().get(r, '')}")
+        for l in links:
+            who = (l.get("collectiveTitle") or {}).get("en", "")
+            if l.get("category") not in ("Commentary", "Targum") or (who not in S.COMMENTATORS and "Onkelos" not in who and "Targum" not in who): continue
+            text = S.plain(S.flat(l.get("he")))
+            if not text: continue
+            i = S.unpointed(text).find(S.unpointed(args.word)) if args.word else -1
+            if args.word and i < 0 and len(text) > args.width: continue
+            print(f"{who}: {text[max(0, i - args.width // 3):max(0, i) + args.width]}")
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -771,6 +800,7 @@ def main(argv=None):
     c = sub.add_parser("occ"); c.add_argument("key"); c.add_argument("--stem"); c.add_argument("--book"); c.add_argument("--max", type=int, default=30)
     c.add_argument("--skip", type=int, default=0); c.add_argument("--width", type=int, default=140); c.set_defaults(fn=cmd_occ)
     c = sub.add_parser("verse"); c.add_argument("refs", nargs="+"); c.set_defaults(fn=cmd_verse)
+    c = sub.add_parser("comm"); c.add_argument("refs", nargs="+"); c.add_argument("--word"); c.add_argument("--width", type=int, default=420); c.set_defaults(fn=cmd_comm)
     a = ap.parse_args(argv)
     return a.fn(a) or 0
 
