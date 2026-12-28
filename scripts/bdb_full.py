@@ -303,7 +303,7 @@ def cmd_map(args):
             key = f"{e['strongNumber']}|{e['lexiconEntryId']}"
             seen.append((e, entry_pos(e).startswith("A:")))
             if key in OVERRIDES and all(r in recs for r in OVERRIDES[key]):
-                out[key] = {"rids": OVERRIDES[key], "join": "manual"}; stats["manual"] += 1; continue
+                out[key] = {"rids": OVERRIDES[key], "join": "manual" if OVERRIDES[key] else "none"}; stats["manual"] += 1; continue
             if key in frozen and previous.get(key, {}).get("rids"):
                 out[key] = previous[key]; stats["kept"] += 1; continue
             arc = entry_pos(e).startswith("A:")
