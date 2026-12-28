@@ -28,7 +28,7 @@ W|סוג|חומרה|מה היה פגום בפירוש הקודם
 `python3 scripts/lexicon.py build` מצרף לטקסט שדות שמחושבים מהמקורות ולא נכתבים ביד:
 - `language`, `partOfSpeech`, `gender`, `stems` — מהמורפולוגיה של MorphHB, לפי ההיקרויות.
 - `root` — מ-`etym` של LexicalIndex, עם `status: "source-asserted"`: זו טענת המקור, לא הכרעה שלנו. אין שורש במקור: `null`.
-- `homographs` — כל הערכים בעלי אותם עיצורים. `bdb` — הרשומות ב-BDB המלא ואופן ההצמדה.
+- `homographs` — כל הערכים בעלי אותם עיצורים. `bdb` — הרשומות ב-BDB המלא ואופן ההצמדה (`join`): `unique` רשומה אחת לפי Strong וניקוד; `weak`, `ambiguous` עדות חלקית או כמה רשומות; `verses` הרשומה מצטטת את פסוקי הערך עצמו; `manual` הצמדה שנקבעה ביד (`OVERRIDES` ב-`scripts/bdb_full.py`); `none` אין ב-BDB רשומה למילה.
 - `review` — ההכרעה, מי ומתי, הממצאים, והאם נבדק בביקורת שנייה. `editoriallyApproved` הוא תמיד `false`.
 
 ### `senseId`
@@ -56,7 +56,10 @@ Klein (1987) ובן-יהודה מופיעים במטמון של ספריא, אך
 python3 scripts/bdb_full.py crawl && python3 scripts/bdb_full.py map   # פעם אחת: BDB המלא והצמדתו לערכים
 python3 scripts/lexicon.py dossier                                     # תיקי מחקר באצוות
 python3 scripts/lexicon.py check|collect <קבצים>                       # ביקורת ראשונה
+python3 scripts/lexicon.py dossier2                                    # תיקים לביקורת השנייה: כל מה שהשתנה, מדגם מהשאר, וליקויים שסומנו אוטומטית
 python3 scripts/lexicon.py check2|collect2 <קבצים>                     # ביקורת שנייה, בידי סוכן אחר
+python3 scripts/lexicon.py bdb KEY · occ KEY · verse REF · comm REF    # חיפוש: BDB, היקרויות, פסוק, מפרשים
+python3 scripts/lexicon.py normalise                                   # כתיב אחיד של שמות הבניינים בפירוש התמציתי
 python3 scripts/lexicon.py apply                                       # התמציתיים שהשתנו -> drafts ו-alphabet
 python3 scripts/lexicon.py build && python3 scripts/lexicon.py report  # JSON ודוח התקדמות
 ```

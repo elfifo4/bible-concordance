@@ -764,6 +764,27 @@ def cmd_verse(args):
     for r in args.refs:
         print(f"{r}: {v.get(r, 'no such verse')}")
 
+def normal_gloss(g, aramaic):
+    """One way to write the stem names that unpointed Hebrew makes ambiguous: "בפועל" alone reads as "in practice"."""
+    g = re.sub(r"(?<![א-ת])(ו?)בפועל(?: סביל)?(?= גם |\s*[:,]| ב[א-ת]+ [א-ת]{1,2}[״׳])", r"\1בבניין פועל", g)
+    return re.sub(r"(?<![א-ת])(ו?)בהפעיל(?![א-ת])", r"\1בהפעל", g) if aramaic else g
+
+def cmd_normalise(args):
+    index, ledger = load_index(), load_ledger(); blocks, _ = load_lexicon_source(); n = 0
+    for k, b in blocks.items():
+        now = b["gloss"] or ledger[k]["old"]; new = normal_gloss(now, "A" in index[k]["langs"])
+        if new == now: continue
+        print(f"{k} {index[k]['headword']}: {new}"); n += 1
+        if args.dry: continue
+        if not b["gloss"] or b["gloss"] == ledger[k]["old"]:
+            b["findings"].append({"type": "unclear", "severity": "minor", "what": "שם הבניין נכתב כך שאפשר לטעות בו"})
+            if b["verdict"] == "ok": b["verdict"] = "edit"
+        b["gloss"] = new
+        e = check_block(k, b, index)
+        if e: print("  " + "; ".join(e))
+    if not args.dry: write_lexicon_source(blocks, index); write_ledger(ledger, index)
+    print(n)
+
 def cmd_comm(args):
     """What the commentators say on a verse (Sefaria, cached under build/sefaria); --word keeps the part around a word."""
     import urllib.parse
@@ -800,6 +821,7 @@ def main(argv=None):
     c = sub.add_parser("occ"); c.add_argument("key"); c.add_argument("--stem"); c.add_argument("--book"); c.add_argument("--max", type=int, default=30)
     c.add_argument("--skip", type=int, default=0); c.add_argument("--width", type=int, default=140); c.set_defaults(fn=cmd_occ)
     c = sub.add_parser("verse"); c.add_argument("refs", nargs="+"); c.set_defaults(fn=cmd_verse)
+    c = sub.add_parser("normalise"); c.add_argument("--dry", action="store_true"); c.set_defaults(fn=cmd_normalise)
     c = sub.add_parser("comm"); c.add_argument("refs", nargs="+"); c.add_argument("--word"); c.add_argument("--width", type=int, default=420); c.set_defaults(fn=cmd_comm)
     a = ap.parse_args(argv)
     return a.fn(a) or 0

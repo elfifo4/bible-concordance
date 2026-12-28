@@ -44,10 +44,14 @@ An open, Hebrew-first concordance of the Hebrew Bible, designed for precise word
 ```text
 data/alphabet/<אות>.json   # 22 קובצי אות: ערכים, היקרויות כתובות, קרי, פירוש ומקורות (המקור הקנוני)
 data/alphabet/manifest.json, unresolved.json
-data/drafts/<אות>.txt      # טיוטות הפירוש העברי: strong|lexId|פירוש
+data/drafts/<אות>.txt      # הפירוש התמציתי בעברית: strong|lexId|פירוש
+data/lexicon/<אות>.txt     # הערך המורחב: משמעויות ממוספרות, בניינים, צירופים, מחלוקות ומקורות (docs/LEXICON_FORMAT.md)
+data/lexicon/json/         # אותו ערך כ-JSON, תוצר של scripts/lexicon.py build
+data/senses/               # פיילוט: איזו משמעות יש לכל היקרות, בחמש מילים (docs/SENSE_PILOT.md)
 reviews/                   # גיליונות וקובצי הכרעה עריכתית (docs/EDITORIAL_REVIEW.md)
 schemas/                   # JSON Schema של הפורמט בפועל: letter, entry, occurrence, manifest
-scripts/concordance.py     # ה-CLI היחיד לכל 22 האותיות
+scripts/concordance.py     # ה-CLI הראשי לכל 22 האותיות
+scripts/lexicon.py         # הביקורת המילונית והערך המורחב; bdb_full.py מביא את BDB המלא
 docs/index.html            # האתר; טוען אינדקס אות קטן ורסיס היקרויות לכל ערך (build-site)
 ```
 
@@ -62,7 +66,7 @@ worksheet, enrich, lint       כתיבת פירושים וצירופם לקטע�
 audit --all                   השוואת כל היקרות, קטע מילוני וקרי למקור, ו-validate מול schemas/
 validate                      בדיקת הקבצים מול schemas/*.json והספירות
 review-sheet, decisions-from-sheet, approve   הכרעה עריכתית
-status --write docs/STATUS.md, build-site, export-app, check-app-text
+status --write docs/STATUS.md, build-site, export-app, export-app-lexicon, check-app-text
 ```
 
 הבדיקות רצות מקומית: `python3 -m unittest discover -s tests` ו-`for t in tests/*.test.cjs; do node $t; done`. `.github/workflows/tests.yml` משחזר אותן מהמקורות המקובעים בהפעלה ידנית בלבד; `pages.yml` מפרסם את האתר.
