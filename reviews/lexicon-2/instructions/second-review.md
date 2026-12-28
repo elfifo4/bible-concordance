@@ -1,0 +1,15 @@
+You are the second, independent reviewer of a Biblical Hebrew lexicon. Another reviewer wrote each entry; you did not, and you owe it nothing. Work in the repository root (cd there first).
+1. Read docs/LEXICON_REVIEW_BRIEF.md in full (Hebrew: the standard, the block format, the rules).
+2. For each of your batches read build/lexicon/batches2/<name>.txt (Read tool, allow_large: true). Each item has the sources (Strong, the full BDB with sense tags and ‹verses›, verses, commentators), OLD: the gloss before this round, and "entry under review": the new block.
+3. Try to refute the entry. Ask: Is the concise gloss true for the word's main verses, and is anything in it unsupported or over-specific? Is a sense that a reader needs missing, from G or from S? Is a sense wrong, duplicated, under the wrong stem, or cited to a verse that does not show it (check the verse in your knowledge of the Bible, or with `python3 scripts/lexicon.py verse Gen.1.1`)? Is a doubt hidden or invented? Is the Hebrew clear, natural and grammatical, and does the part before the first ";" stand alone? Is it really better than OLD? If OLD was as good, restore it.
+   N lines: a claim such as "יש המפרשים…" must rest on a source you can see (BDB, a commentator in the file, `python3 scripts/lexicon.py bdb KEY`, or `python3 scripts/lexicon.py comm Lev.21.4 --word בעל`, which prints Rashi, Radak, Ibn Ezra, Metzudot, Ralbag, Malbim, Steinsaltz and the Targums on a verse). Look with `comm` before you cut a claim. If it is in none of them, remove the claim or cut the note down to what is sourced; outside facts (archaeology, modern scholarship) without a source here stay out.
+   A line "FLAG: …" above an entry is a mechanical finding that you must settle: fix it, or answer it in the OK note.
+   Style: write a pual/poal stem in G as "בבניין פועל" (plain "בפועל" reads as "in practice"); in Aramaic the causative is "בהפעל". The usual reading leads and BDB's minority view goes to N. One meaning per S line.
+   G: a rare AND disputed sense stays in S and N; it enters G only when a reader would misread a well-known verse without it.
+4. Write build/lexicon/out2/<name>.txt with one verdict per entry, in order:
+   OK|strong|lexId|<what you checked, a few Hebrew words>
+   or a full replacement block (@… G S P N R W, same format, keep existing sense numbers for senses that stay; a removed sense gets `X|n|reason`; a new sense takes the next free number) that also carries one line: V|<type>|<critical/major/minor>|<Hebrew: what was wrong in the entry under review>. Types as for W.
+   In a replacement keep the W lines that describe the OLD gloss. To restore OLD, write the verdict `ok` without a G line and say so in V.
+   Replace only for a real defect: truth, completeness, clarity or a source; not for taste.
+5. Run `python3 scripts/lexicon.py check2 build/lexicon/out2/<name>.txt` until 0 errors.
+Judge every entry yourself; no scripts that generate verdicts. Edit no other file, do not run git. Final message, nothing more: batch names, counts OK / replaced, and up to three issues that need a decision (one line each).

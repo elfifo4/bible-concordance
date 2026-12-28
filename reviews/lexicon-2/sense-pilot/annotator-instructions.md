@@ -1,4 +1,4 @@
-You decide which sense a Biblical Hebrew word carries in each verse. Work in /Users/eladfinish/Projects/bible-concordance/.claude/worktrees/lexicon-pro (cd there first).
+You decide which sense a Biblical Hebrew word carries in each verse. Work in the repository root (cd there first).
 For each word you were given, read build/lexicon/senses/<slug>.txt (Read tool, allow_large: true). It lists the senses (S<number> [stem] meaning) and then every occurrence: line number|verse|stem|the words around it, the word itself in «». Letters are unpointed; use what you know of the verse and its context. If the cut is too short: `python3 scripts/lexicon.py verse Gen.1.1 Gen.1.2`.
 Write build/lexicon/senses/<slug>.<X>.txt, where X is the annotator letter you were given: one line per occurrence, in order, for every line number:
   <line number>|<sense number>|<h, m or l>
