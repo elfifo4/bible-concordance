@@ -801,7 +801,10 @@ def cmd_enrich(args):
 def norm_cons(word):
     return consonants(word).translate(FINALS)
 
-def repeats_headword(gloss, headword):
+def repeats_headword(gloss, headword, name=False):
+    """The gloss explains the word with the word itself. A gentilic may name its town or ancestor ("native of Aroer") and a
+    name its other spelling (Zephon / Ziphion): that is the explanation, so for names only the headword itself counts, not
+    a word that differs from it in a vowel letter."""
     head = norm_cons(headword)
     if len(head) < 2:
         return False
@@ -810,15 +813,18 @@ def repeats_headword(gloss, headword):
         w = norm_cons(word)
         cands = {w}
         # A two-letter headword is hidden inside unrelated words (ים in מים, שמים, מלכים): strip fewer letters for it.
-        prefixes = PREFIXES if len(head) > 2 else "והבכל"
+        prefixes = PREFIXES if len(head) > 2 else "" if name else "והבכל"
         while len(w) > len(head) and w[0] in prefixes:
             w = w[1:]
             cands.add(w)
         if head in cands:
             return True
-        if len(head_m) >= 3 and any(c[0] + c[1:].replace("ו", "").replace("י", "") == head_m for c in cands if c):
+        if not name and len(head_m) >= 3 and any(c[0] + c[1:].replace("ו", "").replace("י", "") == head_m for c in cands if c):
             return True
     return False
+
+def is_name(pos):
+    return "Np" in pos or "Ng" in pos
 
 def sentence_count(gloss):
     return len([s for s in re.split(r"[.!?](?:\s|$)", gloss) if s.strip()])
@@ -843,7 +849,7 @@ def lint_entry(e):
     if not gloss:
         return ["missing"]
     issues = []
-    if repeats_headword(gloss, e["headword"]):
+    if repeats_headword(gloss, e["headword"], is_name(entry_pos(e))):
         issues.append("repeats-headword")
     if sentence_count(gloss) > 2:
         issues.append("more-than-two-sentences")

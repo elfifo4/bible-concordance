@@ -31,7 +31,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from scripts import bdb_full  # noqa: E402
 from scripts.concordance import (HEDGES, LETTERS, Sources, consonants, entry_pos, iter_tokens, letter_path,  # noqa: E402
-                                 lint_entry, morph_pos, paths, read_json, repeats_headword, write_json_if_changed,
+                                 is_name, lint_entry, morph_pos, paths, read_json, repeats_headword, write_json_if_changed,
                                  write_text_if_changed)
 
 BUILD = ROOT / "build" / "lexicon"
@@ -356,7 +356,8 @@ def check_block(key, b, index, bdb=True):
         if len(gloss) > limit: errs.append(f"gloss {len(gloss)} chars > {limit}")
         if not gloss.endswith("."): errs.append("gloss must end with a period")
         fake = {"definitionHe": gloss, "headword": x["headword"], "strongNumber": "0", "occurrences": []}
-        errs += [f"gloss lint: {i}" for i in lint_entry(fake) if i != "over-160-chars"]
+        errs += [f"gloss lint: {i}" for i in lint_entry(fake) if i not in ("over-160-chars", "repeats-headword")]
+        if repeats_headword(gloss, x["headword"], is_name(x["mainPos"])): errs.append("gloss lint: repeats-headword")
         if "Np" in x["mainPos"] and len(re.findall(r"[א-ת]+", gloss)) < 3: errs.append("name without context")
     if not b["senses"]: errs.append("no senses")
     nums = [s["n"] for s in b["senses"]] + [r["n"] for r in b["retired"]]
@@ -366,7 +367,7 @@ def check_block(key, b, index, bdb=True):
         if s["stem"] and s["stem"] not in x["stems"]: errs.append(f"{w}: stem {s['stem']} not attested ({','.join(x['stems']) or 'not a verb'})")
         if not s["flags"] or s["flags"][0] not in CERTAINTY or s["flags"][1:] not in ("", "f"): errs.append(f"{w}: flags {s['flags']!r}")
         if not s["text"] or (s["text"] == "=" and len(b["senses"]) > 1): errs.append(f"{w}: text")
-        if s["text"] != "=" and repeats_headword(s["text"], x["headword"]): errs.append(f"{w}: repeats the headword")
+        if s["text"] != "=" and repeats_headword(s["text"], x["headword"], is_name(x["mainPos"])): errs.append(f"{w}: repeats the headword")
         if not s["refs"]: errs.append(f"{w}: no verse")
         errs += [f"{w}: {r} is not a verse of this entry" for r in s["refs"] if r not in own]
         if s["stem"] and s["stem"] in x["stemVerses"]:
