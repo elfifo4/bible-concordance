@@ -8,7 +8,7 @@ The canonical entities are **entries**, **occurrences**, and a **release manifes
 
 ## Entries
 - `id` is an internal stable ID; do not assume Strong numbers uniquely identify our headwords.
-- `headword` retains Hebrew pointing; `headwordUnpointed` supports searching.
+- `headword` retains Hebrew pointing (99 dictionary forms whose pointing in the pinned source contradicts the text are corrected through `data/headword-corrections.tsv`, each with a verse as evidence; see `scripts/headwords.py`); `headwordUnpointed` supports searching.
 - `type` distinguishes words, names, roots and phrases. A root entry is not the same as a lexical lemma.
 - `senses[].id` is stable **within an entry**. An occurrence's `senseId` must match a sense in the referenced entry.
 - `root` is nullable: do not invent roots when disputed or unavailable.
