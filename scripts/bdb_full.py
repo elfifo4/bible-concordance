@@ -242,7 +242,7 @@ OVERRIDES = {"3240|fcw": ["BDB06150"],                          # יָנַח: BD
              "1754|fpb": ["BDB:כַּדּוּר"], "3733|fxu": ["BDB:כָּר"], "1688|gcu": ["BDB:לִדְבִר"], "227|gih": ["BDB:מֵאָז"],
              "4257|gtp": ["BDB:מַחֲלַת"], "4365|gxv": ["BDB04550"], "4880|hsl": ["BDB:מִשּׁוֹט"], "6595|kno": ["BDB:פָּתוֹת²"],
              "7754|mms": ["BDB09637"], "7933|mud": ["BDB:שֵׁ֫כֶן"], "4135|haz": ["BDB05471"],
-             "4808|hpp": ["BDB09314", "BDB09315"], "7786|moi": ["BDB09826", "BDB09645"]}
+             "4808|hpp": ["BDB09314", "BDB09315"], "2560|eaf": ["BDB:חמר²"], "7786|moi": ["BDB09826", "BDB09645"]}
 
 # Records that BDB files under one noun or name although our entry is another part of speech, and it still cites its verses.
 KEEP_JOIN = {"8076|mzv", "5917|jkn", "2661|eeg", "7955|paf"}
