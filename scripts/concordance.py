@@ -808,6 +808,21 @@ def repeats_headword(gloss, headword):
 def sentence_count(gloss):
     return len([s for s in re.split(r"[.!?](?:\s|$)", gloss) if s.strip()])
 
+_sense_counts = {}
+
+def sense_count(e):
+    """Number of senses of the entry in data/lexicon/<letter>.txt (0 when it has no extended entry)."""
+    if not _sense_counts:
+        _sense_counts[None] = 0
+        for f in (ROOT / "data" / "lexicon").glob("?.txt"):
+            key = None
+            for line in f.read_text(encoding="utf-8").splitlines():
+                if line.startswith("@"):
+                    key = tuple(line[1:].split("|")[:2])
+                elif line.startswith("S|"):
+                    _sense_counts[key] = _sense_counts.get(key, 0) + 1
+    return _sense_counts.get((e.get("strongNumber"), e.get("lexiconEntryId")), 0)
+
 def lint_entry(e):
     gloss = (e.get("definitionHe") or "").strip()
     if not gloss:
@@ -817,7 +832,7 @@ def lint_entry(e):
         issues.append("repeats-headword")
     if sentence_count(gloss) > 2:
         issues.append("more-than-two-sentences")
-    if len(gloss) > 160:
+    if len(gloss) > 160 and not (len(gloss) <= 220 and sense_count(e) >= 4):   # DEFINITION_STYLE_GUIDE.md
         issues.append("over-160-chars")
     if "Np" in entry_pos(e) and len(re.findall(r"[֐-׿]+", gloss)) < 4:
         issues.append("proper-name-without-context")
