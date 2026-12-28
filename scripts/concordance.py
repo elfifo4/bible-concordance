@@ -185,7 +185,17 @@ def load_lexicon(directory):
         if local(el.tag) == "w" and el.get("aug"):
             aug[el.get("aug")] = (el.text or "").strip()
         el.clear()
+    for lex_id, (source, corrected) in headword_corrections().items():
+        if entries.get(lex_id) != source:
+            raise SystemExit(f"data/headword-corrections.tsv: {lex_id} is {entries.get(lex_id)!r} in the source, not {source!r}")
+        entries[lex_id] = corrected
     return entries, strong_index, aug, bdb_by_entry
+
+def headword_corrections(path=None):
+    """Judged corrections of the pinned lexicon's dictionary forms -> {lexiconEntryId: (in the source, corrected)}."""
+    path = Path(path or ROOT / "data" / "headword-corrections.tsv")
+    rows = [l.split("\t") for l in path.read_text(encoding="utf-8").splitlines() if l and not l.startswith("#")] if path.exists() else []
+    return {r[0].split("|")[1]: (r[1], r[2]) for r in rows}
 
 def resolve(aug_key, number, entries, strong_index, aug):
     """-> (lexiconEntryId, joinMethod) or (None, reason)."""
@@ -302,8 +312,9 @@ def generate_all(tokens_path, lexicon_dir, qere_path=None):
                 row.setdefault("qereVariants", []).append(f"{rec['verseId']}#{rec['variantOrdinal']}")
                 stats["qereWithoutAnyEntry"] += 1
     by_letter = defaultdict(list)
+    as_in_source = {lex_id: source for lex_id, (source, _) in headword_corrections().items()}   # a corrected form keeps its place in the order
     for (letter, number, lex_id, headword, method), toks in sorted(
-            occurrences.items(), key=lambda kv: (kv[0][0], consonants(kv[0][3]), int(kv[0][1]), kv[0][2])):
+            occurrences.items(), key=lambda kv: (kv[0][0], consonants(as_in_source.get(kv[0][2], kv[0][3])), int(kv[0][1]), kv[0][2])):
         by_letter[letter].append({"strongNumber": number, "lexiconEntryId": lex_id, "headword": headword,
                                   "joinMethod": method, "reviewStatus": "needs-human-review",
                                   "occurrenceCount": len(toks), "occurrences": toks})

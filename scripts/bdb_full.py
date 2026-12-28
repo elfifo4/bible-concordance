@@ -246,7 +246,7 @@ OVERRIDES = {"3240|fcw": ["BDB06150"],                          # יָנַח: BD
              # none of the cited verses is ours; [] = BDB has no record for this word, only for a homonym
              "541|avt": ["BDB:יָמַן"], "726|bcu": ["BDB00849"], "1274|byu": ["BDB01443", "BDB:בִּרְיָה"],
              "3249|fdf": ["BDB:סִרָה"], "3571|fql": ["BDB:כּוּשָׁי"], "3889|gen": ["BDB04930"], "4146|gox": ["BDB:מוֹסָד"],
-             "4593|hgs": ["BDB:מָרַט"], "5683|jai": ["BDB06950"], "5887|jjc": ["BDB06427"], "6331|kcg": ["BDB08112"],
+             "4593|hgs": ["BDB:מָרַט"], "5683|jai": ["BDB06950"], "5887|jjc": ["BDB06427"], "6331|kcg": ["BDB08112"], "6887|krz": ["BDB08325"],
              "6288|kck": ["BDB07772"], "6679|kra": ["BDB08288"], "8009|mxc": ["BDB:שַׂלמוֹן"], "8284|nja": ["BDB10080"],
              "8565|nuk": ["BDB10915", "BDB10914"], "8599|nvx": ["BDB06427"], "6827|kyi": ["BDB08514"],
              "7465|mak": ["BDB09469"], "4077|oob": ["BDB Aramaic:מדיא"], "169|agw": [], "1180|bve": [], "1222|bwo": [],
