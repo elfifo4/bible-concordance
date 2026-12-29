@@ -792,12 +792,15 @@ def normal_gloss(g, aramaic):
 def cmd_normalise(args):
     index, ledger = load_index(), load_ledger(); blocks, _ = load_lexicon_source(); n = 0
     for k, b in blocks.items():
+        for old, right in (("מצודות ציון", "מצודת ציון"), ("מצודות דוד", "מצודת דוד")):
+            b["notes"] = [t.replace(old, right) for t in b["notes"]]
         now = b["gloss"] or ledger[k]["old"]; new = normal_gloss(now, "A" in index[k]["langs"])
         if new == now: continue
         print(f"{k} {index[k]['headword']}: {new}"); n += 1
         if args.dry: continue
         if not b["gloss"] or b["gloss"] == ledger[k]["old"]:
-            b["findings"].append({"type": "unclear", "severity": "minor", "what": "שם הבניין נכתב כך שאפשר לטעות בו"})
+            b["findings"].append({"type": "unclear", "severity": "minor", "what": "נקודה־פסיק בתוך הסוגריים קטעה את המשפט הראשון"
+                                  if now.count(";") > new.count(";") else "שם הבניין נכתב כך שאפשר לטעות בו"})
             if b["verdict"] == "ok": b["verdict"] = "edit"
         b["gloss"] = new
         e = check_block(k, b, index)
