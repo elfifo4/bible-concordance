@@ -18495,7 +18495,7 @@
           ]
         }
       ],
-      "definitionHe": "להבחין בעיניים באדם או בדבר; להבין ולדעת; לבדוק, לבקר אדם, לבחור, ולחוות טוב או רע; לקבל חזון. בנפעל: להופיע ולהתגלות; בהפעיל: להציג דבר לעיני אחר.",
+      "definitionHe": "להבחין בעיניים באדם או בדבר; להבין ולדעת; לבדוק ולבחור; לבקר אדם; לחוות טוב או רע; לקבל חזון. בנפעל: להופיע; בהפעיל: להציג דבר לאחר.",
       "definitionEn": "to see, literally or figuratively (in numerous applications, direct and implied, transitive, intransitive and causative)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -18579,7 +18579,7 @@
           }
         }
       ],
-      "definitionHe": "עוף דורס טמא ברשימת העופות האסורים (דברים י״ד); ייתכן שהוא הדיה.",
+      "definitionHe": "עוף דורס טמא ברשימת העופות האסורים (דברים י״ד, י״ג); זיהויו אינו ודאי, וברשימה המקבילה בויקרא כתוב ״דאה״.",
       "definitionEn": "a bird of prey (probably the vulture, from its sharp sight)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -18603,11 +18603,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: a bird of prey (probably the vulture, from its sharp sight); BDB (Sefaria): bird of prey / perhaps kite or hawk; Rashi, Malbim, Steinsaltz Deut.14.13"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Rashi@Deut.14.13",
+          "replaced": "הדיה נמנית בנפרד באותו פסוק, ולכן הזיהוי עמה מוטעה"
         }
       },
       "definitionOriginalEnglish": {
@@ -30201,7 +30203,7 @@
           ]
         }
       ],
-      "definitionHe": "החלק העליון של הגוף, שבו הפנים; פסגה או קצה עליון של דבר; מנהיג או עיר בירה; תחילתו של זמן או של נהר; סכום כולל; המיטב; וגם פלוגת לוחמים (שופטים ז׳, ט״ז).",
+      "definitionHe": "החלק העליון של הגוף, שבו הפנים; פסגה או קצה עליון; מנהיג או עיר בירה; תחילתו של זמן או של נהר; גם המיטב, סכום כולל או פלוגת לוחמים.",
       "definitionEn": "the head (as most easily shaken), whether literal or figurative (in many applications, of place, time, rank, itc.)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -40843,7 +40845,7 @@
           }
         }
       ],
-      "definitionHe": "גדול במספר, בכמות, בשטח או בעוצמה; וכשם עצם: ההמון; בפנייה לאדם: ״די לכם, הגזמתם״ (במדבר ט״ז, ג׳); ובלידת עשו ויעקב — הבכור (בראשית כ״ה, כ״ג).",
+      "definitionHe": "גדול במספר, בכמות, בשטח או בעוצמה; ההמון; בפנייה לאדם: ״די לכם!״ (במדבר ט״ז, ג׳); ובלידת עשו ויעקב: הבכור.",
       "definitionEn": "abundant (in quantity, size, age, number, rank, quality)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -43758,7 +43760,7 @@
           }
         }
       ],
-      "definitionHe": "לירות חצים; בבראשית מ״ט על הקשתים שירו ביוסף.",
+      "definitionHe": "כנראה לירות חצים, על הקשתים ששנאו את יוסף (בראשית מ״ט, כ״ג); בתהלים י״ח, ט״ו: לשלוח ברקים כחצים, ויש המפרשים: ברקים בשפע.",
       "definitionEn": "to shoot an arrow",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -43767,7 +43769,7 @@
         "strongNumber": "7232"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "source-based",
+      "definitionConfidence": "uncertain",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/7232.htm"
@@ -43782,11 +43784,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: to shoot an arrow"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal S Radak@Gen.49.23 Malbim@Gen.49.23 MetzudatZion@Ps.18.15 IbnEzra@Ps.18.15",
+          "replaced": "הפסוק בתהלים חסר, ופירושו השנוי במחלוקת לא צוין"
         }
       },
       "definitionOriginalEnglish": {
@@ -47559,7 +47563,7 @@
           ]
         }
       ],
-      "definitionHe": "לגדול במספר, בכמות או בממדים; בהפעיל: להגדיל ולהוסיף, או לעשות דבר שוב ושוב ובשפע; צורת המקור משמשת גם במובן ״מאוד, בכמות גדולה״; בפיעל: לגדל ילדים.",
+      "definitionHe": "לגדול במספר, בכמות או בממדים; בהפעיל: להגדיל ולהוסיף, או לעשות דבר שוב ושוב, וגם במשמעות ״מאוד, בכמות גדולה״; בפיעל: לגדל ילדים.",
       "definitionEn": "to increase (in whatever respect)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -51384,7 +51388,7 @@
           }
         }
       ],
-      "definitionHe": "חלק אחד מארבעה, רביעית; במצור שומרון — רביעית ממידת הקב (מלכים ב׳ ו׳), ובדברי בלעם — אחד מארבעת מחנות ישראל.",
+      "definitionHe": "חלק אחד מארבעה, רביעית: של מידת הקב (מלכים ב׳ ו׳, כ״ה), וכנראה של מחנה ישראל (במדבר כ״ג, י׳); ובמדרש: צאצאיהם של ישראל.",
       "definitionEn": "a quarter",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -51393,7 +51397,7 @@
         "strongNumber": "7255"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "source-based",
+      "definitionConfidence": "uncertain",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/7255.htm"
@@ -60146,7 +60150,7 @@
           }
         }
       ],
-      "definitionHe": "לנוח ולמצוא שקט, כגולים שלא ימצאו מנוח בין הגויים (דברים כ״ח, ס״ה); גם לתת מנוחה לעם ולארץ (ירמיהו ל״א, ב׳); ועל חרב ה׳: לחדול ולשקוט בנדנה (ירמיהו מ״ז, ו׳).",
+      "definitionHe": "לנוח ולמצוא שקט, כגולים שלא ימצאו מנוח בין הגויים; גם לתת מנוחה לעם ולארץ (ירמיהו ל״א, ב׳).",
       "definitionEn": "properly, to toss violently and suddenly (the sea with waves, the skin with boils); figuratively (in a favorable manner) to settle, i.e. quiet; specifically, to wink (from the motion of the eye-lids)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -60762,7 +60766,7 @@
           }
         }
       ],
-      "definitionHe": "זמן קצר מאוד, כהרף עין.",
+      "definitionHe": "זמן קצר מאוד, כהרף עין; ברבים עם ל׳: שוב ושוב, בלי הפסק (ישעיהו כ״ז, ג׳).",
       "definitionEn": "a wink (of the eyes), i.e. a very short space of time",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -60786,11 +60790,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria) senses and Strong meaning match the gloss; no conflict in the sources"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: Ba Bb S",
+          "replaced": "צורת הרבים מובנת בלי זה כזמנים קצרים ולא כהתמדה"
         }
       },
       "definitionOriginalEnglish": {
@@ -71621,7 +71627,7 @@
           }
         }
       ],
-      "definitionHe": "אוויר נושב, ממשב קל ועד סערה; נשימה וכוח החיים; הלך הנפש: רגש, כעס, רצון ומחשבה; כוח ה׳ השורה על נביא, שופט או מלך; גם צד וכיוון (יחזקאל מ״ב, כ׳), והבל שאין בו ממש.",
+      "definitionHe": "אוויר נושב, ממשב קל ועד סערה; נשימה וכוח החיים; הלך הנפש: רגש, כעס או רצון; כוח מאת ה׳ השורה על אדם, לטוב או לרעה; גם צד וכיוון, או הבל שאין בו ממש.",
       "definitionEn": "wind; by resemblance breath, i.e. a sensible (or even violent) exhalation; figuratively, life, anger, unsubstantiality; by extension, a region of the sky; by resemblance spirit, but only of a rational being (including its expression and functions)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -71845,7 +71851,7 @@
           }
         }
       ],
-      "definitionHe": "בארמית: תנועת האוויר; גם נפש האדם ומצב לבו, וכושר שכלי יוצא דופן; ובפי מלכי בבל על דניאל — כוח אלוהי השוכן בו ומגלה לו סודות.",
+      "definitionHe": "בארמית: אוויר נושב; נפש האדם, מצב לבו או כישרונו; ועל דניאל: כוח אלוהי השוכן בו ומגלה לו סודות.",
       "definitionEn": "",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -74825,7 +74831,7 @@
           ]
         }
       ],
-      "definitionHe": "להיות גבוה ונישא, ועל הלב או העיניים: להתגאות; בהפעיל: להגביה, לשאת, להסיר, ולהפריש מנכס מתנה לה׳; בפולל: לגדל ילדים, לשבח את ה׳.",
+      "definitionHe": "להיות גבוה ונישא, ועל הלב או העיניים: להתגאות; בהפעיל: להגביה, להסיר, או להפריש מתנה לה׳; בפולל: לגדל ילדים, או לשבח את ה׳.",
       "definitionEn": "to be high actively, to rise or raise (in various applications, literally or figuratively)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -99040,7 +99046,7 @@
           }
         }
       ],
-      "definitionHe": "לשבת על בהמה או בכלי נסיעה ולנוע בו; בהפעיל להושיב על בהמה או לרתום לחריש.",
+      "definitionHe": "לשבת על בהמה או בכלי נסיעה ולנוע בו; בהפעיל להושיב על בהמה, לרתום לחריש, או להניח יד על הקשת (מלכים ב׳ י״ג, ט״ז).",
       "definitionEn": "to ride (on an animal or in a vehicle); causatively, to place upon (for riding or generally), to despatch",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -99064,11 +99070,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria) senses and Strong meaning match the gloss; no conflict in the sources"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal1 BQal2 BQal3 BHi1 BHi3 BHi2",
+          "replaced": "הנחת היד על הקשת אינה מובנת מישיבה על בהמה"
         }
       },
       "definitionOriginalEnglish": {
@@ -119740,7 +119748,7 @@
           ]
         }
       ],
-      "definitionHe": "חבר וידיד; כל אדם אחר, הזולת; ואחרי ״איש״: זה את זה, גם בחפצים; ולעיתים אהוב, בן זוג או מאהב (שיר השירים ה׳, ט״ז; ירמיהו ג׳, א׳).",
+      "definitionHe": "חבר וידיד; כל אדם אחר, הזולת; אחרי ״איש״: זה את זה, גם בחפצים; ולעיתים אהוב או מאהב.",
       "definitionEn": "an associate (more or less close)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -129524,7 +129532,7 @@
           }
         }
       ],
-      "definitionHe": "להוביל צאן לאכול עשב ולשמור עליו; גם לאכול עשב בעצמו, ובהשאלה להנהיג עם.",
+      "definitionHe": "להוביל צאן לאכול עשב ולשמור עליו; גם לאכול עשב בעצמו; ובהשאלה: להנהיג עם, וכנראה גם לכלות ארץ כעדר המכרסם אותה (מיכה ה׳, ה׳).",
       "definitionEn": "to tend a flock; i.e. pasture it; intransitively, to graze (literally or figuratively); generally to rule; by extension, to associate with (as a friend)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -129533,7 +129541,7 @@
         "strongNumber": "7462"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "source-based",
+      "definitionConfidence": "uncertain",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/7462.htm"
@@ -129548,11 +129556,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria) senses and Strong meaning match the gloss; no conflict in the sources"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal1a BQal1d BQal1b BQal1c BQal2a BQal2c BQal2b",
+          "replaced": "חסרה המשמעות ״לכלות ארץ״, הסבירה במיכה ה׳, ה׳, שהקורא יבין כהנהגה"
         }
       },
       "definitionOriginalEnglish": {
@@ -133165,7 +133175,7 @@
           }
         }
       ],
-      "definitionHe": "ירוק ושופע עלים; בעיקר בצירוף עץ, שתחתיו עבדו עבודה זרה.",
+      "definitionHe": "ירוק ושופע עלים, בעיקר על העץ שתחתיו עבדו עבודה זרה; ועל שמן: טרי ודשן (תהלים צ״ב, י״א).",
       "definitionEn": "verdant; by analogy, new; figuratively, prosperous",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -133189,11 +133199,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria) senses and Strong meaning match the gloss; no conflict in the sources"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Radak@Ps.92.11 IbnEzra@Song.1.16 MetzudatDavid@Song.1.16",
+          "replaced": "השמן שבתהלים אינו ירוק ואינו שופע עלים"
         }
       },
       "definitionOriginalEnglish": {
@@ -134549,7 +134561,7 @@
           }
         }
       ],
-      "definitionHe": "בהפעיל: לפגוע באדם, להזיק, ולעשות מעשי חטא ורשע; בקל: שלא למצוא חן (״בעיני״ אדם או ה׳, בראשית כ״א, י״א), להיות עצוב, או צר עין (דברים ט״ו, ט׳).",
+      "definitionHe": "לפגוע באדם, להזיק, ולעשות מעשי חטא ורשע; בבניין קל: שלא למצוא חן בעיני מישהו, להיות עצוב, או צר עין (דברים ט״ו, ט׳).",
       "definitionEn": "properly, to spoil (literally, by breaking to pieces); figuratively, to make (or be) good for nothing, i.e. bad (physically, socially or morally)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -140461,7 +140473,7 @@
           }
         }
       ],
-      "definitionHe": "כנראה להביט בקנאה ובעוינות, ולפי חלק מהמפרשים לקפוץ ולהתנועע; בתהלים ס״ח ההרים הגבנוניים מול ההר שבחר ה׳.",
+      "definitionHe": "כנראה להביט בקנאה ובעוינות, ולפי חלק מן המפרשים לקפץ ולרקוד; נאמר בתהלים ס״ח על ההרים הגבנוניים כלפי ההר שבחר ה׳.",
       "definitionEn": "probably to look askant, i.e. (figuratively) be jealous",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -140487,9 +140499,11 @@
         "aiDecision": {
           "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: probably to look askant, be jealous (followed); Rashi, Radak (envy), Metzudat Zion/David (dance), Steinsaltz (tremble) Ps.68.17; old gloss \"לארוב\" unsupported"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BPi S Rashi@Ps.68.17 MetzudatZion@Ps.68.17 Radak@Ps.68.17",
+          "replaced": "סיום המשפט היה מקוטע"
         }
       },
       "definitionOriginalEnglish": {
@@ -148675,7 +148689,7 @@
           }
         }
       ],
-      "definitionHe": "אריג צבעוני, מעשה אריגה או מחט, לבגדי פאר; גם נוצות ססגוניות של נשר (יחזקאל י״ז, ג׳) ואבנים צבעוניות (דה״א כ״ט, ב׳).",
+      "definitionHe": "אריג צבעוני לבגדי פאר; גם נוצות ססגוניות של נשר (יחזקאל י״ז, ג׳) ואבנים צבעוניות (דה״א כ״ט, ב׳).",
       "definitionEn": "variegation of color; specifically, embroidery",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",

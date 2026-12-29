@@ -7234,7 +7234,7 @@
           }
         }
       ],
-      "definitionHe": "להיות חרב ובלי לחות, לקמול ולנבול; בפיעל ובהפעיל: להחריב מים או צמחים. בחלק מהיקרויות ההפעיל: להיות מבויש (ירמיהו מ״ח, א׳), או לבייש אחר.",
+      "definitionHe": "להיות חרב ובלי לחות, לקמול; בפיעל ובהפעיל: להחריב מים או צמחים; ולעיתים בהפעיל: להיות מבויש (ירמיהו מ״ח, א׳), או לבייש אחר.",
       "definitionEn": "to be ashamed, confused or disappointed; also (as failing) to dry up (as water) or wither (as herbage)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -36242,7 +36242,7 @@
           }
         }
       ],
-      "definitionHe": "להלל את ה׳ ולהכיר בטובו, ולעיתים לשבח אדם; להכיר בחטא ולספר אותו בפה, בעיקר בהתפעל. בקל ובפיעל, נדיר: לירות חץ, להשליך אבן (איכה ג׳, נ״ג).",
+      "definitionHe": "להלל את ה׳ ולהכיר בטובו, ולעיתים לשבח אדם; להכיר בחטא ולספר אותו, בעיקר בהתפעל; ובקל ובפיעל, נדיר: לירות חץ או להשליך אבן.",
       "definitionEn": "physically, to throw (a stone, an arrow) at or away; especially to revere or worship (with extended hands); intensively, to bemoan (by wringing the hands)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -51159,7 +51159,7 @@
           ]
         }
       ],
-      "definitionHe": "להכיר, להבין ולהבחין; להיות מיומן; לקיים יחסי אישות (בראשית ד׳, א׳); ועל ה׳ גם לבחור באדם ולדאוג לו (עמוס ג׳, ב׳). בהפעיל: לגלות לאחרים, ללמד; בנפעל: להתגלות.",
+      "definitionHe": "להכיר, להבין ולהבחין; להיות מיומן; לקיים יחסי אישות; ועל ה׳ גם לבחור באדם ולדאוג לו (עמוס ג׳, ב׳); בהפעיל: לגלות לאחרים, ללמד.",
       "definitionEn": "to know (properly, to ascertain by seeing); used in a great variety of senses, figuratively, literally, euphemistically and inferentially (including observation, care, recognition; and causatively, instruction, designation, punishment, etc.)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -213163,7 +213163,7 @@
           ]
         }
       ],
-      "definitionHe": "שעות האור, לעומת הלילה; או יממה שלמה; זמן ותקופה. ברבים גם משך החיים, ולעיתים שנה (ויקרא כ״ה, כ״ט); עם שם ה׳ — עת משפטו; ועם כינוי — שעת אסונו של אדם.",
+      "definitionHe": "שעות האור, לעומת הלילה, או יממה שלמה; זמן ותקופה; ברבים גם משך החיים, ולעיתים שנה (ויקרא כ״ה, כ״ט); של ה׳: עת משפטו, ושל אדם: גם שעת אסונו.",
       "definitionEn": "a day (as the warm hours), whether literal (from sunrise to sunset, or from one sunset to the next), or figurative (a space of time defined by an associated term), (often used adverb)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -231423,7 +231423,7 @@
           }
         }
       ],
-      "definitionHe": "להיות טוב, נעים ורצוי; לשמוח; בהפעיל: לעשות טוב לאחר, לגמול בטובה, ולעשות דבר כראוי וביסודיות.",
+      "definitionHe": "להיות טוב, נעים ורצוי; לשמוח; בהפעיל: לעשות טוב לאחר, לעשות דבר כראוי וביסודיות, וגם לתקן ולייפות (מלכים ב׳ ט׳, ל׳).",
       "definitionEn": "to be (causative) make well, literally (sound, beautiful) or figuratively (happy, successful, right)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -231447,11 +231447,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: to be (causative) make well, literally (sound, beautiful) or"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal3 BQal4 BQal1 BHi2 BHi3 BHi4 BHi5a BHi1",
+          "replaced": "חסר לתקן ולייפות: איזבל המסדרת את ראשה, הנרות; ״לגמול בטובה״ כפול"
         }
       },
       "definitionOriginalEnglish": {
@@ -262282,7 +262284,7 @@
           ]
         }
       ],
-      "definitionHe": "לנוע ממקום למקום, לצעוד, לצאת לדרך ולעזוב; לחיות ולנהוג בדרך מסוימת; לדבוק באל ולעבדו; למות; בציווי גם לשון זירוז: הבה. בהפעיל: להוביל, לשאת ולהביא.",
+      "definitionHe": "לנוע ממקום למקום, לצאת לדרך ולעזוב; לנהוג בדרך מסוימת, או לדבוק באל ולעבדו; למות; בציווי גם לשון זירוז: הבה; בהפעיל: להוביל ולשאת.",
       "definitionEn": "to walk (literally or figuratively); causatively, to carry (in various senses)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -269081,7 +269083,7 @@
           }
         }
       ],
-      "definitionHe": "מקווה רחב ועמוק של מי מלח, וגם אגם מתוק (כינרת); צד מערב (בראשית י״ג, י״ד); נהר גדול, כגון הנילוס או הפרת; ובבית ה׳ בירושלים — כיור הנחושת הגדול.",
+      "definitionHe": "מקווה רחב ועמוק של מי מלח, וגם אגם מתוק (כינרת); צד מערב (בראשית י״ג, י״ד); נהר גדול, כגון הנילוס; ובבית ה׳: כיור הנחושת הגדול.",
       "definitionEn": "a sea (as breaking in noisy surf) or large body of water; specifically (with the article), the Mediterranean Sea; sometimes a large river, or an artifical basin; locally, the west, or (rarely) the south",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -271864,7 +271866,7 @@
           }
         }
       ],
-      "definitionHe": "בן המשפחה בשבט שמעון שנקראה על שם ימין בן שמעון (במדבר כ״ו); בשמואל ב׳ כ׳ כינוי לשבע בן בכרי, כנראה בן שבט בנימין.",
+      "definitionHe": "בן המשפחה משבט שמעון הנקראת על שם ימין בן שמעון (במדבר כ״ו); ובשמואל ב׳ כ׳, על שבע בן בכרי: איש שבט בנימין.",
       "definitionEn": "a Jeminite (collectively) or descendants of Jamin",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -271873,7 +271875,7 @@
         "strongNumber": "3228"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "uncertain",
+      "definitionConfidence": "source-based",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/3228.htm"
@@ -284257,7 +284259,7 @@
           }
         }
       ],
-      "definitionHe": "להביא רווח ולסייע, לעזור ולהצליח; בשמואל א׳ י״ב על ההבלים שאינם מסייעים ואינם מצילים.",
+      "definitionHe": "להביא רווח, לעזור ולסייע; כמעט תמיד בשלילה או בשאלה, על אלילים, עושר או עזרת מצרים שאין בהם ממש.",
       "definitionEn": "properly, to ascend; figuratively, to be valuable (objectively; useful, subjectively; benefited)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -284281,11 +284283,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: properly, to ascend; figuratively, to be valuable (objectively; useful"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BHi S",
+          "replaced": "״להצליח״ אינו מדויק, ולא נאמר שהשימוש כמעט תמיד בשלילה"
         }
       },
       "definitionOriginalEnglish": {
@@ -313506,7 +313510,7 @@
           ]
         }
       ],
-      "definitionHe": "לעזוב מקום ולנוע החוצה; להיוולד, לצמוח ולנבוע; להשתחרר מעבדות; לעלות על שדה הקרב; לזרוח, על השמש; להתפרסם. בהפעיל: להביא החוצה, לשחרר, להפיץ דיבה, לשלם.",
+      "definitionHe": "לעזוב מקום ולנוע החוצה, גם למלחמה; להיוולד, לצמוח, לנבוע או לזרוח; להשתחרר מעבדות; להתפרסם; בהפעיל: להביא החוצה, לשחרר, להפיץ דיבה, לשלם.",
       "definitionEn": "to go (causatively, bring) out, in a great variety of applications, literally and figuratively, direct and proxim.",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -314248,7 +314252,7 @@
           }
         }
       ],
-      "definitionHe": "בהתפעל: לתפוס מקום ולעמוד בו; לבוא לפני מלך או לפני ה׳, לשירות או לדין; ולעמוד איתן כנגד אויב או לצידו של אדם.",
+      "definitionHe": "לתפוס מקום ולעמוד בו; לבוא לפני מלך או לפני ה׳; ולעמוד איתן כנגד אויב או לצידו של אדם.",
       "definitionEn": "to place (any thing so as to stay); reflexively, to station, offer, continue",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -330022,7 +330026,7 @@
           }
         }
       ],
-      "definitionHe": "לפחד ולחשוש; לנהוג כבוד רב בהורה, במנהיג או במקום קדוש; לכבד את ה׳, לעבדו ולשמור את מצוותיו. בנפעל: לעורר אימה, או כבוד עמוק והשתאות; בפיעל: להפחיד.",
+      "definitionHe": "לפחד ולחשוש; לנהוג כבוד רב בהורה או במקום קדוש; לכבד את ה׳, לעבדו ולשמור את מצוותיו; בנפעל: לעורר אימה או השתאות; בפיעל: להפחיד.",
       "definitionEn": "to fear; morally to revere; causatively to frighten",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -339252,7 +339256,7 @@
           ]
         }
       ],
-      "definitionHe": "לנוע מן הגבוה אל הנמוך: מהר לעמק, מארץ ישראל למצרים, מן השמיים או אל השאול; לזרום, לשקוע ולקרוס; לאבד מעמד. בהפעיל: להביא, להניח או להפיל מטה.",
+      "definitionHe": "לנוע מן הגבוה אל הנמוך: מן ההר, מן השמיים, מארץ ישראל למצרים או אל השאול; לזרום, לשקוע ולקרוס; בהפעיל: להביא, להניח או להפיל מטה.",
       "definitionEn": "to descend (literally, to go downwards; or conventionally to a lower region, as the shore, a boundary, the enemy, etc.; or figuratively, to fall); causatively, to bring down (in all the above applications)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -382747,7 +382751,7 @@
           ]
         }
       ],
-      "definitionHe": "לרדת מעמידה ולנוח על כיסא או על הארץ; להישאר במקום; להתגורר, ועל ארץ — להיות מאוכלסת; למלוך או לדון. בהפעיל: לשכן במקום, ובעזרא ובנחמיה גם לשאת אישה נוכרייה.",
+      "definitionHe": "לרדת מעמידה ולנוח על כיסא או על הארץ; להישאר או להתגורר במקום, ועל ארץ: להיות מאוכלסת; למלוך או לדון; בהפעיל: לשכן, ובעזרא ובנחמיה גם לשאת אישה נוכרייה.",
       "definitionEn": "properly, to sit down (specifically as judge. in ambush, in quiet); by implication, to dwell, to remain; causatively, to settle, to marry",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",

@@ -9349,7 +9349,7 @@
           ]
         }
       ],
-      "definitionHe": "להיות רב משקל, מעיק או חמור; להיות קהה ואטום, על לב, עין ואוזן; להיות חשוב ומוערך; בפיעל: להוקיר; בהפעיל: להטיל עול, ולהקשות את הלב (שמות ח׳, י״א).",
+      "definitionHe": "להיות רב משקל, מעיק או חמור; להיות אטום, על לב, עין ואוזן; להיות חשוב ומוערך; בפיעל: להוקיר; בהפעיל: להטיל עול, ולהקשות את הלב.",
       "definitionEn": "to be heavy, i.e. in a bad sense (burdensome, severe, dull) or in a good sense (numerous, rich, honorable); causatively, to make weighty (in the same two senses)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -10355,7 +10355,7 @@
           }
         }
       ],
-      "definitionHe": "האיבר הפנימי הגדול שבחלל הבטן, שהיותרת שעליו מוקטרת על המזבח; באיכה ב׳, י״א מושב הרגש.",
+      "definitionHe": "האיבר הפנימי הגדול שבחלל הבטן, באדם ובבהמה; באיכה ב׳, י״א: מושב הרגש.",
       "definitionEn": "the liver (as the heaviest of the viscera)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -10379,11 +10379,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): the liver / the liver (as the heaviest organ); gloss consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S",
+          "replaced": "היותרת אינה מוסברת ואינה מובנת לקורא"
         }
       },
       "definitionOriginalEnglish": {
@@ -38713,7 +38715,7 @@
           }
         }
       ],
-      "definitionHe": "משרת המזבח והמקדש מזרע אהרן; גם מי ששימש בקודש מחוץ לישראל, כמלכי־צדק ויתרו, או בפולחן של אלים אחרים; ואולי גם שר בכיר בחצר המלך (שמואל ב׳ ח׳, י״ח).",
+      "definitionHe": "משרת המזבח והמקדש מזרע אהרן; גם משרת בקודש מחוץ לישראל, כמלכי־צדק ויתרו, או בפולחן של אלים אחרים; ואולי גם שר בכיר (שמואל ב׳ ח׳, י״ח).",
       "definitionEn": "literally one officiating, a priest; also (by courtesy) an acting priest (although a layman)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -44061,7 +44063,7 @@
           }
         }
       ],
-      "definitionHe": "בנפעל: לעמוד איתן, להיות ודאי או ראוי, ולהיות ערוך למעשה; בהפעיל: לערוך מראש, לבסס ולייסד, ולהטות את הלב אל ה׳; בפולל: לייסד, ליצור ולמתוח קשת.",
+      "definitionHe": "לעמוד איתן, להיות ודאי, ראוי או ערוך למעשה; בהפעיל: לערוך מראש, לבסס, ולהטות את הלב אל ה׳; בפולל: לייסד, ליצור ולמתוח קשת.",
       "definitionEn": "properly, to be erect (i.e. stand perpendicular); hence (causatively) to set up, in a great variety of applications, whether literal (establish, fix, prepare, apply), or figurative (appoint, render sure, proper or prosperous)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -48235,7 +48237,7 @@
           }
         }
       ],
-      "definitionHe": "שקר ורמייה, דבר מתעתע שאין בו ממש; בעמוס ב׳, ד׳ אלילים או דברי נביאי שקר.",
+      "definitionHe": "שקר ורמייה, דבר מתעתע; בעמוס ב׳, ד׳: אלילים, ויש המפרשים: דברי נביאי שקר.",
       "definitionEn": "falsehood; literally (untruth) or figuratively (idol)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -112428,7 +112430,7 @@
           ]
         }
       ],
-      "definitionHe": "מילת חיבור רבת שימושים: ש־, משום ש־, כאשר, אם, אף על פי ש־; אחרי שלילה — אלא (בראשית י״ח, ט״ו); אחרי שאלה של תמיהה — שבגלל זה; ולעיתים מילת הדגשה: אכן.",
+      "definitionHe": "מילת חיבור: ש־, משום ש־, כאשר, אם, אף על פי ש־; אחרי שלילה: אלא (בראשית י״ח, ט״ו); ולעיתים מילת הדגשה: אכן.",
       "definitionEn": "(by implication) very widely used as a relative conjunction or adverb (as below); often largely modified by other particles annexed",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -117322,7 +117324,7 @@
           }
         }
       ],
-      "definitionHe": "כנראה שם של אל אשורי, כוכב שבתאי (עמוס ה׳, כ״ו); הזיהוי אינו ודאי.",
+      "definitionHe": "כנראה שמו של אל אשורי, הוא כוכב הלכת שבתאי; ויש המפרשים: פסל של אליל; רק בעמוס ה׳, כ״ו.",
       "definitionEn": "properly, a statue, i.e. idol; but used (by euphemism) for some heathen deity (perhaps corresponding to Priapus or Baal-peor)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -117346,11 +117348,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: properly, a statue, i.e. idol; but used (by euphemism) for some heathe; BDB (Sefaria): Chiun = \"an image\" or \"pillar\" / probably a statue of the As; Rashi, Metzudat David, Metzudat Zion, Ibn Ezra Amos.5.26"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S",
+          "replaced": "ניסוח דחוס, ולא נאמר מהו הפירוש האחר"
         }
       },
       "definitionOriginalEnglish": {
@@ -117418,7 +117422,7 @@
           }
         }
       ],
-      "definitionHe": "נוכל ורמאי, ולפי פירוש אחר קמצן וצר עין; בישעיהו ל״ב הוא ניגודו של ה״שוע״, הנדיב והנכבד, והוא זומם רעה על העניים.",
+      "definitionHe": "נוכל ורמאי; ויש המפרשים: קמצן וצר עין, היפוכו של הנדיב; רק בישעיהו ל״ב.",
       "definitionEn": "niggardly",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -120592,7 +120596,7 @@
           }
         }
       ],
-      "definitionHe": "יחידת משקל גדולה, בעיקר לזהב ולכסף; לחם עגול; והאזור הרחב שסביב הירדן, בעיקר בדרומו, ובו סדום ויריחו; בזכריה ה׳ — מכסה עגול של עופרת.",
+      "definitionHe": "יחידת משקל גדולה, בעיקר לזהב ולכסף; לחם עגול; אזור רחב, בעיקר סביב הירדן, ובו סדום ויריחו; ובזכריה ה׳: מכסה עגול של עופרת.",
       "definitionEn": "a circle, i.e. (by implication) a circumjacent tract or region, especially the Ghor or valley of the Jordan; also a (round) loaf; also a talent (or large [round] coin)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -196616,7 +196620,7 @@
           ]
         }
       ],
-      "definitionHe": "המכלול, הדבר במלואו או הפרטים בלי יוצא מן הכלל; לפני שם ביחיד שאינו מיודע, לרוב — אחד אחד, מין ומין, או איזשהו; ובשלילה — שום, אף אחד.",
+      "definitionHe": "המכלול, הדבר במלואו או הפרטים בלי יוצא מן הכלל; לפני שם ביחיד גם: אחד אחד, או איזשהו; ובשלילה: שום, אף אחד.",
       "definitionEn": "properly, the whole; hence, all, any or every (in the singular only, but often in a plural sense)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -202987,7 +202991,7 @@
           ]
         }
       ],
-      "definitionHe": "להשלים דבר ולסיימו, או להגיע לסיום; גם לאזול, לאבוד ולהשמיד; ועל הנפש והעיניים: לתשוש מרוב ציפייה וכיסופים (תהילים קי״ט, פ״א).",
+      "definitionHe": "להשלים ולסיים, או להגיע לסיום; לאזול ולאבוד; בפיעל גם להשמיד; על הנפש והעיניים: לתשוש מרוב ציפייה וכיסופים; על רעה: שכבר הוחלט לעשותה (שמואל א׳ כ׳, ז׳).",
       "definitionEn": "to end, whether intransitive (to cease, be finished, perish) or transitive (to complete, prepare, consume)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -209388,7 +209392,7 @@
           }
         }
       ],
-      "definitionHe": "חפץ שמשתמשים בו, כגון קערה, כד, סיר או שק; נשק; מכשיר לעבודה או לנגינה; תשמישי המקדש; תכשיט ובגד; וגם מטען ומיטלטלים (שמואל א׳ י׳, כ״ב).",
+      "definitionHe": "חפץ לכל שימוש: כד, קערה, שק, מכשיר לעבודה או לנגינה; נשק; תשמישי המקדש; תכשיט ובגד; וגם מטען וציוד לדרך.",
       "definitionEn": "something prepared, i.e. any apparatus (as an implement, utensil, dress, vessel or weapon)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -210516,7 +210520,7 @@
           }
         }
       ],
-      "definitionHe": "שלם ומושלם; כשם עצם קרבן עולה הנשרף כולו.",
+      "definitionHe": "שלם ומושלם ביופיו; כולו, לגמרי, כגון בגד שכולו תכלת (שמות כ״ח, ל״א); גם קורבן הנשרף כולו על המזבח.",
       "definitionEn": "complete; as noun, the whole (specifically, a sacrifice entirely consumed); as adverb, fully",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -210540,11 +210544,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): adj / entire, all, perfect / adv / entirety / subst / whole,; gloss consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B1 B2a B2b",
+          "replaced": "חסר המובן ״כולו, לגמרי״ (כליל תכלת, כליל העיר), ומונח דקדוקי ״כשם עצם״"
         }
       },
       "definitionOriginalEnglish": {
@@ -226165,7 +226171,7 @@
           }
         }
       ],
-      "definitionHe": "באופן זה, כפי שנאמר או נעשה; באותה מידה, בצלע השנייה של השוואה; ועם ל־ או ״על״ לפניה: לפיכך, משום כך; ועם ״אחרי״: לאחר הדברים האלה.",
+      "definitionHe": "כך, באופן זה; בהשוואה: באותה מידה; עם ל־ או ״על״ לפניה: לפיכך, משום כך; עם ״אחרי״: לאחר הדברים האלה.",
       "definitionEn": "properly, set upright; hence (figuratively as adjective) just; but usually (as adverb or conjunction) rightly or so (in various applications to manner, time and relation; often with other particles)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -238764,7 +238770,7 @@
           ]
         }
       ],
-      "definitionHe": "בגד ולבוש; גם הסתרה וכיסוי עיניים בבראשית כ׳, ט״ז.",
+      "definitionHe": "בגד ולבוש; גם דבר המסתיר מן העין; ובבראשית כ׳, ט״ז, כנראה: מתנת פיוס, כדי שלא יראו עוד את העוול שנעשה.",
       "definitionEn": "a cover (garment); figuratively, a veiling",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -238773,7 +238779,7 @@
         "strongNumber": "3682"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "source-based",
+      "definitionConfidence": "uncertain",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/3682.htm"
@@ -238788,11 +238794,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): covering, clothing / covering, clothing / covering (for conc; gloss consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B1 B2",
+          "replaced": "״כיסוי עיניים״ אינו מסביר את הפסוק, והקורא בן ימינו יבין אמתלה והטעיה"
         }
       },
       "definitionOriginalEnglish": {
@@ -240530,7 +240538,7 @@
           }
         }
       ],
-      "definitionHe": "המותניים והחלציים; גם טיפשות, או לחלופין מבטח ותקווה.",
+      "definitionHe": "המותניים והחלציים; מבטח ותקווה; גם טיפשות (קהלת ז׳, כ״ה).",
       "definitionEn": "properly, fatness, i.e. by implication (literally) the loin (as the seat of the leaf fat) or (generally) the viscera; also (figuratively) silliness or (in a good sense) trust",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -240554,11 +240562,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): loins, flank / stupidity, folly / confidence, hope; gloss consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B1 S B3 B2",
+          "replaced": "״או לחלופין״ הציג שני מובנים נפרדים כאילו הם פירושים חלופיים לאותו פסוק"
         }
       },
       "definitionOriginalEnglish": {
@@ -252302,7 +252312,7 @@
           ]
         }
       ],
-      "definitionHe": "פנים היד, הצד השקוע שלה; גם תחתית הרגל; בהשאלה: שליטתו של אדם באחרים; כלי קטן ושקוע לקטורת במשכן; ושקע הירך (בראשית ל״ב, כ״ו).",
+      "definitionHe": "פנים היד, או היד כולה, ובהשאלה שליטה; תחתית הרגל; שקע הירך (בראשית ל״ב, כ״ו); כלי קטן לקטורת במשכן; ענפי תמר (ויקרא כ״ג, מ׳).",
       "definitionEn": "the hollow hand or palm (so of the paw of an animal, of the sole, and even of the bowl of a dish or sling, the handle of a bolt, the leaves of a palm-tree); figuratively, power",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -253688,7 +253698,7 @@
           }
         }
       ],
-      "definitionHe": "מקום בבקעת אונו (נחמיה ו׳, ב׳), כנראה העיר החיווית שבבנימין; יש המפרשים כשם עצם.",
+      "definitionHe": "מקום בבקעת אונו (נחמיה ו׳, ב׳), אולי העיר החיווית שבבנימין; ויש המפרשים: אחד היישובים הקטנים שבבקעה.",
       "definitionEn": "a village (as covered in by walls); also a young lion (perhaps as covered with a mane)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -253697,7 +253707,7 @@
         "strongNumber": "3715"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "uncertain",
+      "definitionConfidence": "source-based",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/3715.htm"
@@ -253712,11 +253722,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: a village (as covered in by walls); also a young lion (perhaps as cove; BDB (Sefaria): young lion / village; Rashi, Steinsaltz, Metzudat David, Ibn Ezra Neh.6.2"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B Rashi@Neh.6.2 Malbim@Neh.6.2 S IbnEzra@Neh.6.2 Steinsaltz@Neh.6.2",
+          "replaced": "״יש המפרשים כשם עצם״ הוא מונח דקדוקי שאינו אומר מה הפירוש; והזיהוי רק אפשרי"
         }
       },
       "definitionOriginalEnglish": {
@@ -255752,7 +255764,7 @@
           }
         }
       ],
-      "definitionHe": "להסיר עוון ואשמה בקורבן, בדם או בתשלום; על ה׳: לסלוח; לטהר מזבח או מקדש; לפייס אדם כועס (בראשית ל״ב, כ״א); בסביל: להימחל, ועל ברית — להתבטל.",
+      "definitionHe": "להסיר עוון או טומאה בקורבן, בדם או בתשלום; על ה׳: לסלוח; לטהר מזבח או מקדש; לפייס אדם כועס (בראשית ל״ב, כ״א); על ברית: להתבטל.",
       "definitionEn": "to cover (specifically with bitumen); figuratively, to expiate or condone, to placate or cancel",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -259079,7 +259091,7 @@
           }
         }
       ],
-      "definitionHe": "לחפור באדמה בור, באר או קבר; בהשאלה – לטמון פח.",
+      "definitionHe": "לחפור באדמה בור, באר או קבר; בהשאלה – לטמון פח; על אוזניים, כנראה: לפתוח אותן כדי שישמעו (תהלים מ׳, ז׳).",
       "definitionEn": "properly, to dig; figuratively, to plot; generally, to bore or open",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -259088,7 +259100,7 @@
         "strongNumber": "3738"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "source-based",
+      "definitionConfidence": "uncertain",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/3738.htm"
@@ -259103,11 +259115,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): to dig, excavate, dig through / to dig / to be dug / to give; gloss consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal BNi",
+          "replaced": "חסר ״אזניים כרית לי״, שאינו מובן מ״לחפור באדמה״"
         }
       },
       "definitionOriginalEnglish": {
@@ -273694,7 +273708,7 @@
           ]
         }
       ],
-      "definitionHe": "למעוד ולהתנודד, ליפול; גם להיחלש ולקרוס.",
+      "definitionHe": "למעוד, להתנודד וליפול; גם להיחלש ולקרוס; בהפעיל: להפיל אדם באסון או בחטא.",
       "definitionEn": "to totter or waver (through weakness of the legs, especially the ankle); by implication, to falter, stumble, faint or fall",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -273718,11 +273732,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): to stumble, stagger, totter / to stumble / to totter / to st; gloss consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal1 BQal2 BNi1 BNi1a BNi1b BNi2 BHi1a BHi1b BHi1c BHi2 BHo",
+          "replaced": "חסר ההפעיל: להביא אדם או עם לידי תבוסה או חטא"
         }
       },
       "definitionOriginalEnglish": {
@@ -280841,7 +280857,7 @@
           }
         }
       ],
-      "definitionHe": "חלק הגוף שבראש הזרוע, שעליו נושאים משא; גם רצועות האפוד העליונות של הכוהן הגדול; ובהשאלה מורד של הר או צד של בניין, שער או גבול.",
+      "definitionHe": "חלק הגוף שבראש הזרוע, שעליו נושאים משא; גם הרצועות העליונות של האפוד; ובהשאלה מורד של הר או צד של בניין.",
       "definitionEn": "the shoulder (proper, i.e. upper end of the arm; as being the spot where the garments hang); figuratively, side-piece or lateral projection of anything",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",

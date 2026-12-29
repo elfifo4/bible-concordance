@@ -558,7 +558,7 @@
       "stems": {
         "qal": 1
       },
-      "concise": "משקה משכר, יין, ושתייה לשוכרה; בדברים כא, כ הצורה היא בינוני שמשמעו שיכור.",
+      "concise": "משקה משכר, יין, ושתייה לשוכרה; בדברים כ״א, כ׳: אדם המרבה לשתות, שיכור.",
       "senses": [
         {
           "id": "H5435-ipt.1",
@@ -628,11 +628,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "מונח דקדוקי שהקורא אינו מכיר (״הצורה היא בינוני״)"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -718,7 +724,7 @@
         "hophal": 2,
         "piel": 1
       },
-      "concise": "להקיף דבר, בהליכה, במצור או בהגנה; לפנות לצד אחר; לעבור מיד ליד; בהפעיל: להפנות פנים או לב, להעביר מלוכה או חפץ למקום אחר, ולשנות שם.",
+      "concise": "להקיף, בהליכה, במצור או בהגנה; ללכת ממקום למקום; לפנות לצד אחר; לעבור מיד ליד; בהפעיל: להפנות, להעביר למקום אחר, ולשנות שם.",
       "senses": [
         {
           "id": "H5437-ipv.1",
@@ -2701,7 +2707,7 @@
         "pual": 5,
         "piel": 4
       },
-      "concise": "לחסום פתח: דלת, שער או רחם; בהפעיל: למסור אדם לידי אויב, וגם לבודד מצורע (ויקרא י״ג, ד׳); ״זהב...״ — כנראה מזוקק (מלכים א׳ ו׳, כ׳).",
+      "concise": "לחסום פתח, כדלת, שער או רחם; בהפעיל: למסור אדם לידי אויב, וגם לבודד מצורע (ויקרא י״ג, ד׳); על זהב: כנראה מזוקק.",
       "senses": [
         {
           "id": "H5462-iqr.1",
@@ -2891,7 +2897,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
+        "secondReview": "fixed",
         "findings": [
           {
             "type": "wrong",
@@ -3858,7 +3864,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "חבורה של מתייעצים יחד, מועצה; גם עצה כמוסה ודבר נסתר.",
+      "concise": "חבורה של מתייעצים יחד, מועצה; גם עצה כמוסה ודבר נסתר; וגם קרבה ואמון בין ה׳ ליראיו (תהלים כ״ה, י״ד).",
       "senses": [
         {
           "id": "H5475-iri.1",
@@ -3954,11 +3960,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "minor",
+            "what": "חסרה הקרבה שבין ה׳ ליראיו, שבלעדיה תהלים כ״ה מובן כדבר נסתר בלבד"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -5115,7 +5127,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "בארמית: קצה וסיום, של מקום או של זמן.",
+      "concise": "בארמית: קצה וסיום, של מקום או של זמן; עם ״עד״ לפניו: לעולם (דניאל ו׳, כ״ז).",
       "senses": [
         {
           "id": "H5491-osb.1",
@@ -5177,11 +5189,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "minor",
+            "what": "לא הוסבר הצירוף עם ״עד״, שמשמעו לעולם"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -5368,7 +5386,7 @@
         "hophal": 5,
         "polel": 1
       },
-      "concise": "לסטות מן הדרך, גם מדרך ה׳; להסתלק, להרפות ולחדול; לפנות אל בית אדם ולהתארח בו (בראשית י״ט, ב׳). בהפעיל: להרחיק, להוריד מעל הגוף ולבטל.",
+      "concise": "לסטות מן הדרך, גם מדרך ה׳; להסתלק ולחדול; לפנות אל בית אדם ולהתארח בו; בהפעיל: להרחיק, להוריד מעל הגוף ולבטל.",
       "senses": [
         {
           "id": "H5493-isd.1",
@@ -5576,7 +5594,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
+        "secondReview": "fixed",
         "findings": [
           {
             "type": "missing-sense",
@@ -5729,7 +5747,7 @@
       "stems": {
         "hiphil": 18
       },
-      "concise": "לפתות, לשדל ולגרות לעשות מעשה, לרוב לרעה.",
+      "concise": "לפתות, לשדל ולגרות לעשות מעשה, לרוב לרעה; וכנראה גם להרחיק אדם מסכנה (דברי הימים ב׳ י״ח, ל״א).",
       "senses": [
         {
           "id": "H5496-isg.1",
@@ -5796,11 +5814,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "minor",
+            "what": "חסרה ההרחקה מן הסכנה, משמעות סבירה והפוכה בטיבה, על ה׳ המציל את יהושפט"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -8842,7 +8866,7 @@
       "stems": {
         "pual": 1
       },
-      "concise": "כנראה להיות עני ודל; נזכר בישעיהו מ, כ ופירושו אינו ודאי.",
+      "concise": "כנראה להיות עני, ובפסוק: מי שידו אינה משגת פסל זהב ובוחר בעץ (ישעיהו מ׳, כ׳); ולפי רש״י: להיות מלומד ומנוסה.",
       "senses": [
         {
           "id": "H5533-itx.1",
@@ -8912,8 +8936,14 @@
         "verdict": "uncertain",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נאמר מה המילה אומרת בפסוק, וחסר פירוש רש״י"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -13141,7 +13171,7 @@
         "pual": 1,
         "piel": 1
       },
-      "concise": "על הים: לגעוש ולהתחזק; על אויבים: להתנפל בזעם; להעיף ולפזר, כמוץ ברוח עזה או כעם בין הגויים. על ירושלים: מטולטלת בצרה (ישעיהו נ״ד, י״א); בנפעל, על הלב: לזעום מאוד.",
+      "concise": "על הים: לגעוש; על אויבים: להתנפל בזעם; להעיף ולפזר, כמוץ ברוח או כעם בין הגויים; על ירושלים: מטולטלת בצרה; בנפעל, על הלב: לזעום מאוד.",
       "senses": [
         {
           "id": "H5590-iwn.1",
@@ -14639,7 +14669,7 @@
         "qal": 8,
         "hiphil": 1
       },
-      "concise": "למחוא כף בצער, בלעג או בכעס; גם להכות ולהעניש.",
+      "concise": "למחוא כף בצער, בלעג או בכעס; גם להכות ולהעניש; בירמיהו מ״ח, כ״ו כנראה: ליפול לתוך הקיא.",
       "senses": [
         {
           "id": "H5606-ixj.1",
@@ -14737,11 +14767,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
         "secondReview": "fixed",
-        "findings": [],
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "minor",
+            "what": "חסרה נפילתו של מואב בקיאו, שתובן כמחיאת כף"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -15268,7 +15304,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "מכתב, מסמך או מגילה כתובה; כל דבר כתוב השמור לדורות.",
+      "concise": "מכתב, מסמך או מגילה כתובה; גם ידיעת הקריאה והכתיבה, השכלה (ישעיהו כ״ט, י״ב).",
       "senses": [
         {
           "id": "H5612-ixm.1",
@@ -15406,11 +15442,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "minor",
+            "what": "חסרה ידיעת קרוא וכתוב, שבלעדיה ישעיהו כ״ט ודניאל א׳ מובנים שלא כהלכה"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -15869,7 +15911,7 @@
         "niphal": 4,
         "pual": 2
       },
-      "concise": "להמית ברגימת אבנים; בפיעל גם לנקות שדה מאבנים.",
+      "concise": "להמית ברגימת אבנים; בפיעל: להשליך אבנים באדם (שמואל ב׳ ט״ז, ו׳), או לפנות אבנים מכרם או מדרך.",
       "senses": [
         {
           "id": "H5619-ixv.1",
@@ -15960,11 +16002,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "minor",
+            "what": "חסרה השלכת אבנים שאינה ממיתה, כשמעי בדוד"
+          }
+        ],
         "editoriallyApproved": false
       }
     },

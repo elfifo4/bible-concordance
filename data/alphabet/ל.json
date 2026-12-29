@@ -96588,7 +96588,7 @@
           ]
         }
       ],
-      "definitionHe": "לעטות בגד או שריון; בהפעיל: לתת בגד על גופו של אחר; ובהשאלה: להתמלא בעוז, בצדק או בבושה; ועל רוח ה׳: לאחוז באדם ולהפעילו (שופטים ו׳, ל״ד).",
+      "definitionHe": "לעטות בגד או שריון; בהפעיל: לשים בגד על אדם אחר; בהשאלה: להתעטף בעוז או בבושה; על רוח ה׳: לאחוז באדם ולהפעילו (שופטים ו׳, ל״ד).",
       "definitionEn": "properly, wrap around, i.e. (by implication) to put on a garment or clothe (oneself, or another), literally or figuratively",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -99380,7 +99380,7 @@
           ]
         }
       ],
-      "definitionHe": "מילת תנאי או משאלה על דבר שלא קרה: אילו, הלוואי.",
+      "definitionHe": "מילת תנאי או משאלה על דבר שלא קרה: אילו, הלוואי; גם לשון חשש: ומה אם (בראשית נ׳, ט״ו).",
       "definitionEn": "a conditional particle; if; by implication (interj. as a wish) would that!",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -99404,11 +99404,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) senses match the gloss; not flagged in the dossier, gloss checked against the headword and Sefaria sense"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B1 B2",
+          "replaced": "״לו ישטמנו יוסף״ הובן כמשאלה של האחים שיוסף ישנא אותם"
         }
       },
       "definitionOriginalEnglish": {
@@ -119540,7 +119542,7 @@
           }
         }
       ],
-      "definitionHe": "דיבור בשקט, ובעיקר השבעת נחשים (קהלת י׳, י״א); גם תכשיט נשים, קמע או נזם אוזן (ישעיהו ג׳, כ׳), ותפילה חרישית בצרה (ישעיהו כ״ו, ט״ז).",
+      "definitionHe": "השבעה בדיבור חרישי, בעיקר של נחשים; גם תכשיט נשים, קמע או נזם אוזן (ישעיהו ג׳, כ׳), ואולי תפילה חרישית בצרה.",
       "definitionEn": "properly, a whisper, i.e. by implication, (in a good sense) a private prayer, (in a bad one) an incantation; concretely, an amulet",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -120094,7 +120096,7 @@
           }
         }
       ],
-      "definitionHe": "לחדד ולהשחיז כלי חיתוך, כגון חרב ותער; גם לחשל בפטיש.",
+      "definitionHe": "לחדד ולהשחיז חרב או תער; גם לחשל בפטיש; ועל עיניים: לנעוץ מבט חודר ועוין (איוב ט״ז, ט׳).",
       "definitionEn": "properly, to hammer out (an edge), i.e. to sharpen",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -120118,11 +120120,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) senses match the gloss; not flagged in the dossier, gloss checked against the headword and Sefaria sense"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal2 BQal1 Rashi@Gen.4.22 Rashi@Job.16.9 BPu",
+          "replaced": "חסר המבט העוין באיוב, שהקורא יבין כמבט חומד בלשון ימינו"
         }
       },
       "definitionOriginalEnglish": {
@@ -124244,7 +124248,7 @@
           }
         }
       ],
-      "definitionHe": "ללגלג ולבוז; ובצורת הבינוני: אדם יהיר הבז למוסר ולתוכחה (משלי כ״א, כ״ד), וגם מתורגמן בין שתי שפות (בראשית מ״ב, כ״ג), שליח, או מי שמדבר בעד אדם (איוב ל״ג, כ״ג).",
+      "definitionHe": "ללגלג ולבוז; גם אדם יהיר הבז לתוכחה; ובהפעיל גם: מתורגמן (בראשית מ״ב, כ״ג), שליח, או מי שמדבר בעד אדם (איוב ל״ג, כ״ג).",
       "definitionEn": "properly, to make mouths at, i.e. to scoff; hence (from the effort to pronounce a foreign language) to interpret, or (generally) intercede",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -128294,7 +128298,7 @@
           ]
         }
       ],
-      "definitionHe": "לרכוש ידע ולהתרגל לדבר; בפיעל – להורות ולהדריך, ובפועל – להיות מאומן.",
+      "definitionHe": "לרכוש ידע ולהתרגל לדבר; בפיעל – להורות ולהדריך; בבניין פועל – להיות מאומן.",
       "definitionEn": "properly, to goad, i.e. (by implication) to teach (the rod being an Oriental incentive)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -128318,11 +128322,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) senses match the gloss; not flagged in the dossier, gloss checked against the headword and Sefaria sense"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal BPi BPu",
+          "replaced": "״ובפועל״ נקרא כאילו פירושו ״למעשה״ ולא שם הבניין"
         }
       },
       "definitionOriginalEnglish": {
@@ -130496,7 +130502,7 @@
           }
         }
       ],
-      "definitionHe": "אבוקה בוערת או שלהבת; כמו אלה שבכדי גדעון ושבזנבות שועלי שמשון.",
+      "definitionHe": "אבוקה בוערת, כמו אלה שבכדי גדעון; גם שלהבת, ברק או ניצוץ, כמו במעמד הר סיני.",
       "definitionEn": "a flambeau, lamp or flame",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -130520,11 +130526,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) senses match the gloss; not flagged in the dossier, gloss checked against the headword and Sefaria sense"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B OCC",
+          "replaced": "חסר הברק, המובן של המילה במעמד הר סיני (״ואת הלפידים״)"
         }
       },
       "definitionOriginalEnglish": {
@@ -144663,7 +144671,7 @@
           ]
         }
       ],
-      "definitionHe": "לתפוס ביד, ליטול; להביא, להוליך עמו; לקבל; לרכוש; לכבוש, לשלול; לבחור; לשאת אישה; ליטול חיים, ועל ה׳ גם לאסוף אליו אדם מן העולם (בראשית ה׳, כ״ד).",
+      "definitionHe": "לתפוס ביד, ליטול; להביא או להוליך עמו; לקבל, לרכוש, לבחור או לשלול; לשאת אישה; על ה׳: לאסוף אליו אדם מן העולם (בראשית ה׳, כ״ד).",
       "definitionEn": "to take (in the widest variety of applications)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -147771,7 +147779,7 @@
           }
         }
       ],
-      "definitionHe": "האיבר הנע שבפה, המשמש לדיבור וללקיקה; ומכאן דיבור ודברים, ושפה של עם; וגם דבר מוארך בצורתו: להבת אש, מטיל זהב (יהושע ז׳, כ״א), מפרץ ים.",
+      "definitionHe": "האיבר הנע שבפה; ומכאן דיבור, וגם שפה של עם; ובהשאלה דבר מוארך בצורתו: להבת אש, מטיל זהב או מפרץ ים.",
       "definitionEn": "the tongue (of man or animals), used literally (as the instrument of licking, eating, or speech), and figuratively (speech, an ingot, a fork of flame, a cove of water)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",

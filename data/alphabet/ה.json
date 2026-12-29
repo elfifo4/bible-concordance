@@ -2902,7 +2902,7 @@
           }
         }
       ],
-      "definitionHe": "לסלק ולהרחיק ממקומו: סיגים מן הכסף ורשע מלפני המלך (משלי כ״ה); בישעיהו כ״ז, ח׳ כנראה להסיר ברוח עזה, ויש המפרשים: לדבר קשות.",
+      "definitionHe": "לסלק ולהרחיק: סיגים מן הכסף, רשע מלפני המלך (משלי כ״ה); בישעיהו כ״ז, ח׳ כנראה להסיר ברוח עזה, ויש המפרשים: לדבר קשות.",
       "definitionEn": "to remove",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -6014,7 +6014,7 @@
           }
         }
       ],
-      "definitionHe": "לחלוק כבוד ולהעדיף אדם, גם שלא כדין במשפט; וכן לייפות ולעטר.",
+      "definitionHe": "לחלוק כבוד, גם להעדיף אדם שלא כדין במשפט; לייפות ולעטר; בהתפעל: להתנשא (משלי כ״ה, ו׳); בישעיהו מ״ה, ב׳ כנראה מקומות תלולים.",
       "definitionEn": "to swell up (literally or figuratively, active or passive); by implication, to favor or honour, be high or proud",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -6023,7 +6023,7 @@
         "strongNumber": "1921"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "source-based",
+      "definitionConfidence": "uncertain",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/1921.htm"
@@ -6038,11 +6038,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: to favour or honour; Rashi Exod 23:3 (לא תחלוק לו כבוד); Steinsaltz; Ibn Ezra"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal2 BQal3 BNi BHith BQal1",
+          "replaced": "חסרים להתנשא לפני מלך, והמקומות התלולים שה׳ מיישר"
         }
       },
       "definitionOriginalEnglish": {
@@ -33866,7 +33868,7 @@
           ]
         }
       ],
-      "definitionHe": "כינוי לנסתר ולנסתרת: האיש, האישה או הדבר שכבר נזכרו; בהדגשה — בעצמו, דווקא זה; אחרי שם מיודע — המסוים שנזכר, הרחוק. בפי ה׳ על עצמו — הקיים, שאין מלבדו.",
+      "definitionHe": "כינוי לאיש, לאישה או לדבר שכבר נזכרו; בהדגשה: דווקא זה, בעצמו; עם ה״א הידיעה: הרחוק, או זה שנזכר; בפי ה׳ על עצמו: הקיים תמיד.",
       "definitionEn": "he (she or it); only expressed when emphatic or without a verb; also (intensively) self, or (especially with the article) the same; sometimes (as demonstrative) this or that; occasionally (instead of copula) as or are",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -34244,7 +34246,7 @@
           }
         }
       ],
-      "definitionHe": "בארמית: כינוי גוף שלישי יחיד, זכר ונקבה; משמש גם כמילת הצבעה ובמקום אוגד.",
+      "definitionHe": "בארמית: כינוי לאיש, לאישה או לדבר שכבר נזכרו; לעיתים רק מחבר בין חלקי משפט שאין בו פועל.",
       "definitionEn": "",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -34268,11 +34270,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): he, she, it; as demonstrative; resuming subject"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BA",
+          "replaced": "מונחי דקדוק (אוגד, מילת הצבעה) שאינם מובנים לקורא רגיל"
         }
       },
       "definitionOriginalEnglish": {
@@ -90103,7 +90107,7 @@
           ]
         }
       ],
-      "definitionHe": "להתקיים ולהימצא; לקרות, להתרחש; להפוך לדבר אחר; וגם פועל קישור בלבד, בין הנושא לתיאורו; עם ל־ — להשתייך או לעבור לרשות אדם. בנפעל: להיעשות, להתרחש.",
+      "definitionHe": "להתקיים ולהימצא; לקרות; להפוך לדבר אחר; לעיתים רק מקשר בין הנושא לתיאורו; עם ל־: להשתייך לאדם או לעבור לרשותו; בנפעל: להיעשות.",
       "definitionEn": "to exist, i.e. be or become, come to pass (always emphatic, and not a mere copula or auxiliary)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -92815,7 +92819,7 @@
           }
         }
       ],
-      "definitionHe": "להתרחק או להיות מורחק; נזכר רק במיכה ד׳, ז׳ על הנדחים.",
+      "definitionHe": "כנראה להיות מורחק ונידח, על שארית העם (מיכה ד׳, ז׳); ויש המפרשים: להיות עייף ויגע.",
       "definitionEn": "to remove or be remote",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -92824,7 +92828,7 @@
         "strongNumber": "1972"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "source-based",
+      "definitionConfidence": "uncertain",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/1972.htm"
@@ -92839,11 +92843,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: to remove or be remote; Radak Mic 4:7; Ibn Ezra; Metzudat Zion (יגיעה)"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Radak@Mic.4.7 IbnEzra@Mic.4.7 MetzudatZion@Mic.4.7 MetzudatDavid@Mic.4.7",
+          "replaced": "הפירוש הוצג כוודאי בפסוק היחיד, אף שמצודות מפרשות עייפות"
         }
       },
       "definitionOriginalEnglish": {
@@ -101081,7 +101087,7 @@
           ]
         }
       ],
-      "definitionHe": "לנוע ממקום למקום, לצעוד ולצאת לדרך; לעזוב; לנהוג ולחיות בדרך מסוימת; למות; ולצד פועל אחר — להימשך בהדרגה, לגדול או לפחות (בראשית ח׳, ה׳). בפיעל ובהתפעל גם לשוטט.",
+      "definitionHe": "לנוע ממקום למקום, לצעוד ולצאת לדרך; לנהוג ולחיות בדרך מסוימת; למות; לצד פועל אחר: בהדרגה, יותר ויותר (בראשית ח׳, ה׳); בהתפעל: לשוטט, וגם לחיות לפי רצון ה׳.",
       "definitionEn": "to walk (in a great variety of applications, literally and figuratively)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -103917,7 +103923,7 @@
           }
         }
       ],
-      "definitionHe": "לשבח ולפאר, בעיקר את ה׳ בשירה ובתפילה, וגם אדם; בהתפעל: להתפאר ולהתגאות, גם בה׳; ובצורות נדירות: לסכל את דעתו של אדם או להשתולל.",
+      "definitionHe": "לשבח ולפאר, בעיקר את ה׳ בשירה; בהתפעל: להתפאר ולהתגאות; ובצורות נדירות: לשבש את הדעת (קהלת ז׳, ז׳) או להשתולל.",
       "definitionEn": "to be clear (orig. of sound, but usually of color); to shine; hence, to make a show, to boast; and thus to be (clamorously) foolish; to rave; causatively, to celebrate; also to stultify",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -104513,7 +104519,7 @@
           }
         }
       ],
-      "definitionHe": "תואר פועל של מקום: לכאן, אל המקום הזה; גם במובן עד כה.",
+      "definitionHe": "לכאן, אל המקום הזה; לעיתים גם כאן, במקום הזה; עם ״עד״: עד המעלה והגדולה הזאת (שמואל ב׳ ז׳, י״ח).",
       "definitionEn": "hither",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -104537,11 +104543,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): here, hither"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S OCC",
+          "replaced": "חסר המובן ״כאן״, ו״עד כה״ לא הוסבר"
         }
       },
       "definitionOriginalEnglish": {
@@ -115654,7 +115662,7 @@
           ]
         }
       ],
-      "definitionHe": "לגרום מהומה ובהלה ולהביס את האויב; גם להשמיד.",
+      "definitionHe": "לגרום מהומה ובהלה ולהביס את האויב; גם להשמיד; בישעיהו כ״ח, כ״ח: להסיע עגלה ברעש על התבואה.",
       "definitionEn": "properly, to put in commotion; by implication, to disturb, drive, destroy",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -115678,11 +115686,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: to put in commotion, disturb, destroy; Steinsaltz 1Sam 7:10; Metzudat Zion 2Chr 15:6"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal2 BQal1",
+          "replaced": "חסר המובן של הסעת גלגל העגלה בגורן, השונה מכל השאר"
         }
       },
       "definitionOriginalEnglish": {
@@ -121602,7 +121612,7 @@
           ]
         }
       ],
-      "definitionHe": "הנה, ראה! מפנה את הלב לעובדה, לרוב כבסיס למסקנה; עם כינוי גוף: הרי אני, הרי אתה — כאן ומוכן, או עומד לעשות דבר מיד; ולעיתים ״אם״ (שמות ד׳, א׳).",
+      "definitionHe": "הנה, הרי: מפנה את הלב לעובדה, לרוב כבסיס למסקנה; עם כינוי גוף: אני כאן ומוכן, או עומד לעשות דבר; ולעיתים ״אם״ (שמות ד׳, א׳).",
       "definitionEn": "lo!; also (as expressing surprise) if",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -135275,7 +135285,7 @@
           "ketivAlignment": null
         }
       ],
-      "definitionHe": "מילת קריאה המפנה את תשומת הלב לדבר נוכח, חדש או מפתיע: ראה!; בגוף ראשון, כתשובה לקריאה — אני כאן ומוכן; לפני בינוני — דבר העומד לקרות; ולעיתים ״אם״ (ויקרא י״ג, ה׳).",
+      "definitionHe": "ראה! מפנה את הלב לדבר נוכח, חדש או מפתיע, או לדבר שעומד לקרות; בתשובה לקריאה: אני כאן ומוכן; ולעיתים ״אם״ (ויקרא י״ג, ה׳).",
       "definitionEn": "lo!",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -137365,7 +137375,7 @@
           }
         }
       ],
-      "definitionHe": "לסובב דבר על צדו, לשנות את מצבו או להחריבו כמו את סדום.",
+      "definitionHe": "לסובב דבר על צדו, לשנות את מצבו או להחריבו כמו את סדום; גם לפנות לאחור או לשוב בדרך (שופטים כ׳, ל״ט).",
       "definitionEn": "to turn about or over; by implication, to change, overturn, return, pervert",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -137389,11 +137399,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): to turn, overthrow, overturn, change"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal1a BQal1b BQal1c BQal2a BQal2b BNi1b BNi2c BNi2d Rashi@Jonah.3.4 Radak@Jonah.3.4 BNi1a BNi2a",
+          "replaced": "חסר המובן לפנות לאחור, השכיח בתיאורי קרב"
         }
       },
       "definitionOriginalEnglish": {

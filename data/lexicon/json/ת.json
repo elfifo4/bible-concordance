@@ -523,7 +523,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "גבול, קצה רחוק, ולפי פירוש אחר: הדבר הנחשק והטוב; פעם אחת בברכת יעקב ליוסף בבראשית מ״ט, על גבעות העולם.",
+      "concise": "כנראה גבול, קצה הארץ, ויש המפרשים: חמדה, דבר טוב ונחשק; פעם אחת, בברכת יעקב ליוסף (בראשית מ״ט, כ״ו).",
       "senses": [
         {
           "id": "H8379-nne.1",
@@ -585,7 +585,7 @@
         "verdict": "uncertain",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
+        "secondReview": "fixed",
         "findings": [
           {
             "type": "missing-doubt",
@@ -769,7 +769,7 @@
       "gender": "feminine",
       "root": null,
       "stems": {},
-      "concise": "עץ פרי מצוי בארץ ישראל ופריו המתוק; סמל לשלום ולשגשוג, כשכל איש יושב תחת גפנו.",
+      "concise": "עץ פרי מצוי בארץ ישראל ופריו המתוק; הישיבה בצילו היא סמל לשלום ולביטחון.",
       "senses": [
         {
           "id": "H8384-nnj.1",
@@ -854,11 +854,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "הדוגמה הזכירה דווקא את הגפן ובלבלה"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -1218,7 +1224,7 @@
         "qal": 5,
         "pual": 1
       },
-      "concise": "להסתובב ולפנות במעגל או בקשת, על קו הגבול המקיף ופונה, בספר יהושע.",
+      "concise": "על קו גבול: כנראה לפנות ולהמשיך בכיוון אחר; רק בספר יהושע.",
       "senses": [
         {
           "id": "H8388-nnp.1",
@@ -1269,11 +1275,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "ניסוח מסורבל, ״במעגל או בקשת״ בלי מקור, והמשמעות סבירה בלבד (BDB: כנראה)"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -8099,7 +8111,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "למטה מדבר או לרגליו, ובהשאלה בסמכותו של אדם; במקום אדם או דבר אחר; בתמורה לדבר או כגמול עליו (שמות כ״א, כ״ד); וגם: במקום שבו אדם עומד, בלי לזוז ממנו.",
+      "concise": "למטה מדבר או לרגליו, ובהשאלה: בסמכותו של אדם; במקום אדם או דבר אחר; בתמורה לדבר או כגמול עליו; וגם: במקומו, בלי לזוז ממנו.",
       "senses": [
         {
           "id": "H8478-nrc.1",
@@ -10168,7 +10180,7 @@
         "qal": 3,
         "pual": 1
       },
-      "concise": "לשקול ולמדוד, לבחון את המעשים; גם להיות מדוד והוגן, כמו דרך ה׳.",
+      "concise": "לשקול ולמדוד, לבחון את המעשים; גם להיות מדוד והוגן, כמו דרך ה׳; ובתהלים ע״ה, ד׳: לייצב.",
       "senses": [
         {
           "id": "H8505-nsd.1",
@@ -10274,11 +10286,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "minor",
+            "what": "עמודי הארץ אינם נמדדים או נבחנים, אלא מיוצבים"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -13382,7 +13400,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "בלי הפסקה, בכל עת; וגם בקביעות, שוב ושוב במועדו, כמו הנר והעולה במשכן; כשם עצם: קורבן העולה היומי של בוקר וערב (דניאל ח׳, י״א).",
+      "concise": "בלי הפסקה, בכל עת; גם בקביעות, שוב ושוב במועדו; וגם כינוי לקורבן העולה של כל בוקר וערב (דניאל ח׳, י״א).",
       "senses": [
         {
           "id": "H8548-ntr.1",
@@ -13469,7 +13487,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
+        "secondReview": "fixed",
         "findings": [
           {
             "type": "missing-sense",
@@ -17461,7 +17479,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "סכין גילוח; גם נדן החרב.",
+      "concise": "סכין חדה לגילוח שיער, וגם סכינו של הסופר (ירמיהו ל״ו, כ״ג); גם נדן החרב.",
       "senses": [
         {
           "id": "H8593-nvr.1",
@@ -17523,11 +17541,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "minor",
+            "what": "המלך קורע את המגילה בסכין של סופר, לא בסכין גילוח"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -18887,7 +18911,7 @@
         "niphal": 15,
         "piel": 1
       },
-      "concise": "לאחוז בכוח, לעצור וללכוד; גם להחזיק כלי ולהשתמש בו במיומנות, כמו כינור או חרב.",
+      "concise": "לאחוז בכוח, לעצור וללכוד; גם להחזיק כלי ולהשתמש בו במיומנות, כמו כינור או חרב; ועל פסל: מצופה זהב (חבקוק ב׳, י״ט).",
       "senses": [
         {
           "id": "H8610-nwn.1",
@@ -19006,11 +19030,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "minor",
+            "what": "חסר הציפוי בזהב, שאינו מובן מלשון אחיזה"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -20988,14 +21018,14 @@
       "gender": null,
       "root": null,
       "stems": {},
-      "concise": "עיר בנחלת בנימין, נזכרת ברשימת ערי יהושע.",
+      "concise": "עיר בנחלת בנימין; נזכרת פעם אחת, ביהושע י״ח, כ״ז.",
       "senses": [
         {
           "id": "H8634-nxh.1",
           "stem": null,
           "certainty": "certain",
           "figurative": false,
-          "text": "עיר בנחלת בנימין, נזכרת ברשימת ערי יהושע.",
+          "text": "עיר בנחלת בנימין; נזכרת פעם אחת, ביהושע י״ח, כ״ז.",
           "verses": [
             "Josh.18.27"
           ],
@@ -21018,11 +21048,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "״רשימת ערי יהושע״ אינו מדויק: אלה ערי בנימין שבספר יהושע"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -21237,7 +21273,7 @@
       "stems": {
         "pual": 1
       },
-      "concise": "להעביר כתב משפה לשפה; בעזרא ד׳, ז׳, על מכתב שנכתב ארמית. ויש המפרשים: לפרש ולנסח, כלומר גם לשונו הייתה ארמית.",
+      "concise": "להעביר כתב משפה לשפה, ויש המפרשים: לפרש ולנסח; פעם אחת, על מכתב שנכתב ארמית (עזרא ד׳, ז׳).",
       "senses": [
         {
           "id": "H8638-nxl.1",

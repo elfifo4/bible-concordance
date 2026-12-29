@@ -796,7 +796,7 @@
           }
         }
       ],
-      "definitionHe": "להמית אדם או בעל חיים באמצעות שחיטה או הריגה.",
+      "definitionHe": "לשחוט בהמה ולהכינה לאכילה; ובדימוי: להרוג בני אדם בלי רחמים.",
       "definitionEn": "to slaughter (animals or men)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -820,11 +820,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria) senses and Strong meaning match the gloss; no conflict in the sources"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal1 S BQal2",
+          "replaced": "״להמית באמצעות הריגה״ מעגלי, וחסרה ההכנה לאכילה"
         }
       },
       "definitionOriginalEnglish": {
@@ -5092,7 +5094,7 @@
           ]
         }
       ],
-      "definitionHe": "שאין בו טומאה, וראוי לקודש: אדם, מקום או כלי, ובעל חיים שמותר לאכול או להקריב; גם זהב או קטורת בלי תערובת; ובהשאלה: נקי מחטא, תם בליבו.",
+      "definitionHe": "שאין בו טומאה וראוי לקודש: אדם, מקום או כלי; ובעל חיים שמותר לאכול או להקריב; גם זהב או קטורת בלי תערובת; ובהשאלה: נקי מחטא.",
       "definitionEn": "pure (in a physical, chemical, ceremonial or moral sense)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -6576,7 +6578,7 @@
           }
         }
       ],
-      "definitionHe": "להיות בלי טומאה, ראוי לקודש; גם להירפא מצרעת; בפיעל: להסיר טומאה או חטא, לזקק מתכת, ולהכריז שאדם אינו טמא (ויקרא י״ג, ו׳); בהתפעל: להסיר טומאה מעצמו.",
+      "definitionHe": "להיות בלי טומאה, ראוי לקודש; גם להירפא מצרעת; בפיעל: להסיר טומאה או חטא, וגם להכריז שאדם אינו טמא (ויקרא י״ג, ו׳).",
       "definitionEn": "to be pure (physical sound, clear, unadulterated; Levitically, uncontaminated; morally, innocent or holy)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -14586,7 +14588,7 @@
           "ketivAlignment": null
         }
       ],
-      "definitionHe": "נעים, רצוי או מועיל; יפה למראה; משובח באיכותו, כגון אדמה פורייה; נכון וראוי; ישר במעשיו; רחום ונדיב, על ה׳ ועל אדם; ועם ״לב״ — עליז.",
+      "definitionHe": "נעים, רצוי או מועיל; יפה ומשובח במינו; נכון וראוי; ישר, רחום ונדיב, על ה׳ ועל אדם; ועם ״לב״: עליז.",
       "definitionEn": "good (as an adjective) in the widest sense; used likewise as a noun, both in the masculine and the feminine, the singular and the plural (good, a good or good thing, a good man or woman; the good, goods or good things, good men or women), also as an adverb (well)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -23336,7 +23338,7 @@
           }
         }
       ],
-      "definitionHe": "להיות פסול מלגשת אל הקודש, מחמת מגע, מחלה או חטא; בפיעל: לפסול, לחלל, להכריז על דבר כפסול, וגם לפגוע באישה באונס או בניאוף (בראשית ל״ד, ה׳).",
+      "definitionHe": "להיות פסול מלגשת אל הקודש, מחמת מגע, מחלה או חטא; בפיעל: לחלל, להכריז על דבר כפסול, וגם לפגוע באישה באונס או בניאוף (בראשית ל״ד, ה׳).",
       "definitionEn": "to be foul, especially in a ceremial or moral sense (contaminated)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -26398,7 +26400,7 @@
           }
         }
       ],
-      "definitionHe": "לחוש בלשון; בהשאלה – לתפוס, להבין ולהבחין.",
+      "definitionHe": "לחוש מאכל בלשון, וגם לאכול או לשתות מעט; בהשאלה: לתפוס, להבין ולהבחין.",
       "definitionEn": "to taste; figuratively, to perceive",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -26422,11 +26424,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria) senses and Strong meaning match the gloss; no conflict in the sources"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal1 BQal2 S BQal3",
+          "replaced": "חסרה אכילה מועטת, כבשבועת שאול ובצום נינווה"
         }
       },
       "definitionOriginalEnglish": {

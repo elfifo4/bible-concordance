@@ -8831,7 +8831,7 @@
           ]
         }
       ],
-      "definitionHe": "מילת הצבעה לנקבה: האישה, הארץ או הדבר שלפנינו; גם בלי שם עצם: העניין או המעשה שמדובר בו. עם ב־: בכך, בתנאי הזה; ובצירוף עם ״בכל״: אף על פי כן (ישעיהו ה׳, כ״ה).",
+      "definitionHe": "מילת הצבעה לנקבה: האישה, הארץ או הדבר שלפנינו; גם העניין שמדובר בו; עם ב־: בכך, בתנאי הזה; ועם ״בכל״: אף על פי כן (ישעיהו ה׳, כ״ה).",
       "definitionEn": "this (often used adverb)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -33079,7 +33079,7 @@
           "ketivAlignment": null
         }
       ],
-      "definitionHe": "מילת הצבעה לזכר: האדם או הדבר הקרוב, הנוכח או הנזכר; גם ״כאן״; לפני מניין של זמן — ״כבר״; אחרי מילת שאלה — הדגשה בלבד; ובשירה — ״אשר״.",
+      "definitionHe": "מילת הצבעה לזכר: האדם או הדבר הקרוב, או שנזכר; גם ״כאן״; לפני פרק זמן: ״כבר״; אחרי מילת שאלה: הדגשה בלבד; ובשירה: ״אשר״.",
       "definitionEn": "the masculine demonstrative pronoun, this or that",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -40760,7 +40760,7 @@
           }
         }
       ],
-      "definitionHe": "לנזול ולזרום בשפע, כמו חלב ודבש בארץ ישראל או מים מן הצור; גם להפריש הפרשה טמאה מן הגוף.",
+      "definitionHe": "לנזול ולזרום בשפע, כמו חלב ודבש או מים מן הצור; גם להפריש הפרשה טמאה מן הגוף; באיכה ד׳, ט׳ כנראה לגווע ברעב.",
       "definitionEn": "to flow freely (as water), i.e. (specifically) to have a (sexual) flux; figuratively, to waste away; also to overflow",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -40769,7 +40769,7 @@
         "strongNumber": "2100"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "source-based",
+      "definitionConfidence": "uncertain",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/2100.htm"
@@ -40786,9 +40786,11 @@
         "aiDecision": {
           "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: to flow freely, to have a sexual flux; occurrences incl. Deut 6:3, 11:9, 26:9 (land flowing milk and honey), 2Sam 3:29"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal2 BQal1 BQal4 BQal3",
+          "replaced": "חסר המובן לגווע ברעב, שבלעדיו הפסוק באיכה אינו מובן"
         }
       },
       "definitionOriginalEnglish": {
@@ -43463,7 +43465,7 @@
           }
         }
       ],
-      "definitionHe": "אחר, שאינו מן העם, מן המשפחה או מן הכהונה (ויקרא כ״ב, י׳); נוכרי, ולעיתים אויב או אליל; אישה אסורה; וגם מה שלא צווה, כאש נדב ואביהוא. כפועל: להתנכר.",
+      "definitionHe": "אחר, שאינו מן העם, מן המשפחה או מן הכהונה (ויקרא כ״ב, י׳); גם אויב או אליל; אישה אסורה; אש שה׳ לא ציווה עליה; כפועל: להתנכר.",
       "definitionEn": "to turn aside (especially for lodging); hence to be a foreigner, strange, profane; specifically (active participle) to commit adultery",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -44625,7 +44627,7 @@
           }
         }
       ],
-      "definitionHe": "בארמית: אור ויופי; גם מראה הפנים שהשתנה מפחד בדניאל.",
+      "definitionHe": "בארמית: זוהר והדר, של צלם או של מלכות; גם מראה הפנים, שהשתנה מפחד (דניאל ה׳, ו׳).",
       "definitionEn": "(figuratively) cheerfulness",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -44649,11 +44651,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: (figuratively) cheerfulness; Rashi, Ibn Ezra, Malbim, Steinsaltz Dan.2.31"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BA S",
+          "replaced": "״אור ויופי״ אינו מדויק; חסר הדר המלכות"
         }
       },
       "definitionOriginalEnglish": {
@@ -60346,7 +60350,7 @@
           ]
         }
       ],
-      "definitionHe": "לקיים יחסי מין מחוץ לנישואים או תמורת תשלום; ובהשאלה, לרוב: לבגוד בה׳ ולעבוד אלוהים אחרים (שמות ל״ד, ט״ו); בבינוני: אישה העוסקת בכך למחייתה.",
+      "definitionHe": "לקיים יחסי מין מחוץ לנישואים או תמורת תשלום; בהשאלה, לרוב: לבגוד בה׳ ולעבוד אלוהים אחרים; ככינוי לאישה: המוכרת את גופה.",
       "definitionEn": "to commit adultery (usually of the female, and less often of simple fornication, rarely of involuntary ravishment); figuratively, to commit idolatry (the Jewish people being regarded as the spouse of Jehovah)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -72348,7 +72352,7 @@
           }
         }
       ],
-      "definitionHe": "כנראה חיה זריזה וצרה במותניה, או ״חגור מתניים״; זיהויה אינו ודאי (משלי ל׳, ל״א).",
+      "definitionHe": "כנראה חיה זריזה ודקת מותניים שהילוכה נאה, וזיהויה אינו ידוע (משלי ל׳, ל״א); ויש המפרשים: מי שמותניו חגורים היטב.",
       "definitionEn": "properly, tightly girt, i.e. probably a racer, or some fleet animal (as being slender in the waist)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -72374,9 +72378,11 @@
         "aiDecision": {
           "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): girded, perhaps an extinct animal; Rashi (does not know), Ibn Ezra (an animal), Metzudat Zion (girded) Prov 30:31"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Rashi@Prov.30.31 MetzudatZion@Prov.30.31",
+          "replaced": "שני פירושים נדחסו יחד, ו״חגור מתניים״ לא הוסבר"
         }
       },
       "definitionOriginalEnglish": {

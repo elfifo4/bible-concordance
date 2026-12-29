@@ -8605,7 +8605,7 @@
           }
         }
       ],
-      "definitionHe": "כנראה מנת מאכל: עמון ייפול טרף לגויים; כתיב יחיד ביחזקאל כ״ה, ז׳, והקרי גורס במקומו ״בז״, כלומר שלל.",
+      "definitionHe": "כנראה מאכל, משל לעמון שייבזז; כך הכתיב ביחזקאל כ״ה, ז׳, והקרי ״בז״, כלומר שלל.",
       "definitionEn": "food",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -12462,7 +12462,7 @@
           ]
         }
       ],
-      "definitionHe": "לבוש, כל מה שאדם לובש; גם אריג שמכסים בו חפץ או אדם, ככלי המשכן במסעות או מיטה.",
+      "definitionHe": "לבוש, כל מה שאדם לובש; גם אריג לכיסוי, כמו על מיטה או על כלי המשכן במסעות.",
       "definitionEn": "a covering, i.e. clothing; also treachery or pillage",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -15985,7 +15985,7 @@
           ]
         }
       ],
-      "definitionHe": "עם ל׳ היחס: לחוד, בלי אחר, רק; ועם מ׳ גם: חוץ מן, נוסף על. גם מוט לנשיאת הארון וכלי המשכן, ענף של גפן, ואיבר בגוף (איוב י״ח, י״ג).",
+      "definitionHe": "עם ל־: לחוד, רק, ועם מ־ גם: חוץ מן, נוסף על. גם מוט לנשיאת הארון, ענף של גפן, איבר בגוף (איוב י״ח, י״ג), ומנה שווה לאחרת (שמות ל׳, ל״ד).",
       "definitionEn": "properly, separation; by implication, a part of the body, branch of a tree, bar for carrying; figuratively, chief of a city; especially (with prepositional prefix) as an adverb, apart, only, besides",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -65032,7 +65032,7 @@
           ]
         }
       ],
-      "definitionHe": "לחוש חרפה וכלימה, בעיקר כשהתקווה או המבטח מכזיבים; בהפעיל: להמיט חרפה על אחר, או לנהוג בביזיון; בפולל: להתמהמה (שמות ל״ב, א׳).",
+      "definitionHe": "לחוש חרפה וכלימה, בעיקר כשתקווה מכזיבה; בהפעיל: להמיט חרפה, או לנהוג בביזיון; בפולל: להתמהמה (שמות ל״ב, א׳).",
       "definitionEn": "properly, to pale, i.e. by implication to be ashamed; also (by implication) to be disappointed or delayed",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -85664,7 +85664,7 @@
           ]
         }
       ],
-      "definitionHe": "ברווח שמפריד שני דברים, אנשים או זמנים; על ברית, ריב או משפט הנוגעים לשני צדדים; על הבחנה של דבר מזולתו (בראשית א׳, ד׳); וגם: בתוך רבים, בקרבם.",
+      "definitionHe": "ברווח שמפריד שני דברים, מקומות או זמנים; גם על ברית, ריב או הבחנה הנוגעים לשני צדדים; ולעיתים: בתוך רבים, בקרבם.",
       "definitionEn": "between (repeated before each noun, often with other particles); also as a conjunction, either...or",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -126771,7 +126771,7 @@
           }
         }
       ],
-      "definitionHe": "עץ נוטף שרף, כנראה עץ הבושם, ולפי רד״ק ומצודת ציון עץ התות; בצמרותיו שמע דוד קול צעדה לפני ההתקפה על הפלשתים.",
+      "definitionHe": "עץ שזיהויו אינו ודאי: עץ נוטף שרף או עץ התות; בצמרותיו שמע דוד קול צעדה לפני ההתקפה על הפלשתים.",
       "definitionEn": "the weeping tree (some gum-distilling tree, perhaps the balsam)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -126797,9 +126797,11 @@
         "aiDecision": {
           "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: weeping tree, perhaps balsam; Radak, Metzudat Zion 1Chr 14.14 (mulberry)"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Radak@1Chr.14.14 MetzudatZion@1Chr.14.14",
+          "replaced": "ארוך, ו״כנראה עץ הבושם״ מכריע יותר ממה שהמקורות מאפשרים"
         }
       },
       "definitionOriginalEnglish": {
@@ -128463,7 +128465,7 @@
           }
         }
       ],
-      "definitionHe": "להזיל דמעות ולהתייפח, מצער, בתפילה או משמחה; לקונן על מת; ולבוא אל אדם בדמעות ובטענות (במדבר י״א, י״ג). בפיעל: לקונן על מת או על אובדן.",
+      "definitionHe": "להזיל דמעות ולהתייפח, מצער, בתפילה או משמחה; לקונן על מת או על אובדן; ולבוא אל אדם בדמעות ובטענות (במדבר י״א, י״ג).",
       "definitionEn": "to weep; generally to bemoan",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -139621,7 +139623,7 @@
           ]
         }
       ],
-      "definitionHe": "להכניס אל הגרון בבת אחת, בלי ללעוס; ומכאן על האדמה שפערה פיה וסגרה על קורח ועדתו; בהשאלה לכלות ולהשמיד; וגם לשבש עצה ולבלבל לשון (ישעיהו י״ט, ג׳; תהלים נ״ה, י׳).",
+      "definitionHe": "להכניס אל הגרון בבת אחת, בלי ללעוס, וכך גם האדמה שסגרה על קורח; בהשאלה: לכלות ולהשמיד; וגם לשבש עצה ולבלבל לשון (תהלים נ״ה, י׳).",
       "definitionEn": "to make away with (specifically by swallowing); generally, to destroy",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -223571,7 +223573,7 @@
           ]
         }
       ],
-      "definitionHe": "להקים בית, עיר, חומה או מזבח; לשקם מהריסות או לבצר עיר קיימת (יהושע ו׳, כ״ו); בהשאלה: לבסס משפחה, שושלת או עם; בנפעל גם לזכות בילדים דרך שפחה (בראשית ט״ז, ב׳).",
+      "definitionHe": "להקים בית, עיר או מזבח, וגם לשקם או לבצר עיר קיימת; בהשאלה: לבסס משפחה, שושלת או עם; בנפעל גם: לזכות בילדים דרך שפחה (בראשית ט״ז, ב׳).",
       "definitionEn": "to build (literally and figuratively)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -230358,7 +230360,7 @@
           }
         }
       ],
-      "definitionHe": "מילת יחס: למען, לטובתו של (אחרי להתפלל או לכפר); דרך פתח או חלון; מאחורי מי שסגר דלת, וסביב לו; וגם תמורת, במחיר (איוב ב׳, ד׳).",
+      "definitionHe": "למען, לטובתו של; דרך פתח או חלון; אחרי ״סגר״: מאחורי מי שנכנס; גם סביב, להגנה; ותמורת, במחיר (איוב ב׳, ד׳).",
       "definitionEn": "in up to or over against; generally at, beside, among, behind, for, etc.",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -234553,7 +234555,7 @@
           }
         }
       ],
-      "definitionHe": "בארמית: אדון או נושא תפקיד; בעזרא ד׳ בתואר התפקיד של רחום, פקיד שכתב לארתחששתא נגד ירושלים.",
+      "definitionHe": "בארמית: אדון, נושא משרה; בצירוף עם ״טעם״: פקיד בכיר הנותן פקודות, תוארו של רחום בעזרא ד׳.",
       "definitionEn": "",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -234579,9 +234581,11 @@
         "aiDecision": {
           "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria) owner, lord; Rashi, Metzudat David, Ralbag Ezra 4.8 (Rehum, the official/scribe of the letter); 'Persian governor' was not in the sources"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BA",
+          "replaced": "הצירוף עם ״טעם״ לא הוסבר, והמשפט ארוך"
         }
       },
       "definitionOriginalEnglish": {
@@ -274046,7 +274050,7 @@
           ]
         }
       ],
-      "definitionHe": "המפרק שבאמצע הרגל, בין הירך לשוק; על שלמה שקם מכריעה לפני המזבח.",
+      "definitionHe": "המפרק שבאמצע הרגל, בין הירך לשוק; גם החיק שבו מושיבים ילד, ומכאן לשון של אימוץ (בראשית ל׳, ג׳).",
       "definitionEn": "a knee",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -274070,11 +274074,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): knee / weak from fear (fig.); headword and occurrences checked against the data, gloss consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S OCC",
+          "replaced": "חסר החיק שמושיבים בו ילד; לידת בלהה הובנה כתיאור גופני בלבד"
         }
       },
       "definitionOriginalEnglish": {
@@ -275258,7 +275264,7 @@
           }
         }
       ],
-      "definitionHe": "איחול טוב בשם ה׳, של אב, כוהן או מנהיג; השפע וההצלחה שה׳ נותן; מתנה לאות ידידות או תודה; דברי שבח לה׳; ובמלכים ב׳ י״ח, ל״א — כנראה הסכם שלום.",
+      "definitionHe": "איחול טוב בשם ה׳; השפע וההצלחה שה׳ נותן; מתנה לאות ידידות או תודה; דברי שבח לה׳; וכנראה גם הסכם שלום (מלכים ב׳ י״ח, ל״א).",
       "definitionEn": "benediction; by implication prosperity",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -284818,7 +284824,7 @@
           }
         }
       ],
-      "definitionHe": "בארמית: הרקמה הרכה שבגוף, מאכלה של החיה הטורפת (דניאל ז׳); ובהשאלה: בני תמותה (דניאל ב׳), וכל יצור חי (דניאל ד׳).",
+      "definitionHe": "בארמית: הרקמה הרכה שבגוף (דניאל ז׳); בהשאלה: בני תמותה (דניאל ב׳), ועם ״כל״: כל היצורים החיים (דניאל ד׳).",
       "definitionEn": "",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",

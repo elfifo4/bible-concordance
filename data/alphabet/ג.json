@@ -3749,7 +3749,7 @@
           }
         }
       ],
-      "definitionHe": "לטמא, לחלל ולהכתים; בדניאל א׳ על ההימנעות מלהיטמא בפת המלך.",
+      "definitionHe": "לטמא, לחלל ולהכתים; בבניין פועל גם: להיפסל מן הכהונה (עזרא ב׳, ס״ב).",
       "definitionEn": "to soil or (figuratively) desecrate",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -3773,11 +3773,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria) senses match the gloss; no conflict in the sources"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BNi BPi BPu BHi BHith",
+          "replaced": "חסרה פסילת הכוהנים שלא נמצא ייחוסם, בעזרא ובנחמיה"
         }
       },
       "definitionOriginalEnglish": {
@@ -5672,7 +5674,7 @@
           }
         }
       ],
-      "definitionHe": "להיות רם ונישא, ארוך קומה כשאול שעלה בקומתו על כל העם; בהשאלה להתנשא ביהירות, ובהפעיל להרים.",
+      "definitionHe": "להיות רם ונישא, ארוך קומה; בהשאלה להתנשא ביהירות, ופעם אחת לשבח: להתמלא עוז בדרכי ה׳ (דברי הימים ב׳ י״ז, ו׳). בהפעיל להרים.",
       "definitionEn": "to soar, i.e. be lofty; figuratively, to be haughty",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -5696,11 +5698,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria) senses match the gloss; no conflict in the sources"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal1 BQal2 BQal3b BQal3a BHi",
+          "replaced": "חסרה המשמעות לשבח; על יהושפט הובן שהתייהר"
         }
       },
       "definitionOriginalEnglish": {
@@ -12751,7 +12755,7 @@
           ]
         }
       ],
-      "definitionHe": "חזק ואמיץ, לוחם עז; גם תואר לאל הנלחם לעמו.",
+      "definitionHe": "חזק ואמיץ, לוחם עז; גם תואר לאל הנלחם לעמו; עם ״חיל״ לעיתים: אדם אמיד ונכבד (רות ב׳, א׳).",
       "definitionEn": "powerful; by implication, warrior, tyrant",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -12775,11 +12779,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria) senses match the gloss; no conflict in the sources"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B2 B1",
+          "replaced": "חסר הצירוף עם ״חיל״ על אדם אמיד ונכבד; בועז הובן כלוחם"
         }
       },
       "definitionOriginalEnglish": {
@@ -33755,7 +33761,7 @@
           }
         }
       ],
-      "definitionHe": "תל קבר או מצבה; באיוב כ״א על הרשע שעל קברו שוקדים.",
+      "definitionHe": "כנראה תל קבר או מצבה, ששוקדים עליו אחרי מות הרשע (איוב כ״א, ל״ב); ויש המפרשים: ערימת אלומות.",
       "definitionEn": "a stack of sheaves; by analogy, a tomb",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -33764,7 +33770,7 @@
         "strongNumber": "1430"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "source-based",
+      "definitionConfidence": "uncertain",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/1430.htm"
@@ -33779,11 +33785,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: a stack of sheaves; by analogy, a tomb; BDB (Sefaria): heap, stack, pile / tomb; Rashi, Metzudat David, Metzudat Zion, Ralbag Job.21.32"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S IbnEzra@Job.21.32 Rashi@Job.21.32 MetzudatZion@Job.21.32",
+          "replaced": "הפירוש הוצג כוודאי, אף שיש המפרשים בפסוק היחיד ערימת אלומות"
         }
       },
       "definitionOriginalEnglish": {
@@ -35585,7 +35593,7 @@
           ]
         }
       ],
-      "definitionHe": "להתבגר ולצמוח; לעלות בעושר, בכוח או במעמד; בפיעל: לטפח ילד או צמח, לרומם; בהפעיל: להרבות, לעשות נפלאות; ועם ״על״ — להתרברב נגד אחר.",
+      "definitionHe": "להתבגר ולצמוח, לעלות בעושר ובמעמד; בפיעל: לטפח ילד, לרומם; בהפעיל: להרבות, לעשות נפלאות, ועם ״על״: להתרברב נגד אחר.",
       "definitionEn": "to be (causatively make) large (in various senses, as in body, mind, estate or honor, also in pride)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -41011,7 +41019,7 @@
           }
         }
       ],
-      "definitionHe": "גוף האדם או גבו; באיוב כ׳ על החץ היוצא מגופו של הרשע.",
+      "definitionHe": "כנראה גוף האדם או גבו, שממנו נשלף החץ (איוב כ׳, כ״ה); ויש המפרשים: נדן החרב.",
       "definitionEn": "the back, i.e. (by extension) the person",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -41020,7 +41028,7 @@
         "strongNumber": "1465"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "source-based",
+      "definitionConfidence": "uncertain",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/1465.htm"
@@ -41035,11 +41043,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: the back, i.e. (by extension) the person; BDB (Sefaria): n f / the back / adv / (CLBL) behind; Rashi, Metzudat Zion, Ralbag, Malbim Job.20.25"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Ralbag@Job.20.25 Rashi@Job.20.25 MetzudatZion@Job.20.25",
+          "replaced": "הפירוש הוצג כוודאי, אף שרש״י ומצודת ציון מפרשים בפסוק היחיד נדן"
         }
       },
       "definitionOriginalEnglish": {
@@ -57532,7 +57542,7 @@
           }
         }
       ],
-      "definitionHe": "לחתוך ולחלק לשניים, כמשפט שלמה ובקריעת ים סוף; גם להכרית, ולהחליט ולקבוע דבר.",
+      "definitionHe": "לחתוך ולחלק לשניים, כמשפט שלמה ובקריעת ים סוף; גם להכרית, ולהחליט ולקבוע דבר; בנפעל: להיות מורחק או אבוד (ישעיהו נ״ג, ח׳).",
       "definitionEn": "to cut down or off; (figuratively) to destroy, divide, exclude, or decide",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -57556,11 +57566,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria) senses match the gloss; no conflict in the sources"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal1 BQal2 BQal3 BQal4 BQal5 BQal6 BNi1 BNi2 BNi3",
+          "replaced": "בנפעל חסרה המשמעות ״להיות מורחק או אבוד״, והקורא יבין ״נגזר״ כגזר דין"
         }
       },
       "definitionOriginalEnglish": {
@@ -67574,7 +67586,7 @@
           }
         }
       ],
-      "definitionHe": "לחשוף ולהסיר כיסוי; להודיע סוד; לצאת בכפייה מארצו לארץ נכר, ובהפעיל להוציא לשם עם; ובצירוף ״ערוה״: לקיים יחסי אישות אסורים (ויקרא י״ח).",
+      "definitionHe": "לחשוף, להסיר כיסוי; להודיע סוד; לצאת בכפייה לארץ נכר, ובהפעיל: להוציא לשם עם; עם ״ערוה״: לקיים יחסי אישות אסורים.",
       "definitionEn": "to denude (especially in a disgraceful sense); by implication, to exile (captives being usually stripped); figuratively, to reveal",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -70798,7 +70810,7 @@
           }
         }
       ],
-      "definitionHe": "לסובב ולהזיז בדחיפה, כאבן גדולה; בהשאלה להטיל דאגה על האל, ובהתפעל להתפלש.",
+      "definitionHe": "לסובב ולהזיז בדחיפה, כאבן גדולה; בהשאלה להטיל דאגה על האל; בהתפעל: להתפלש בדם, או להתנפל על אדם (בראשית מ״ג, י״ח).",
       "definitionEn": "to roll (literally or figuratively)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -70822,11 +70834,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: to roll (literally or figuratively); Rashi, Steinsaltz 1Sam.14.33"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal BNi BHithpo BHithpalp BPilp",
+          "replaced": "חסר המובן להתנפל על אדם ולהעליל עליו; ״להתפלש״ מטעה בפסוק על אחי יוסף"
         }
       },
       "definitionOriginalEnglish": {
@@ -84976,7 +84990,7 @@
           }
         }
       ],
-      "definitionHe": "מילת תוספת והדגשה: אף, וכן, ואפילו; כפולה: ״זה וזה״. לעיתים היא מביעה תגובה (״אני מצידי״), ולעיתים ניגוד או ויתור: אף על פי כן, אפילו אם (תהילים כ״ג, ד׳).",
+      "definitionHe": "אף, וכן, ואפילו; כפולה: הן זה והן זה; לעיתים בניגוד: אף על פי כן; ועם ״כי״: אפילו אם (תהלים כ״ג, ד׳).",
       "definitionEn": "properly, assemblage; used only adverbially also, even, yea, though; often repeated as correl. both...and",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -100367,7 +100381,7 @@
           }
         }
       ],
-      "definitionHe": "לסלק ולהוציא בכוח, לנשל עם מארצו; גם לשלח אישה מבית בעלה.",
+      "definitionHe": "לסלק ולהוציא בכוח, לנשל עם מארצו; גם לשלח אישה מבית בעלה; ועל הים: לסעור ולהעלות רפש (ישעיהו נ״ז, כ׳).",
       "definitionEn": "to drive out from a possession; especially to expatriate or divorce",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -100391,11 +100405,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria) senses match the gloss; no conflict in the sources"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BPi BQal BPu BNi",
+          "replaced": "חסר המובן של ים סוער, שבלעדיו ״כים נגרש״ אינו מובן"
         }
       },
       "definitionOriginalEnglish": {

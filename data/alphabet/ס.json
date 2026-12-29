@@ -891,7 +891,7 @@
           }
         }
       ],
-      "definitionHe": "משקה משכר, יין, ושתייה לשוכרה; בדברים כא, כ הצורה היא בינוני שמשמעו שיכור.",
+      "definitionHe": "משקה משכר, יין, ושתייה לשוכרה; בדברים כ״א, כ׳: אדם המרבה לשתות, שיכור.",
       "definitionEn": "potation, concretely (wine), or abstractly (carousal)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -917,9 +917,11 @@
         "aiDecision": {
           "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: potation, wine, or carousal; Rashi, Metzudat David, Metzudat Zion Hos.4.18, Isa.1.22; Steinsaltz Deut.21.20 (glutton and drunkard, a participle) is filed here though the form is verbal"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S OCC",
+          "replaced": "מונח דקדוקי שהקורא אינו מכיר (״הצורה היא בינוני״)"
         }
       },
       "definitionOriginalEnglish": {
@@ -3264,7 +3266,7 @@
           ]
         }
       ],
-      "definitionHe": "להקיף דבר, בהליכה, במצור או בהגנה; לפנות לצד אחר; לעבור מיד ליד; בהפעיל: להפנות פנים או לב, להעביר מלוכה או חפץ למקום אחר, ולשנות שם.",
+      "definitionHe": "להקיף, בהליכה, במצור או בהגנה; ללכת ממקום למקום; לפנות לצד אחר; לעבור מיד ליד; בהפעיל: להפנות, להעביר למקום אחר, ולשנות שם.",
       "definitionEn": "to revolve, surround, or border; used in various applications, literally and figuratively",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -12269,7 +12271,7 @@
           }
         }
       ],
-      "definitionHe": "לחסום פתח: דלת, שער או רחם; בהפעיל: למסור אדם לידי אויב, וגם לבודד מצורע (ויקרא י״ג, ד׳); ״זהב...״ — כנראה מזוקק (מלכים א׳ ו׳, כ׳).",
+      "definitionHe": "לחסום פתח, כדלת, שער או רחם; בהפעיל: למסור אדם לידי אויב, וגם לבודד מצורע (ויקרא י״ג, ד׳); על זהב: כנראה מזוקק.",
       "definitionEn": "to shut up; figuratively, to surrender",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -14689,7 +14691,7 @@
           }
         }
       ],
-      "definitionHe": "חבורה של מתייעצים יחד, מועצה; גם עצה כמוסה ודבר נסתר.",
+      "definitionHe": "חבורה של מתייעצים יחד, מועצה; גם עצה כמוסה ודבר נסתר; וגם קרבה ואמון בין ה׳ ליראיו (תהלים כ״ה, י״ד).",
       "definitionEn": "a session, i.e. company of persons (in close deliberation); by implication, intimacy, consultation, a secret",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -14713,11 +14715,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB council, counsel, assembly, circle of familiar friends; Strong: session, company in close deliberation, secret; forms in Amos.3.7, Ezek.13.9, Gen.49.6"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B1a B1b B2a B2b B2c",
+          "replaced": "חסרה הקרבה שבין ה׳ ליראיו, שבלעדיה תהלים כ״ה מובן כדבר נסתר בלבד"
         }
       },
       "definitionOriginalEnglish": {
@@ -18914,7 +18918,7 @@
           }
         }
       ],
-      "definitionHe": "בארמית: קצה וסיום, של מקום או של זמן.",
+      "definitionHe": "בארמית: קצה וסיום, של מקום או של זמן; עם ״עד״ לפניו: לעולם (דניאל ו׳, כ״ז).",
       "definitionEn": "",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -18938,11 +18942,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB end, conclusion; Metzudat David, Malbim, Steinsaltz Dan.4.8,19 (to the end of all the earth), Dan.6.27, 7.26"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BA",
+          "replaced": "לא הוסבר הצירוף עם ״עד״, שמשמעו לעולם"
         }
       },
       "definitionOriginalEnglish": {
@@ -23567,7 +23573,7 @@
           ]
         }
       ],
-      "definitionHe": "לסטות מן הדרך, גם מדרך ה׳; להסתלק, להרפות ולחדול; לפנות אל בית אדם ולהתארח בו (בראשית י״ט, ב׳). בהפעיל: להרחיק, להוריד מעל הגוף ולבטל.",
+      "definitionHe": "לסטות מן הדרך, גם מדרך ה׳; להסתלק ולחדול; לפנות אל בית אדם ולהתארח בו; בהפעיל: להרחיק, להוריד מעל הגוף ולבטל.",
       "definitionEn": "to turn off (literally or figuratively)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -24053,7 +24059,7 @@
           }
         }
       ],
-      "definitionHe": "לפתות, לשדל ולגרות לעשות מעשה, לרוב לרעה.",
+      "definitionHe": "לפתות, לשדל ולגרות לעשות מעשה, לרוב לרעה; וכנראה גם להרחיק אדם מסכנה (דברי הימים ב׳ י״ח, ל״א).",
       "definitionEn": "properly, to prick, i.e. (figuratively) stimulate; by implication, to seduce",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -24062,7 +24068,7 @@
         "strongNumber": "5496"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "source-based",
+      "definitionConfidence": "uncertain",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/5496.htm"
@@ -24077,11 +24083,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: to prick, stimulate, seduce; Hiphil forms in 1Sam.26.19, 1Kgs.21.25, 1Chr.21.1, 2Chr.18.2"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BHi2 S BHi1a BHi1b",
+          "replaced": "חסרה ההרחקה מן הסכנה, משמעות סבירה והפוכה בטיבה, על ה׳ המציל את יהושפט"
         }
       },
       "definitionOriginalEnglish": {
@@ -31383,7 +31391,7 @@
           }
         }
       ],
-      "definitionHe": "כנראה להיות עני ודל; נזכר בישעיהו מ, כ ופירושו אינו ודאי.",
+      "definitionHe": "כנראה להיות עני, ובפסוק: מי שידו אינה משגת פסל זהב ובוחר בעץ (ישעיהו מ׳, כ׳); ולפי רש״י: להיות מלומד ומנוסה.",
       "definitionEn": "properly, to cut, i.e. damage; also to grow (causatively, make) poor",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -31407,11 +31415,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: to grow poor; Metzudat Zion, Metzudat David, Radak, Malbim Isa.40.20 (the poor man); Rashi reads it differently"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BPu S Radak@Isa.40.20 MetzudatZion@Isa.40.20 Rashi@Isa.40.20 IbnEzra@Isa.40.20",
+          "replaced": "לא נאמר מה המילה אומרת בפסוק, וחסר פירוש רש״י"
         }
       },
       "definitionOriginalEnglish": {
@@ -42538,7 +42548,7 @@
           }
         }
       ],
-      "definitionHe": "על הים: לגעוש ולהתחזק; על אויבים: להתנפל בזעם; להעיף ולפזר, כמוץ ברוח עזה או כעם בין הגויים. על ירושלים: מטולטלת בצרה (ישעיהו נ״ד, י״א); בנפעל, על הלב: לזעום מאוד.",
+      "definitionHe": "על הים: לגעוש; על אויבים: להתנפל בזעם; להעיף ולפזר, כמוץ ברוח או כעם בין הגויים; על ירושלים: מטולטלת בצרה; בנפעל, על הלב: לזעום מאוד.",
       "definitionEn": "to rush upon; by implication, to toss (transitive or intransitive, literal or figurative)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -46048,7 +46058,7 @@
           }
         }
       ],
-      "definitionHe": "למחוא כף בצער, בלעג או בכעס; גם להכות ולהעניש.",
+      "definitionHe": "למחוא כף בצער, בלעג או בכעס; גם להכות ולהעניש; בירמיהו מ״ח, כ״ו כנראה: ליפול לתוך הקיא.",
       "definitionEn": "to clap the hands (in token of compact, derision, grief, indignation, or punishment); by implication of satisfaction, to be enough; by implication of excess, to vomit",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -46057,7 +46067,7 @@
         "strongNumber": "5606"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "source-based",
+      "definitionConfidence": "uncertain",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/5606.htm"
@@ -46072,11 +46082,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: to clap the hands in sorrow, derision or indignation, by implication to chastise; forms in Ezek.21.17, Isa.2.6, Jer.31.19"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B1 B2 B3 Radak@Jer.48.26 MetzudatDavid@Jer.48.26 Radak@Isa.2.6 IbnEzra@Isa.2.6 MetzudatZion@Isa.2.6",
+          "replaced": "חסרה נפילתו של מואב בקיאו, שתובן כמחיאת כף"
         }
       },
       "definitionOriginalEnglish": {
@@ -51444,7 +51456,7 @@
           ]
         }
       ],
-      "definitionHe": "מכתב, מסמך או מגילה כתובה; כל דבר כתוב השמור לדורות.",
+      "definitionHe": "מכתב, מסמך או מגילה כתובה; גם ידיעת הקריאה והכתיבה, השכלה (ישעיהו כ״ט, י״ב).",
       "definitionEn": "properly, writing (the art or a document); by implication, a book",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -51468,11 +51480,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: properly writing, a document, by implication a book; 185 occurrences, e.g. 1Chr.9.1, 1Kgs.11.41"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B1a B1b B2 B3 B3b B3c B3d B3e B3g B4",
+          "replaced": "חסרה ידיעת קרוא וכתוב, שבלעדיה ישעיהו כ״ט ודניאל א׳ מובנים שלא כהלכה"
         }
       },
       "definitionOriginalEnglish": {
@@ -52575,7 +52589,7 @@
           }
         }
       ],
-      "definitionHe": "להמית ברגימת אבנים; בפיעל גם לנקות שדה מאבנים.",
+      "definitionHe": "להמית ברגימת אבנים; בפיעל: להשליך אבנים באדם (שמואל ב׳ ט״ז, ו׳), או לפנות אבנים מכרם או מדרך.",
       "definitionEn": "properly, to be weighty; but used only in the sense of lapidation or its contrary (as if a delapidation)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -52599,11 +52613,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: lapidation (pelt with stones); forms in 1Kgs.21.10,13, Exod.17.4, Isa.5.2 (clearing stones)"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal BNi BPu BPi1 BPi2",
+          "replaced": "חסרה השלכת אבנים שאינה ממיתה, כשמעי בדוד"
         }
       },
       "definitionOriginalEnglish": {

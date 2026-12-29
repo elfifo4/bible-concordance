@@ -3237,7 +3237,7 @@
           }
         }
       ],
-      "definitionHe": "לפגוש אדם או להגיע למקום; להתנפל על אדם ולהרגו; להפציר בו ולבקש ממנו; על גבול: לגעת במקום. בהפעיל: להטיל על אדם (ישעיהו נ״ג, ו׳), או להתחנן ולהתערב בעד אחר.",
+      "definitionHe": "לפגוש אדם או להגיע למקום; להתנפל על אדם ולהרגו; להפציר בו; על גבול: לגעת במקום. בהפעיל: להטיל על אדם (ישעיהו נ״ג, ו׳), או להתחנן בעד אחר.",
       "definitionEn": "to impinge, by accident or violence, or (figuratively) by importunity",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -13672,7 +13672,7 @@
           ]
         }
       ],
-      "definitionHe": "איבר האכילה והדיבור של אדם ובעל חיים; דיבור, עדות או ציווי; פתח של באר, מערה, שק או בגד; חוד החרב; מנה וחלק (דברים כ״א, י״ז); ואחרי כ־, ל־ או ״על״: בהתאם לדבר, כמידתו.",
+      "definitionHe": "איבר האכילה והדיבור; גם הדיבור עצמו, עדות או ציווי; פתח של באר, מערה או בגד, וחוד החרב; מנה וחלק (דברים כ״א, י״ז); אחרי כ־, ל־ או ״על״: בהתאם לדבר.",
       "definitionEn": "the mouth (as the means of blowing), whether literal or figurative (particularly speech); specifically edge, portion or side; adverbially (with preposition) according to",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -15488,7 +15488,7 @@
           }
         }
       ],
-      "definitionHe": "לנשב, על רוח היום (שיר השירים ב׳, י״ז); בהפעיל: לומר ולהפיץ דברים, לרוב שקר (משלי ו׳, י״ט); לנשוף באש או בבוז; להצית מריבה בעיר; ולהפיץ ריח (שיר השירים ד׳, ט״ז).",
+      "definitionHe": "לנשב, על רוח היום (שיר השירים ב׳, י״ז); בהפעיל: לומר ולהפיץ דברים, לרוב שקר; לנשוף באש או בבוז; להצית מריבה; להפיץ ריח.",
       "definitionEn": "to puff, i.e. blow with the breath or air; hence, to fan (as a breeze), to utter, to kindle (a fire), to scoff",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -16414,7 +16414,7 @@
           }
         }
       ],
-      "definitionHe": "כנראה להתבלבל ולהיבהל; מופיע רק בתהלים פ״ח, ומשמעותו אינה ודאית.",
+      "definitionHe": "כנראה להתבלבל ולהיות אובד עצות מאימה, ויש המפרשים: לחשוש תמיד שמא יבוא רע; רק בתהלים פ״ח, ט״ז, והפירוש אינו ודאי.",
       "definitionEn": "meaning to turn, i.e. be perplexed",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -16438,11 +16438,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong H6323: meaning to turn, i.e. be perplexed; no BDB sense on Sefaria, checked against occurrences; verses in data/alphabet checked"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: S B Radak@Ps.88.16 IbnEzra@Ps.88.16 Rashi@Ps.88.16",
+          "replaced": "״להיבהל״ משוער ואינו מדויק; לא נאמר מה הפירוש החלופי של רד״ק ואבן עזרא"
         }
       },
       "definitionOriginalEnglish": {
@@ -17731,7 +17733,7 @@
           ]
         }
       ],
-      "definitionHe": "להתפזר לכל עבר, כצאן בלי רועה או כצבא מובס; בהפעיל — לפזר, ובעיקר להגלות את העם אל בין הגויים; וגם לזרות זרע, לירות חצים ולהניס.",
+      "definitionHe": "להתפזר לכל עבר, כצאן בלי רועה או כצבא מובס; בהפעיל: לפזר, ובעיקר להגלות את העם אל בין הגויים; גם לזרות זרע ולירות חצים.",
       "definitionEn": "to dash in pieces, literally or figuratively (especially to disperse)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -21849,7 +21851,7 @@
           }
         }
       ],
-      "definitionHe": "מושל עיר או מחוז מטעם מלך, כמו הנציבים בארץ יהודה בימי עזרא ונחמיה.",
+      "definitionHe": "מושל עיר או מחוז מטעם מלך, כמו הנציבים ביהודה בימי עזרא ונחמיה; גם מפקד בצבא ארם, אשור או בבל (מלכים א׳ כ׳, כ״ד).",
       "definitionEn": "a prefect (of a city or small district)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -21873,11 +21875,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong H6346: a prefect (of a city or small district); BDB (Sefaria): governor; verses in data/alphabet checked"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S",
+          "replaced": "חסר המפקד הצבאי (מלכים א׳ כ׳, כ״ד; מלכים ב׳ י״ח, כ״ד); לפי הפירוש הקצר יובן שם מושל מחוז"
         }
       },
       "definitionOriginalEnglish": {
@@ -27113,7 +27117,7 @@
           }
         }
       ],
-      "definitionHe": "להיות יוצא דופן ומעורר השתאות, בעיקר על מעשי ה׳; להיות קשה מדי לעשייה או להבנה; בהפעיל — לעשות דבר יוצא דופן; ועם נדר — לנדור נדר מיוחד.",
+      "definitionHe": "להיות יוצא דופן ומעורר השתאות, בעיקר על מעשי ה׳; להיות קשה מדי לעשייה או להבנה; בהפעיל: לעשות דבר יוצא דופן, או לנדור נדר מיוחד.",
       "definitionEn": "properly, perhaps to separate, i.e. distinguish (literally or figuratively); by implication, to be (causatively, make) great, difficult, wonderful",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -44145,7 +44149,7 @@
           }
         }
       ],
-      "definitionHe": "להסתובב או להביט לצד אחר; לשים לב לאדם ולהיענות לו; על גבול או שער — להיות מכוון לצד; על ערב או בוקר — להתקרב; בפיעל: לסלק מן הבית או מן הדרך.",
+      "definitionHe": "להסתובב או להביט לצד אחר; לשים לב לאדם ולהיענות לו; על גבול או שער: להיות מכוון לצד; על ערב: להתקרב, ועל היום: לחלוף; בפיעל: לרוקן בית או להכשיר דרך.",
       "definitionEn": "to turn; by implication, to face, i.e. appear, look, etc.",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -74469,7 +74473,7 @@
           }
         }
       ],
-      "definitionHe": "החלק הקדמי בראש, שבו העיניים והפה, וההבעה שבו; נוכחות האדם עצמו; חזית או שטח של דבר. בצירופי יחס: בנוכחות, מול, קודם בזמן; ועם מ׳ — הרחק מ־, מאימת־, בגלל.",
+      "definitionHe": "החלק הקדמי בראש, שבו העיניים והפה, וההבעה שבו; נוכחות האדם עצמו; חזית או שטח של דבר; עם ל׳: בנוכחות, מול, קודם בזמן; עם מ׳: הרחק מ־, מאימת־, בגלל.",
       "definitionEn": "the face (as the part that turns); used in a great variety of applications (literally and figuratively); also (with prepositional prefix) as a preposition (before, etc.)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -83283,7 +83287,7 @@
           }
         }
       ],
-      "definitionHe": "מקרה אחד מתוך מעשים חוזרים, בעיקר כשסופרים אותם; עם ה״א הידיעה: עתה, סוף סוף (בראשית ב׳, כ״ג); גם רגל וצעד, רגלי הארון, והסדן (ישעיהו מ״א, ז׳).",
+      "definitionHe": "מקרה אחד מתוך מעשים חוזרים, בעיקר כשסופרים אותם; עם ה״א הידיעה: עתה, סוף סוף; גם רגל, של אדם או של הארון, וצעד; ובישעיהו מ״א, ז׳: סדן.",
       "definitionEn": "a stroke, literally or figuratively (in various applications, as follow)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -89429,7 +89433,7 @@
           ]
         }
       ],
-      "definitionHe": "לתת את הדעת על אדם: לזכור אותו לטובה (בראשית כ״א, א׳) או להענישו על חטאו; לספור אנשים לצבא; להטיל תפקיד; בנפעל: להיעדר; בהפעיל: להעמיד כממונה ולמסור לשמירה.",
+      "definitionHe": "לתת את הדעת על אדם: לזכור אותו לטובה (בראשית כ״א, א׳) או להענישו על חטאו; לספור אנשים; להטיל משימה; בנפעל: להיעדר; בהפעיל: למנות אחראי, ולמסור לשמירה.",
       "definitionEn": "to visit (with friendly or hostile intent); by analogy, to oversee, muster, charge, care for, miss, deposit, etc.",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -90141,7 +90145,7 @@
           }
         }
       ],
-      "definitionHe": "השגחה ושמירה; ה״בעל״ של תפקיד זה בשער בנימין היה ראש המשמר, שעצר את ירמיהו בחשד שהוא נופל אל הכשדים (ירמיהו ל״ז, י״ג).",
+      "definitionHe": "השגחה ושמירה; בירמיהו ל״ז, י״ג על ראש המשמר בשער בנימין, שעצר את ירמיהו בחשד שהוא נופל אל הכשדים.",
       "definitionEn": "supervision",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -95844,7 +95848,7 @@
           }
         }
       ],
-      "definitionHe": "להעמיד צאצאים ולהתרבות, כבברכת הבריאה (בראשית א׳, כ״ח); על גפן ועץ: להניב יבול. בהפעיל, על ה׳: לתת לאדם צאצאים רבים (בראשית י״ז, ו׳).",
+      "definitionHe": "להעמיד צאצאים ולהתרבות; על גפן ועץ: להניב יבול. בהפעיל, על ה׳: לתת לאדם צאצאים רבים (בראשית י״ז, ו׳).",
       "definitionEn": "to bear fruit (literally or figuratively)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -104265,7 +104269,7 @@
           }
         }
       ],
-      "definitionHe": "להתיר ולשחרר: להניח לעם בלי רסן (שמות ל״ב, כ״ה), לגלות את הראש או להתיר את השיער; לזנוח עצה ומוסר (משלי א׳, כ״ה). בהפעיל: להשבית אנשים ממלאכתם (שמות ה׳, ד׳).",
+      "definitionHe": "להתיר ולשחרר, להניח לעם בלי רסן (שמות ל״ב, כ״ה); לגלות את הראש או להתיר את השיער; לזנוח עצה ומוסר. בהפעיל: להשבית אנשים ממלאכתם.",
       "definitionEn": "to loosen; by implication, to expose, dismiss; figuratively, absolve, begin",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -109820,7 +109824,7 @@
           "ketivAlignment": null
         }
       ],
-      "definitionHe": "לשבור גדר או חומה; על ה׳: לפגוע בפתאומיות (שמות י״ט, כ״ב); להתרבות ולהתפשט; להפציר באדם (שמואל א׳ כ״ח, כ״ג). בהתפעל, על עבדים: לברוח מאדוניהם (שמואל א׳ כ״ה, י׳).",
+      "definitionHe": "לשבור גדר או חומה, או לצאת בכוח ממקום סגור; על ה׳: לפגוע בפתאומיות; להתרבות ולהתפשט; להפציר באדם (שמואל א׳ כ״ח, כ״ג). בהתפעל, על עבדים: לברוח.",
       "definitionEn": "to break out (in many applications, direct and indirect, literal and figurative)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -113168,7 +113172,7 @@
           }
         }
       ],
-      "definitionHe": "להודיע או לקבוע דבר בבירור, מפי ה׳ (ויקרא כ״ד, י״ב); בבניין פועל גם על קריאה בתורה: ברורה, או מלווה בביאור (נחמיה ח׳, ח׳). בנפעל: להיפזר, על צאן (יחזקאל ל״ד, י״ב).",
+      "definitionHe": "להודיע או לקבוע דבר בבירור, מפי ה׳; בבניין פועל גם על קריאה בתורה: ברורה, או מלווה בביאור (נחמיה ח׳, ח׳). בנפעל, על צאן: להיפזר.",
       "definitionEn": "to separate, literally (to disperse) or figuratively (to specify); also (by implication) to wound",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -120732,7 +120736,7 @@
           }
         }
       ],
-      "definitionHe": "השקע שבו מסתובב ציר הדלת, עשוי זהב במקדש שלמה (מלכים א׳ ז׳, נ׳); ובישעיהו ג׳, י״ז כנראה ערוותן של בנות ציון, ויש המפרשים אחרת.",
+      "definitionHe": "השקע שבו מסתובב ציר הדלת, עשוי זהב במקדש שלמה (מלכים א׳ ז׳, נ׳); בישעיהו ג׳, י״ז כנראה ערוותן של בנות ציון, ויש המפרשים: אחוריהן.",
       "definitionEn": "a hole, i.e. hinge or the female pudenda",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -128645,7 +128649,7 @@
           }
         }
       ],
-      "definitionHe": "להיות עקלקל ולא ישר, על אמרים ועל ערומים (משלי ח׳, ח׳ ואיוב ה׳, י״ג); להיאבק, כרחל באחותה (בראשית ל׳, ח׳). בהתפעל, על ה׳: להשיב לעיקש כדרכו (תהלים י״ח, כ״ז).",
+      "definitionHe": "להיות עקלקל ולא ישר, על אדם או על דיבור; להיאבק, כרחל באחותה (בראשית ל׳, ח׳). בהתפעל, על ה׳: להשיב לעיקש כדרכו (תהלים י״ח, כ״ז).",
       "definitionEn": "to twine, i.e. (literally) to struggle or (figuratively) be (morally) tortuous",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",

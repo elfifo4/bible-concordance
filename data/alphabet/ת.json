@@ -1202,7 +1202,7 @@
           }
         }
       ],
-      "definitionHe": "גבול, קצה רחוק, ולפי פירוש אחר: הדבר הנחשק והטוב; פעם אחת בברכת יעקב ליוסף בבראשית מ״ט, על גבעות העולם.",
+      "definitionHe": "כנראה גבול, קצה הארץ, ויש המפרשים: חמדה, דבר טוב ונחשק; פעם אחת, בברכת יעקב ליוסף (בראשית מ״ט, כ״ו).",
       "definitionEn": "a limit, i.e. full extent",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -2040,7 +2040,7 @@
           }
         }
       ],
-      "definitionHe": "עץ פרי מצוי בארץ ישראל ופריו המתוק; סמל לשלום ולשגשוג, כשכל איש יושב תחת גפנו.",
+      "definitionHe": "עץ פרי מצוי בארץ ישראל ופריו המתוק; הישיבה בצילו היא סמל לשלום ולביטחון.",
       "definitionEn": "the fig (tree or fruit)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -2066,9 +2066,11 @@
         "aiDecision": {
           "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB: fig-tree, fig; old gloss had a garbled quotation"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B1 S B2",
+          "replaced": "הדוגמה הזכירה דווקא את הגפן ובלבלה"
         }
       },
       "definitionOriginalEnglish": {
@@ -2634,7 +2636,7 @@
           }
         }
       ],
-      "definitionHe": "להסתובב ולפנות במעגל או בקשת, על קו הגבול המקיף ופונה, בספר יהושע.",
+      "definitionHe": "על קו גבול: כנראה לפנות ולהמשיך בכיוון אחר; רק בספר יהושע.",
       "definitionEn": "to delineate; reflex. to extend",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -2643,7 +2645,7 @@
         "strongNumber": "8388"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "source-based",
+      "definitionConfidence": "uncertain",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/8388.htm"
@@ -2660,9 +2662,11 @@
         "aiDecision": {
           "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Rashi, Radak, Metzudat Zion, Malbim Josh.15.9 (סבוב/הקפה, cf. Isa 44:13); old gloss too vague"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal S OCC",
+          "replaced": "ניסוח מסורבל, ״במעגל או בקשת״ בלי מקור, והמשמעות סבירה בלבד (BDB: כנראה)"
         }
       },
       "definitionOriginalEnglish": {
@@ -38386,7 +38390,7 @@
           ]
         }
       ],
-      "definitionHe": "למטה מדבר או לרגליו, ובהשאלה בסמכותו של אדם; במקום אדם או דבר אחר; בתמורה לדבר או כגמול עליו (שמות כ״א, כ״ד); וגם: במקום שבו אדם עומד, בלי לזוז ממנו.",
+      "definitionHe": "למטה מדבר או לרגליו, ובהשאלה: בסמכותו של אדם; במקום אדם או דבר אחר; בתמורה לדבר או כגמול עליו; וגם: במקומו, בלי לזוז ממנו.",
       "definitionEn": "the bottom (as depressed); only adverbially, below (often with prepositional prefix underneath), in lieu of, etc.",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -43575,7 +43579,7 @@
           }
         }
       ],
-      "definitionHe": "לשקול ולמדוד, לבחון את המעשים; גם להיות מדוד והוגן, כמו דרך ה׳.",
+      "definitionHe": "לשקול ולמדוד, לבחון את המעשים; גם להיות מדוד והוגן, כמו דרך ה׳; ובתהלים ע״ה, ד׳: לייצב.",
       "definitionEn": "to balance, i.e. measure out (by weight or dimension); figuratively to arrange, equalize, through the idea of levelling (ment, estimate, test)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -43599,11 +43603,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: to balance, i.e. measure out (by weight or dimension); figuratively to; BDB opening: [תָּכַן] vb. regulate, measure, estimate Qal estimate Niph. by him are; gloss matches both, occurrences checked (18)"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal BNi1 BNi2 BPi BPu",
+          "replaced": "עמודי הארץ אינם נמדדים או נבחנים, אלא מיוצבים"
         }
       },
       "definitionOriginalEnglish": {
@@ -51203,7 +51209,7 @@
           }
         }
       ],
-      "definitionHe": "בלי הפסקה, בכל עת; וגם בקביעות, שוב ושוב במועדו, כמו הנר והעולה במשכן; כשם עצם: קורבן העולה היומי של בוקר וערב (דניאל ח׳, י״א).",
+      "definitionHe": "בלי הפסקה, בכל עת; גם בקביעות, שוב ושוב במועדו; וגם כינוי לקורבן העולה של כל בוקר וערב (דניאל ח׳, י״א).",
       "definitionEn": "properly, continuance (as indefinite extension); but used only (attributively as adjective) constant (or adverbially, constantly); elliptically the regular (daily) sacrifice",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -61771,7 +61777,7 @@
           }
         }
       ],
-      "definitionHe": "סכין גילוח; גם נדן החרב.",
+      "definitionHe": "סכין חדה לגילוח שיער, וגם סכינו של הסופר (ירמיהו ל״ו, כ״ג); גם נדן החרב.",
       "definitionEn": "a knife or razor (as making bare); also a scabbard (as being bare, i.e. empty)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -61795,11 +61801,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: a knife or razor (as making bare); also a scabbard (as being bare, i.e; BDB opening: תַּ֫עַר n.m. razor, sheath; gloss matches both, occurrences checked (13)"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B1a B1b B2",
+          "replaced": "המלך קורע את המגילה בסכין של סופר, לא בסכין גילוח"
         }
       },
       "definitionOriginalEnglish": {
@@ -66543,7 +66551,7 @@
           }
         }
       ],
-      "definitionHe": "לאחוז בכוח, לעצור וללכוד; גם להחזיק כלי ולהשתמש בו במיומנות, כמו כינור או חרב.",
+      "definitionHe": "לאחוז בכוח, לעצור וללכוד; גם להחזיק כלי ולהשתמש בו במיומנות, כמו כינור או חרב; ועל פסל: מצופה זהב (חבקוק ב׳, י״ט).",
       "definitionEn": "to manipulate, i.e. seize; chiefly to capture, wield, specifically, to overlay; figuratively, to use unwarrantably",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -66567,11 +66575,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: to manipulate, i.e. seize; chiefly to capture, wield, specifically, to; BDB opening: תָּפַשׂ vb. lay hold of, wield Qal lay hold of, seize grasp in order t; gloss matches both, occurrences checked (65)"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal1 BQal2 BNi BPi",
+          "replaced": "חסר הציפוי בזהב, שאינו מובן מלשון אחיזה"
         }
       },
       "definitionOriginalEnglish": {
@@ -70972,7 +70982,7 @@
           }
         }
       ],
-      "definitionHe": "עיר בנחלת בנימין, נזכרת ברשימת ערי יהושע.",
+      "definitionHe": "עיר בנחלת בנימין; נזכרת פעם אחת, ביהושע י״ח, כ״ז.",
       "definitionEn": "Taralah, a place in Palestine",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -70996,11 +71006,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: Taralah, a place in Palestine; Steinsaltz Josh.18.27"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S",
+          "replaced": "״רשימת ערי יהושע״ אינו מדויק: אלה ערי בנימין שבספר יהושע"
         }
       },
       "definitionOriginalEnglish": {
@@ -71393,7 +71405,7 @@
           }
         }
       ],
-      "definitionHe": "להעביר כתב משפה לשפה; בעזרא ד׳, ז׳, על מכתב שנכתב ארמית. ויש המפרשים: לפרש ולנסח, כלומר גם לשונו הייתה ארמית.",
+      "definitionHe": "להעביר כתב משפה לשפה, ויש המפרשים: לפרש ולנסח; פעם אחת, על מכתב שנכתב ארמית (עזרא ד׳, ז׳).",
       "definitionEn": "to transfer, i.e. translate",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",

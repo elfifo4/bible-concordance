@@ -20167,7 +20167,7 @@
           ]
         }
       ],
-      "definitionHe": "לכלות ולהיכחד, וכן להיעלם ולתעות, כאתונות קיש בשמואל א׳ ט׳; בפיעל ובהפעיל: להשמיד ולהכרית.",
+      "definitionHe": "לכלות, למות ולהיכחד, וגם להיעלם ולתעות, כאתונות קיש; בפיעל ובהפעיל: להשמיד ולהכרית, ובקהלת ג׳, ו׳: לוותר על דבר ולהניח לו להיעלם.",
       "definitionEn": "properly, to wander away, i.e. lose oneself; by implication to perish (causative, destroy)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -20191,11 +20191,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): perish, vanish, go astray, be destroyed / perish, die, be exterminated; occurrences checked against gloss"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal1 BQal2 BQal3 BPi1 BPi2 BPi3 BHi1 BHi2",
+          "replaced": "חסרה משמעות הפיעל ״לוותר על דבר״; ״עת לבקש ועת לאבד״ הובן כהשמדה"
         }
       },
       "definitionOriginalEnglish": {
@@ -52455,7 +52457,7 @@
           ]
         }
       ],
-      "definitionHe": "בעלים ושליט, מי שיש לו סמכות על אחרים, כמלך, בעל בית או בעל עבדים; גם לשון כבוד לאדם, ובתואר ה׳ כריבון כל הארץ.",
+      "definitionHe": "בעלים ושליט, מי שיש לו סמכות על אחרים: מלך, בעל עבדים, וגם בעלה של אישה; לשון כבוד לאדם, ותואר לה׳ כריבון כל הארץ.",
       "definitionEn": "sovereign, i.e. controller (human or divine)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -52479,11 +52481,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): firm, strong, lord, master / lord, master / reference to men / superin; occurrences checked against gloss"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B1 B2 B3",
+          "replaced": "חסר: בעלה של אישה, כדברי שרה על אברהם בבראשית י״ח, י״ב"
         }
       },
       "definitionOriginalEnglish": {
@@ -79745,7 +79749,7 @@
           ]
         }
       ],
-      "definitionHe": "לחוש חיבה וקרבה עמוקה כלפי אדם, ה׳ או דבר; גם לחשוק ולהעדיף. בבינוני: ידיד ורע; בפיעל: מחזרים ושותפי ניאוף, כמשל לאלילים ולבעלי ברית.",
+      "definitionHe": "לחוש חיבה וקרבה עמוקה לאדם, לה׳ או לדבר, וגם לחשוק; ככינוי לאדם: ידיד ורע; בפיעל: מחזריה של זונה, משל לאלילים ולבעלי ברית.",
       "definitionEn": "to have affection for (sexually or otherwise)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -103919,7 +103923,7 @@
           }
         }
       ],
-      "definitionHe": "רשע ועוול; גם צרה ויגון, הבל ושקר, ועבודת אלילים.",
+      "definitionHe": "רשע ועוול; גם צרה וסבל, אבלות על מת (דברים כ״ו, י״ד), הבל ושקר, ועבודת אלילים.",
       "definitionEn": "strictly nothingness; also trouble, vanity, wickedness; specifically an idol",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -103943,11 +103947,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): trouble, wickedness, sorrow / trouble, sorrow / idolatry / trouble of ; occurrences checked against gloss"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B3 B1 B2 S Rashi@Amos.5.5 MetzudatZion@Zech.10.2 Radak@Amos.5.5 B OCC",
+          "replaced": "חסרה האבלות על מת; בהצעה ״אבל על מת״ נקרא כמילת ניגוד"
         }
       },
       "definitionOriginalEnglish": {
@@ -109618,7 +109624,7 @@
           }
         }
       ],
-      "definitionHe": "עשב שדה; פעם אחת במלכים ב׳ ד׳, בסיפור הנזיד שהורעל בימי אלישע.",
+      "definitionHe": "עשב בר למאכל, ולפי חז״ל צמח הגרגיר; במלכים ב׳ ד׳ יצא אחד מאנשי אלישע ללקט ממנו לנזיד.",
       "definitionEn": "luminousness, i.e. (figuratively) prosperity; also a plant (as being bright)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -109642,11 +109648,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: luminousness, i.e. (figuratively) prosperity; also a plant (as being b; BDB (Sefaria): light / light of joy and happiness (fig.); Rashi 2Kgs.4.39; Metzudat Zion 2Kgs.4.39; Ralbag 2Kgs.4.39"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B Radak@2Kgs.4.39 MetzudatZion@2Kgs.4.39",
+          "replaced": "לא נאמר שהוא נאכל, ונרמז בטעות שהוא שהרעיל את הנזיד; חסר זיהוי חז״ל"
         }
       },
       "definitionOriginalEnglish": {
@@ -119813,7 +119821,7 @@
           }
         }
       ],
-      "definitionHe": "לחגור ולהתעטף; גם לחגור עוז, להתחזק ולהתכונן.",
+      "definitionHe": "לחגור ולהתעטף; גם לחגור עוז, להתחזק ולהתכונן; בפיעל, על ה׳: לתת לאדם כוח או שמחה.",
       "definitionEn": "to belt",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -119837,11 +119845,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): gird, gird on (strength), be girded; matches gloss"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal BPi BHith BNi",
+          "replaced": "חסר הפיעל: ה׳ נותן לאדם כוח או שמחה (תהלים י״ח, ל״ג; ל׳, י״ב)"
         }
       },
       "definitionOriginalEnglish": {
@@ -129215,7 +129225,7 @@
           }
         }
       ],
-      "definitionHe": "בן לאותם הורים או לאחד מהם; גם קרוב משפחה, כגון לוט לאברהם; בן אותו שבט או עם; רע ובעל ברית; ובצירוף עם ״איש״: זה כלפי זה, גם על חפצים.",
+      "definitionHe": "בן לאותו אב או לאותה אם; גם קרוב משפחה, כלוט לאברהם, בן אותו שבט או עם, רע ובעל ברית; עם ״איש״: זה אל זה, גם על חפצים.",
       "definitionEn": "a brother (used in the widest sense of literal relationship and metaphorical affinity or resemblance [like 1])",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -144926,7 +144936,7 @@
           ]
         }
       ],
-      "definitionHe": "המספר 1; יחיד, ואין אחר; פלוני, איש כלשהו; ראשון, במניין ימים ושנים (בראשית א׳, ה׳); אותו עצמו, משותף; ובנקבה גם ״פעם״. ברבים: מעטים.",
+      "definitionHe": "המספר 1; יחיד, ואין אחר; פלוני כלשהו; ראשון, במניין ימים ושנים; אותו עצמו, משותף. בנקבה גם ״פעם״, וברבים: מעטים.",
       "definitionEn": "properly, united, i.e. one; or (as an ordinal) first",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -146314,7 +146324,7 @@
           }
         }
       ],
-      "definitionHe": "הצד העורפי, הגב; כתואר פועל: לעבר הגב, בנסיגה; וגם צד מערב (ישעיהו ט׳, י״א), וגם הזמן שעוד יבוא (ישעיהו מ״א, כ״ג).",
+      "definitionHe": "הצד העורפי, הגב; גם לעבר הגב, בנסיגה; צד מערב (ישעיהו ט׳, י״א); והזמן שעוד יבוא (ישעיהו מ״א, כ״ג).",
       "definitionEn": "the hinder part; hence (adverb) behind, backward; also (as facing north) the West",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -148087,7 +148097,7 @@
           ]
         }
       ],
-      "definitionHe": "בת לאותו אב או לאותה אם; גם קרובת משפחה או בת העם, כינוי חיבה לאהובה, ומשל לערים; ״אישה אל...״ — זו אל זו, גם על יריעות וכנפיים (שמות כ״ו, ג׳).",
+      "definitionHe": "בת לאותו אב או לאותה אם; גם קרובת משפחה או בת העם, כינוי לאהובה, ומשל לעיר או לממלכה; עם ״אישה״: זו אל זו, גם על יריעות וכנפיים.",
       "definitionEn": "a sister (used very widely [like 251number 250, corrected to 251], literally and figuratively)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -149109,7 +149119,7 @@
           }
         }
       ],
-      "definitionHe": "לתפוס ולהחזיק היטב ביד; על פחד, כאב או צירים — לתקוף אדם; בנפעל — להתיישב בארץ ולקנות בה נחלה, וגם להיתפס בסבך או ברשת; בפיעל — לכסות.",
+      "definitionHe": "לתפוס ולהחזיק היטב ביד; על פחד, כאב או צירים: לתקוף אדם. בנפעל: להיתפס, וגם להתיישב בארץ ולקנות בה נחלה; בפיעל: לכסות (איוב כ״ו, ט׳).",
       "definitionEn": "to seize (often with the accessory idea of holding in possession)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -170215,7 +170225,7 @@
           }
         }
       ],
-      "definitionHe": "כנראה: כעבור זמן, בסופו של דבר; במשלי כ״ח, כ״ג, המוכיח ימצא לבסוף חן יותר ממחליק לשון. ויש המפרשים: בעקבותיי, כמצוותי.",
+      "definitionHe": "כנראה: לבסוף, כעבור זמן; ויש המפרשים: בעקבותיי, לפי מצוותיי (משלי כ״ח, כ״ג).",
       "definitionEn": "properly, the hind part; generally used as an adverb or conjunction, after (in various senses)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -170369,7 +170379,7 @@
           }
         }
       ],
-      "definitionHe": "בארמית: נוספת ושונה מן הקודמת; כמלכות נמוכה ממנה בחלום הצלם בדניאל ב׳, וכחיות נוספות בחזון דניאל ז׳.",
+      "definitionHe": "בארמית: נוספת ושונה מן הקודמת, בלשון נקבה; כמלכות השנייה בחלום הצלם (דניאל ב׳) וכחיות שבחזון (דניאל ז׳).",
       "definitionEn": "other",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -170395,9 +170405,11 @@
         "aiDecision": {
           "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): other, another; Rashi, Metzudat David, Malbim Dan.2.39 (another kingdom, the third also another); occurrences Dan.7.5-6; old gloss said second, wrong for the third kingdom"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BA S",
+          "replaced": "״נמוכה ממנה״ לא היה מובן בלי הקשר, ולא נאמר שזו צורת נקבה"
         }
       },
       "definitionOriginalEnglish": {
@@ -184552,7 +184564,7 @@
           ]
         }
       ],
-      "definitionHe": "עמוד בולט בקיר או מזוזה; במבנה פתח הדביר במקדש שלמה ובשערי מקדש החזון.",
+      "definitionHe": "עמוד הבולט מן הקיר בצד פתח או שער; במקדש שלמה ובמקדש שבחזון יחזקאל.",
       "definitionEn": "properly, strength; hence, anything strong; specifically a chief (politically); also a ram (from his strength); a pilaster (as a strong support); an oak or other strong tree",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -184576,11 +184588,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): pillar, door post, jambs, pilaster; matches gloss"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S",
+          "replaced": "״מזוזה״ מטעה קורא בן ימינו, וסוף המשפט מסורבל"
         }
       },
       "definitionOriginalEnglish": {
@@ -200742,7 +200756,7 @@
           ]
         }
       ],
-      "definitionHe": "שלילת הקיום: לא נמצא, לא היה; עם ל־: לא היה לו. לפני פועל בהווה: ״לא״; לפני שם הפועל: לא ניתן או לא צריך; על אדם: נעלם או מת; וכשם עצם: אפס, לא כלום.",
+      "definitionHe": "לא קיים, לא נמצא; עם ל־: לא היה לו. לפני פועל: ״לא״, ולעיתים אי אפשר או אסור; על אדם: נעלם או מת; וגם: אפס, לא כלום.",
       "definitionEn": "a nonentity; generally used as a negative particle",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -238349,7 +238363,7 @@
           }
         }
       ],
-      "definitionHe": "מלך גת הפלשתי, שנתן לדוד מקלט מפני שאול ואת צקלג לשבת בה; אל מלך בשם זה, בן מעכה, ברחו עבדי שמעי בימי שלמה, ואולי הוא אותו אדם.",
+      "definitionHe": "מלך גת הפלשתי, שנתן לדוד מקלט מפני שאול ואת העיר צקלג; גם מלך גת בימי שלמה, שאליו ברחו עבדי שמעי, ואולי הוא אותו אדם.",
       "definitionEn": "Akish, a Philistine king",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -262095,7 +262109,7 @@
           ]
         }
       ],
-      "definitionHe": "מילת שלילה לאיסור, לבקשה ולמשאלה: ״לא״ בציווי, ״ולוואי שלא״; ולא קביעת עובדה. לבדה: ״לא כן!״ (רות א׳, י״ג); ופעם אחת שם עצם: אפס (איוב כ״ד, כ״ה).",
+      "definitionHe": "מילת שלילה באיסור, בבקשה ובמשאלה: ״לא תעשה״, ״הלוואי שלא״; לבדה: ״לא כן!״ (רות א׳, י״ג); ופעם אחת: אפס (איוב כ״ד, כ״ה).",
       "definitionEn": "not (the qualified negation, used as a deprecative); once (Job 24:25) as a noun, nothing",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -357421,7 +357435,7 @@
           }
         }
       ],
-      "definitionHe": "בארמית: מילת רמז לרבים, ״הללו״; פעם יחידה בירמיהו י׳, בפסוק הארמי, בצירוף ״מתחת השמים״: מתחת לשמים הללו.",
+      "definitionHe": "בארמית: ״הללו״, מילת רמז לרבים; פעם יחידה, בירמיהו י׳, י״א, על השמיים.",
       "definitionEn": "",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -357447,9 +357461,11 @@
         "aiDecision": {
           "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): these; Metzudat David, Metzudat Zion, Radak Jer.10.11 (the demonstrative modifies the heavens, not the idols); old gloss tied it to the gods"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BA Radak@Jer.10.11 MetzudatZion@Jer.10.11",
+          "replaced": "ארוך ומסורבל למילת רמז פשוטה"
         }
       },
       "definitionOriginalEnglish": {
@@ -394813,7 +394829,7 @@
           ]
         }
       ],
-      "definitionHe": "כינוי לה׳, בורא העולם, בצורת רבים; גם אליל אחד או אלילי העמים; ולפי ההקשר אדם שסמכותו עליונה, רוחו של מת (שמואל א׳ כ״ח, י״ג), ואולי מלאכים או שופטים.",
+      "definitionHe": "ה׳, בורא העולם; גם אליל או אלילי העמים; ולעיתים אדם שסמכותו עליונה, רוחו של מת (שמואל א׳ כ״ח, י״ג), ואולי מלאכים או שופטים.",
       "definitionEn": "gods in the ordinary sense; but specifically used (in the plural thus, especially with the article) of the supreme God; occasionally applied by way of deference to magistrates; and sometimes as a superlative",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -421229,7 +421245,7 @@
           }
         }
       ],
-      "definitionHe": "אישה ביחס לילדיה; גם בהמה או ציפור ביחס לוולדותיה; ובהשאלה: מנהיגה הדואגת לעם, ועיר או עם ביחס לבניהם; ומקום התפצלות הדרך (יחזקאל כ״א, כ״ו).",
+      "definitionHe": "אישה ביחס לילדיה; גם בהמה או ציפור ביחס לוולדותיה; בהשאלה: מנהיגה, עיר או אומה ביחס לבניהן; ופרשת דרכים (יחזקאל כ״א, כ״ו).",
       "definitionEn": "a mother (as the bond of the family); in a wide sense (both literally and figuratively [like father])",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -434229,7 +434245,7 @@
           "ketivAlignment": null
         }
       ],
-      "definitionHe": "מילת תנאי: ״במקרה ש...״; ״כאשר״; ״אף על פי ש...״; מילת שאלה, לרוב בין שתי אפשרויות; ואחרי שבועה: ״בוודאי שלא״, ובצירוף ״לא״ — ״בוודאי שכן״ (במדבר י״ד, ל״ה).",
+      "definitionHe": "מילת תנאי: ״במקרה ש־״, וגם ״כאשר״ או ״אף על פי ש־״; מילת שאלה, לרוב בין שתי אפשרויות; אחרי שבועה: ״בוודאי שלא״, ועם ״לא״: ״בוודאי שכן״.",
       "definitionEn": "used very widely as demonstrative, lo!; interrogative, whether?; or conditional, if, although; also Oh that!, when; hence, as a negative, not",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -443378,7 +443394,7 @@
           }
         }
       ],
-      "definitionHe": "לבטוח באדם או בה׳, ולקבל דבר כאמת (בהפעיל); בנפעל: להיות מהימן, יציב ומתמיד, או להתקיים כהבטחה; בקל, בבינוני: מי שמטפל בילד ומגדל אותו.",
+      "definitionHe": "בהפעיל: לבטוח באדם או בה׳, ולקבל דבר כאמת; בנפעל: להיות מהימן, יציב ומתמיד, או להתקיים כהבטחה; בקל: לטפל בילד ולגדל אותו.",
       "definitionEn": "properly, to build up or support; to foster as a parent or nurse; figuratively to render (or be) firm or faithful, to trust or believe, to be permanent or quiet; morally to be true or certain;",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -446127,7 +446143,7 @@
           }
         }
       ],
-      "definitionHe": "להיות חזק ועז רוח, בעיקר בציווי לצד ״חזק״; לגבור על יריב. בפיעל: לחזק ולעודד, וגם להקשות את הלב; בהתפעל: להיות נחוש בדעתו, או להזדרז.",
+      "definitionHe": "להיות חזק ועז רוח, ולגבור על יריב; בפיעל: לחזק ולעודד, וגם להקשות את הלב; בהתפעל: להיות נחוש, או להזדרז (מלכים א׳ י״ב, י״ח).",
       "definitionEn": "to be alert, physically (on foot) or mentally (in courage)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -521709,7 +521725,7 @@
           ]
         }
       ],
-      "definitionHe": "להגיד, להביע דברים במילים; גם לחשוב בלב ולהתכוון; להבטיח, לצוות; ולקרוא בשם. בהפעיל (דברים כ״ו) כנראה להצהיר או לייחד; בהתפעל להתפאר.",
+      "definitionHe": "להגיד, להביע במילים; גם לחשוב ולהתכוון, להבטיח, לצוות ולקרוא בשם. בהפעיל כנראה להצהיר או לייחד (דברים כ״ו, י״ז); בהתפעל להתפאר.",
       "definitionEn": "to say (used with great latitude)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -559828,7 +559844,7 @@
           }
         }
       ],
-      "definitionHe": "לקבץ ולכנס, אנשים או יבול; גם לקחת ולסלק, ובצירוף עם ״אל עמיו״: למות. בנפעל: להתכנס.",
+      "definitionHe": "לקבץ ולכנס, אנשים או יבול; גם לקחת ולסלק, ובצירוף עם ״אל עמיו״: למות. בנפעל: להתכנס; בפיעל גם: ללכת אחרון במחנה ולהגן עליו (במדבר י׳, כ״ה).",
       "definitionEn": "to gather for any purpose; hence, to receive, take away, i.e. remove (destroy, leave behind, put up, restore, etc.)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -559852,11 +559868,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria) sense \"to gather, receive, remove, gather in / to gather, collect / to gather (an indiv\" and standard usage match the gloss; verified against occurrences"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal1 BQal2 BQal4 Radak@1Sam.15.6 MetzudatZion@1Sam.15.6 BQal3 BNi1 BNi2 BNi3 BPi1 BPi2 BPi3",
+          "replaced": "חסר הכוח ההולך אחרון במחנה, כבמסעות המדבר ובהקפת יריחו"
         }
       },
       "definitionOriginalEnglish": {
@@ -561176,7 +561194,7 @@
           }
         }
       ],
-      "definitionHe": "בארמית: במהירות ובלי דיחוי, לפי המפרשים; ויש המפרשים: בשלמות ובשקידה. בעזרא, בעניין בניין המקדש ובפקודות מלכי פרס.",
+      "definitionHe": "בארמית: במהירות ובלי דיחוי; ויש המפרשים: בשלמות ובשקידה. בספר עזרא, על בניין המקדש ובפקודות מלכי פרס.",
       "definitionEn": "diligently",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -563884,7 +563902,7 @@
           }
         }
       ],
-      "definitionHe": "בארמית: עץ, כחומר וכקורה; בדניאל ה׳ על חומר פסילי האלים, ובעזרא על קורות הבניין ועל הקורה לתליית העבריין.",
+      "definitionHe": "בארמית: עץ, שממנו עושים פסילי אלים (דניאל ה׳) וקורות לבניין; גם קורה לתליית עבריין (עזרא ו׳).",
       "definitionEn": "a tree or wood",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -563910,9 +563928,11 @@
         "aiDecision": {
           "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): wood, beam, timber; Steinsaltz Dan.5.4, 5.23; occurrences Ezra.5.8, 6.4, 6.11 (old gloss covered only Daniel)"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BA1 BA2",
+          "replaced": "פירוט ארוך ומפוצל; בהצעה ״חומר לתליית עבריין״ מסורבל"
         }
       },
       "definitionOriginalEnglish": {
@@ -601159,7 +601179,7 @@
           }
         }
       ],
-      "definitionHe": "כנראה שם או כינוי של גיבור במעשה רצח פקחיה מלך ישראל: מאנשי פקח שסייעו לו (רד״ק), או מאנשי המלך שנהרגו עמו; הנוסח קשה.",
+      "definitionHe": "כנראה שמו או כינויו של איש צבא במעשה רצח פקחיה מלך ישראל: מאנשי פקח, או ממגיני המלך שנהרגו עמו (מלכים ב׳ ט״ו, כ״ה).",
       "definitionEn": "Arjeh, an Israelite",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -645864,7 +645884,7 @@
           }
         }
       ],
-      "definitionHe": "לקלל, להטיל בדיבור פורענות ואסון על אדם או על דבר; ומצד ה׳ — לגזור אותם; ולרוב בצורת הפעול: מי שנגזרו עליו פורענות ואסון, כמו בטקס שבהר עיבל.",
+      "definitionHe": "לקלל, להטיל בדיבור פורענות ואסון על אדם או על דבר; ומצד ה׳: לגזור אותם, כעל הנחש ועל קין.",
       "definitionEn": "to execrate",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -742590,7 +742610,7 @@
           "ketivAlignment": null
         }
       ],
-      "definitionHe": "מילת זיקה, כמו ״שֶ־״: מקשרת משפט לשם שלפניו; בלי שם לפניה — מי שֶ־, מה שֶ־; עם ל־ — שייך ל־; ולעיתים כי, מפני שֶ־, כדי שֶ־, או אם (דברים י״א, כ״ז).",
+      "definitionHe": "מילת קישור, כמו ״שֶ־״: שהוא, שאותו, שבו; גם מי שֶ־, מה שֶ־; עם ל־: שייך ל־; ולעיתים מפני שֶ־, כדי שֶ־, או אם (דברים י״א, כ״ז).",
       "definitionEn": "who, which, what, that; also (as an adverb and a conjunction) when, where, how, because, in order that, etc.",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -899969,7 +899989,7 @@
           "ketivAlignment": null
         }
       ],
-      "definitionHe": "מילית בלי משמעות משלה: מסמנת שהשם המיודע שאחריה הוא המושא, מי או מה שהפעולה חלה עליו; עם סיומת גוף — כינוי לדובר, לנוכח או לנסתר כמושא.",
+      "definitionHe": "מילית בלי משמעות משלה, הבאה לפני מי או מה שהפעולה חלה עליו; עם סיומת היא מציינת על מי חלה הפעולה: עליי, עליך, עליו.",
       "definitionEn": "properly, self (but generally used to point out more definitely the object of a verb or preposition, even or namely)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -912493,7 +912513,7 @@
           "ketivAlignment": null
         }
       ],
-      "definitionHe": "מילת יחס: עם, יחד עם; ליד, אצל; ברשותו או בידיעתו של; לצידו ולעזרתו; כלפי, וגם נגד, בקרב ובריב. ועם מ־ בראשה: מידיו או מטעמו של אדם או של ה׳.",
+      "definitionHe": "יחד עם; ליד, אצל; ברשותו או בידיעתו של; כלפי, וגם נגד, בקרב ובריב. עם מ־ בראשה: מידיו או מטעמו של אדם או של ה׳.",
       "definitionEn": "properly, nearness (used only as a preposition or an adverb), near; hence, generally, with, by, at, among, etc.",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",

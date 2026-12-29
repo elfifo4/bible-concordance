@@ -931,7 +931,7 @@
         "hiphil": 1,
         "piel": 1
       },
-      "concise": "לטמא, לחלל ולהכתים; בדניאל א׳ על ההימנעות מלהיטמא בפת המלך.",
+      "concise": "לטמא, לחלל ולהכתים; בבניין פועל גם: להיפסל מן הכהונה (עזרא ב׳, ס״ב).",
       "senses": [
         {
           "id": "H1351-cbz.1",
@@ -1032,11 +1032,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "minor",
+            "what": "חסרה פסילת הכוהנים שלא נמצא ייחוסם, בעזרא ובנחמיה"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -1835,7 +1841,7 @@
         "qal": 24,
         "hiphil": 10
       },
-      "concise": "להיות רם ונישא, ארוך קומה כשאול שעלה בקומתו על כל העם; בהשאלה להתנשא ביהירות, ובהפעיל להרים.",
+      "concise": "להיות רם ונישא, ארוך קומה; בהשאלה להתנשא ביהירות, ופעם אחת לשבח: להתמלא עוז בדרכי ה׳ (דברי הימים ב׳ י״ז, ו׳). בהפעיל להרים.",
       "senses": [
         {
           "id": "H1361-ccl.1",
@@ -1949,11 +1955,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "minor",
+            "what": "חסרה המשמעות לשבח; על יהושפט הובן שהתייהר"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -2489,7 +2501,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "חזק ואמיץ, לוחם עז; גם תואר לאל הנלחם לעמו.",
+      "concise": "חזק ואמיץ, לוחם עז; גם תואר לאל הנלחם לעמו; עם ״חיל״ לעיתים: אדם אמיד ונכבד (רות ב׳, א׳).",
       "senses": [
         {
           "id": "H1368-cct.1",
@@ -2592,11 +2604,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסר הצירוף עם ״חיל״ על אדם אמיד ונכבד; בועז הובן כלוחם"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -7085,7 +7103,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "תל קבר או מצבה; באיוב כ״א על הרשע שעל קברו שוקדים.",
+      "concise": "כנראה תל קבר או מצבה, ששוקדים עליו אחרי מות הרשע (איוב כ״א, ל״ב); ויש המפרשים: ערימת אלומות.",
       "senses": [
         {
           "id": "H1430-cfh.1",
@@ -7140,11 +7158,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "הפירוש הוצג כוודאי, אף שיש המפרשים בפסוק היחיד ערימת אלומות"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -7225,7 +7249,7 @@
         "hithpael": 4,
         "pual": 1
       },
-      "concise": "להתבגר ולצמוח; לעלות בעושר, בכוח או במעמד; בפיעל: לטפח ילד או צמח, לרומם; בהפעיל: להרבות, לעשות נפלאות; ועם ״על״ — להתרברב נגד אחר.",
+      "concise": "להתבגר ולצמוח, לעלות בעושר ובמעמד; בפיעל: לטפח ילד, לרומם; בהפעיל: להרבות, לעשות נפלאות, ועם ״על״: להתרברב נגד אחר.",
       "senses": [
         {
           "id": "H1431-cfl.1",
@@ -7436,7 +7460,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
+        "secondReview": "fixed",
         "findings": [
           {
             "type": "missing-sense",
@@ -9755,7 +9779,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "גוף האדם או גבו; באיוב כ׳ על החץ היוצא מגופו של הרשע.",
+      "concise": "כנראה גוף האדם או גבו, שממנו נשלף החץ (איוב כ׳, כ״ה); ויש המפרשים: נדן החרב.",
       "senses": [
         {
           "id": "H1465-cgt.1",
@@ -9815,11 +9839,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "הפירוש הוצג כוודאי, אף שרש״י ומצודת ציון מפרשים בפסוק היחיד נדן"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -12768,7 +12798,7 @@
         "qal": 7,
         "niphal": 6
       },
-      "concise": "לחתוך ולחלק לשניים, כמשפט שלמה ובקריעת ים סוף; גם להכרית, ולהחליט ולקבוע דבר.",
+      "concise": "לחתוך ולחלק לשניים, כמשפט שלמה ובקריעת ים סוף; גם להכרית, ולהחליט ולקבוע דבר; בנפעל: להיות מורחק או אבוד (ישעיהו נ״ג, ח׳).",
       "senses": [
         {
           "id": "H1504-cip.1",
@@ -12887,11 +12917,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "minor",
+            "what": "בנפעל חסרה המשמעות ״להיות מורחק או אבוד״, והקורא יבין ״נגזר״ כגזר דין"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -15518,7 +15554,7 @@
         "hithpael": 2,
         "pual": 2
       },
-      "concise": "לחשוף ולהסיר כיסוי; להודיע סוד; לצאת בכפייה מארצו לארץ נכר, ובהפעיל להוציא לשם עם; ובצירוף ״ערוה״: לקיים יחסי אישות אסורים (ויקרא י״ח).",
+      "concise": "לחשוף, להסיר כיסוי; להודיע סוד; לצאת בכפייה לארץ נכר, ובהפעיל: להוציא לשם עם; עם ״ערוה״: לקיים יחסי אישות אסורים.",
       "senses": [
         {
           "id": "H1540-ckc.1",
@@ -15774,7 +15810,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
+        "secondReview": "fixed",
         "findings": [
           {
             "type": "missing-sense",
@@ -16847,7 +16883,7 @@
         "hithpalpel": 1,
         "piel": 1
       },
-      "concise": "לסובב ולהזיז בדחיפה, כאבן גדולה; בהשאלה להטיל דאגה על האל, ובהתפעל להתפלש.",
+      "concise": "לסובב ולהזיז בדחיפה, כאבן גדולה; בהשאלה להטיל דאגה על האל; בהתפעל: להתפלש בדם, או להתנפל על אדם (בראשית מ״ג, י״ח).",
       "senses": [
         {
           "id": "H1556-ckr.1",
@@ -17004,11 +17040,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "minor",
+            "what": "חסר המובן להתנפל על אדם ולהעליל עליו; ״להתפלש״ מטעה בפסוק על אחי יוסף"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -18035,7 +18077,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "מילת תוספת והדגשה: אף, וכן, ואפילו; כפולה: ״זה וזה״. לעיתים היא מביעה תגובה (״אני מצידי״), ולעיתים ניגוד או ויתור: אף על פי כן, אפילו אם (תהילים כ״ג, ד׳).",
+      "concise": "אף, וכן, ואפילו; כפולה: הן זה והן זה; לעיתים בניגוד: אף על פי כן; ועם ״כי״: אפילו אם (תהלים כ״ג, ד׳).",
       "senses": [
         {
           "id": "H1571-clf.1",
@@ -18172,7 +18214,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
+        "secondReview": "fixed",
         "findings": [
           {
             "type": "missing-sense",
@@ -23479,7 +23521,7 @@
         "niphal": 3,
         "pual": 2
       },
-      "concise": "לסלק ולהוציא בכוח, לנשל עם מארצו; גם לשלח אישה מבית בעלה.",
+      "concise": "לסלק ולהוציא בכוח, לנשל עם מארצו; גם לשלח אישה מבית בעלה; ועל הים: לסעור ולהעלות רפש (ישעיהו נ״ז, כ׳).",
       "senses": [
         {
           "id": "H1644-cok.1",
@@ -23617,11 +23659,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "minor",
+            "what": "חסר המובן של ים סוער, שבלעדיו ״כים נגרש״ אינו מובן"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
