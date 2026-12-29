@@ -250,7 +250,7 @@ OVERRIDES = {"3240|fcw": ["BDB06150"],                          # יָנַח: BD
              "6288|kck": ["BDB07772"], "6679|kra": ["BDB08288"], "8009|mxc": ["BDB:שַׂלמוֹן"], "8284|nja": ["BDB10080"],
              "8565|nuk": ["BDB10915", "BDB10914"], "8599|nvx": ["BDB06427"], "6827|kyi": ["BDB08514"],
              "7465|mak": ["BDB09469"], "4077|oob": ["BDB Aramaic:מדיא"], "169|agw": [], "1180|bve": [], "1222|bwo": [],
-             "1070|bqt": [], "6159|jut": []}
+             "1070|bqt": [], "6159|jut": [], "7497|mby": ["BDB09491"]}
 
 # Records that BDB files under one noun or name although our entry is another part of speech, and it still cites its verses.
 KEEP_JOIN = {"8076|mzv", "5917|jkn", "2661|eeg", "7955|paf"}
