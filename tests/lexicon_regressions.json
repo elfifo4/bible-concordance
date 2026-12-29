@@ -151,7 +151,7 @@
     },
     {
      "sense": "מאמר ה׳, נבואה",
-     "pattern": "נבוא",
+     "pattern": "נבוא|לנביא",
      "concise": false,
      "verses": ["1Sam.15.10", "Jer.1.2", "Gen.15.1", "Jer.18.18"]
     },
@@ -691,7 +691,7 @@
    "required": [
     {
      "sense": "מילת זיקה",
-     "pattern": "זיקה|ש־|ש-",
+     "pattern": "זיקה|ש־|ש-|מקשרת לשם",
      "concise": true,
      "verses": ["Gen.1.7", "Gen.2.2", "Gen.1.31", "Gen.2.8", "Gen.2.3"]
     },

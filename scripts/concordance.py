@@ -186,8 +186,9 @@ def load_lexicon(directory):
             aug[el.get("aug")] = (el.text or "").strip()
         el.clear()
     for lex_id, (source, corrected) in headword_corrections().items():
-        if entries.get(lex_id) != source:
-            raise SystemExit(f"data/headword-corrections.tsv: {lex_id} is {entries.get(lex_id)!r} in the source, not {source!r}")
+        if lex_id not in entries: continue      # a partial lexicon (test fixture); audit reports an entry that the source lacks
+        if entries[lex_id] != source:
+            raise SystemExit(f"data/headword-corrections.tsv: {lex_id} is {entries[lex_id]!r} in the source, not {source!r}")
         entries[lex_id] = corrected
     return entries, strong_index, aug, bdb_by_entry
 
