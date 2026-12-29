@@ -171,6 +171,7 @@ same-bdb-article	5985|jnc	עַמּוֹנִית	4	BDB07387 עַמּוֹנִי: 59
 same-bdb-article	6752|kup	צֵלֶל	4	BDB08405 צֵל²: 6738|kue
 same-bdb-article	8019|mxl	שְׁלֹמִית	4	BDB10285 שְׁלֹמוֹת: 8013|mxf
 same-bdb-article	8447|npy	תּוֹר	4	BDB10776 תּוֹר: 8448|npz
+same-bdb-article	8663|nyi	תְּשֻׁאָה	4	BDB:תְּשֻׁאָה תְּשֻׁאָה: 7738|mly
 same-bdb-article	2115|dhb	זוּר	3	BDB02603 זוּר³: 2116|dhe
 same-bdb-article	2176|djp	זִמְרָת	3	BDB02670 זִמְרָה: 2172|djl
 same-bdb-article	2254|dna	חָבַל	3	BDB02788 חָבַל: 2254|dnb
@@ -179,7 +180,7 @@ same-bdb-article	4079|glz	מָדוֹן	3	BDB02127 מָדוֹן: 4066|glx 4090|gm
 same-bdb-article	4090|gms	מְדָן	3	BDB02127 מָדוֹן: 4066|glx 4079|glz
 same-bdb-article	4509|hdi	מִנְיָמִין	3	BDB05350 מִיָּמִן: 4326|gwh
 same-bdb-article	4717|hly	מַקָּבָה	3	BDB06498 מַקֶּ֫בֶת²: 4718|hlz
-same-bdb-article	5505|isp	סָ֫חַר	3	BDB06712 סַ֫חַר: 5504|iso
+same-bdb-article	5505|isp	סַ֫חַר	3	BDB06712 סַ֫חַר: 5504|iso
 same-bdb-article	576|oaq	אֲנָא	3	BDBA0059 אֲנָה: 576|oar
 same-bdb-article	6076|jra	עֹ֫פֶל	3	BDB07496 עֹ֫פֶל: 6077|jqz
 same-bdb-article	6331|kcg	פּוּר	3	BDB08112 פָּרַר: 6565|klz
@@ -240,7 +241,7 @@ same-bdb-article	1274|byu	בְּרִי	1	BDB01443 בָּרִיא: 1277|byw
 same-bdb-article	128|afi	אֲדָמָה	1	BDB00131 אֲדָמָה: 127|afj
 same-bdb-article	12|aak	אַבְדָ֑ן	1	BDB:אַבְדָ֑ן אַבְדָ֑ן: 13|aal
 same-bdb-article	1313|caj	בֹּ֫שֶׂם	1	BDB01514 בֹּ֫שֶׂם: 1314|cai
-same-bdb-article	1399|cec	גֶּ֫בֶר	1	BDB01625 גֶּ֫בֶר: 1397|ceb
+same-bdb-article	1399|cec	גְּבַר	1	BDB01625 גֶּ֫בֶר: 1397|ceb
 same-bdb-article	13|aal	אׇבְדַן	1	BDB:אַבְדָ֑ן אַבְדָ֑ן: 12|aak
 same-bdb-article	1408|cel	גַּד	1	BDB01644 גַּד³: 1409|cem
 same-bdb-article	1409|cem	גָּד	1	BDB01644 גַּד³: 1408|cel
@@ -334,6 +335,7 @@ same-bdb-article	7638|mhm	שָׂבָךְ	1	BDB09597 שְׂבָכָה: 7639|mho
 same-bdb-article	7653|mii	שִׂבְעָה	1	BDB09602 שָׂבְעָה: 7654|mij
 same-bdb-article	7658|mil	שִׁבְעָ֫נָה	1	BDB09912 שֶׁ֫בַע: 7651|mhz
 same-bdb-article	7735|mlu	שׂוּג	1	BDB06671 סוּג²: 5473|irf
+same-bdb-article	7738|mly	שָׁוָה	1	BDB:תְּשֻׁאָה תְּשֻׁאָה: 8663|nyi
 same-bdb-article	7765|mne	שׁוּנִי	1	BDB10053 שׁוּנִי: 7764|mnd
 same-bdb-article	7791|mok	שׁוּרָה	1	BDB10080 שׁוּרָה: 8284|nja
 same-bdb-article	7873|mrn	שִׂיג	1	BDB06670 סִיג: 5509|isu
@@ -364,69 +366,80 @@ pointing-differs	413|aqs	אֶל	5510	BDB: אֵל
 pointing-differs	3389|fis	יְרוּשָׁלִַ֫͏ם	643	BDB: יְרוּשָׁלַ֫םִ
 pointing-differs	996|bnz	בֵּין	408	BDB: בַּ֫יִן
 pointing-differs	3069|evs	יְהֹוִה	306	BDB: יהוה
-pointing-differs	8441|nps	תּוֹעֵבַה	117	BDB: תּוֹעֵבָה
-pointing-differs	3162|ezq	יָחְדָּו	97	BDB: יַחְדָּו
-pointing-differs	4306|gvn	מָטַר	38	BDB: מָטָר
-pointing-differs	212|aix	אוֹפָן	35	BDB: אוֹפַן
 pointing-differs	1314|cai	בֶּ֫שֶׂם	29	BDB: בֹּ֫שֶׂם
+pointing-differs	3390|olp	יְרוּשְׁלֶם	26	BDB: יְרוּשְׁלֵם
 pointing-differs	3932|ggk	לָעַג	18	BDB: לָעֵג
 pointing-differs	4731|hmq	מַקֵּל	18	BDB: מקֵּל
 pointing-differs	3929|ggf	לֶ֫מֶךְ	11	BDB: לֶ֫מֶך
 pointing-differs	1558|ckt	גָּלָל	10	BDB: גְּלַל
-pointing-differs	4479|opd	מָן	10	BDB: מַן
-pointing-differs	467|asx	אֲלִיפֶ֫לֶט	9	BDB: אֱלִיפֶ֫לֶט
 pointing-differs	6275|jzv	עָתַק	9	BDB: עָתֵק
-pointing-differs	4569|hfu	מַעֲבָרָה	8	BDB: מַעְבָּרָה
-pointing-differs	5613|osg	סָפִר	6	BDB: סָפַר
 pointing-differs	562|awo	אֹמֶר	6	BDB: אֵמֶר
 pointing-differs	7847|mqo	שָׂטָה	6	BDB: שָׂטה
+pointing-differs	3993|giz	מַאְרָב	5	BDB: מַאֲרָב
 pointing-differs	7389|lww	רֵישׁ	5	BDB: רִישׁ
-pointing-differs	746|obu	אֲרְיוֹךְ	5	BDB: אַרְיוֹךְ
-pointing-differs	8649|nxw	תׇּרְמִית	5	BDB: תַּרְמִית
-pointing-differs	4445|hau	מִלכֹּם	4	BDB: מִלְכֹּם
-pointing-differs	6217|jxo	עָשׁוּקִים	4	BDB: עֲשׁוּקִים
 pointing-differs	6706|kso	צְחִיחַ	4	BDB: צָחִיחַ
-pointing-differs	1321|odx	בְּשַׁר	3	BDB: בְּשַׂר
+pointing-differs	1955|dai	הוֹשַׁעְיָה	3	BDB: הוֹשַׁעֲיָה
+pointing-differs	3095|ewu	יָהֲלֹם	3	BDB: יַהֲלֹם
+pointing-differs	3471|flz	יָשְׁפֵה	3	BDB: יָֽשְׁפֶה
 pointing-differs	3896|gew	לֶחִי	3	BDB: לְחִי²
 pointing-differs	3982|gio	מַאֲמַר	3	BDB: מַאֲמָר
-pointing-differs	4764|hnw	מֵרָב	3	BDB: מֵרַב
-pointing-differs	5505|isp	סָ֫חַר	3	BDB: סַ֫חַר
-pointing-differs	5563|ivk	סְמַדֵר	3	BDB: סְמָדֵר
-pointing-differs	625|ayw	אֹ֫סֵף	3	BDB: אֹ֫סֶף
-pointing-differs	6497|kjc	פֶּקָעִים	3	BDB: פְּקָעִים
+pointing-differs	4121|gny	מַהְרַי	3	BDB: מַהֲרַי
+pointing-differs	5563|ivk	סְמָדַר	3	BDB: סְמָדֵר
+pointing-differs	815|bgf	אֶ֫שֶׁל	3	BDB: אֵ֫שֶׁל
+pointing-differs	1292|bzj	בַּרַכְאֵל	2	BDB: בָּרַכְאֵל
 pointing-differs	1444|cfx	גֶּדֶר	2	BDB: גָּדֵר
-pointing-differs	2415|dto	חֹטֵר	2	BDB: חֹ֫טֶר
-pointing-differs	2694|efz	חֲצַר הַתִּיכוֹן	2	BDB: חָצֵר הַתִּיכוֹן
+pointing-differs	2289|don	חֲגוֹר	2	BDB: חָגוֹר
 pointing-differs	2794|eky	חֹרֵשׁ	2	BDB: חָרַשׁ
-pointing-differs	448|ase	אֳלִיאָ֫תָה	2	BDB: אֱלִיאָ֫תָה
+pointing-differs	3279|feh	יַעְלָא	2	BDB: יַעֲלָא
+pointing-differs	3641|fto	כַּלְנֵה	2	BDB: כַּלְנֶה
+pointing-differs	3677|fvh	כֵּ֫סֶא	2	BDB: כֶּ֫סֶא
+pointing-differs	4258|gto	מָחֲלַת	2	BDB: מַחֲלַת³
+pointing-differs	4453|hbf	מֶלְצַר	2	BDB: מֶלְצָר
+pointing-differs	4839|hqs	מָרַק	2	BDB: מָרָק
+pointing-differs	5171|ien	נַחְרַי	2	BDB: נַחֲרַי
+pointing-differs	5235|ihg	נֵ֫כֶר	2	BDB: נֶ֫כֶר
+pointing-differs	5544|iuo	סִלּוֹן	2	BDB: סַלּוֹן
+pointing-differs	6055|jqc	עֲנָנְיָה	2	BDB: עֲנַנְיָה
 pointing-differs	719|bco	אַרְוַד	2	BDB: אַרְוָד
-pointing-differs	7545|mdu	רֹ֫קֵחַ	2	BDB: רֹ֫קַח
+pointing-differs	7694|mju	שֵׁגַל	2	BDB: שֵׁגָל
 pointing-differs	7921|htp	מְשַׁכֶּ֫לֶת	2	BDB: מְשַׁכֶּ֫לת
-pointing-differs	8595|nvt	תֵּעְתֻּעִים	2	BDB: תַּעְתֻּעִים
+pointing-differs	8350|nmb	שָׁשַׁר	2	BDB: שָׁשֵׁר
+pointing-differs	1183|bvi	בְּעַלְיָה	1	BDB: בַּעַלְיָה
+pointing-differs	1399|cec	גְּבַר	1	BDB: גֶּ֫בֶר
 pointing-differs	1409|cem	גָּד	1	BDB: גַּד³
 pointing-differs	176|ahe	אוֹ	1	BDB: אַו
+pointing-differs	1987|dbo	הֵ֫לֶם	1	BDB: הֶ֫לֶם
+pointing-differs	2065|dfb	זֵ֫בֶד	1	BDB: זֶ֫בֶד
 pointing-differs	2337|dqj	חָוָח	1	BDB: חוֹחַ
 pointing-differs	2511|dxs	חַלָּק	1	BDB: חָלָק
+pointing-differs	2602|eca	חֲנָמַל	1	BDB: חֲנָמֵל
 pointing-differs	2824|emd	חֶשְׁכָה	1	BDB: חֲשֵׁכָה
-pointing-differs	3638|ftk	כִּלְמָד	1	BDB: כִּלְמַד
+pointing-differs	2996|etc	יַבְנֵה	1	BDB: יַבְנֶה
+pointing-differs	3475|fmb	יֵ֫שֶׁר	1	BDB: יֶ֫שֶׁר
+pointing-differs	3656|fuh	כַּנֵּה	1	BDB: כַּנֶּה
 pointing-differs	4523|hdw	מָס	1	BDB: מַס³
-pointing-differs	4573|hfy	מַעֲדְיָה	1	BDB: מַֽעַדְיָה
+pointing-differs	4527|hea	מַסָּד	1	BDB: מַסַּד
 pointing-differs	4729|hmm	מִקְטָר	1	BDB: מַקְטֵר²
 pointing-differs	4790|hov	מְרוֹחַ	1	BDB: מָרוֹחַ
 pointing-differs	4797|hpd	מִרְזַח	1	BDB: מַרְזֵחַ²
-pointing-differs	4890|hsv	מִשְׂחַק	1	BDB: מִשְׂחָק²
-pointing-differs	4938|hvb	מִשְׁעֵנָה	1	BDB: מַשְׁעֵנָה
+pointing-differs	5078|iam	נֵ֫דֶה	1	BDB: נֶ֑דֶה
+pointing-differs	5085|oql	נִדְנֶה	1	BDB: נִדְנֵ֑ה
+pointing-differs	6526|kkk	פִּרְחַח	1	BDB: פִּרְחָח
 pointing-differs	6576|kmn	פַּרְשֵׁז	1	BDB: פַּרְשֵׂז
-pointing-differs	6767|kvl	צִלִצָל	1	BDB: צִלְצָל²
 pointing-differs	6905|lce	קָבָל	1	BDB: קְבֹל
+pointing-differs	694|bbp	אֲרַב	1	BDB: אֲרָב
 pointing-differs	6987|lfo	קֹטֶב	1	BDB: קֶ֫טֶב
 pointing-differs	7189|lok	קֹשְׁטְ	1	BDB: קשְׁטְ
 pointing-differs	7189|lol	קֹ֫שֶׁט	1	BDB: ק֫שֶׁט
 pointing-differs	7252|lrc	רֶבַע	1	BDB: רָבַע²
 pointing-differs	7444|lzf	רַנֵּן	1	BDB: רָנַן
+pointing-differs	7487|oyq	רַעְנַן	1	BDB: רַעֲנַן
 pointing-differs	7516|mck	רֶ֫פֶשׁ	1	BDB: ר֫פֶשׁ
 pointing-differs	7653|mii	שִׂבְעָה	1	BDB: שָׂבְעָה
-pointing-differs	7824|mpl	שָׁחִיף	1	BDB: שָׂחִיף
+pointing-differs	7906|mta	שֶׂ֫כוּ	1	BDB: שֵׂ֫כוּ
+pointing-differs	8014|mxi	שַׁלְמַי	1	BDB: שַׂלְמַי
+pointing-differs	8028|mxw	שֵׁ֫לֶשׁ	1	BDB: שֶׁ֫לֶשׁ
+pointing-differs	8190|nfa	שַׁעֲשְׁגַז	1	BDB: שַׁעַשְׁגַּז
 root-mismatch	8337|nlp	שֵׁשׁ	215	root שׁדשׁ
 root-mismatch	3426|fkd	יֵשׁ	138	root ישׂם
 root-mismatch	1516|cjb	גַּיְא	60	root גחר
@@ -479,7 +492,7 @@ mixed-language	6032|otw	עֲנָה	31	hebrew 1, aramaic 30
 mixed-language	5714|jbr	עִדּוֹ	10	hebrew 8, aramaic 2
 mixed-language	6676|owb	צַוַּאר	4	hebrew 1, aramaic 3
 mixed-language	3964|onu	מָא	2	hebrew 1, aramaic 1
-aramaic-label	3964|onu	מָא	2	בארמית: כינוי שאלה וכינוי סתמי, "מה" או "כל אשר", בעזרא ו׳ 8
+aramaic-label	3964|onu	מָא	2	בארמית: מה, הדבר אשר; בפקודת המלך על אודות מה שיעשו עם זקני 
 bdb-other-entry	413|aqs	אֶל	5510	Gen.19.17 is under 408|aqu אַל
 bdb-other-entry	3808|gav	לֹא	5186	Dan.2.34 is under 3809|onf לָא
 bdb-other-entry	4428|hae	מֶ֫לֶךְ	2522	Amos.5.26 is under 4432|hai מֹ֫לֶךְ
@@ -607,7 +620,7 @@ bdb-other-entry	3860|gdh	לָהֵן	3	Dan.4.24 is under 3861|onn לָהֵן
 bdb-other-entry	5554|iva	סֶ֫לַע	3	Judg.1.36 is under 5553|iuz סֶ֫לַע
 bdb-other-entry	5706|jbg	עַד	3	Isa.9.5 is under 5703|jbh עַד
 bdb-other-entry	1876|cxh	דָּשָׁא	2	Jer.50.11 is under 1877|cxg דֶּ֫שֶׁא
-bdb-other-entry	2290|dom	חֲגוֹר	2	Prov.31.24 is under 2289|don חָגוֹר
+bdb-other-entry	2290|dom	חֲגוֹר	2	Prov.31.24 is under 2289|don חֲגוֹר
 bdb-other-entry	3669|fuy	כְּנַעֲנִי	2	Job.40.30 is under 3669|fux כְּנַעֲנִי
 bdb-other-entry	3739|fyb	כָּרָה	2	Job.40.30 is under 3738|fxy כָּרָה
 bdb-other-entry	3739|fyb	כָּרָה	2	Job.6.27 is under 3738|fxy כָּרָה
@@ -715,7 +728,6 @@ bdb-none	1373|ccy	גַּבַּי	1
 bdb-none	1418|ceu	גְּדוּדָה	1	
 bdb-none	1519|oen	גִּיחַ	1	
 bdb-none	169|agw	אֹ֫הֶל	1	
-bdb-none	1861|cwo	דׇּרְבוֹן	1	
 bdb-none	1939|czv	הוֹדַיְוָהוּ	1	
 bdb-none	220|ajf	אֲוֵרָה	1	
 bdb-none	2589|ebm	חַנּוֹת	1	
@@ -746,7 +758,7 @@ bdb-none	5354|iml	נָקַט	1
 bdb-none	5396|orp	נִשְׁמָא	1	
 bdb-none	5412|ors	נְתִין	1	
 bdb-none	5635|iyk	סָרַף	1	
-bdb-none	5735|jcr	עֲדְעָדָה	1	
+bdb-none	5735|jcr	עַדְעָדָה	1	
 bdb-none	5815|jgc	עֲזִיאֵל	1	
 bdb-none	6112|jsv	עֵצֶן	1	
 bdb-none	6250|jyv	עֶשְׁתֹּנָה	1	
