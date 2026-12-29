@@ -3,8 +3,1589 @@
   "letter": "ט",
   "editoriallyApproved": false,
   "authorship": "Written and reviewed by Claude (AI) at the project owner's request; not reviewed by a human editor.",
-  "entryCount": 7,
+  "entryCount": 106,
   "entries": [
+    {
+      "strongNumber": "2868",
+      "lexiconEntryId": "okc",
+      "headword": "טְאֵב",
+      "language": "aramaic",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": null,
+      "stems": {
+        "peal": 1
+      },
+      "concise": "בארמית: להיות נעים ומשמח למישהו; בדניאל ו׳, כ״ד המלך שמח מאוד כשדניאל הועלה מן הגוב.",
+      "senses": [
+        {
+          "id": "H2868-okc.1",
+          "stem": "peal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בארמית: להיות נעים ומשמח למישהו; בדניאל ו׳, כ״ד המלך שמח מאוד כשדניאל הועלה מן הגוב.",
+          "verses": [
+            "Dan.6.24"
+          ],
+          "sources": [
+            "BAPe",
+            "Rashi@Dan.6.24"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2869",
+          "lexiconEntryId": "okd",
+          "relation": "התואר מאותו שורש"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDBA0322"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2894",
+      "lexiconEntryId": "eob",
+      "headword": "טֵאטֵא",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טאטא",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "pilpel": 1
+      },
+      "concise": "לגרוף ולסלק כליל; רק בישעיהו י״ד, כ״ג, בנבואה על חורבן בבל.",
+      "senses": [
+        {
+          "id": "H2894-eob.1",
+          "stem": "pilpel",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "לגרוף ולסלק כליל; רק בישעיהו י״ד, כ״ג, בנבואה על חורבן בבל.",
+          "verses": [
+            "Isa.14.23"
+          ],
+          "sources": [
+            "BPilpēl",
+            "Radak@Isa.14.23",
+            "MetzudatZion@Isa.14.23"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB:טֵאטֵא"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2869",
+      "lexiconEntryId": "okd",
+      "headword": "טָב",
+      "language": "aramaic",
+      "partOfSpeech": "adjective",
+      "gender": null,
+      "root": null,
+      "stems": {},
+      "concise": "בארמית: משובח וצרוף, על הזהב שבראש הצלם (דניאל ב׳, ל״ב); ״הן על מלכא״ — אם הדבר רצוי בעיני המלך (עזרא ה׳, י״ז).",
+      "senses": [
+        {
+          "id": "H2869-okd.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "משובח, צרוף (על זהב)",
+          "verses": [
+            "Dan.2.32"
+          ],
+          "sources": [
+            "BA",
+            "Rashi@Dan.2.32"
+          ]
+        },
+        {
+          "id": "H2869-okd.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "עם ״על״ ואדם: רצוי ומתקבל על הדעת בעיניו",
+          "verses": [
+            "Ezra.5.17"
+          ],
+          "sources": [
+            "BA"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2868",
+          "lexiconEntryId": "okc",
+          "relation": "הפועל מאותו שורש"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDBA0323"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "vague",
+            "severity": "minor",
+            "what": "״דבר נאה, ראוי או מועיל״: תואר שהוגדר כשם עצם, בלי שתי המשמעויות שבהן המילה באה בפועל"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2870",
+      "lexiconEntryId": "eoc",
+      "headword": "טָֽבְאֵל",
+      "language": "hebrew",
+      "partOfSpeech": "proper-name",
+      "gender": null,
+      "root": null,
+      "stems": {},
+      "concise": "פקיד פרסי בשומרון שכתב עם חבריו מכתב נגד בוני ירושלים (עזרא ד׳, ז׳).",
+      "senses": [
+        {
+          "id": "H2870-eoc.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "פקיד פרסי בשומרון שכתב עם חבריו מכתב נגד בוני ירושלים (עזרא ד׳, ז׳).",
+          "verses": [
+            "Ezra.4.7"
+          ],
+          "sources": [
+            "B",
+            "S",
+            "Rashi@Ezra.4.7"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [
+        "2870|eod"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03630"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2870",
+      "lexiconEntryId": "eod",
+      "headword": "טָֽבְאַ֑ל",
+      "language": "hebrew",
+      "partOfSpeech": "proper-name",
+      "gender": null,
+      "root": null,
+      "stems": {},
+      "concise": "אביו של האיש שרצין ופקח רצו להמליך בירושלים במקום אחז (ישעיהו ז׳, ו׳); זהותו אינה ודאית, ויש המפרשים את השם כינוי לגנאי.",
+      "senses": [
+        {
+          "id": "H2870-eod.1",
+          "stem": null,
+          "certainty": "probable",
+          "figurative": false,
+          "text": "אביו של האיש שרצין ופקח רצו להמליך בירושלים במקום אחז (ישעיהו ז׳, ו׳); זהותו אינה ודאית, ויש המפרשים את השם כינוי לגנאי.",
+          "verses": [
+            "Isa.7.6"
+          ],
+          "sources": [
+            "B",
+            "S",
+            "IbnEzra@Isa.7.6"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "רד״ק ומצודת דוד רואים בו איש מאפרים, ראב״ע — שר מישראל או מארם, ורש״י מביא גם את התרגום ״הטוב אלינו״. BDB רואה בו ארמי."
+      ],
+      "related": [],
+      "homographs": [
+        "2870|eoc"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03631"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2871",
+      "lexiconEntryId": "eoe",
+      "headword": "טְבוּל",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "טבל",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "מצנפת או כובע גדול שקצותיו משתלשלים; רק ביחזקאל כ״ג, בתיאור ציורי הכשדים. לפי רד״ק נקרא כך משום שנצבע בצבעים.",
+      "senses": [
+        {
+          "id": "H2871-eoe.1",
+          "stem": null,
+          "certainty": "probable",
+          "figurative": false,
+          "text": "כיסוי ראש של אנשי בבל, רחב או בעל קצוות משתלשלים",
+          "verses": [
+            "Ezek.23.15"
+          ],
+          "sources": [
+            "B",
+            "S",
+            "Rashi@Ezek.23.15",
+            "Radak@Ezek.23.15"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "הגזירה אינה ודאית: רד״ק ומנחם מפרשים מלשון השריה בצבע, ומילונים אחרים רואים בה שם של מצנפת בלי קשר לצביעה."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB:טְבוּל"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "vague",
+            "severity": "minor",
+            "what": "כיסוי הראש, שהוא עיקר המשמעות, הוצג כהשערה אחרי ״בגד צבוע״, והפסוק לא נזכר"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2872",
+      "lexiconEntryId": "eof",
+      "headword": "טַבּוּר",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "טבר",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "מקום גבוה ובולט באמצע הארץ, כשרר שבאמצע הגוף; על ההר שליד שכם (שופטים ט׳) ועל ארץ ישראל (יחזקאל ל״ח).",
+      "senses": [
+        {
+          "id": "H2872-eof.1",
+          "stem": null,
+          "certainty": "probable",
+          "figurative": false,
+          "text": "הרמה הגבוהה שממנה יורדים אל שכם",
+          "verses": [
+            "Judg.9.37"
+          ],
+          "sources": [
+            "B",
+            "MetzudatZion@Judg.9.37"
+          ]
+        },
+        {
+          "id": "H2872-eof.2",
+          "stem": null,
+          "certainty": "probable",
+          "figurative": true,
+          "text": "אמצע העולם וגובהו: ארץ ישראל ההררית",
+          "verses": [
+            "Ezek.38.12"
+          ],
+          "sources": [
+            "B",
+            "Rashi@Ezek.38.12"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "טבור הארץ",
+          "meaning": "המקום הגבוה והאמצעי של הארץ",
+          "refs": [
+            "Judg.9.37",
+            "Ezek.38.12"
+          ]
+        }
+      ],
+      "notes": [
+        "המשמעות ״שרר״ שבאמצע הגוף מוכרת מן התרגומים העתיקים ומלשון חז״ל; במקרא המילה באה רק על הארץ, ויש המפרשים אותה ״גובה״ בלבד."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB03648"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "vague",
+            "severity": "minor",
+            "what": "״מרכזו של אזור״ אינו מסביר את הדימוי, והגובה, שהוא העיקר בשופטים ט׳, הוצג כמקרי"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2873",
+      "lexiconEntryId": "eoj",
+      "headword": "טָבַח",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טבח",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 11
+      },
+      "concise": "להמית אדם או בעל חיים באמצעות שחיטה או הריגה.",
+      "senses": [
+        {
+          "id": "H2873-eoj.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לשחוט בהמה ולהכינה לאכילה",
+          "verses": [
+            "Gen.43.16",
+            "Exod.21.37",
+            "1Sam.25.11",
+            "Prov.9.2",
+            "Jer.11.19"
+          ],
+          "sources": [
+            "BQal1",
+            "S"
+          ]
+        },
+        {
+          "id": "H2873-eoj.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "להרוג בני אדם בלי רחמים",
+          "verses": [
+            "Ps.37.14",
+            "Lam.2.21",
+            "Ezek.21.15"
+          ],
+          "sources": [
+            "BQal2",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [
+        "2874|eoh",
+        "2875|eog",
+        "2876|eoi",
+        "2877|oke"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03632"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2874",
+      "lexiconEntryId": "eoh",
+      "headword": "טֶ֫בַח",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "טבח",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "שחיטת בהמות לאכילה, והבשר המוכן ממנה; ובנבואה — הרג המוני של בני אדם ועמים (ישעיהו ל״ד, ב׳).",
+      "senses": [
+        {
+          "id": "H2874-eoh.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "שחיטת בהמה, והבשר המוכן לסעודה",
+          "verses": [
+            "Gen.43.16",
+            "Prov.9.2",
+            "Isa.53.7",
+            "Prov.7.22"
+          ],
+          "sources": [
+            "B1",
+            "S"
+          ]
+        },
+        {
+          "id": "H2874-eoh.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "הרג המוני של עמים ולוחמים, כבהמות המובלות לשחיטה",
+          "verses": [
+            "Isa.34.2",
+            "Isa.34.6",
+            "Isa.65.12",
+            "Jer.48.15",
+            "Ezek.21.20"
+          ],
+          "sources": [
+            "B2",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "כשה לטבח",
+          "meaning": "משל למי שמובל אל מותו ואינו מתנגד",
+          "refs": [
+            "Isa.53.7"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [],
+      "homographs": [
+        "2873|eoj",
+        "2875|eog",
+        "2876|eoi",
+        "2877|oke"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03633"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "ברוב ההיקרויות הכוונה להרג בני אדם (ישעיהו ל״ד; ס״ה; ירמיהו מ״ח; יחזקאל כ״א), ומשמעות זו לא צוינה"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2875",
+      "lexiconEntryId": "eog",
+      "headword": "טֶ֫בַח",
+      "language": "hebrew",
+      "partOfSpeech": "proper-name",
+      "gender": null,
+      "root": null,
+      "stems": {},
+      "concise": "בנו של נחור אחי אברהם מפילגשו ראומה (בראשית כ״ב, כ״ד).",
+      "senses": [
+        {
+          "id": "H2875-eog.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בנו של נחור אחי אברהם מפילגשו ראומה (בראשית כ״ב, כ״ד).",
+          "verses": [
+            "Gen.22.24"
+          ],
+          "sources": [
+            "B",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [
+        "2873|eoj",
+        "2874|eoh",
+        "2876|eoi",
+        "2877|oke"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03634"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2876",
+      "lexiconEntryId": "eoi",
+      "headword": "טַבָּח",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "טבח",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "שומר ראשו של המלך, ויש המפרשים: מוציא להורג, בתוארם של פוטיפר ונבוזראדן; ובשמואל א׳ ט׳: מי ששוחט, מבשל ומגיש את הבשר.",
+      "senses": [
+        {
+          "id": "H2876-eoi.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "ברבים, בתואר של מפקדם: שומרי ראשו של המלך; ויש המפרשים: ההורגים במצוותו",
+          "verses": [
+            "Gen.37.36",
+            "Gen.40.3",
+            "2Kgs.25.8",
+            "Jer.39.9",
+            "Jer.52.12"
+          ],
+          "sources": [
+            "B2",
+            "S",
+            "Onkelos@Gen.37.36",
+            "MetzudatDavid@2Kgs.25.8"
+          ]
+        },
+        {
+          "id": "H2876-eoi.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "ביחיד: מי ששוחט, מבשל ומגיש את הבשר",
+          "verses": [
+            "1Sam.9.23",
+            "1Sam.9.24"
+          ],
+          "sources": [
+            "B1",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "שר הטבחים",
+          "meaning": "מפקד משמרו של פרעה: תוארו של פוטיפר",
+          "refs": [
+            "Gen.37.36",
+            "Gen.39.1",
+            "Gen.41.12"
+          ]
+        },
+        {
+          "phrase": "רב טבחים",
+          "meaning": "מפקד משמרו של נבוכדנאצר: תוארו של נבוזראדן",
+          "refs": [
+            "2Kgs.25.8",
+            "Jer.39.9",
+            "Jer.52.12"
+          ]
+        }
+      ],
+      "notes": [
+        "בראשית ל״ז, ל״ו: רש״י מפרש שוחטי בהמות המלך; אונקלוס, ומצודת דוד במלכים ב׳ כ״ה, ח׳: ההורגים במצוות המלך. לפי BDB היו שומרי הראש מתחילה שוחטי הבהמות של המלך, ומכאן השם."
+      ],
+      "related": [
+        {
+          "strongNumber": "2877",
+          "lexiconEntryId": "oke",
+          "relation": "מקביל בארמית"
+        }
+      ],
+      "homographs": [
+        "2873|eoj",
+        "2874|eoh",
+        "2875|eog",
+        "2877|oke"
+      ],
+      "bdb": {
+        "records": [
+          "BDB:טַבָּח"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "major",
+            "what": "שלוש המשמעויות נדחסו לתפקיד אחד; ברוב מכריע של ההיקרויות אלה שומרי המלך, ורק בשמואל א׳ ט׳ מבשל"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2877",
+      "lexiconEntryId": "oke",
+      "headword": "טַבָּח",
+      "language": "aramaic",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": null,
+      "stems": {},
+      "concise": "בארמית: איש ממשמר המלך; אריוך שר המשמר בדניאל ב׳, י״ד.",
+      "senses": [
+        {
+          "id": "H2877-oke.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בארמית: איש ממשמר המלך; אריוך שר המשמר בדניאל ב׳, י״ד.",
+          "verses": [
+            "Dan.2.14"
+          ],
+          "sources": [
+            "BA",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "רב טבחיא",
+          "meaning": "מפקד משמר המלך, תוארו של אריוך",
+          "refs": [
+            "Dan.2.14"
+          ]
+        }
+      ],
+      "notes": [
+        "רש״י מפרש ״שר ההורגים״, הממונה על המוצאים להורג; המילונים מפרשים אנשי משמר."
+      ],
+      "related": [
+        {
+          "strongNumber": "2876",
+          "lexiconEntryId": "eoi",
+          "relation": "מקביל בעברית"
+        }
+      ],
+      "homographs": [
+        "2873|eoj",
+        "2874|eoh",
+        "2875|eog",
+        "2876|eoi"
+      ],
+      "bdb": {
+        "records": [
+          "BDB Aramaic:טַבָּח"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2878",
+      "lexiconEntryId": "eok",
+      "headword": "טִבְחָה",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "root": {
+        "value": "טבח",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "בשר של בעל חיים שנשחט או פעולת השחיטה.",
+      "senses": [
+        {
+          "id": "H2878-eok.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בשר של בהמות שנשחטו לסעודה",
+          "verses": [
+            "1Sam.25.11"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H2878-eok.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "שחיטה לאכילה; בדימוי לצאן, על אנשים המובלים למוות",
+          "verses": [
+            "Jer.12.3",
+            "Ps.44.23"
+          ],
+          "sources": [
+            "B2"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2874",
+          "lexiconEntryId": "eoh",
+          "relation": "שם קרוב מאותו שורש"
+        }
+      ],
+      "homographs": [
+        "2879|eol"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03635"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2879",
+      "lexiconEntryId": "eol",
+      "headword": "טַבָּחָה",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "root": {
+        "value": "טבח",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "אישה המכינה מאכלים בחצר המלך; נזכר באזהרת שמואל על משפט המלך (שמואל א׳ ח׳, י״ג).",
+      "senses": [
+        {
+          "id": "H2879-eol.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "אישה המכינה מאכלים בחצר המלך; נזכר באזהרת שמואל על משפט המלך (שמואל א׳ ח׳, י״ג).",
+          "verses": [
+            "1Sam.8.13"
+          ],
+          "sources": [
+            "B",
+            "S",
+            "MetzudatZion@1Sam.8.13",
+            "Radak@1Sam.8.13"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2876",
+          "lexiconEntryId": "eoi",
+          "relation": "בלשון זכר"
+        }
+      ],
+      "homographs": [
+        "2878|eok"
+      ],
+      "bdb": {
+        "records": [
+          "BDB:טַבָּחָה"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2880",
+      "lexiconEntryId": "eom",
+      "headword": "טִבְחַת",
+      "language": "hebrew",
+      "partOfSpeech": "proper-name",
+      "gender": null,
+      "root": null,
+      "stems": {},
+      "concise": "עיר של הדדעזר מלך צובה בארם, שממנה לקח דוד נחושת רבה (דברי הימים א׳ י״ח, ח׳); בשמואל ב׳ ח׳, ח׳ היא נקראת ״בטח״.",
+      "senses": [
+        {
+          "id": "H2880-eom.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "עיר של הדדעזר מלך צובה בארם, שממנה לקח דוד נחושת רבה (דברי הימים א׳ י״ח, ח׳); בשמואל ב׳ ח׳, ח׳ היא נקראת ״בטח״.",
+          "verses": [
+            "1Chr.18.8"
+          ],
+          "sources": [
+            "B",
+            "S",
+            "MetzudatZion@1Chr.18.8"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "984",
+          "lexiconEntryId": "bnj",
+          "relation": "שמה של אותה עיר בשמואל ב׳ ח׳, ח׳"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB:טִבְחַת"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "vague",
+            "severity": "minor",
+            "what": "הפירוש לא אמר את השם עצמו או את הכתיב המקביל"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2881",
+      "lexiconEntryId": "eon",
+      "headword": "טָבַל",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טבל",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 15,
+        "niphal": 1
+      },
+      "concise": "להכניס דבר לתוך נוזל, באופן חלקי או מלא.",
+      "senses": [
+        {
+          "id": "H2881-eon.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להכניס דבר לתוך דם, מים, שמן, דבש או חומץ",
+          "verses": [
+            "Lev.4.6",
+            "Exod.12.22",
+            "Ruth.2.14",
+            "1Sam.14.27",
+            "Deut.33.24"
+          ],
+          "sources": [
+            "BQal1"
+          ]
+        },
+        {
+          "id": "H2881-eon.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לרדת אל המים ולהיכנס בהם כל כולו, על נעמן בירדן",
+          "verses": [
+            "2Kgs.5.14"
+          ],
+          "sources": [
+            "BQal2"
+          ]
+        },
+        {
+          "id": "H2881-eon.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "להפיל אדם אל תוך הבור, עד שבגדיו מואסים בו",
+          "verses": [
+            "Job.9.31"
+          ],
+          "sources": [
+            "BQal1"
+          ]
+        },
+        {
+          "id": "H2881-eon.4",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לבוא אל תוך המים, על רגלי הכוהנים בירדן",
+          "verses": [
+            "Josh.3.15"
+          ],
+          "sources": [
+            "BNi"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB:טָבַל"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2882",
+      "lexiconEntryId": "eop",
+      "headword": "טְבַלְיָ֫הוּ",
+      "language": "hebrew",
+      "partOfSpeech": "proper-name",
+      "gender": null,
+      "root": null,
+      "stems": {},
+      "concise": "בן שלישי של חוסה ממשפחת מררי, משוערי בית המקדש בימי דוד (דברי הימים א׳ כ״ו, י״א).",
+      "senses": [
+        {
+          "id": "H2882-eop.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בן שלישי של חוסה ממשפחת מררי, משוערי בית המקדש בימי דוד (דברי הימים א׳ כ״ו, י״א).",
+          "verses": [
+            "1Chr.26.11"
+          ],
+          "sources": [
+            "B",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB03641"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2883",
+      "lexiconEntryId": "eoq",
+      "headword": "טָבַע",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טבע",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 6,
+        "hophal": 3,
+        "pual": 1
+      },
+      "concise": "לשקוע בתוך מים, בוץ או אדמה, גם כדימוי לצרה; בהופעל, על הרים ועל אדני הארץ: להיות נעוץ ומוצב על בסיסו.",
+      "senses": [
+        {
+          "id": "H2883-eoq.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לשקוע לתוך דבר: אבן במצח, אדם בבוץ הבור, שערים באדמה",
+          "verses": [
+            "1Sam.17.49",
+            "Jer.38.6",
+            "Lam.2.9"
+          ],
+          "sources": [
+            "BQal"
+          ]
+        },
+        {
+          "id": "H2883-eoq.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "להיות שקוע בצרה כבבוץ עמוק; ועל גויים — ליפול לבור שכרו",
+          "verses": [
+            "Ps.69.3",
+            "Ps.69.15",
+            "Ps.9.16"
+          ],
+          "sources": [
+            "BQal"
+          ]
+        },
+        {
+          "id": "H2883-eoq.3",
+          "stem": "pual",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לרדת למצולות, על שלישי פרעה בים סוף",
+          "verses": [
+            "Exod.15.4"
+          ],
+          "sources": [
+            "BPu"
+          ]
+        },
+        {
+          "id": "H2883-eoq.4",
+          "stem": "hophal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "להיות תקוע בבוץ, על רגלי מי שרעיו הכשילוהו",
+          "verses": [
+            "Jer.38.22"
+          ],
+          "sources": [
+            "BHo"
+          ]
+        },
+        {
+          "id": "H2883-eoq.5",
+          "stem": "hophal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיות נעוץ ומוצב על בסיסו, על אדני הארץ ועל ההרים",
+          "verses": [
+            "Job.38.6",
+            "Prov.8.25"
+          ],
+          "sources": [
+            "BHo",
+            "Ralbag@Prov.8.25"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "משלי ח׳, כ״ה: רש״י ואבן עזרא מפרשים שההרים שקועים במים; הרלב״ג — שהוצבו על מכונם."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB:טָבַע"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "wrong",
+            "severity": "minor",
+            "what": "״לקבע דבר בתוכם״ מניח שההרים ואדני הארץ נעוצים במים או בחומר רך; ההופעל משמעו להיות מוצב על בסיס, והפועל אינו יוצא"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2884",
+      "lexiconEntryId": "eor",
+      "headword": "טַבָּעוֹת",
+      "language": "hebrew",
+      "partOfSpeech": "proper-name",
+      "gender": null,
+      "root": null,
+      "stems": {},
+      "concise": "אב משפחה של נתינים, עובדי המקדש, שצאצאיו חזרו מבבל עם זרובבל (עזרא ב׳, מ״ג ונחמיה ז׳, מ״ו).",
+      "senses": [
+        {
+          "id": "H2884-eor.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "אב משפחה של נתינים, עובדי המקדש, שצאצאיו חזרו מבבל עם זרובבל (עזרא ב׳, מ״ג ונחמיה ז׳, מ״ו).",
+          "verses": [
+            "Ezra.2.43",
+            "Neh.7.46"
+          ],
+          "sources": [
+            "B",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB03646"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "נקודה־פסיק בתוך הסוגריים קטעה את המשפט הראשון"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2885",
+      "lexiconEntryId": "eos",
+      "headword": "טַבַּ֫עַת",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "root": {
+        "value": "טבע",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "חישוק מתכת קטן: תכשיט יד, ובמשכן בית לבדים, לבריחים ולחיבור החושן; ביד המלך הוא נושא את חותמו ומסמל את סמכותו (אסתר ג׳, י׳).",
+      "senses": [
+        {
+          "id": "H2885-eos.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "חישוק זהב או נחושת בכלי המשכן: להשחלת בדים ובריחים ולחיבור החושן והקרשים",
+          "verses": [
+            "Exod.25.12",
+            "Exod.25.14",
+            "Exod.26.24",
+            "Exod.26.29",
+            "Exod.28.23"
+          ],
+          "sources": [
+            "B3"
+          ]
+        },
+        {
+          "id": "H2885-eos.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "חותם המלך הענוד על ידו; נתינתו לאחר היא מסירת סמכות",
+          "verses": [
+            "Gen.41.42",
+            "Esth.3.10",
+            "Esth.3.12",
+            "Esth.8.2",
+            "Esth.8.8"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H2885-eos.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "תכשיט זהב של נשים וגברים, גם כתרומה למשכן",
+          "verses": [
+            "Isa.3.21",
+            "Exod.35.22",
+            "Num.31.50"
+          ],
+          "sources": [
+            "B2"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB03645"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסר חותם המלך, שמסירתו ליוסף, להמן ולמרדכי היא עיקר הסיפור (בראשית מ״א, מ״ב; אסתר ג׳, י׳; ח׳, ב׳)"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2886",
+      "lexiconEntryId": "eou",
+      "headword": "טַבְרִמּוֹן",
+      "language": "hebrew",
+      "partOfSpeech": "proper-name",
+      "gender": null,
+      "root": null,
+      "stems": {},
+      "concise": "אביו של בן־הדד מלך ארם, הנזכר בספר מלכים.",
+      "senses": [
+        {
+          "id": "H2886-eou.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "אביו של בן־הדד מלך ארם, הנזכר בספר מלכים.",
+          "verses": [
+            "1Kgs.15.18"
+          ],
+          "sources": [
+            "B",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "1130",
+          "lexiconEntryId": "bsy",
+          "relation": "בנו, מלך ארם"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB:טַבְרִמּוֹן"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2887",
+      "lexiconEntryId": "eov",
+      "headword": "טֵבֵת",
+      "language": "hebrew",
+      "partOfSpeech": "proper-name",
+      "gender": null,
+      "root": null,
+      "stems": {},
+      "concise": "שמו של החודש העשירי במניין החודשים המקראי.",
+      "senses": [
+        {
+          "id": "H2887-eov.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "שמו של החודש העשירי במניין החודשים המקראי.",
+          "verses": [
+            "Esth.2.16"
+          ],
+          "sources": [
+            "S",
+            "IbnEzra@Esth.2.16"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "השם הובא מבבל; לרוב מונה המקרא את החודשים במספר (ראב״ע)."
+      ],
+      "related": [],
+      "homographs": [
+        "2888|eow"
+      ],
+      "bdb": {
+        "records": [
+          "BDB:טֵבֵ֑ת"
+        ],
+        "join": "verses"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2888",
+      "lexiconEntryId": "eow",
+      "headword": "טַבָּ֑ת",
+      "language": "hebrew",
+      "partOfSpeech": "proper-name",
+      "gender": null,
+      "root": null,
+      "stems": {},
+      "concise": "מקום סמוך לאבל מחולה שאליו נסו המדיינים אחרי הבהלה בלילה של גדעון (שופטים ז׳, כ״ב); מיקומו אינו ידוע.",
+      "senses": [
+        {
+          "id": "H2888-eow.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מקום סמוך לאבל מחולה שאליו נסו המדיינים אחרי הבהלה בלילה של גדעון (שופטים ז׳, כ״ב); מיקומו אינו ידוע.",
+          "verses": [
+            "Judg.7.22"
+          ],
+          "sources": [
+            "B",
+            "S",
+            "MetzudatZion@Judg.7.22"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [
+        "2887|eov"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03651"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
     {
       "strongNumber": "2889",
       "lexiconEntryId": "eoy",
@@ -120,12 +1701,77 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "ok",
         "findings": [
           {
             "type": "vague",
             "severity": "major",
             "what": "״נקי מלכלוך או מזיהום״ אינו המשמעות הרגילה: ברוב ההיקרויות הכוונה להיעדר טומאה, למותר באכילה (בראשית ז׳, ב׳) או לזהב מזוקק"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2890",
+      "lexiconEntryId": "eox",
+      "headword": "טְהוֹר",
+      "language": "hebrew",
+      "partOfSpeech": "adjective",
+      "gender": null,
+      "root": {
+        "value": "טהר",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "זך ונקי מכל רע; בחבקוק א׳, י״ג על עיני ה׳, שאינן יכולות להשלים עם מראה הרשע.",
+      "senses": [
+        {
+          "id": "H2890-eox.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "זך מבחינה מוסרית, עד שאינו סובל להביט ברע",
+          "verses": [
+            "Hab.1.13"
+          ],
+          "sources": [
+            "B3",
+            "Radak@Hab.1.13"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2889",
+          "lexiconEntryId": "eoy",
+          "relation": "אותה מילה, בצורת הנסמך"
+        }
+      ],
+      "homographs": [
+        "2889|eoy"
+      ],
+      "bdb": {
+        "records": [
+          "BDB:טָהור"
+        ],
+        "join": "weak"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "״עיני ה׳ שאינן רואות רע״ עלול להתפרש כאילו הרע נעלם מעיני ה׳, ואילו הנביא אומר שאינו סובל לראותו"
           }
         ],
         "editoriallyApproved": false
@@ -322,7 +1968,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "ok",
         "findings": [
           {
             "type": "missing-sense",
@@ -330,6 +1976,379 @@
             "what": "חסרה הכרזת הכוהן (ויקרא י״ג, ו׳), שבלעדיה נראה שהכוהן מרפא או מסיר טומאה; וחסרו הריפוי מצרעת וההיטהרות מחטא"
           }
         ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2892",
+      "lexiconEntryId": "eoz",
+      "headword": "טֳהָר",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "טהר",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "זוהר והדר של מלכות; רק בתהלים פ״ט, מ״ה, בצורה מוקשה שביאורה אינו ודאי.",
+      "senses": [
+        {
+          "id": "H2892-eoz.1",
+          "stem": null,
+          "certainty": "probable",
+          "figurative": false,
+          "text": "זוהרו והדרו של המלך מבית דוד, שה׳ השבית",
+          "verses": [
+            "Ps.89.45"
+          ],
+          "sources": [
+            "B",
+            "MetzudatZion@Ps.89.45",
+            "Rashi@Ps.89.45",
+            "Radak@Ps.89.45"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "לא ברור אם יש לגזור את ״מטהרו״ מן השם ״טוהר״ בתוספת מ״ם השימוש או משם אחר, ״מטהר״. BDB מציין שהמילה מסופקת."
+      ],
+      "related": [
+        {
+          "strongNumber": "2892",
+          "lexiconEntryId": "epb",
+          "relation": "שם קרוב מאותו שורש"
+        }
+      ],
+      "homographs": [
+        "2891|epa",
+        "2892|epb"
+      ],
+      "bdb": {
+        "records": [
+          "BDB:טֳהָר"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "הספק בצורת המילה ובגזירתה, המצוין במילון, לא נמסר"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2892",
+      "lexiconEntryId": "epb",
+      "headword": "טֹ֫הַר",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "טהר",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "בהירות וצלילות, כצבע השמים הזך שנראה תחת רגלי אלוהי ישראל (שמות כ״ד, י׳).",
+      "senses": [
+        {
+          "id": "H2892-epb.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בהירות וצלילות, כצבע השמים הזך שנראה תחת רגלי אלוהי ישראל (שמות כ״ד, י׳).",
+          "verses": [
+            "Exod.24.10"
+          ],
+          "sources": [
+            "B1",
+            "Rashi@Exod.24.10"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2892",
+          "lexiconEntryId": "eoz",
+          "relation": "שם קרוב, תהלים פ״ט, מ״ה"
+        },
+        {
+          "strongNumber": "2891",
+          "lexiconEntryId": "epa",
+          "relation": "הפועל מאותו שורש"
+        }
+      ],
+      "homographs": [
+        "2891|epa",
+        "2892|eoz"
+      ],
+      "bdb": {
+        "records": [
+          "BDB:טֹ֫הַר"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2893",
+      "lexiconEntryId": "epc",
+      "headword": "טׇהֳרָה",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "common",
+      "root": {
+        "value": "טהר",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "יציאה מטומאה למצב הראוי למקדש ולקודש: של יולדת, מצורע, זב ונזיר שנטמא, לאחר ימים קצובים, רחיצה או קרבן.",
+      "senses": [
+        {
+          "id": "H2893-epc.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "המעבר מטומאה, והטקס והימים הכרוכים בו",
+          "verses": [
+            "Lev.13.7",
+            "Lev.14.2",
+            "Lev.14.23",
+            "Lev.15.13",
+            "Num.6.9"
+          ],
+          "sources": [
+            "B2"
+          ]
+        },
+        {
+          "id": "H2893-epc.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "הימים שאחרי ימי הטומאה של היולדת, עד שמותר לה לבוא אל המקדש",
+          "verses": [
+            "Lev.12.4",
+            "Lev.12.5",
+            "Lev.12.6"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H2893-epc.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "המצב הנדרש מכל הנוגע בקודש, ומשמרת הלוויים על כך במקדש",
+          "verses": [
+            "1Chr.23.28",
+            "2Chr.30.19",
+            "Neh.12.45"
+          ],
+          "sources": [
+            "B2"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "דמי טהרה",
+          "meaning": "דם היולדת בימי ההמתנה שאחרי שבוע הטומאה או שבועיים",
+          "refs": [
+            "Lev.12.4",
+            "Lev.12.5"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2891",
+          "lexiconEntryId": "epa",
+          "relation": "הפועל מאותו שורש"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB03655"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "unsupported",
+            "severity": "major",
+            "what": "״ניקיון מוסרי״ אינו נתמך בשום פסוק: כל ההיקרויות עוסקות בטומאה, במקדש ובקודש"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2895",
+      "lexiconEntryId": "epf",
+      "headword": "טוֹב",
+      "language": "hebrew",
+      "partOfSpeech": "adjective",
+      "gender": null,
+      "root": {
+        "value": "טוב",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "hiphil": 8,
+        "qal": 8
+      },
+      "concise": "להיות מועיל, ראוי או נעים; גם לעשות דבר כראוי או להיטיב.",
+      "senses": [
+        {
+          "id": "H2895-epf.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיראות ראוי ורצוי בעיני אדם, מלך או אלוהים",
+          "verses": [
+            "Num.24.1",
+            "1Chr.13.2",
+            "Neh.2.5",
+            "Esth.1.19",
+            "Esth.5.4"
+          ],
+          "sources": [
+            "BQal5"
+          ]
+        },
+        {
+          "id": "H2895-epf.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "על אדם: לרווח לו, שמצבו נעים ובטוח",
+          "verses": [
+            "Num.11.18",
+            "Deut.5.33",
+            "Deut.15.16",
+            "1Sam.16.16",
+            "1Sam.16.23"
+          ],
+          "sources": [
+            "BQal4"
+          ]
+        },
+        {
+          "id": "H2895-epf.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיות נאה ומענג, על אוהלי יעקב ועל אהבת הרעיה",
+          "verses": [
+            "Num.24.5",
+            "Song.4.10"
+          ],
+          "sources": [
+            "BQal1"
+          ]
+        },
+        {
+          "id": "H2895-epf.4",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לנהוג כראוי, לעשות דבר כהלכה",
+          "verses": [
+            "1Kgs.8.18",
+            "2Chr.6.8",
+            "2Kgs.10.30",
+            "Ezek.33.32"
+          ],
+          "sources": [
+            "BHi",
+            "OCC"
+          ]
+        },
+        {
+          "id": "H2895-epf.5",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לגמול חסד ולהרעיף שפע, על ה׳",
+          "verses": [
+            "Jer.32.41",
+            "Ezek.36.11",
+            "Ps.119.68",
+            "Ps.125.4"
+          ],
+          "sources": [
+            "OCC",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2896",
+          "lexiconEntryId": "epg",
+          "relation": "התואר מאותו שורש"
+        }
+      ],
+      "homographs": [
+        "2896|epd",
+        "2896|epg",
+        "2897|epe",
+        "2898|eph"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03657"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
         "editoriallyApproved": false
       }
     },
@@ -442,7 +2461,7 @@
         "verdict": "ok",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "ok",
         "findings": [],
         "editoriallyApproved": false
       }
@@ -702,7 +2721,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "ok",
         "findings": [
           {
             "type": "missing-sense",
@@ -710,6 +2729,269 @@
             "what": "חסרו המשמעות ״רחום ונדיב״, השכיחה על ה׳ (תהלים ק׳, ה׳), והצירוף עם ״לב״ במשמעות עליז (אסתר ה׳, ט׳)"
           }
         ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2897",
+      "lexiconEntryId": "epe",
+      "headword": "טוֹב",
+      "language": "hebrew",
+      "partOfSpeech": "proper-name",
+      "gender": null,
+      "root": null,
+      "stems": {},
+      "concise": "חבל ארץ ארמי ממזרח לירדן, שאליו נמלט יפתח (שופטים י״א, ג׳) וממנו נשכרו אנשים לצבא בני עמון נגד דוד (שמואל ב׳ י׳, ו׳); מיקומו המדויק אינו ידוע.",
+      "senses": [
+        {
+          "id": "H2897-epe.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "חבל ארץ ארמי ממזרח לירדן, שאליו נמלט יפתח (שופטים י״א, ג׳) וממנו נשכרו אנשים לצבא בני עמון נגד דוד (שמואל ב׳ י׳, ו׳); מיקומו המדויק אינו ידוע.",
+          "verses": [
+            "Judg.11.3",
+            "Judg.11.5",
+            "2Sam.10.6",
+            "2Sam.10.8"
+          ],
+          "sources": [
+            "B",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "איש טוב",
+          "meaning": "לוחמים מארץ זו שנשכרו לבני עמון; לפי מצודת ציון — שם אדון הארץ",
+          "refs": [
+            "2Sam.10.6",
+            "2Sam.10.8"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [],
+      "homographs": [
+        "2895|epf",
+        "2896|epd",
+        "2896|epg",
+        "2898|eph"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03664"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2898",
+      "lexiconEntryId": "eph",
+      "headword": "טוּב",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "טוב",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "שפע וברכה: מיטב היבול, רכוש ונכסים; חסדו של ה׳ ומתנותיו; וגם יופי, שמחת לב והצלחה.",
+      "senses": [
+        {
+          "id": "H2898-eph.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מיטב תנובתה של הארץ",
+          "verses": [
+            "Gen.45.18",
+            "Isa.1.19",
+            "Jer.2.7",
+            "Ezra.9.12"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H2898-eph.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "רכוש, נכסים וסחורה",
+          "verses": [
+            "Gen.24.10",
+            "Deut.6.11",
+            "2Kgs.8.9",
+            "Neh.9.25"
+          ],
+          "sources": [
+            "B2",
+            "S"
+          ]
+        },
+        {
+          "id": "H2898-eph.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "חסדו של ה׳ והמתנות שהוא נותן לאוהביו",
+          "verses": [
+            "Ps.25.7",
+            "Ps.31.20",
+            "Ps.145.7",
+            "Isa.63.7",
+            "Jer.31.12"
+          ],
+          "sources": [
+            "B4",
+            "B4a",
+            "B4b",
+            "B4c",
+            "B1",
+            "S"
+          ]
+        },
+        {
+          "id": "H2898-eph.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "הדר ויופי; בשמות ל״ג — הדרו של ה׳ שעבר לפני משה",
+          "verses": [
+            "Exod.33.19",
+            "Hos.10.11",
+            "Zech.9.17"
+          ],
+          "sources": [
+            "B3a",
+            "S"
+          ]
+        },
+        {
+          "id": "H2898-eph.5",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "הצלחה ושגשוג",
+          "verses": [
+            "Job.20.21",
+            "Job.21.16",
+            "Prov.11.10",
+            "Ps.128.5"
+          ],
+          "sources": [
+            "B3c",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "טוב לבב",
+          "meaning": "שמחה",
+          "refs": [
+            "Deut.28.47",
+            "Isa.65.14"
+          ]
+        },
+        {
+          "phrase": "טוב טעם",
+          "meaning": "הבחנה נכונה",
+          "refs": [
+            "Ps.119.66"
+          ]
+        }
+      ],
+      "notes": [
+        "שמות ל״ג, י״ט: ״אעביר כל טובי״ — BDB מפרש יופי והדר; ויש המפרשים: מידות החסד המנויות בהמשך."
+      ],
+      "related": [],
+      "homographs": [
+        "2895|epf",
+        "2896|epd",
+        "2896|epg",
+        "2897|epe"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03661"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסרה המשמעות של חסד ה׳ (תהלים כ״ה, ז׳; ל״א, כ׳), וכן של רכוש ויבול"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2899",
+      "lexiconEntryId": "epi",
+      "headword": "טוֹב אֲדֹנִיָּה",
+      "language": "hebrew",
+      "partOfSpeech": "proper-name",
+      "gender": null,
+      "root": null,
+      "stems": {},
+      "concise": "לוי שנשלח בימי יהושפט מלך יהודה ללמד תורה בערי יהודה (דברי הימים ב׳ י״ז, ח׳).",
+      "senses": [
+        {
+          "id": "H2899-epi.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לוי שנשלח בימי יהושפט מלך יהודה ללמד תורה בערי יהודה (דברי הימים ב׳ י״ז, ח׳).",
+          "verses": [
+            "2Chr.17.8"
+          ],
+          "sources": [
+            "B",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [],
+        "join": "none"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
         "editoriallyApproved": false
       }
     },
@@ -733,13 +3015,13 @@
           "stem": null,
           "certainty": "certain",
           "figurative": false,
-          "text": "רווחה, הצלחה ואושר בחיי אדם או עם",
+          "text": "רווחה, הצלחה ואושר בחיי אדם או עם; ועם ל־ — לתועלתו ולהצלתו",
           "verses": [
             "Deut.23.7",
             "Ezra.9.12",
             "Lam.3.17",
-            "Ps.106.5",
-            "Jer.33.9"
+            "Jer.33.9",
+            "Gen.50.20"
           ],
           "sources": [
             "B1"
@@ -794,9 +3076,18 @@
         }
       ],
       "retiredSenses": [],
-      "phrases": [],
+      "phrases": [
+        {
+          "phrase": "זכר לטובה",
+          "meaning": "זכר את מעשיו של אדם כדי לגמול לו עליהם חסד; בתפילת נחמיה",
+          "refs": [
+            "Neh.5.19",
+            "Neh.13.31"
+          ]
+        }
+      ],
       "notes": [
-        "תהלים ט״ז, ב׳ (״טובתי בל עליך״): הפסוק קשה; יש המפרשים ״אין לי אושר מבלעדיך״."
+        "תהלים ט״ז, ב׳ (״טובתי בל עליך״): לפי BDB זו שאלה: האין אושרי תלוי בך?"
       ],
       "related": [
         {
@@ -822,7 +3113,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "fixed",
         "findings": [
           {
             "type": "unclear",
@@ -830,6 +3121,2243 @@
             "what": "״שם עצם נקבה״ אינו פירוש, ו״דברים נאים שאדם מקבל״ מעורפל; חסר מעשה החסד שעושים לזולת"
           }
         ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2900",
+      "lexiconEntryId": "epk",
+      "headword": "טוֹבִיָּ֫הוּ",
+      "language": "hebrew",
+      "partOfSpeech": "proper-name",
+      "gender": null,
+      "root": null,
+      "stems": {},
+      "concise": "העבד העמוני, יריבו של נחמיה בבניין החומה; גם לוי ששלח יהושפט ללמד תורה, ראש משפחה שלא הוכיחה את ייחוסה, ואחד מבני הגולה בימי זכריה.",
+      "senses": [
+        {
+          "id": "H2900-epk.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "״העבד העמוני״, יריבו של נחמיה, שהיו לו קשרים עם חורי יהודה ועם אלישיב הכוהן",
+          "verses": [
+            "Neh.2.10",
+            "Neh.3.35",
+            "Neh.6.17",
+            "Neh.13.4",
+            "Neh.13.7"
+          ],
+          "sources": [
+            "B2",
+            "S"
+          ]
+        },
+        {
+          "id": "H2900-epk.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לוי שנשלח ללמד תורה בערי יהודה בימי יהושפט",
+          "verses": [
+            "2Chr.17.8"
+          ],
+          "sources": [
+            "B1",
+            "S"
+          ]
+        },
+        {
+          "id": "H2900-epk.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "ראש משפחה מן השבים, שלא יכלה להוכיח שהיא מישראל",
+          "verses": [
+            "Ezra.2.60",
+            "Neh.7.62"
+          ],
+          "sources": [
+            "B3",
+            "S"
+          ]
+        },
+        {
+          "id": "H2900-epk.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מבני הגולה שהביאו כסף וזהב לעטרה בימי זכריה",
+          "verses": [
+            "Zech.6.10",
+            "Zech.6.14"
+          ],
+          "sources": [
+            "B4",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB:טוֹבִיָּ֫הוּ"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "minor",
+            "what": "חסר בן הגולה שבזכריה ו׳, ונושא השם העיקרי, העמוני (רוב ההיקרויות), נדחק לסוף הרשימה"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2901",
+      "lexiconEntryId": "epl",
+      "headword": "טָוָה",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טוה",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 2
+      },
+      "concise": "להפוך סיבים לחוט באמצעות פיתול.",
+      "senses": [
+        {
+          "id": "H2901-epl.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להפוך סיבים לחוט באמצעות פיתול.",
+          "verses": [
+            "Exod.35.25",
+            "Exod.35.26"
+          ],
+          "sources": [
+            "BQal",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB:טָוָה"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2902",
+      "lexiconEntryId": "epm",
+      "headword": "טוּחַ",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טוח",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 9,
+        "niphal": 2
+      },
+      "concise": "למרוח שכבת ציפוי, כגון עפר או סיד על קיר, או זהב וכסף על קירות המקדש; בנפעל: להיות מצופה.",
+      "senses": [
+        {
+          "id": "H2902-epm.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "למרוח עפר או סיד על קירות הבית; לצפות קירות בזהב ובכסף",
+          "verses": [
+            "Lev.14.42",
+            "1Chr.29.4"
+          ],
+          "sources": [
+            "BQal"
+          ]
+        },
+        {
+          "id": "H2902-epm.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "לכסות קיר רעוע במריחה חיצונית, משל לנביאי השקר המרגיעים את העם",
+          "verses": [
+            "Ezek.13.10",
+            "Ezek.13.14",
+            "Ezek.22.28"
+          ],
+          "sources": [
+            "BQal"
+          ]
+        },
+        {
+          "id": "H2902-epm.3",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיות מצופה מחדש, על בית מנוגע",
+          "verses": [
+            "Lev.14.43",
+            "Lev.14.48"
+          ],
+          "sources": [
+            "BNi"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB:טוּחַ"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "unsupported",
+            "severity": "minor",
+            "what": "״זהב על לוחות״ אינו באף פסוק של הפועל; בדברי הימים א׳ כ״ט, ד׳ הזהב והכסף הם על קירות הבתים"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2903",
+      "lexiconEntryId": "epo",
+      "headword": "טוֹטָפוֹת",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "root": {
+        "value": "טטף",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "דבר הנתון על המצח, בין העיניים, כנראה סרט או רצועה, לזיכרון יציאת מצרים ודברי ה׳. המסורת מקיימת את הציווי בתפילין של ראש.",
+      "senses": [
+        {
+          "id": "H2903-epo.1",
+          "stem": null,
+          "certainty": "probable",
+          "figurative": false,
+          "text": "סרט או רצועה שעל המצח, כסימן זיכרון ליציאת מצרים ולמצוות ה׳",
+          "verses": [
+            "Exod.13.16",
+            "Deut.6.8",
+            "Deut.11.18"
+          ],
+          "sources": [
+            "B",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "בשמות י״ג, ט׳ בא במקביל ״לזיכרון בין עיניך״. יש המפרשים את הציווי כדימוי לזיכרון תמידי, ולפי המסורת הוא נוהג כפשוטו, בתפילין. גיזרון המילה אינו ידוע בבירור."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB:טוֹטָפוֹת"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "major",
+            "what": "חסר הזיהוי המקובל (תפילין של ראש), חסרה המחלוקת אם הציווי כפשוטו או דימוי, ולא נאמר מהו החפץ"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2904",
+      "lexiconEntryId": "epp",
+      "headword": "טוּל",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טול",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "hiphil": 9,
+        "hophal": 4,
+        "pilpel": 1
+      },
+      "concise": "להשליך בכוח: חנית, מטען או אדם אל הים, עם אל ארץ זרה; בהופעל גם להיות מוטח ארצה ולהתמוטט (תהלים ל״ז, כ״ד), ועל גורל — להיות מושלך.",
+      "senses": [
+        {
+          "id": "H2904-epp.1",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להשליך בכוח: חנית, מטען האונייה, אדם אל הים; ועל ה׳ — רוח סערה",
+          "verses": [
+            "1Sam.18.11",
+            "1Sam.20.33",
+            "Jonah.1.4",
+            "Jonah.1.5",
+            "Jonah.1.15"
+          ],
+          "sources": [
+            "BHi"
+          ]
+        },
+        {
+          "id": "H2904-epp.2",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "להגלות עם או מלך אל ארץ זרה",
+          "verses": [
+            "Jer.16.13",
+            "Jer.22.26"
+          ],
+          "sources": [
+            "BHi"
+          ]
+        },
+        {
+          "id": "H2904-epp.3",
+          "stem": "pilpel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לזרוק ולנער בעוצמה, על ה׳ ושבנא",
+          "verses": [
+            "Isa.22.17"
+          ],
+          "sources": [
+            "BPilp"
+          ]
+        },
+        {
+          "id": "H2904-epp.4",
+          "stem": "hophal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיות מושלך: לגלות, או ארצה בנפילה ומאימה",
+          "verses": [
+            "Jer.22.28",
+            "Ps.37.24",
+            "Job.41.1"
+          ],
+          "sources": [
+            "BHo1"
+          ]
+        },
+        {
+          "id": "H2904-epp.5",
+          "stem": "hophal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיות מושלך, על הגורל שבחיק",
+          "verses": [
+            "Prov.16.33"
+          ],
+          "sources": [
+            "BHo2"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "שמואל א׳ י״ח, י״א: יש הקוראים את הפועל כלשון נטילה: שאול הרים את החנית."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB:טוּל"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "circular",
+            "severity": "minor",
+            "what": "״להטיל״ הוא הפועל המוגדר עצמו; וחסרו הנפילה וההתמוטטות שבהופעל (תהלים ל״ז, כ״ד; איוב מ״א, א׳)"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2905",
+      "lexiconEntryId": "epr",
+      "headword": "טוּר",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "טור",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "סדרה של עצמים המסודרים זה לצד זה בקו אחד.",
+      "senses": [
+        {
+          "id": "H2905-epr.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "סדרה של עצמים המסודרים זה לצד זה בקו אחד.",
+          "verses": [
+            "Exod.28.17",
+            "Exod.39.10",
+            "1Kgs.6.36",
+            "1Kgs.7.20",
+            "Ezek.46.23"
+          ],
+          "sources": [
+            "B",
+            "B1",
+            "B2",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [
+        "2906|okf"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03676"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2906",
+      "lexiconEntryId": "okf",
+      "headword": "טוּר",
+      "language": "aramaic",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": null,
+      "stems": {},
+      "concise": "בארמית: הר גבוה; האבן שנעשתה להר גדול בחלום נבוכדנצר (דניאל ב׳).",
+      "senses": [
+        {
+          "id": "H2906-okf.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בארמית: הר גבוה; האבן שנעשתה להר גדול בחלום נבוכדנצר (דניאל ב׳).",
+          "verses": [
+            "Dan.2.35",
+            "Dan.2.45"
+          ],
+          "sources": [
+            "BA",
+            "Rashi@Dan.2.35"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [
+        "2905|epr"
+      ],
+      "bdb": {
+        "records": [
+          "BDBA0325"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2907",
+      "lexiconEntryId": "eps",
+      "headword": "טוּשׂ",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טושׂ",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 1
+      },
+      "concise": "למהר או להסתער בתנועה חדה, בדומה לעוף דורס.",
+      "senses": [
+        {
+          "id": "H2907-eps.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "למהר או להסתער בתנועה חדה, בדומה לעוף דורס.",
+          "verses": [
+            "Job.9.26"
+          ],
+          "sources": [
+            "BQal",
+            "S",
+            "MetzudatZion@Job.9.26"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "רש״י ואבן עזרא מפרשים ״יעוף״ לפי ההקשר; הדימוי הוא לימי החיים החולפים מהר."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB:טוּשׂ"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2908",
+      "lexiconEntryId": "okg",
+      "headword": "טְוָת",
+      "language": "aramaic",
+      "partOfSpeech": "adverb",
+      "gender": null,
+      "root": null,
+      "stems": {},
+      "concise": "בארמית: בצום, בלי לאכול; בדניאל ו׳, על המלך שלן כך בלילה שבו היה דניאל בגוב האריות.",
+      "senses": [
+        {
+          "id": "H2908-okg.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בארמית: בצום, בלי לאכול; בדניאל ו׳, על המלך שלן כך בלילה שבו היה דניאל בגוב האריות.",
+          "verses": [
+            "Dan.6.19"
+          ],
+          "sources": [
+            "BA",
+            "Rashi@Dan.6.19",
+            "IbnEzra@Dan.6.19",
+            "MetzudatZion@Dan.6.19"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDBA0326"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "grammar",
+            "severity": "minor",
+            "what": "תואר הפועל הוגדר כשם עצם (״רעב״), ולא נאמר על מי ומתי"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2909",
+      "lexiconEntryId": "ept",
+      "headword": "טָחָה",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טחה",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "palel": 1
+      },
+      "concise": "לירות חצים בקשת, או למתוח אותה; רק בבראשית כ״א, על מרחק של ירייה בקשת שבו התיישבה הגר מן הילד.",
+      "senses": [
+        {
+          "id": "H2909-ept.1",
+          "stem": "palel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לירות בקשת או למתוח אותה",
+          "verses": [
+            "Gen.21.16"
+          ],
+          "sources": [
+            "B",
+            "S",
+            "Radak@Gen.21.16"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "כמטחוי קשת",
+          "meaning": "במרחק שחץ מגיע אליו",
+          "refs": [
+            "Gen.21.16"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB:טָחָה"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "vague",
+            "severity": "minor",
+            "what": "הפירוש לא הסביר שהמילה באה רק כמידת מרחק, ובלי זה הפסוק אינו מובן"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2911",
+      "lexiconEntryId": "epu",
+      "headword": "טְחוֹן",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "טחן",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "ריחיים, או אבן של ריחיים; רק באיכה ה׳, י״ג, על הבחורים שנאלצו לשאת אותה. יש המפרשים: מלאכת הריחיים.",
+      "senses": [
+        {
+          "id": "H2911-epu.1",
+          "stem": null,
+          "certainty": "probable",
+          "figurative": false,
+          "text": "ריחיים של יד או אבן שלהם, שהבחורים השבויים נושאים",
+          "verses": [
+            "Lam.5.13"
+          ],
+          "sources": [
+            "B",
+            "S",
+            "Rashi@Lam.5.13"
+          ]
+        },
+        {
+          "id": "H2911-epu.2",
+          "stem": null,
+          "certainty": "disputed",
+          "figurative": false,
+          "text": "מלאכת עשיית הקמח, שהבחורים נלקחו לעשותה",
+          "verses": [
+            "Lam.5.13"
+          ],
+          "sources": [
+            "IbnEzra@Lam.5.13"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2912",
+          "lexiconEntryId": "epx",
+          "relation": "הפועל מאותו שורש"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB03683"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "circular",
+            "severity": "minor",
+            "what": "הפירוש הסביר את המילה בנטיות של אותו שורש, ופירושו השני של אבן עזרא חסר"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2910",
+      "lexiconEntryId": "epv",
+      "headword": "טֻחוֹת",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "root": {
+        "value": "טוח",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "מקום פנימי ונסתר: בתהלים נ״א, ח׳ מעמקי הלב, ולפי המפרשים הכליות; באיוב ל״ח, ל״ו המשמעות שנויה במחלוקת, ואולי עננים.",
+      "senses": [
+        {
+          "id": "H2910-epv.1",
+          "stem": null,
+          "certainty": "probable",
+          "figurative": true,
+          "text": "פנימיות האדם, שבה האמת שוכנת; לפי רש״י הכליות",
+          "verses": [
+            "Ps.51.8"
+          ],
+          "sources": [
+            "B",
+            "S",
+            "Rashi@Ps.51.8"
+          ]
+        },
+        {
+          "id": "H2910-epv.2",
+          "stem": null,
+          "certainty": "disputed",
+          "figurative": false,
+          "text": "באיוב: כליות האדם, מושב החוכמה",
+          "verses": [
+            "Job.38.36"
+          ],
+          "sources": [
+            "S",
+            "Rashi@Job.38.36"
+          ]
+        },
+        {
+          "id": "H2910-epv.3",
+          "stem": null,
+          "certainty": "disputed",
+          "figurative": false,
+          "text": "באיוב: שכבות העננים, שחוכמתן היא ציותן לחוקי הטבע",
+          "verses": [
+            "Job.38.36"
+          ],
+          "sources": [
+            "B"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "באיוב ל״ח ההקשר הוא גשם ועננים, ולכן יש המפקפקים בפירוש ״כליות״. גם משמעות המילה המקבילה, ״שכוי״, אינה ודאית."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB03669"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "uncertain",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "major",
+            "what": "הפירוש ״כליות״ הוצג כוודאי גם באיוב ל״ח, אף שהמילון דוחה אותו שם לפי ההקשר"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2902",
+      "lexiconEntryId": "epw",
+      "headword": "טָחַח",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טחח",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 1
+      },
+      "concise": "להיות מכוסה במריחה, כעיניים סתומות שאינן רואות; רק בישעיהו מ״ד, י״ח.",
+      "senses": [
+        {
+          "id": "H2902-epw.1",
+          "stem": "qal",
+          "certainty": "probable",
+          "figurative": true,
+          "text": "להיות מכוסה במריחה, כעיניים סתומות שאינן רואות; רק בישעיהו מ״ד, י״ח.",
+          "verses": [
+            "Isa.44.18"
+          ],
+          "sources": [
+            "BQal",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "רד״ק ואבן עזרא מפרשים כפועל יוצא: ה׳ טח את עיניהם; ולפי מצודת דוד, ואפשרות שנייה ברד״ק, יצר הרע הוא הטח."
+      ],
+      "related": [
+        {
+          "strongNumber": "2902",
+          "lexiconEntryId": "epm",
+          "relation": "פועל קרוב, ויש הגוזרים את הצורה ממנו"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB:טָחַח"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "fixed",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2912",
+      "lexiconEntryId": "epx",
+      "headword": "טָחַן",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טחן",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 7
+      },
+      "concise": "לשחוק גרעינים לקמח בין אבני ריחיים, מלאכת שפחות ואסירים; בהשאלה: לדכא עניים (ישעיהו ג׳, ט״ו). בקהלת י״ב, ג׳ — כינוי לשיניים.",
+      "senses": [
+        {
+          "id": "H2912-epx.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לשחוק דגן או מן לקמח באבני ריחיים",
+          "verses": [
+            "Num.11.8",
+            "Isa.47.2",
+            "Judg.16.21"
+          ],
+          "sources": [
+            "BQal"
+          ]
+        },
+        {
+          "id": "H2912-epx.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לשחוק דבר לאבק דק, כגון את עגל הזהב",
+          "verses": [
+            "Exod.32.20",
+            "Deut.9.21"
+          ],
+          "sources": [
+            "BQal"
+          ]
+        },
+        {
+          "id": "H2912-epx.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "לדכא עניים עד עפר",
+          "verses": [
+            "Isa.3.15"
+          ],
+          "sources": [
+            "BQal"
+          ]
+        },
+        {
+          "id": "H2912-epx.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "״הטוחנות״: שיני האדם הזקן, שנתמעטו",
+          "verses": [
+            "Eccl.12.3"
+          ],
+          "sources": [
+            "BQal"
+          ]
+        },
+        {
+          "id": "H2912-epx.5",
+          "stem": "qal",
+          "certainty": "probable",
+          "figurative": false,
+          "text": "לשרת איש אחר כשפחה, ולפי ההקשר גם רמז ליחסי מין",
+          "verses": [
+            "Job.31.10"
+          ],
+          "sources": [
+            "BQal",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB03682"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסרו השימושים המושאלים, שבלעדיהם אין מובנים ישעיהו ג׳, ט״ו, קהלת י״ב, ג׳ ואיוב ל״א, י׳"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2913",
+      "lexiconEntryId": "epy",
+      "headword": "טַחֲנָה",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "root": {
+        "value": "טחן",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "ריחיים; רק בקהלת י״ב, ד׳, שם קולם נחלש. לפי המפרשים זהו משל לשיניו או לקיבתו של הזקן.",
+      "senses": [
+        {
+          "id": "H2913-epy.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "ריחיים שקול פעולתם נשמע בבית",
+          "verses": [
+            "Eccl.12.4"
+          ],
+          "sources": [
+            "B"
+          ]
+        },
+        {
+          "id": "H2913-epy.2",
+          "stem": null,
+          "certainty": "disputed",
+          "figurative": true,
+          "text": "משל לגוף הזקן: השיניים הלועסות, ולפי רש״י ואבן עזרא הקיבה",
+          "verses": [
+            "Eccl.12.4"
+          ],
+          "sources": [
+            "S",
+            "MetzudatDavid@Eccl.12.4",
+            "Rashi@Eccl.12.4",
+            "IbnEzra@Eccl.12.4"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2912",
+          "lexiconEntryId": "epx",
+          "relation": "הפועל מאותו שורש"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB:טַחֲנָה"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "wrong",
+            "severity": "minor",
+            "what": "המילה הוצגה כפעולה, והמילונים והמפרשים רואים בה את הכלי עצמו"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2914",
+      "lexiconEntryId": "epz",
+      "headword": "טְחֹר",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "טחר",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "נפיחות מכאיבה, כנראה בפי הטבעת: המכה שהוכו בה הפלשתים, ואת צלמיה עשו מזהב והשיבו כאשם עם ארון ה׳ (שמואל א׳ ו׳).",
+      "senses": [
+        {
+          "id": "H2914-epz.1",
+          "stem": null,
+          "certainty": "probable",
+          "figurative": false,
+          "text": "נפיחות או גידול כואב, כנראה בפי הטבעת; בפסוקים אלה על צלמי הזהב של הנגע",
+          "verses": [
+            "1Sam.6.11",
+            "1Sam.6.17"
+          ],
+          "sources": [
+            "S",
+            "B"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "במקומות אחרים, כגון שמואל א׳ ה׳, ו׳, הכתיב הוא ״עפלים״ והקרי הוא מילה זו."
+      ],
+      "related": [
+        {
+          "strongNumber": "6076",
+          "lexiconEntryId": "jrb",
+          "relation": "הכתיב המקביל לאותו נגע"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [],
+        "join": "none"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "vague",
+            "severity": "minor",
+            "what": "לא נאמר שמדובר במכת הפלשתים ובצלמי הזהב, שהם ההקשר היחיד של המילה בפסוקי הערך"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2915",
+      "lexiconEntryId": "eqc",
+      "headword": "טִיחַ",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "טוח",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "שכבת ציפוי שמורחים על קיר; רק ביחזקאל י״ג, י״ב, על הקיר הנופל.",
+      "senses": [
+        {
+          "id": "H2915-eqc.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "שכבת ציפוי שמורחים על קיר; רק ביחזקאל י״ג, י״ב, על הקיר הנופל.",
+          "verses": [
+            "Ezek.13.12"
+          ],
+          "sources": [
+            "B",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "במשל, הציפוי היפה על קיר רעוע הוא דברי השלום של נביאי השקר."
+      ],
+      "related": [
+        {
+          "strongNumber": "2902",
+          "lexiconEntryId": "epm",
+          "relation": "הפועל מאותו שורש"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB:טִיחַ"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "grammar",
+            "severity": "minor",
+            "what": "״שכבת ציפוי המורחת על קיר״: השכבה נמרחת, ואינה מורחת"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2916",
+      "lexiconEntryId": "eqd",
+      "headword": "טִיט",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "טוט",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "בוץ ורפש ברחובות, בבור או בים, דימוי לדבר בזוי ולמצוקה; וגם החומר שלשים היוצר ועושי הלבנים (ישעיהו מ״א, כ״ה; נחום ג׳, י״ד).",
+      "senses": [
+        {
+          "id": "H2916-eqd.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "אדמה רטובה ודביקה: רפש הרחוב, הבור וקרקע הים",
+          "verses": [
+            "Jer.38.6",
+            "Job.41.22",
+            "Isa.57.20",
+            "2Sam.22.43",
+            "Mic.7.10"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H2916-eqd.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "מצוקה שהאדם שוקע בה",
+          "verses": [
+            "Ps.40.3",
+            "Ps.69.15"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H2916-eqd.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "חומר שהקדר או עושה הלבנים רומס ולש",
+          "verses": [
+            "Isa.41.25",
+            "Nah.3.14"
+          ],
+          "sources": [
+            "B2"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "טיט חוצות",
+          "meaning": "דימוי לדבר בזוי הנרמס ברגליים, או למה שמצוי בשפע",
+          "refs": [
+            "Mic.7.10",
+            "Zech.9.3",
+            "Zech.10.5"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB03671"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "minor",
+            "what": "חסר חומר הקדרים והלבנים (ישעיהו מ״א, כ״ה; נחום ג׳, י״ד)"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2917",
+      "lexiconEntryId": "okh",
+      "headword": "טִין",
+      "language": "aramaic",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": null,
+      "stems": {},
+      "concise": "בארמית: טיט, החומר הלח של היוצר; בדניאל ב׳, על החרס המעורב בברזל ברגלי הצלם.",
+      "senses": [
+        {
+          "id": "H2917-okh.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בארמית: טיט, החומר הלח של היוצר; בדניאל ב׳, על החרס המעורב בברזל ברגלי הצלם.",
+          "verses": [
+            "Dan.2.41",
+            "Dan.2.43"
+          ],
+          "sources": [
+            "BAm",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB Aramaic:טִין"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "unsupported",
+            "severity": "minor",
+            "what": "״חומר בנייה״ אינו עולה מהפסוקים: מדובר בחרס של יוצר, ברגלי הצלם"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2918",
+      "lexiconEntryId": "eqe",
+      "headword": "טִירָה",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "root": {
+        "value": "טור",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "מחנה או יישוב מוקף של שבטים נוודים; ובשירה, מקום מגורים. בשיר השירים ח׳, ט׳ — כנראה צריח או מעקה שעל חומה; וביחזקאל מ״ו, כ״ג — שורות אבן.",
+      "senses": [
+        {
+          "id": "H2918-eqe.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מחנה של שבטי נוודים, כגון בני ישמעאל, מדיין ובני קדם",
+          "verses": [
+            "Gen.25.16",
+            "Num.31.10",
+            "Ezek.25.4"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H2918-eqe.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מקום מגורים בכלל",
+          "verses": [
+            "Ps.69.26",
+            "1Chr.6.39"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H2918-eqe.3",
+          "stem": null,
+          "certainty": "probable",
+          "figurative": false,
+          "text": "מבנה כסף בראש חומה, צריח או מעקה, בדימוי לנערה",
+          "verses": [
+            "Song.8.9"
+          ],
+          "sources": [
+            "B2"
+          ]
+        },
+        {
+          "id": "H2918-eqe.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "שורות אבן סביב חצר, שמתחתן מקומות הבישול במקדש שראה יחזקאל",
+          "verses": [
+            "Ezek.46.23"
+          ],
+          "sources": [
+            "B3"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB:טִירָה"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "modern",
+            "severity": "major",
+            "what": "״מבנה מוקף חומה״ ו״מבוצר״ הם המשמעות המאוחרת של ארמון; במקרא זהו לרוב מחנה של שוכני אוהלים"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2919",
+      "lexiconEntryId": "eqf",
+      "headword": "טַל",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "טלל",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "טיפות מים המצטברות על צמחים ועל הקרקע בלילה.",
+      "senses": [
+        {
+          "id": "H2919-eqf.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "טיפות מים המצטברות בלילה על צמחים ועל הקרקע",
+          "verses": [
+            "Exod.16.13",
+            "Num.11.9",
+            "Judg.6.37",
+            "Prov.3.20",
+            "1Kgs.17.1"
+          ],
+          "sources": [
+            "B",
+            "S"
+          ]
+        },
+        {
+          "id": "H2919-eqf.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "משל לשפע ולרעננות הבאים מן השמיים, לריבוי, ולמה שנעלם מהר",
+          "verses": [
+            "Hos.14.6",
+            "Hos.6.4",
+            "Mic.5.6",
+            "Isa.26.19",
+            "2Sam.17.12"
+          ],
+          "sources": [
+            "B"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "טל אורות",
+          "meaning": "הלחות שתחיה את המתים; פירושו שנוי במחלוקת",
+          "refs": [
+            "Isa.26.19"
+          ]
+        }
+      ],
+      "notes": [
+        "ישעיהו כ״ו, י״ט, ״טל אורות״: טל של אור (רש״י, ראב״ע), או הטל היורד על הירקות ומצמיח אותם (רד״ק, מצודת דוד).",
+        "תהלים ק״י, ג׳, ״לך טל ילדותך״: ימי נעוריך נעימים לך כטל (רש״י, מצודת דוד), או טל של ברכה שירד בשחר שבו נולדת (רד״ק)."
+      ],
+      "related": [],
+      "homographs": [
+        "2920|oki"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03700"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "fixed",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2920",
+      "lexiconEntryId": "oki",
+      "headword": "טַל",
+      "language": "aramaic",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": null,
+      "stems": {},
+      "concise": "בארמית: טיפות לחות הנוצרות על פני השטח בלילה.",
+      "senses": [
+        {
+          "id": "H2920-oki.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בארמית: טיפות לחות הנוצרות על פני השטח בלילה.",
+          "verses": [
+            "Dan.4.12",
+            "Dan.4.20",
+            "Dan.4.22",
+            "Dan.4.30",
+            "Dan.5.21"
+          ],
+          "sources": [
+            "BA"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2919",
+          "lexiconEntryId": "eqf",
+          "relation": "מקביל בעברית"
+        }
+      ],
+      "homographs": [
+        "2919|eqf"
+      ],
+      "bdb": {
+        "records": [
+          "BDBA0328"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2921",
+      "lexiconEntryId": "eqh",
+      "headword": "טָלָא",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טלא",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 7,
+        "pual": 1
+      },
+      "concise": "להיות מנומר בכתמים, על צאן ועיזים (בראשית ל׳); על במות: מרופדות בבגדים צבעוניים; בבניין פועל: מתוקן בחתיכות, על נעליים בלויות (יהושע ט׳, ה׳).",
+      "senses": [
+        {
+          "id": "H2921-eqh.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בצורת הפעול: מנומר בכתמים, על כבשים ועיזים",
+          "verses": [
+            "Gen.30.32",
+            "Gen.30.33",
+            "Gen.30.35",
+            "Gen.30.39"
+          ],
+          "sources": [
+            "BQal"
+          ]
+        },
+        {
+          "id": "H2921-eqh.2",
+          "stem": "qal",
+          "certainty": "probable",
+          "figurative": false,
+          "text": "בצורת הפעול: מרופד בבדים צבעוניים, על במות הפולחן",
+          "verses": [
+            "Ezek.16.16"
+          ],
+          "sources": [
+            "BQal",
+            "Rashi@Ezek.16.16"
+          ]
+        },
+        {
+          "id": "H2921-eqh.3",
+          "stem": "pual",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מתוקן בחתיכות, על נעליים בלויות",
+          "verses": [
+            "Josh.9.5"
+          ],
+          "sources": [
+            "BPu",
+            "Steinsaltz@Josh.9.5"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "יחזקאל ט״ז, ט״ז: רש״י מפרש כיסוי בבגדים מנומרים; הרד״ק — חתיכות של בגדים צבעוניים המונחות זו על זו."
+      ],
+      "related": [],
+      "homographs": [
+        "2922|eqg"
+      ],
+      "bdb": {
+        "records": [
+          "BDB:טָלָא"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסרה משמעות הפועל ביהושע ט׳, ה׳: נעלי הגבעונים המתוקנות בחתיכות"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2922",
+      "lexiconEntryId": "eqg",
+      "headword": "טְלָא",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "טלה",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "כבש צעיר; בישעיהו מ׳, י״א ה' מדומה לרועה שאוסף את הכבשים הקטנים בזרועו.",
+      "senses": [
+        {
+          "id": "H2922-eqg.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "כבש צעיר; בישעיהו מ׳, י״א ה' מדומה לרועה שאוסף את הכבשים הקטנים בזרועו.",
+          "verses": [
+            "Isa.40.11"
+          ],
+          "sources": [
+            "B",
+            "S",
+            "Radak@Isa.40.11"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2924",
+          "lexiconEntryId": "eqj",
+          "relation": "אותה מילה בלשון יחיד"
+        }
+      ],
+      "homographs": [
+        "2921|eqh"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03697"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2923",
+      "lexiconEntryId": "eqi",
+      "headword": "טְלָאִים",
+      "language": "hebrew",
+      "partOfSpeech": "proper-name",
+      "gender": null,
+      "root": null,
+      "stems": {},
+      "concise": "מקום שבו מנה שאול את צבאו לפני המלחמה בעמלק (שמואל א׳ ט״ו, ד׳), כנראה בנגב יהודה; חז״ל מפרשים שמנאם בעזרת כבשים.",
+      "senses": [
+        {
+          "id": "H2923-eqi.1",
+          "stem": null,
+          "certainty": "probable",
+          "figurative": false,
+          "text": "מקום שבו מנה שאול את צבאו לפני המלחמה בעמלק (שמואל א׳ ט״ו, ד׳), כנראה בנגב יהודה; חז״ל מפרשים שמנאם בעזרת כבשים.",
+          "verses": [
+            "1Sam.15.4"
+          ],
+          "sources": [
+            "B",
+            "Radak@1Sam.15.4",
+            "MetzudatZion@1Sam.15.4"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "רד״ק ומצודת ציון: שם מקום. רש״י ורלב״ג: כבשים ממש, שנמנו במקום האנשים."
+      ],
+      "related": [
+        {
+          "strongNumber": "2928",
+          "lexiconEntryId": "eqo",
+          "relation": "כנראה אותו מקום בנגב יהודה"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB:טְלָאִים"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2924",
+      "lexiconEntryId": "eqj",
+      "headword": "טָלֶה",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "טלה",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "כבש צעיר; שמואל הקריב אחד שעודו יונק לעולה (שמואל א׳ ז׳, ט׳), ובישעיהו ס״ה הוא רועה יחד עם הזאב.",
+      "senses": [
+        {
+          "id": "H2924-eqj.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "כבש צעיר",
+          "verses": [
+            "1Sam.7.9",
+            "Isa.65.25"
+          ],
+          "sources": [
+            "B",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "טלה חלב",
+          "meaning": "כבש שעודו יונק",
+          "refs": [
+            "1Sam.7.9"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2922",
+          "lexiconEntryId": "eqg",
+          "relation": "אותה מילה בלשון רבים"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB03697"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "wrong",
+            "severity": "minor",
+            "what": "״היונק עדיין״ הוא משמעות הצירוף עם ״חלב״ ולא של המילה עצמה, שבישעיהו ס״ה באה בלעדיו"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2925",
+      "lexiconEntryId": "eql",
+      "headword": "טַלְטֵלָה",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "root": {
+        "value": "טול",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "השלכה והעפה בכוח ממקום למקום; בישעיהו כ״ב, י״ז גירוש או גלות עזים.",
+      "senses": [
+        {
+          "id": "H2925-eql.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "השלכה והעפה בכוח ממקום למקום; בישעיהו כ״ב, י״ז גירוש או גלות עזים.",
+          "verses": [
+            "Isa.22.17"
+          ],
+          "sources": [
+            "B",
+            "Radak@Isa.22.17"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "״טלטלה גבר״: ״גבר״ מתפרש כפנייה אל שבנא (״הוי גבר״), או כתיאור לטלטול חזק וגדול, כפירושו של אבי רד״ק."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB03674"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2926",
+      "lexiconEntryId": "eqm",
+      "headword": "טָלַל",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טלל",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "piel": 1
+      },
+      "concise": "לכסות משטח או מבנה, ובפרט בקורות.",
+      "senses": [
+        {
+          "id": "H2926-eqm.1",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לכסות משטח או מבנה, ובפרט בקורות.",
+          "verses": [
+            "Neh.3.15"
+          ],
+          "sources": [
+            "BPi",
+            "S",
+            "Rashi@Neh.3.15"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2927",
+          "lexiconEntryId": "okj",
+          "relation": "מקביל בארמית"
+        }
+      ],
+      "homographs": [
+        "2927|okj"
+      ],
+      "bdb": {
+        "records": [
+          "BDB:טָלַל"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2927",
+      "lexiconEntryId": "okj",
+      "headword": "טְלַל",
+      "language": "aramaic",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": null,
+      "stems": {
+        "aphel": 1
+      },
+      "concise": "בארמית: למצוא צל ולחסות בו; בדניאל ד׳, על חיות השדה שתחת האילן בחלום נבוכדנצר.",
+      "senses": [
+        {
+          "id": "H2927-okj.1",
+          "stem": "aphel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בארמית: למצוא צל ולחסות בו; בדניאל ד׳, על חיות השדה שתחת האילן בחלום נבוכדנצר.",
+          "verses": [
+            "Dan.4.9"
+          ],
+          "sources": [
+            "BA",
+            "Rashi@Dan.4.9",
+            "IbnEzra@Dan.4.9"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [
+        "2926|eqm"
+      ],
+      "bdb": {
+        "records": [
+          "BDB Aramaic:טְלַל"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "wrong",
+            "severity": "major",
+            "what": "נאמר ״להצל על מקום באמצעות כיסוי״, אבל הנושא בפסוק הוא חיות השדה: הן שוהות בצל האילן ואינן מצלות על דבר"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2928",
+      "lexiconEntryId": "eqo",
+      "headword": "טֶ֫לֶם",
+      "language": "hebrew",
+      "partOfSpeech": "proper-name",
+      "gender": null,
+      "root": null,
+      "stems": {},
+      "concise": "שם של מקום בדרום יהודה, וגם שמו של אדם משומרי המקדש.",
+      "senses": [
+        {
+          "id": "H2928-eqo.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "עיר בנגב יהודה, ברשימת נחלת השבט",
+          "verses": [
+            "Josh.15.24"
+          ],
+          "sources": [
+            "B1",
+            "S"
+          ]
+        },
+        {
+          "id": "H2928-eqo.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "שוער במקדש, מן הנושאים נשים נוכריות בימי עזרא",
+          "verses": [
+            "Ezra.10.24"
+          ],
+          "sources": [
+            "B2",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2923",
+          "lexiconEntryId": "eqi",
+          "relation": "כנראה המקום שבו מנה שאול את צבאו"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB:טֶ֫לֶם"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2929",
+      "lexiconEntryId": "eqq",
+      "headword": "טַלְמוֹן",
+      "language": "hebrew",
+      "partOfSpeech": "proper-name",
+      "gender": null,
+      "root": null,
+      "stems": {},
+      "concise": "שם של אדם ממשפחות שוערי בית המקדש.",
+      "senses": [
+        {
+          "id": "H2929-eqq.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "שוער, ראש משפחת שוערים ששבה מבבל",
+          "verses": [
+            "1Chr.9.17",
+            "Ezra.2.42",
+            "Neh.7.45"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H2929-eqq.2",
+          "stem": null,
+          "certainty": "probable",
+          "figurative": false,
+          "text": "שוער בירושלים בימי נחמיה, כנראה בן אותה משפחה",
+          "verses": [
+            "Neh.11.19",
+            "Neh.12.25"
+          ],
+          "sources": [
+            "B2"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB03704"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
         "editoriallyApproved": false
       }
     },
@@ -1028,7 +5556,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "ok",
         "findings": [
           {
             "type": "missing-sense",
@@ -1166,12 +5694,2891 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": null,
+        "secondReview": "ok",
         "findings": [
           {
             "type": "missing-sense",
             "severity": "major",
             "what": "הפירוש דיבר רק על אדם (״מי שאינו כשר״) והחמיץ את בעלי החיים האסורים באכילה (ויקרא י״א), את החפצים ואת הארץ הנוכרייה"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2930",
+      "lexiconEntryId": "eqt",
+      "headword": "טָמְאָה",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טמא",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 1
+      },
+      "concise": "להיפסל ולהזדהם מבחינה מוסרית; רק במיכה ב׳, י׳, על הארץ שיושביה חטאו בה. יש הקוראים כאן שם עצם: זוהמה, פסול.",
+      "senses": [
+        {
+          "id": "H2930-eqt.1",
+          "stem": "qal",
+          "certainty": "probable",
+          "figurative": false,
+          "text": "להיות פסולה ומזוהמת בגלל חטאי היושבים; על הארץ",
+          "verses": [
+            "Mic.2.10"
+          ],
+          "sources": [
+            "OCC",
+            "Radak@Mic.2.10",
+            "IbnEzra@Mic.2.10"
+          ]
+        },
+        {
+          "id": "H2930-eqt.2",
+          "stem": null,
+          "certainty": "disputed",
+          "figurative": false,
+          "text": "כשם עצם: זוהמה מוסרית, תוצאת העוול",
+          "verses": [
+            "Mic.2.10"
+          ],
+          "sources": [
+            "B"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2930",
+          "lexiconEntryId": "eqr",
+          "relation": "אותו פועל"
+        },
+        {
+          "strongNumber": "2932",
+          "lexiconEntryId": "equ",
+          "relation": "שם העצם מאותו שורש"
+        }
+      ],
+      "homographs": [
+        "2932|equ"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03708"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "הפירוש נוסח כמשפט פרשני סתום (״היא תחבל ותשחית אתכם״) ולא ציין שהמילון קורא כאן שם עצם"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2932",
+      "lexiconEntryId": "equ",
+      "headword": "טֻמְאָה",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "root": {
+        "value": "טמא",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "מצב של פסול פולחני המונע השתתפות בפעולות קודש; גם זוהמה מוסרית.",
+      "senses": [
+        {
+          "id": "H2932-equ.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מצב של פסול פולחני: מנגיעה במת, ממחלה, מהפרשה או ממאכל",
+          "verses": [
+            "Lev.5.3",
+            "Lev.7.20",
+            "Lev.15.3",
+            "Num.19.13",
+            "Judg.13.7"
+          ],
+          "sources": [
+            "B4",
+            "S"
+          ]
+        },
+        {
+          "id": "H2932-equ.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "פסול שביחסי מין אסורים או במחזור האישה",
+          "verses": [
+            "Num.5.19",
+            "Lev.18.19",
+            "2Sam.11.4",
+            "Lam.1.9"
+          ],
+          "sources": [
+            "B1",
+            "B4"
+          ]
+        },
+        {
+          "id": "H2932-equ.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "פגם מוסרי ודתי: חטא ועבודת אלילים",
+          "verses": [
+            "Lev.16.16",
+            "Ezek.22.15",
+            "Ezek.36.25",
+            "Ezek.39.24",
+            "Ezra.9.11"
+          ],
+          "sources": [
+            "B3",
+            "B5"
+          ]
+        },
+        {
+          "id": "H2932-equ.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לכלוך וזוהמה ממש",
+          "verses": [
+            "Ezek.24.11",
+            "2Chr.29.16"
+          ],
+          "sources": [
+            "B2"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "רוח הטומאה",
+          "meaning": "הרוח המביאה נביאים לשקר",
+          "refs": [
+            "Zech.13.2"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [],
+      "homographs": [
+        "2930|eqt"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03707"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2933",
+      "lexiconEntryId": "eqv",
+      "headword": "טָמָה",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טמה",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "niphal": 1
+      },
+      "concise": "להיחשב אטום וטיפש, ולפי אחרים: להיחשב פסול ומאוס; רק באיוב י״ח, ג׳, בתלונת בלדד על שהוא ורעיו נחשבים כבהמה.",
+      "senses": [
+        {
+          "id": "H2933-eqv.1",
+          "stem": "niphal",
+          "certainty": "disputed",
+          "figurative": false,
+          "text": "להיות סתום, חסר הבנה, כבהמה",
+          "verses": [
+            "Job.18.3"
+          ],
+          "sources": [
+            "BNi"
+          ]
+        },
+        {
+          "id": "H2933-eqv.2",
+          "stem": "niphal",
+          "certainty": "disputed",
+          "figurative": false,
+          "text": "להיחשב פסול ומזוהם, אם ״נטמינו״ היא צורה אחרת של ״נטמאנו״",
+          "verses": [
+            "Job.18.3"
+          ],
+          "sources": [
+            "BNi",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2930",
+          "lexiconEntryId": "eqr",
+          "relation": "הפועל שממנו גוזרים את הצורה לפי הפירוש השני"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB:טָמָה"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "uncertain",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "major",
+            "what": "שני פירושים חלופיים (אטום, פסול) עורבבו לאחד בלי לומר שיש ביניהם מחלוקת"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2934",
+      "lexiconEntryId": "eqw",
+      "headword": "טָמַן",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טמן",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 28,
+        "hiphil": 2,
+        "niphal": 1
+      },
+      "concise": "להסתיר דבר באדמה, בחול או תחת כיסוי; ובדימוי: להניח בסתר פח או רשת כדי ללכוד אדם.",
+      "senses": [
+        {
+          "id": "H2934-eqw.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להסתיר דבר באדמה, בחול, בסלע או תחת כיסוי",
+          "verses": [
+            "Gen.35.4",
+            "Exod.2.12",
+            "Josh.7.21",
+            "Josh.2.6",
+            "Jer.13.4"
+          ],
+          "sources": [
+            "BQal1"
+          ]
+        },
+        {
+          "id": "H2934-eqw.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "להניח בסתר פח, רשת או בור כדי ללכוד אדם",
+          "verses": [
+            "Ps.9.16",
+            "Ps.35.8",
+            "Ps.140.6",
+            "Jer.18.22",
+            "Job.18.10"
+          ],
+          "sources": [
+            "BQal2"
+          ]
+        },
+        {
+          "id": "H2934-eqw.3",
+          "stem": "qal",
+          "certainty": "probable",
+          "figurative": true,
+          "text": "בצורת הפעול: מה ששמור לאדם באפלה, אסון המחכה לו; וגם מקום הסתר של המתים",
+          "verses": [
+            "Job.20.26",
+            "Job.40.13"
+          ],
+          "sources": [
+            "BQal3",
+            "IbnEzra@Job.40.13"
+          ]
+        },
+        {
+          "id": "H2934-eqw.4",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להסתתר בעפר מפני פחד ה׳",
+          "verses": [
+            "Isa.2.10"
+          ],
+          "sources": [
+            "BNi"
+          ]
+        },
+        {
+          "id": "H2934-eqw.5",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להסתיר שלל",
+          "verses": [
+            "2Kgs.7.8"
+          ],
+          "sources": [
+            "BHi"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "טמן עצל ידו בצלחת",
+          "meaning": "העצל מתחיל לאכול, ומתעצל אפילו להשיב את ידו אל פיו",
+          "refs": [
+            "Prov.19.24",
+            "Prov.26.15"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB03710"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסר השימוש הרווח בתהלים: הנחת פח ורשת בסתר ללכוד אדם; ו״הטמנה״ חוזרת על השורש המוגדר"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2935",
+      "lexiconEntryId": "eqx",
+      "headword": "טֶ֫נֶא",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "טנא",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "סל ליבול האדמה, שבו מביאים את ראשית הפרי אל הכוהן (דברים כ״ו); נזכר גם בברכה ובקללה (דברים כ״ח).",
+      "senses": [
+        {
+          "id": "H2935-eqx.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "סל ליבול האדמה, שבו מביאים את ראשית הפרי אל הכוהן (דברים כ״ו); נזכר גם בברכה ובקללה (דברים כ״ח).",
+          "verses": [
+            "Deut.26.2",
+            "Deut.26.4",
+            "Deut.28.5",
+            "Deut.28.17"
+          ],
+          "sources": [
+            "B",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB:טֶ֫נֶא"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "unsupported",
+            "severity": "minor",
+            "what": "״או חפצים״ אינו נתמך: בכל הפסוקים הכלי מיועד ליבול האדמה"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2936",
+      "lexiconEntryId": "eqz",
+      "headword": "טָנַף",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טנף",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "piel": 1
+      },
+      "concise": "ללכלך את הרגליים; נזכר רק בשיר השירים ה׳, ג׳.",
+      "senses": [
+        {
+          "id": "H2936-eqz.1",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "ללכלך את הרגליים; נזכר רק בשיר השירים ה׳, ג׳.",
+          "verses": [
+            "Song.5.3"
+          ],
+          "sources": [
+            "BPi",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB:טָנַף"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2937",
+      "lexiconEntryId": "era",
+      "headword": "טָעָה",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טעה",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "hiphil": 1
+      },
+      "concise": "להוליך אחרים שולל ולהסיט אותם מדרך האמת; רק ביחזקאל י״ג, י׳, על נביאי השקר המבשרים ״שלום ואין שלום״.",
+      "senses": [
+        {
+          "id": "H2937-era.1",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "להוליך אחרים שולל בדברי שקר",
+          "verses": [
+            "Ezek.13.10"
+          ],
+          "sources": [
+            "BHi",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "יש מתרגומים עתיקים הקוראים מן השורש הזה גם את ״כעוטיה״ בשיר השירים א׳, ז׳: כנודדת."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB:טָעָה"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "״שעשו זאת לעמי״ הכניס לפירוש את לשון הדובר בפסוק ולא הסביר במה הטעו"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2938",
+      "lexiconEntryId": "erc",
+      "headword": "טָעַם",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טעם",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 11
+      },
+      "concise": "לחוש בלשון; בהשאלה – לתפוס, להבין ולהבחין.",
+      "senses": [
+        {
+          "id": "H2938-erc.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לאכול או לשתות מעט",
+          "verses": [
+            "1Sam.14.24",
+            "1Sam.14.29",
+            "2Sam.3.35",
+            "Jonah.3.7"
+          ],
+          "sources": [
+            "BQal1"
+          ]
+        },
+        {
+          "id": "H2938-erc.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לחוש בלשון ולהבחין במאכל",
+          "verses": [
+            "2Sam.19.36",
+            "Job.12.11",
+            "Job.34.3"
+          ],
+          "sources": [
+            "BQal2",
+            "S"
+          ]
+        },
+        {
+          "id": "H2938-erc.3",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "להיווכח מתוך ניסיון",
+          "verses": [
+            "Ps.34.9",
+            "Prov.31.18"
+          ],
+          "sources": [
+            "BQal3",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [
+        "2939|okm",
+        "2940|erb",
+        "2941|okl",
+        "2942|okk"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03716"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2939",
+      "lexiconEntryId": "okm",
+      "headword": "טְעֵם",
+      "language": "aramaic",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טעם",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "pael": 3
+      },
+      "concise": "בארמית: להאכיל; נבוכדנצר יקבל עשב כשוורים (דניאל ד׳). בדניאל ה׳, ב׳ זהו שם עצם: עצת היין והשפעתו, או ההנאה ממנו.",
+      "senses": [
+        {
+          "id": "H2939-okm.1",
+          "stem": "pael",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להאכיל, לתת לאכול",
+          "verses": [
+            "Dan.4.22",
+            "Dan.4.29",
+            "Dan.5.21"
+          ],
+          "sources": [
+            "BAPa"
+          ]
+        },
+        {
+          "id": "H2939-okm.2",
+          "stem": null,
+          "certainty": "probable",
+          "figurative": false,
+          "text": "שם עצם, על היין: עצתו והשפעתו על המלך; ויש המפרשים ההנאה ממנו בשעת השתייה",
+          "verses": [
+            "Dan.5.2"
+          ],
+          "sources": [
+            "Rashi@Dan.5.2",
+            "IbnEzra@Dan.5.2",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "דניאל ה׳, ב׳: המילה כאן היא שם העצם ולא הפועל, וזיהויה עם הפועל בנתוני המקור נובע ממספר Strong."
+      ],
+      "related": [
+        {
+          "strongNumber": "2942",
+          "lexiconEntryId": "okk",
+          "relation": "שם העצם מאותו שורש"
+        },
+        {
+          "strongNumber": "2938",
+          "lexiconEntryId": "erc",
+          "relation": "מקביל בעברית"
+        }
+      ],
+      "homographs": [
+        "2938|erc",
+        "2940|erb",
+        "2941|okl",
+        "2942|okk"
+      ],
+      "bdb": {
+        "records": [
+          "BDBA0330"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "הפירוש כפועל אינו מתאים לדניאל ה׳, ב׳, שבו המילה היא שם עצם ונאמרת על היין"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2940",
+      "lexiconEntryId": "erb",
+      "headword": "טַ֫עַם",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "טעם",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "מה שהלשון חשה במאכל, כגון במן (שמות ט״ז, ל״א); ובהשאלה — הבחנה ושיקול דעת; ביונה ג׳, ז׳: צו של מלך.",
+      "senses": [
+        {
+          "id": "H2940-erb.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "תחושת הלשון במאכל או ביין",
+          "verses": [
+            "Exod.16.31",
+            "Num.11.8",
+            "Job.6.6",
+            "Jer.48.11"
+          ],
+          "sources": [
+            "B1",
+            "S"
+          ]
+        },
+        {
+          "id": "H2940-erb.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "הבחנה, שיקול דעת ותבונה",
+          "verses": [
+            "1Sam.25.33",
+            "Prov.11.22",
+            "Prov.26.16",
+            "Job.12.20",
+            "Ps.119.66"
+          ],
+          "sources": [
+            "B2",
+            "S"
+          ]
+        },
+        {
+          "id": "H2940-erb.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "צו והחלטה של מלך",
+          "verses": [
+            "Jonah.3.7"
+          ],
+          "sources": [
+            "B3",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "שינה את טעמו",
+          "meaning": "להתנהג כמשוגע",
+          "refs": [
+            "1Sam.21.14",
+            "Ps.34.1"
+          ]
+        },
+        {
+          "phrase": "סרת טעם",
+          "meaning": "אישה בלי שיקול דעת",
+          "refs": [
+            "Prov.11.22"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2941",
+          "lexiconEntryId": "okl",
+          "relation": "מקביל בארמית"
+        }
+      ],
+      "homographs": [
+        "2938|erc",
+        "2939|okm",
+        "2941|okl",
+        "2942|okk"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03717"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "critical",
+            "what": "חסרה המשמעות הראשית והמוחשית, תחושת הלשון במאכל: המן בשמות ט״ז, ל״א ובבמדבר י״א, ח׳"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2941",
+      "lexiconEntryId": "okl",
+      "headword": "טְעֵם",
+      "language": "aramaic",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "טעם",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "בארמית: צו של ה׳ או של מלך (עזרא ו׳, י״ד); גם דין וחשבון שנמסר לממונה (דניאל ו׳, ג׳; עזרא ה׳, ה׳).",
+      "senses": [
+        {
+          "id": "H2941-okl.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "צו, פקודה: של אלוהי ישראל או של מלך פרס",
+          "verses": [
+            "Ezra.4.21",
+            "Ezra.6.14",
+            "Ezra.7.23"
+          ],
+          "sources": [
+            "BA4"
+          ]
+        },
+        {
+          "id": "H2941-okl.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "דיווח, דין וחשבון של פקידים לממונה עליהם או למלך",
+          "verses": [
+            "Dan.6.3",
+            "Ezra.5.5"
+          ],
+          "sources": [
+            "BA3",
+            "Rashi@Ezra.5.5"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2942",
+          "lexiconEntryId": "okk",
+          "relation": "אותה מילה; חלוקה של מספרי Strong בלבד"
+        }
+      ],
+      "homographs": [
+        "2938|erc",
+        "2939|okm",
+        "2940|erb",
+        "2942|okk"
+      ],
+      "bdb": {
+        "records": [
+          "BDBA0331"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסרה המשמעות דין וחשבון (דניאל ו׳, ג׳); ״עניין רשמי״ מעורפל ואינו מסביר אותה"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2942",
+      "lexiconEntryId": "okk",
+      "headword": "טְעֵם",
+      "language": "aramaic",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "טעם",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "בארמית: צו, פקודת מלך; גם תבונה ושיקול דעת (דניאל ב׳, י״ד), ותשומת לב לאדם (דניאל ג׳, י״ב); עם ״בעל״: פקיד בכיר (עזרא ד׳, ח׳).",
+      "senses": [
+        {
+          "id": "H2942-okk.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "צו, פקודה שמוציא מלך",
+          "verses": [
+            "Dan.3.10",
+            "Dan.3.29",
+            "Dan.4.3",
+            "Ezra.5.13",
+            "Ezra.6.1"
+          ],
+          "sources": [
+            "BA4"
+          ]
+        },
+        {
+          "id": "H2942-okk.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "תבונה, שיקול דעת בדיבור",
+          "verses": [
+            "Dan.2.14"
+          ],
+          "sources": [
+            "BA2"
+          ]
+        },
+        {
+          "id": "H2942-okk.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "תשומת לב וכבוד שאדם נותן לאחר, ציות לו",
+          "verses": [
+            "Dan.3.12",
+            "Dan.6.14"
+          ],
+          "sources": [
+            "BA2"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "שים טעם",
+          "meaning": "להוציא צו; ועם ״על״ — לשים לב לאדם ולכבדו",
+          "refs": [
+            "Dan.3.29",
+            "Dan.4.3",
+            "Dan.3.12",
+            "Dan.6.14"
+          ]
+        },
+        {
+          "phrase": "בעל טעם",
+          "meaning": "פקיד בכיר, בעל סמכות לפקד; תוארו של רחום",
+          "refs": [
+            "Ezra.4.8",
+            "Ezra.4.9",
+            "Ezra.4.17"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2941",
+          "lexiconEntryId": "okl",
+          "relation": "אותה מילה; חלוקה של מספרי Strong בלבד"
+        },
+        {
+          "strongNumber": "2940",
+          "lexiconEntryId": "erb",
+          "relation": "מקביל בעברית"
+        },
+        {
+          "strongNumber": "2939",
+          "lexiconEntryId": "okm",
+          "relation": "הפועל מאותו שורש"
+        }
+      ],
+      "homographs": [
+        "2938|erc",
+        "2939|okm",
+        "2940|erb",
+        "2941|okl"
+      ],
+      "bdb": {
+        "records": [
+          "BDBA0331"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "major",
+            "what": "חסרו תשומת הלב לאדם (״לא שמו עליך מלכא טעם״, דניאל ג׳, י״ב) והתואר ״בעל טעם״ של רחום"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2943",
+      "lexiconEntryId": "ere",
+      "headword": "טָעַן",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טען",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 1
+      },
+      "concise": "להעמיס משא על גב בהמה; נזכר בציווי פרעה לאחי יוסף (בראשית מ״ה, י״ז).",
+      "senses": [
+        {
+          "id": "H2943-ere.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להעמיס משא על גב בהמה; נזכר בציווי פרעה לאחי יוסף (בראשית מ״ה, י״ז).",
+          "verses": [
+            "Gen.45.17"
+          ],
+          "sources": [
+            "BQal",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [
+        "2944|erd"
+      ],
+      "bdb": {
+        "records": [
+          "BDB:טָעַן"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2944",
+      "lexiconEntryId": "erd",
+      "headword": "טָעַן",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טען",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "pual": 1
+      },
+      "concise": "בסביל: להידקר בכלי נשק; רק בישעיהו י״ד, י״ט, על הרוגי החרב שגוויית מלך בבל מושלכת ביניהם.",
+      "senses": [
+        {
+          "id": "H2944-erd.1",
+          "stem": "pual",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להידקר בחרב",
+          "verses": [
+            "Isa.14.19"
+          ],
+          "sources": [
+            "BPu",
+            "Rashi@Isa.14.19"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [
+        "2943|ere"
+      ],
+      "bdb": {
+        "records": [
+          "BDB:טָעַן²"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "grammar",
+            "severity": "minor",
+            "what": "הפועל בא רק בסביל (״מטועני חרב״), והפירוש הציג אותו כפועל פעיל"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2945",
+      "lexiconEntryId": "erf",
+      "headword": "טַף",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "טפף",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "ילדים צעירים ובני משפחה התלויים במבוגרים.",
+      "senses": [
+        {
+          "id": "H2945-erf.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "ילדים קטנים, תמיד בלשון קיבוץ, לצד גברים ונשים",
+          "verses": [
+            "Num.31.17",
+            "Num.31.18",
+            "Deut.1.39",
+            "Deut.31.12",
+            "Jer.40.7",
+            "Ezek.9.6"
+          ],
+          "sources": [
+            "B"
+          ]
+        },
+        {
+          "id": "H2945-erf.2",
+          "stem": null,
+          "certainty": "probable",
+          "figurative": false,
+          "text": "כל בני הבית התלויים באבי המשפחה",
+          "verses": [
+            "Gen.47.12",
+            "Num.32.16",
+            "2Chr.31.18"
+          ],
+          "sources": [
+            "S",
+            "OCC"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB03730"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2946",
+      "lexiconEntryId": "erh",
+      "headword": "טָפַח",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טפח",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "piel": 2
+      },
+      "concise": "לפרוש או להרחיב דבר; גם לטפל בתינוק ולגדלו.",
+      "senses": [
+        {
+          "id": "H2946-erh.1",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "למתוח ולפרוש, כה׳ הפורש את השמים",
+          "verses": [
+            "Isa.48.13"
+          ],
+          "sources": [
+            "BPi1"
+          ]
+        },
+        {
+          "id": "H2946-erh.2",
+          "stem": "piel",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לשאת תינוק על כפיים, לטפל בו ולגדלו",
+          "verses": [
+            "Lam.2.22"
+          ],
+          "sources": [
+            "BPi2",
+            "Rashi@Lam.2.22"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2947",
+          "lexiconEntryId": "erg",
+          "relation": "שם העצם מאותו שורש: רוחב כף היד"
+        },
+        {
+          "strongNumber": "2949",
+          "lexiconEntryId": "erj",
+          "relation": "שם הפעולה מאותו שורש"
+        }
+      ],
+      "homographs": [
+        "2947|erg",
+        "2948|eri"
+      ],
+      "bdb": {
+        "records": [
+          "BDB:טָפַח"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2947",
+      "lexiconEntryId": "erg",
+      "headword": "טֶ֫פַח",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "טפח",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "מידת אורך כרוחב כף היד, בקירוב ארבע אצבעות; במלכים א׳ ז׳, ט׳ — כנראה שורת האבנים שבראש הקיר.",
+      "senses": [
+        {
+          "id": "H2947-erg.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מידת אורך כרוחב כף היד; ברבים, משל לקוצר ימי האדם",
+          "verses": [
+            "1Kgs.7.26",
+            "2Chr.4.5",
+            "Ps.39.6"
+          ],
+          "sources": [
+            "B1",
+            "S"
+          ]
+        },
+        {
+          "id": "H2947-erg.2",
+          "stem": null,
+          "certainty": "probable",
+          "figurative": false,
+          "text": "מונח בבנייה: כנראה האבנים שבראש הקיר",
+          "verses": [
+            "1Kgs.7.9"
+          ],
+          "sources": [
+            "B2",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2948",
+          "lexiconEntryId": "eri",
+          "relation": "אותה מידה בניקוד אחר"
+        }
+      ],
+      "homographs": [
+        "2946|erh",
+        "2948|eri"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03724"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "minor",
+            "what": "חסר מונח הבנייה במלכים א׳ ז׳, ט׳, שאינו מידת אורך"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2948",
+      "lexiconEntryId": "eri",
+      "headword": "טֹ֫פַח",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "טפח",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "מידת אורך השווה לרוחב כף יד, בקירוב ארבע אצבעות.",
+      "senses": [
+        {
+          "id": "H2948-eri.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מידת אורך השווה לרוחב כף יד, בקירוב ארבע אצבעות.",
+          "verses": [
+            "Exod.25.25",
+            "Exod.37.12",
+            "Ezek.40.5",
+            "Ezek.40.43"
+          ],
+          "sources": [
+            "B",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2947",
+          "lexiconEntryId": "erg",
+          "relation": "אותה מידה בניקוד אחר"
+        }
+      ],
+      "homographs": [
+        "2946|erh",
+        "2947|erg"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03725"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2949",
+      "lexiconEntryId": "erj",
+      "headword": "טִפֻּחִים",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "טפח",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "גידול תינוקות ונשיאתם בידיים בחיבה; נזכר רק באיכה ב׳, כ׳.",
+      "senses": [
+        {
+          "id": "H2949-erj.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "גידול תינוקות ונשיאתם בידיים בחיבה; נזכר רק באיכה ב׳, כ׳.",
+          "verses": [
+            "Lam.2.20"
+          ],
+          "sources": [
+            "B",
+            "S",
+            "Rashi@Lam.2.20"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [
+        {
+          "phrase": "עוללי טיפוחים",
+          "meaning": "תינוקות רכים שעודם נישאים בידי אמותיהם",
+          "refs": [
+            "Lam.2.20"
+          ]
+        }
+      ],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2946",
+          "lexiconEntryId": "erh",
+          "relation": "הפועל מאותו שורש"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB03723"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2950",
+      "lexiconEntryId": "erk",
+      "headword": "טָפַל",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טפל",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 3
+      },
+      "concise": "למרוח ולהדביק דבר על דבר; ובהשאלה: להעליל שקר על אדם (תהלים קי״ט). באיוב י״ד, י״ז: לסתום על העוון ולשומרו, או להוסיף עליו.",
+      "senses": [
+        {
+          "id": "H2950-erk.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "להדביק לאדם שקר, להעליל עליו",
+          "verses": [
+            "Ps.119.69",
+            "Job.13.4"
+          ],
+          "sources": [
+            "BQal",
+            "S"
+          ]
+        },
+        {
+          "id": "H2950-erk.2",
+          "stem": "qal",
+          "certainty": "probable",
+          "figurative": true,
+          "text": "לסתום ולהדביק מעל העוון, כמי שחותם אותו בצרור עד יום הדין",
+          "verses": [
+            "Job.14.17"
+          ],
+          "sources": [
+            "BQal"
+          ]
+        },
+        {
+          "id": "H2950-erk.3",
+          "stem": "qal",
+          "certainty": "disputed",
+          "figurative": true,
+          "text": "להוסיף ולחבר עוון על עוון",
+          "verses": [
+            "Job.14.17"
+          ],
+          "sources": [
+            "Ralbag@Job.14.17",
+            "MetzudatDavid@Job.14.17",
+            "Steinsaltz@Job.14.17"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "איוב י״ד, י״ז: רלב״ג, מצודת דוד ושטיינזלץ מפרשים הוספת עוון; רש״י: נתחברת על עווני; אבן עזרא משווה ל״טפלו עלי״ שבתהלים קי״ט."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB:טָפַל"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "minor",
+            "what": "״לחבר דבר לדבר״ מעורפל, והשימוש באיוב י״ד, י״ז, שאינו עניין של שקר, חסר"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2951",
+      "lexiconEntryId": "erl",
+      "headword": "טִפְסָר",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": null,
+      "stems": {},
+      "concise": "מפקד צבאי או בעל תפקיד שלטוני בכיר.",
+      "senses": [
+        {
+          "id": "H2951-erl.1",
+          "stem": null,
+          "certainty": "probable",
+          "figurative": false,
+          "text": "מפקד צבאי או בעל תפקיד שלטוני בכיר.",
+          "verses": [
+            "Jer.51.27",
+            "Nah.3.17"
+          ],
+          "sources": [
+            "B",
+            "S",
+            "MetzudatZion@Jer.51.27"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "כנראה מילה שאולה מאכדית, שמשמעה המקורי ״סופר, כותב לוחות״; במקרא על שרים ופקידים של אשור ועל מי שמפקד על הגויים העולים על בבל."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB03728"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2952",
+      "lexiconEntryId": "erm",
+      "headword": "טָפַף",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טפף",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 1
+      },
+      "concise": "ללכת בצעדים קטנים ומדודים מתוך גנדרנות.",
+      "senses": [
+        {
+          "id": "H2952-erm.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "ללכת בצעדים קטנים ומדודים מתוך גנדרנות.",
+          "verses": [
+            "Isa.3.16"
+          ],
+          "sources": [
+            "BQal",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "רש״י מפרש מלשון ציפה: האישה הגבוהה מהלכת בין שתי נמוכות ונראית צפה מעליהן."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB:טָפַף"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2953",
+      "lexiconEntryId": "okn",
+      "headword": "טְפַר",
+      "language": "aramaic",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "root": null,
+      "stems": {},
+      "concise": "בארמית: החלק הקשה שבקצה האצבע, או ציפורן של בעל חיים.",
+      "senses": [
+        {
+          "id": "H2953-okn.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בארמית: החלק הקשה שבקצה האצבע, או ציפורן של בעל חיים.",
+          "verses": [
+            "Dan.4.30",
+            "Dan.7.19"
+          ],
+          "sources": [
+            "BA",
+            "Rashi@Dan.4.30"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB Aramaic:טְפַר"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2954",
+      "lexiconEntryId": "ern",
+      "headword": "טָפַשׁ",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טפשׁ",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 1
+      },
+      "concise": "להיות עבה ושמן, ובהשאלה: אטום מלהבין; רק בתהלים קי״ט, ע׳, על לב הזדים, ״כחלב״.",
+      "senses": [
+        {
+          "id": "H2954-ern.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "להתעבות כשומן, ומכאן להיות אטום ולא להבין; על הלב",
+          "verses": [
+            "Ps.119.70"
+          ],
+          "sources": [
+            "B",
+            "S",
+            "MetzudatZion@Ps.119.70",
+            "Radak@Ps.119.70"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB03731"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "missing-sense",
+            "severity": "minor",
+            "what": "חסרה המשמעות המוחשית (שומן, עובי), שעליה בנוי הדימוי ״כחלב״ בפסוק"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2955",
+      "lexiconEntryId": "ero",
+      "headword": "טָפַת",
+      "language": "hebrew",
+      "partOfSpeech": "proper-name",
+      "gender": null,
+      "root": null,
+      "stems": {},
+      "concise": "בתו של שלמה המלך, שנישאה לאחד מנציביו.",
+      "senses": [
+        {
+          "id": "H2955-ero.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בתו של שלמה המלך, שנישאה לאחד מנציביו.",
+          "verses": [
+            "1Kgs.4.11"
+          ],
+          "sources": [
+            "B",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB03732"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2956",
+      "lexiconEntryId": "erp",
+      "headword": "טָרַד",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טרד",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 2
+      },
+      "concise": "לגרש, ולפי פירוש אחר לבוא ברצף בלי הפסק; במשלי י״ט וכ״ז, על דלף הגשם בבית, משל לאשת מדיינים.",
+      "senses": [
+        {
+          "id": "H2956-erp.1",
+          "stem": "qal",
+          "certainty": "disputed",
+          "figurative": false,
+          "text": "לגרש: דלף המגרש את האדם מביתו",
+          "verses": [
+            "Prov.19.13",
+            "Prov.27.15"
+          ],
+          "sources": [
+            "S",
+            "MetzudatZion@Prov.19.13",
+            "IbnEzra@Prov.27.15"
+          ]
+        },
+        {
+          "id": "H2956-erp.2",
+          "stem": "qal",
+          "certainty": "disputed",
+          "figurative": false,
+          "text": "לבוא ברצף בלי הפסק, כטיפה הרודפת טיפה",
+          "verses": [
+            "Prov.19.13",
+            "Prov.27.15"
+          ],
+          "sources": [
+            "BQal",
+            "IbnEzra@Prov.19.13",
+            "Steinsaltz@Prov.27.15"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "אבן עזרא למשלי י״ט, י״ג מביא את שני הפירושים: ״מגרש בני אדם״, או ״שלא ישקוט״. רש״י: דלף המטריח את יושבי הבית."
+      ],
+      "related": [
+        {
+          "strongNumber": "2957",
+          "lexiconEntryId": "oko",
+          "relation": "מקביל בארמית"
+        }
+      ],
+      "homographs": [
+        "2957|oko"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03733"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "uncertain",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "״להרחיק ולגרש״ הובא כוודאי, אף ש-BDB ופירושו השני של אבן עזרא מפרשים: בלי הפסק"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2957",
+      "lexiconEntryId": "oko",
+      "headword": "טְרַד",
+      "language": "aramaic",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טרד",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "peal": 2,
+        "peil": 2
+      },
+      "concise": "בארמית: לגרש או לסלק בכוח.",
+      "senses": [
+        {
+          "id": "H2957-oko.1",
+          "stem": "peal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לגרש אדם מחברת בני האדם",
+          "verses": [
+            "Dan.4.22",
+            "Dan.4.29"
+          ],
+          "sources": [
+            "BA"
+          ]
+        },
+        {
+          "id": "H2957-oko.2",
+          "stem": "peil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיות מגורש מחברת בני האדם",
+          "verses": [
+            "Dan.4.30",
+            "Dan.5.21"
+          ],
+          "sources": [
+            "BA"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2956",
+          "lexiconEntryId": "erp",
+          "relation": "מקביל בעברית"
+        }
+      ],
+      "homographs": [
+        "2956|erp"
+      ],
+      "bdb": {
+        "records": [
+          "BDB Aramaic:טְרַד"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2958",
+      "lexiconEntryId": "err",
+      "headword": "טְרוֹם",
+      "language": "hebrew",
+      "partOfSpeech": "adverb",
+      "gender": null,
+      "root": {
+        "value": "טרם",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "קודם, לפני שהתרחש דבר; ברות ג׳, י״ד: רות קמה בעוד חושך, לפני שאדם יכול להכיר את חברו.",
+      "senses": [
+        {
+          "id": "H2958-err.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "קודם, לפני שהתרחש דבר; ברות ג׳, י״ד: רות קמה בעוד חושך, לפני שאדם יכול להכיר את חברו.",
+          "verses": [
+            "Ruth.3.14"
+          ],
+          "sources": [
+            "B",
+            "Ralbag@Ruth.3.14"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "כך בכתיב; הקרי הוא הצורה הרגילה ״בטרם״."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB03739"
+        ],
+        "join": "weak"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "wrong",
+            "severity": "minor",
+            "what": "המילה מוסבת בפסוק על קימתה של רות, ולא על שכיבתה"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2959",
+      "lexiconEntryId": "ers",
+      "headword": "טָרַח",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טרח",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "hiphil": 1
+      },
+      "concise": "להעמיס משא, להכביד; רק באיוב ל״ז, י״א, על העב הנטען במים.",
+      "senses": [
+        {
+          "id": "H2959-ers.1",
+          "stem": "hiphil",
+          "certainty": "probable",
+          "figurative": false,
+          "text": "להעמיס על העב משא של מים",
+          "verses": [
+            "Job.37.11"
+          ],
+          "sources": [
+            "BHi",
+            "S",
+            "MetzudatDavid@Job.37.11",
+            "IbnEzra@Job.37.11",
+            "Steinsaltz@Job.37.11"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "המחלוקת היא על ״ברי״: BDB מפרש ״בלחות״, מלשון רוויה (אבן עזרא: ״וזה רחוק״); אבן עזרא, מצודות ושטיינזלץ מפרשים מלשון בר וצח: גם כשהאוויר בהיר העב נטען במים. רש״י: שם המלאך הממונה על העננים."
+      ],
+      "related": [
+        {
+          "strongNumber": "2960",
+          "lexiconEntryId": "ert",
+          "relation": "שם העצם מאותו שורש"
+        }
+      ],
+      "homographs": [
+        "2960|ert"
+      ],
+      "bdb": {
+        "records": [
+          "BDB:טָרַח"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "wrong",
+            "severity": "major",
+            "what": "הפירוש דיבר על הכבדה על אדם, ואילו בפסוק היחיד מדובר בענן"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2960",
+      "lexiconEntryId": "ert",
+      "headword": "טֹ֫רַח",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "טרח",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "משא מעיק שנלאים לשאת אותו; בדברים א׳ על הנהגת העם וריביו, ובישעיהו א׳ על חגים שה׳ מואס בהם.",
+      "senses": [
+        {
+          "id": "H2960-ert.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "עול מעיק של טיפול ודאגה, או של פולחן שאינו רצוי",
+          "verses": [
+            "Deut.1.12",
+            "Isa.1.14"
+          ],
+          "sources": [
+            "B",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2959",
+          "lexiconEntryId": "ers",
+          "relation": "הפועל מאותו שורש"
+        }
+      ],
+      "homographs": [
+        "2959|ers"
+      ],
+      "bdb": {
+        "records": [
+          "BDB:טֹ֫רַח"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "circular",
+            "severity": "minor",
+            "what": "הפירוש הסביר את המילה בצורת הנקבה שלה"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2961",
+      "lexiconEntryId": "eru",
+      "headword": "טָרִי",
+      "language": "hebrew",
+      "partOfSpeech": "adjective",
+      "gender": null,
+      "root": {
+        "value": "טרה",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "חדש או רענן; בהקשר של פצע, כזה שעדיין לא הגליד.",
+      "senses": [
+        {
+          "id": "H2961-eru.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לח שעדיין לא יבש; על עצם לחי של חמור",
+          "verses": [
+            "Judg.15.15"
+          ],
+          "sources": [
+            "B",
+            "MetzudatZion@Judg.15.15"
+          ]
+        },
+        {
+          "id": "H2961-eru.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "פצע פתוח וחדש שעדיין לא נרפא",
+          "verses": [
+            "Isa.1.6"
+          ],
+          "sources": [
+            "B",
+            "MetzudatZion@Isa.1.6"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "בישעיהו א׳, ו׳ התרגום ורש״י מפרשים: מכה כתותה ומרוססת."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB:טָרִי"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2962",
+      "lexiconEntryId": "erv",
+      "headword": "טֶ֫רֶם",
+      "language": "hebrew",
+      "partOfSpeech": "adverb",
+      "gender": null,
+      "root": {
+        "value": "טרם",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "לפני התרחשות דבר מסוים, או כאשר הוא עדיין לא התרחש.",
+      "senses": [
+        {
+          "id": "H2962-erv.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "עדיין לא: דבר שלא אירע עד הרגע המסופר",
+          "verses": [
+            "Gen.2.5",
+            "Gen.19.4",
+            "1Sam.3.3",
+            "1Sam.3.7"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H2962-erv.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "קודם ש-, לפני זמן או מעשה",
+          "verses": [
+            "Gen.27.33",
+            "Gen.41.50",
+            "1Sam.9.13"
+          ],
+          "sources": [
+            "B1",
+            "B2"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "רות ג׳, י״ד: הכתיב ״טרום״ והקרי ״טרם״, באותה משמעות."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB03739"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2963",
+      "lexiconEntryId": "erx",
+      "headword": "טָרַף",
+      "language": "hebrew",
+      "partOfSpeech": "verb",
+      "gender": null,
+      "root": {
+        "value": "טרף",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {
+        "qal": 20,
+        "niphal": 2,
+        "pual": 1,
+        "qal-passive": 1,
+        "hiphil": 1
+      },
+      "concise": "לקרוע ולשסע, בעיקר של חיה דורסת; בסביל – להיקרע, ובהפעיל – לתת מנת מזון.",
+      "senses": [
+        {
+          "id": "H2963-erx.1",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לקרוע ולשסע, על אריה, זאב וחיה דורסת; גם כדימוי לשבט או לאויב",
+          "verses": [
+            "Gen.49.27",
+            "Deut.33.20",
+            "Ezek.19.3",
+            "Ps.22.14",
+            "Mic.5.7"
+          ],
+          "sources": [
+            "BQal"
+          ]
+        },
+        {
+          "id": "H2963-erx.2",
+          "stem": "qal",
+          "certainty": "certain",
+          "figurative": true,
+          "text": "על ה׳ המכה את עמו, ועל אף וזעם המכלים אדם",
+          "verses": [
+            "Hos.5.14",
+            "Hos.6.1",
+            "Ps.50.22",
+            "Job.16.9",
+            "Amos.1.11"
+          ],
+          "sources": [
+            "BQal"
+          ]
+        },
+        {
+          "id": "H2963-erx.3",
+          "stem": "niphal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיקרע בידי חיה",
+          "verses": [
+            "Exod.22.12",
+            "Jer.5.6"
+          ],
+          "sources": [
+            "BNi"
+          ]
+        },
+        {
+          "id": "H2963-erx.4",
+          "stem": "pual",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיקרע בידי חיה, על יוסף לפי דברי יעקב",
+          "verses": [
+            "Gen.37.33"
+          ],
+          "sources": [
+            "BPu"
+          ]
+        },
+        {
+          "id": "H2963-erx.5",
+          "stem": "hiphil",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "לתת לאדם את מנת המזון הדרושה לו",
+          "verses": [
+            "Prov.30.8"
+          ],
+          "sources": [
+            "BHi"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2964",
+          "lexiconEntryId": "erw",
+          "relation": "השם מאותו שורש"
+        }
+      ],
+      "homographs": [
+        "2964|erw",
+        "2965|ery"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03740"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2964",
+      "lexiconEntryId": "erw",
+      "headword": "טֶ֫רֶף",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "טרף",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "מה שאריה או חיה אחרת צדים וקורעים למאכלם; גם מזון האדם (משלי ל״א, ט״ו; מלאכי ג׳, י׳); וביחזקאל י״ז, ט׳ — עלה.",
+      "senses": [
+        {
+          "id": "H2964-erw.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מה שחיה צדה וקורעת למאכלה",
+          "verses": [
+            "Amos.3.4",
+            "Gen.49.9",
+            "Job.4.11",
+            "Ps.104.21",
+            "Nah.2.13"
+          ],
+          "sources": [
+            "B1",
+            "S"
+          ]
+        },
+        {
+          "id": "H2964-erw.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "קורבנותיהם ושללם של רשעים ואויבים",
+          "verses": [
+            "Nah.3.1",
+            "Job.29.17",
+            "Ps.124.6",
+            "Ezek.22.25"
+          ],
+          "sources": [
+            "B1"
+          ]
+        },
+        {
+          "id": "H2964-erw.3",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מזון האדם ופרנסתו",
+          "verses": [
+            "Prov.31.15",
+            "Mal.3.10",
+            "Ps.111.5",
+            "Job.24.5"
+          ],
+          "sources": [
+            "B2",
+            "S"
+          ]
+        },
+        {
+          "id": "H2964-erw.4",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "עלה רך של גפן",
+          "verses": [
+            "Ezek.17.9"
+          ],
+          "sources": [
+            "B3",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "תהלים ע״ו, ה׳: ״מהררי טרף״ — אולי הרים שהאריה צד בהם."
+      ],
+      "related": [
+        {
+          "strongNumber": "2963",
+          "lexiconEntryId": "erx",
+          "relation": "הפועל: לקרוע ולשסע"
+        }
+      ],
+      "homographs": [
+        "2963|erx",
+        "2965|ery"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03742"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "wrong",
+            "severity": "major",
+            "what": "הפירוש פתח בעלה, משמעות יחידאית, ולא בטרפם של אריות; וחסר מזון האדם בכלל (משלי ל״א; מלאכי ג׳)"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2965",
+      "lexiconEntryId": "ery",
+      "headword": "טָרָף",
+      "language": "hebrew",
+      "partOfSpeech": "adjective",
+      "gender": null,
+      "root": {
+        "value": "טרף",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "שנקטף זה עתה ועודנו רענן; רק בבראשית ח׳, י״א, על עלה הזית שבפי היונה. רש״י מפרש כפועל: חטפה.",
+      "senses": [
+        {
+          "id": "H2965-ery.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "שנתלש זה עתה מן העץ ועודנו רענן",
+          "verses": [
+            "Gen.8.11"
+          ],
+          "sources": [
+            "B",
+            "S",
+            "Radak@Gen.8.11"
+          ]
+        },
+        {
+          "id": "H2965-ery.2",
+          "stem": null,
+          "certainty": "disputed",
+          "figurative": false,
+          "text": "כפועל: חטף, על היונה",
+          "verses": [
+            "Gen.8.11"
+          ],
+          "sources": [
+            "Rashi@Gen.8.11"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "2963",
+          "lexiconEntryId": "erx",
+          "relation": "הפועל מאותו שורש"
+        }
+      ],
+      "homographs": [
+        "2963|erx",
+        "2964|erw"
+      ],
+      "bdb": {
+        "records": [
+          "BDB03741"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "grammar",
+            "severity": "minor",
+            "what": "תואר הוסבר כשם עצם (״דבר שנתלש״), ופירוש רש״י כפועל לא נזכר"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2966",
+      "lexiconEntryId": "erz",
+      "headword": "טְרֵפָה",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "root": {
+        "value": "טרף",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "בעל חיים שנקרע בידי חיה טורפת, או בשרו.",
+      "senses": [
+        {
+          "id": "H2966-erz.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "בהמה שנהרגה בידי חיית טרף, ובשרה האסור באכילה",
+          "verses": [
+            "Gen.31.39",
+            "Exod.22.12",
+            "Exod.22.30",
+            "Lev.7.24",
+            "Lev.17.15"
+          ],
+          "sources": [
+            "B"
+          ]
+        },
+        {
+          "id": "H2966-erz.2",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": true,
+          "text": "בשר השלל שהאריה ממלא בו את מאורתו, דימוי למלך נינוה",
+          "verses": [
+            "Nah.2.13"
+          ],
+          "sources": [
+            "B"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [
+        {
+          "strongNumber": "5038",
+          "lexiconEntryId": "hzc",
+          "relation": "בצירוף קבוע: בהמה שמתה מעצמה"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB03743"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2967",
+      "lexiconEntryId": "okp",
+      "headword": "טַרְפְּלָיֵא",
+      "language": "aramaic",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": null,
+      "stems": {},
+      "concise": "בארמית: קבוצה מתושבי שומרון הנמנית בין שולחי האיגרת נגד ירושלים (עזרא ד׳, ט׳). זהותה אינה ידועה: כנראה שם עם, ואולי תואר של פקידים.",
+      "senses": [
+        {
+          "id": "H2967-okp.1",
+          "stem": null,
+          "certainty": "disputed",
+          "figurative": false,
+          "text": "כנראה בני עם או מקום שהושבו בשומרון; ויש המפרשים תואר של פקידים",
+          "verses": [
+            "Ezra.4.9"
+          ],
+          "sources": [
+            "BA",
+            "IbnEzra@Ezra.4.9"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "רוב החוקרים ואבן עזרא מפרשים שם של אומה, אך מקומה אינו ידוע. אחרים מפרשים מונח פרסי: תואר, או אנשי ״עבר הנהר״."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB Aramaic:טַרְפְּלָיֵא"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "uncertain",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "המוצא ממקום בשם ״טרפל״ הוא השערה, והסברה שאין זה שם עם אלא תואר לא נזכרה"
           }
         ],
         "editoriallyApproved": false

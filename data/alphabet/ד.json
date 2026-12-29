@@ -1699,7 +1699,7 @@
           }
         }
       ],
-      "definitionHe": "מילה סתומה בברכת אשר; מפרשים כוח ותוקף (כתרגום), שפע הזב אליו, או מנוחה; משמעותה אינה ודאית.",
+      "definitionHe": "כנראה כוח ותוקף, ולפי אחרים מנוחה, או שפע הזורם לארצו; מילה סתומה בברכת אשר (דברים ל״ג, כ״ה), ומשמעותה אינה ודאית.",
       "definitionEn": "quiet",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -1725,9 +1725,11 @@
         "aiDecision": {
           "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong 'quiet'; Ibn Ezra, Malbim, Steinsaltz Deut.33.25 (targum: strength; flow of plenty)"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: Onkelos@Deut.33.25 IbnEzra@Deut.33.25 B S Rashi@Deut.33.25 Malbim@Deut.33.25 Steinsaltz@Deut.33.25",
+          "replaced": "הפירוש נפתח ב״מילה סתומה בברכת אשר״, בלי שום משמעות, והקורא ברשימה לא למד ממנו דבר"
         }
       },
       "definitionOriginalEnglish": {
@@ -1781,7 +1783,7 @@
           }
         }
       ],
-      "definitionHe": "כנראה לזרום או לגלוש בנחת; בשיר השירים על יין הגולש על שפתי ישנים, ומשמעותו אינה ודאית.",
+      "definitionHe": "כנראה לגלוש בנחת, או להניע שפתיים ולעוררן לדיבור (כך המפרשים); בשיר השירים ז׳ על יין טוב הנוגע בשפתי ישנים.",
       "definitionEn": "to move slowly, i.e. glide",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -1805,11 +1807,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal S Rashi@Song.7.10 IbnEzra@Song.7.10 MetzudatZion@Song.7.10 Ralbag@Song.7.10",
+          "replaced": "לא נזכר פירושם של רש״י, אבן עזרא, רלב״ג ומצודות — היין מעורר את הישנים לדבר"
         }
       },
       "definitionOriginalEnglish": {
@@ -3013,7 +3017,7 @@
           }
         }
       ],
-      "definitionHe": "שם מלך עגלון שנלחם ביהושע, וכן שם עיר כנענית בהרי יהודה (קריית ספר) ומקומות בגבול יהודה ובנחלת גד.",
+      "definitionHe": "עיר כנענית בהרי יהודה, באזור חברון, לפנים קריית ספר; נכבשה בימי יהושע ונמסרה לכוהנים. גם מקום בגבולה הצפוני של יהודה, ומלך עגלון.",
       "definitionEn": "Debir, the name of an Amoritish king and of two places in Palestine",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -3037,11 +3041,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) identity/role match; Steinsaltz/commentators on cited verses"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B2c S B2a B1",
+          "replaced": "העיר שביהודה, רוב ההיקרויות, הוצגה אחרי מלך עגלון, ונוסף מקום בנחלת גד שאינו מהיקרויות הערך אלא ערך נפרד"
         }
       },
       "definitionOriginalEnglish": {
@@ -4139,7 +4145,7 @@
           }
         }
       ],
-      "definitionHe": "להיצמד ולהתחבר אל משהו; גם ללכת קרוב אחרי מישהו, לרדוף ולהשיג.",
+      "definitionHe": "להיצמד ולהיאחז, כלשון בחך; ומכאן לאהוב ולשמור אמונים, לאדם או לה׳; על מחלה ואסון: לפגוע ולא להרפות. בהפעיל גם לרדוף אחרי אדם ולהשיגו.",
       "definitionEn": "properly, to impinge, i.e. cling or adhere; figuratively, to catch by pursuit",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -4163,11 +4169,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal1a BQal2a BQal1c BQal1b BQal2c BHi1 BHi2 BHi3 BPu BHo",
+          "replaced": "חסרה משמעות האהבה והנאמנות, המרכזית בבראשית ב׳, כ״ד ובציוויי ספר דברים כלפי ה׳; ״אל משהו״ היה סתמי"
         }
       },
       "definitionOriginalEnglish": {
@@ -20541,7 +20549,7 @@
           ]
         }
       ],
-      "definitionHe": "להשמיע מילים בקול, לומר ולשוחח; בבניין נפעל לשוחח איש עם רעהו.",
+      "definitionHe": "להשמיע מילים בקול, לומר ולשוחח; גם להבטיח טובה או לגזור רעה, להתלונן על אדם, ולבקש אישה לנישואים (שמואל א׳ כ״ה, ל״ט). בהפעיל: להכניע עמים (תהלים מ״ז, ד׳).",
       "definitionEn": "perhaps properly, to arrange; but used figuratively (of words), to speak; rarely (in a destructive sense) to subdue",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -20565,11 +20573,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BPi1 BPi2 BPi3b BPi3d BQal BPi3c BPi5 BPi6 BPi4d BPi4c BNi BPu",
+          "replaced": "חסרו ההבטחה והאיום (דברים י״ט, ח׳), בקשת אישה לנישואים, והכנעת עמים בהפעיל (תהלים י״ח, מ״ח)"
         }
       },
       "definitionOriginalEnglish": {
@@ -41072,7 +41082,7 @@
           ]
         }
       ],
-      "definitionHe": "מילה, אמירה או הודעה; ובהשאלה עניין, מעשה או מאורע.",
+      "definitionHe": "מילה, אמירה או ידיעה, ומפי ה׳ — ציווי, הבטחה או נבואה; עניין, מעשה או מאורע; משהו, כלשהו; סכסוך המובא לפני שופט; סיבה. ברבים גם קורותיו של מלך.",
       "definitionEn": "a word; by implication, a matter (as spoken of) or thing; adverbially, a cause",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -41096,11 +41106,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BI1a BII1a BIII1 BI1c BI1b BI1d BI1e BI1f BI2a BI2b BII2 OCC",
+          "replaced": "חסרו המשמעויות: מה שה׳ אומר לנביא או מצווה, ״משהו״, סכסוך משפטי וסיבה"
         }
       },
       "definitionOriginalEnglish": {
@@ -42142,7 +42154,7 @@
           }
         }
       ],
-      "definitionHe": "סיבה, עניין או אופן; בצירוף עם ״על״ משמעו בגלל או למען.",
+      "definitionHe": "עניין או סיבה; עם ״על״: בגלל (קהלת ג׳, י״ח), או כדי ש־ (קהלת ז׳, י״ד); בתהלים ק״י, ד׳ כנראה כדרכו וכמעמדו של מלכי צדק; באיוב ה׳, ח׳: טענה או דיבור לפני אלוהים.",
       "definitionEn": "a reason, suit or style",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -42151,7 +42163,7 @@
         "strongNumber": "1700"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "source-based",
+      "definitionConfidence": "uncertain",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/1700.htm"
@@ -42166,11 +42178,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S MetzudatDavid@Ps.110.4 Steinsaltz@Job.5.8",
+          "replaced": "ההסבר ל״על״ (״בגלל או למען״) אינו מתאים לתהלים ק״י, ד׳; וחסרה הטענה או הדיבור שבאיוב ה׳, ח׳"
         }
       },
       "definitionOriginalEnglish": {
@@ -44194,7 +44208,7 @@
           }
         }
       ],
-      "definitionHe": "בעלי החיים שבמים בלשון קיבוצית, ביאור, בנהר או בים.",
+      "definitionHe": "דגים, כשם קיבוצי: של היאור, של הנהרות ושל הים, וגם כמאכל במצרים; ביונה ב׳, ב׳ — הדג היחיד שבלע את הנביא.",
       "definitionEn": "",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -44218,11 +44232,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S OCC",
+          "replaced": "״בעלי החיים שבמים״ רחב מדי ואינו אומר שמדובר בדגים, והשימוש על דג יחיד ביונה חסר"
         }
       },
       "definitionOriginalEnglish": {
@@ -44718,7 +44734,7 @@
           }
         }
       ],
-      "definitionHe": "להניף נס ולהציב סמל מלחמה; בבניין נפעל: מצויד בנסים, כצבא ערוך.",
+      "definitionHe": "להניף נס על מוט בשם ה׳, לאות ניצחון; בנפעל: מחנות צבא ערוכים סביב נסיהם, המטילים אימה (שיר השירים ו׳).",
       "definitionEn": "to flaunt, i.e. raise a flag; figuratively, to be conspicuous",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -44742,11 +44758,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal MetzudatZion@Ps.20.6 Radak@Ps.20.6 BNi MetzudatZion@Song.6.4",
+          "replaced": "״מצויד בנסים״ נקרא כאילו מדובר במעשי פלא, ו״סמל מלחמה״ אינו מובן"
         }
       },
       "definitionOriginalEnglish": {
@@ -44982,7 +45000,7 @@
           }
         }
       ],
-      "definitionHe": "נס או סמל שסביבו חנה כל שבט במחנה ישראל, וגם המחנה המאורגן סביבו.",
+      "definitionHe": "נס, וגם המחנה המסודר סביבו: במדבר נחלקו השבטים לארבעה מחנות כאלה, שלושה שבטים בכל אחד; בשיר השירים ב׳ משל לאהבה.",
       "definitionEn": "a flag",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -45006,11 +45024,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B OCC",
+          "replaced": "״סביבו חנה כל שבט״ אינו מדויק: לפי במדבר ב׳ ארבעה היו, ובכל אחד שלושה שבטים; וחסר השימוש המושאל בשיר השירים ב׳, ד׳"
         }
       },
       "definitionOriginalEnglish": {
@@ -45926,7 +45946,7 @@
           }
         }
       ],
-      "definitionHe": "להתהלך לאט ובנחת; בבניין התפעל ללכת בתהלוכה חגיגית.",
+      "definitionHe": "ללכת לאט ובמתינות: בתהלוכה חגיגית אל בית ה׳ (תהלים מ״ב); ובישעיהו ל״ח בכובד לב כל ימי החיים, או לנדוד בלי שינה.",
       "definitionEn": "to walk gently",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -45950,11 +45970,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BPi BHith S MetzudatZion@Ps.42.5 Rashi@Ps.42.5 Radak@Ps.42.5 Steinsaltz@Isa.38.15 Rashi@Isa.38.15 MetzudatZion@Isa.38.15 MetzudatDavid@Isa.38.15",
+          "replaced": "הוצגה הבחנה בין בניינים שאינה קיימת, כי שתי ההיקרויות בהתפעל, ולא נזכר הפירוש החלוק לישעיהו ל״ח"
         }
       },
       "definitionOriginalEnglish": {
@@ -47058,7 +47080,7 @@
           }
         }
       ],
-      "definitionHe": "לכלות ולהתייסר, לגרום לנפש לדעוך מצער.",
+      "definitionHe": "לגרום לדעיכה ולכיליון; בויקרא כ״ו על השחפת והקדחת, המכלות את העיניים ומתישות את הנפש מצער ומסבל.",
       "definitionEn": "to mope, i.e. (figuratively) pine",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -47082,11 +47104,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BHi S IbnEzra@Lev.26.16 Rashi@Lev.26.16",
+          "replaced": "הפירוש פתח ב״לכלות ולהתייסר״, אף שהצורה היחידה היא הפעיל שעניינו לגרום לאחר"
         }
       },
       "definitionOriginalEnglish": {
@@ -47236,7 +47260,7 @@
           }
         }
       ],
-      "definitionHe": "כלי או כלי שיט לצידת דגים; בעמוס כנראה קרסי צייד או סירות קטנות שבהן יישאו את הנשים בשבי; פירושו אינו ודאי.",
+      "definitionHe": "לכידת דגים; בעמוס ד׳ ״סירות״ שלה הן כנראה קרסים, או סירות קטנות, שבהם יישאו את נשות שומרון לשבי. הפירוש אינו ודאי.",
       "definitionEn": "properly, fishery, i.e. a hook for fishing",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -47262,9 +47286,11 @@
         "aiDecision": {
           "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB fishing; Strong hook; Rashi, Radak, Malbim, Steinsaltz Amos.4.2 (small fishing boats)"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S MetzudatZion@Amos.4.2",
+          "replaced": "״כלי או כלי שיט״ הוא פירוש המילה הסמוכה ״סירות״; המילה עצמה היא שם המלאכה"
         }
       },
       "definitionOriginalEnglish": {
@@ -63442,7 +63468,7 @@
           }
         }
       ],
-      "definitionHe": "בן ישי משבט יהודה, מלך ישראל שייסד את שושלת המלוכה בירושלים, ומסורת מייחסת לו מזמורים.",
+      "definitionHe": "בן ישי משבט יהודה, מלך ישראל ומייסד שושלת המלוכה בירושלים, שמזמורים רבים מיוחסים לו; בנבואה גם המלך העתידי מזרעו (יחזקאל ל״ד, כ״ג).",
       "definitionEn": "David, the youngest son of Jesse",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -63466,11 +63492,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) identity/role match; Steinsaltz/commentators on cited verses"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Bb Be OCC",
+          "replaced": "לא צוין שהנביאים קוראים בשם זה גם למלך העתידי מזרעו (ירמיהו ל׳, ט׳; יחזקאל ל״ד, כ״ג), והקורא יחשוב שמדובר במלך עצמו"
         }
       },
       "definitionOriginalEnglish": {
@@ -63851,7 +63879,7 @@
           }
         }
       ],
-      "definitionHe": "צמח בעל פירות ריחניים שנחשבו מעוררי אהבה ופריון, כנראה היברוח.",
+      "definitionHe": "צמח בעל פירות ריחניים שנחשבו מעוררי אהבה ופריון, כנראה היברוח; ובירמיהו כ״ד, א׳: סלים, ובהם תאנים.",
       "definitionEn": "a boiler or basket; also the mandrake (as an aphrodisiac)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -63875,11 +63903,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S",
+          "replaced": "המשמעות ״סלים״ (ירמיהו כ״ד, א׳) חסרה, והפסוק התפרש כאילו מדובר בצמח"
         }
       },
       "definitionOriginalEnglish": {
@@ -64153,7 +64183,7 @@
           }
         }
       ],
-      "definitionHe": "חולה וחלש; גם אישה בימי נידתה, ובגד הטמא בטומאתה.",
+      "definitionHe": "חולה ותשוש, וגם על לב שבור מצער (איכה ה׳, י״ז); ועל אישה: בימי נידתה, כשהיא טמאה (ויקרא ט״ו, ל״ג).",
       "definitionEn": "sick (especially in menstruation)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -64177,11 +64207,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B1 B2 Rashi@Isa.30.22 MetzudatDavid@Isa.30.22",
+          "replaced": "״בגד הטמא בטומאתה״ הוא השערה של BDB לפסוק אחד; רש״י ומצודת דוד מפרשים את הדימוי על האישה עצמה"
         }
       },
       "definitionOriginalEnglish": {
@@ -64300,7 +64332,7 @@
           ]
         }
       ],
-      "definitionHe": "לשטוף ולנקות במים, כגון קרבנות לפני הקרבתם; בהשאלה לטהר מחטא.",
+      "definitionHe": "לשטוף ולנקות במים, כגון חלקי העולה לפני הקרבתם; בהשאלה לטהר מחטא; ובירמיהו נ״א, ל״ד, על מלך בבל: לרוקן עד תום, כשוטף כלי, או לגרש.",
       "definitionEn": "to thrust away; figuratively, to cleanse",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -64324,11 +64356,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BHi1 BHi2 BHi S Radak@Jer.51.34 MetzudatDavid@Jer.51.34 MetzudatZion@Jer.51.34",
+          "replaced": "לא הוזכר השימוש בירמיהו נ״א, ל״ד, שבו נבוכדנאצר הוא הנושא ואין מדובר בניקוי לטובה"
         }
       },
       "definitionOriginalEnglish": {
@@ -64780,7 +64814,7 @@
           }
         }
       ],
-      "definitionHe": "שתיקה ושקט מוחלט; בהשאלה מקום המתים.",
+      "definitionHe": "מקום הדממה, כינוי לשאול ולקבר (תהלים צ״ד, י״ז וכן קט״ו, י״ז); ובמובנה היסודי: שתיקה.",
       "definitionEn": "silence; figuratively, death",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -64804,11 +64838,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S MetzudatZion@Ps.115.17",
+          "replaced": "החלק המוצג ברשימה, ״שתיקה ושקט מוחלט״, אינו מסביר את ״יורדי דומה״; בשני הפסוקים הכוונה למקום המתים"
         }
       },
       "definitionOriginalEnglish": {
@@ -64904,7 +64940,7 @@
           }
         }
       ],
-      "definitionHe": "שם בנו של ישמעאל ושבט ערבי הקרוי על שמו, עיר בהרי יהודה, וכינוי לאדום במשא ישעיהו.",
+      "definitionHe": "בנו של ישמעאל ושבט ערבי הקרוי על שמו; גם עיר בהרי יהודה. במשא ישעיהו (כ״א, י״א) כנראה כינוי לאדום, או אותו שבט ערבי.",
       "definitionEn": "Dumah, a tribe and region of Arabia",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -64913,7 +64949,7 @@
         "strongNumber": "1746"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "source-based",
+      "definitionConfidence": "uncertain",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/1746.htm"
@@ -64928,11 +64964,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) identity/role match; Steinsaltz/commentators on cited verses"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B1 S B2 B3",
+          "replaced": "הזיהוי עם אדום בישעיהו כ״א הוצג כעובדה, אף שחוקרים מפרשים שם את השבט הערבי עצמו"
         }
       },
       "definitionOriginalEnglish": {
@@ -68245,7 +68283,7 @@
           ]
         }
       ],
-      "definitionHe": "בני האדם החיים בתקופה אחת, וגם תקופה ארוכה; בצירוף כפול משמעו לנצח.",
+      "definitionHe": "בני האדם החיים בתקופה אחת, או חוליה בשרשרת הצאצאים; תקופה ארוכה, ובצירוף כפול: לנצח; גם סוג של אנשים; ובישעיהו ל״ח, י״ב כנראה משכן.",
       "definitionEn": "properly, a revolution of time, i.e. an age or generation; also a dwelling",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -68254,7 +68292,7 @@
         "strongNumber": "1755"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "source-based",
+      "definitionConfidence": "uncertain",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/1755.htm"
@@ -68269,11 +68307,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B2 B2a B2c B1a B1b B1c B3 B4",
+          "replaced": "חסרו סוג של אנשים (״דור עקש״, ״דור צדיק״) ו״משכן״ בישעיהו ל״ח, י״ב, שבלעדיו הפסוק אינו מובן"
         }
       },
       "definitionOriginalEnglish": {
@@ -76428,7 +76468,7 @@
           }
         }
       ],
-      "definitionHe": "לשפוט, להכריע במשפט ולהגן על זכות החלש; גם להתווכח ולריב.",
+      "definitionHe": "לשפוט, להכריע במשפט ולהגן על זכות החלש; גם להעניש, למשול, או לריב ולהתווכח. בבראשית ו׳, ג׳ המשמעות שנויה במחלוקת.",
       "definitionEn": "to rule; by implication to judge (as umpire); also to strive (as at law)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -76452,11 +76492,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal1 BQal2a BQal2b BQal3 BQal4 BQal5 BQal6 BNi BA",
+          "replaced": "לא צוין שבבראשית ו׳, ג׳ משמעות הפועל מסופקת, והקורא היה מבין שם ״לשפוט״; וחסרו העונש והממשל (זכריה ג׳, ז׳)"
         }
       },
       "definitionOriginalEnglish": {
@@ -77138,7 +77180,7 @@
           }
         }
       ],
-      "definitionHe": "שופט ומכריע בסכסוך, מגן על זכויות החלש; נאמר גם על ה׳.",
+      "definitionHe": "שופט ומכריע בסכסוך, מגן על זכויות החלש; בשתי ההיקרויות על ה׳ (שמואל א׳ כ״ד, ט״ז; תהלים ס״ח, ו׳).",
       "definitionEn": "a judge or advocate",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -77162,11 +77204,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S",
+          "replaced": "״נאמר גם על ה׳״ אינו מדויק: בשני הפסוקים המילה נאמרת רק על ה׳"
         }
       },
       "definitionOriginalEnglish": {
@@ -77482,7 +77526,7 @@
           }
         }
       ],
-      "definitionHe": "בארמית: שם עם או קבוצת פקידים ברשימת המתנגדים לבניין ירושלים, ככל הנראה מעמי הכותים שהושבו בשומרון; זיהויו אינו ודאי.",
+      "definitionHe": "בארמית: קבוצה ברשימת שולחי המכתב נגד בניין ירושלים (עזרא ד׳); לפי הרוב שם של עם שהושב בשומרון, ויש המפרשים ״שופטים״.",
       "definitionEn": "a Dinaite or inhabitant of some unknown Assyria province",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -77508,9 +77552,11 @@
         "aiDecision": {
           "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Aramaic prefix rule; BDB Cuthaean colonists; Rashi, Ralbag, Ibn Ezra Ezra.4.9"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BA S Rashi@Ezra.4.9 IbnEzra@Ezra.4.9 MetzudatDavid@Ezra.4.9",
+          "replaced": "״ככל הנראה מעמי הכותים״ נאמר בלי מקור, והפירוש ״שופטים״ לא נזכר"
         }
       },
       "definitionOriginalEnglish": {
@@ -77564,7 +77610,7 @@
           }
         }
       ],
-      "definitionHe": "בן גומר בן יפת ברשימת דברי הימים; בבראשית שמו כתוב בריש.",
+      "definitionHe": "בן גומר בן יפת ברשימת דברי הימים (א׳ א׳, ו׳); בלוח העמים שבבראשית י׳, ג׳ שמו ריפת, וזו כנראה הצורה המקורית.",
       "definitionEn": "Riphath, a grandson of Japheth and his descendants",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -77573,7 +77619,7 @@
         "strongNumber": "7384"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "source-based",
+      "definitionConfidence": "uncertain",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/7384.htm"
@@ -77588,11 +77634,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) identity/role match; Steinsaltz/commentators on cited verses"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S",
+          "replaced": "״שמו כתוב בריש״ אינו מובן לקורא; הצורה המקבילה, ריפת, לא נמסרה"
         }
       },
       "definitionOriginalEnglish": {
@@ -78558,7 +78606,7 @@
           }
         }
       ],
-      "definitionHe": "בארמית: כינוי רמז בלשון זכר: זה, ההוא.",
+      "definitionHe": "בארמית: כינוי רמז ליחיד וליחידה, הבא אחרי שם העצם: זה, זאת, ההוא; רק בספר עזרא, כמו ״העיר הזאת״.",
       "definitionEn": "this",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -78582,11 +78630,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BA S",
+          "replaced": "נאמר ״בלשון זכר״, אך ברוב ההיקרויות זו צורת הנקבה, ״קריתא דך״"
         }
       },
       "definitionOriginalEnglish": {
@@ -78878,7 +78928,7 @@
           }
         }
       ],
-      "definitionHe": "למעוך ולרסק, לשבור לרסיסים; בהשאלה לשעבד ולהשפיל, ובנפעל: שבור רוח.",
+      "definitionHe": "לרמוס ולשבור, כמעט תמיד בהשאלה: לעשוק אדם ולהשפילו; בבניין פועל: להיות מוכה ופצוע (ישעיהו נ״ג, ה׳), או נכנע לפני ה׳; בנפעל: שפל רוח.",
       "definitionEn": "to crumble; transitively, to bruise (literally or figuratively)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -78902,11 +78952,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BPi BPu BNi BHith",
+          "replaced": "״לשעבד״ אינו נתמך בשום פסוק, וריסוק ממשי לרסיסים אינו בא בכתובים; בניין פועל לא נזכר"
         }
       },
       "definitionOriginalEnglish": {
@@ -78960,7 +79012,7 @@
           }
         }
       ],
-      "definitionHe": "עפר ואבק מרוסק; בתהילים על שיבת האדם לעפר.",
+      "definitionHe": "עפר דק, אבק; בתהלים צ׳ ה׳ משיב את האדם אל העפר. לפי המפרשים אין זה עפר, אלא מצב של שבר ותשישות בזקנה ובייסורים.",
       "definitionEn": "crushed (literally powder, or figuratively, contrite)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -78984,11 +79036,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Rashi@Ps.90.3 Radak@Ps.90.3 IbnEzra@Ps.90.3",
+          "replaced": "הפירוש ״עפר״ הוצג כוודאי, ורש״י, רד״ק ואבן עזרא מפרשים כולם אדם שבור ותשוש"
         }
       },
       "definitionOriginalEnglish": {
@@ -79299,7 +79353,7 @@
           }
         }
       ],
-      "definitionHe": "ריסוק, בצירוף המתאר אדם שאיבריו נמעכו ולכן נפסל מלבוא בקהל.",
+      "definitionHe": "מעיכה; בדברים כ״ג הפצוע בה הוא אדם שאשכיו נמעכו, ואין הוא רשאי לבוא בקהל ה׳.",
       "definitionEn": "mutilated",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -79323,11 +79377,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Rashi@Deut.23.2",
+          "replaced": "״איבריו נמעכו״ אינו אומר באילו איברים מדובר, והקורא לא יבין מדוע הוא נפסל"
         }
       },
       "definitionOriginalEnglish": {
@@ -79779,7 +79835,7 @@
           }
         }
       ],
-      "definitionHe": "בארמית: ספר רשומות, ארכיון ממלכתי שבו נבדקו תולדות ירושלים.",
+      "definitionHe": "בארמית: רישום רשמי של מאורעות, רק ברבים; בעזרא ד׳, בספר הרשומות של המלכים הקודמים, שבו הוצע לחפש עדות למרידותיה של ירושלים.",
       "definitionEn": "a register",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -79803,11 +79859,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BAm S Rashi@Ezra.4.15",
+          "replaced": "״ספר״ היא מילה נפרדת בפסוק (״ספר דכרניא״); המילה עצמה מציינת את הרישומים ולא את הספר או הארכיון"
         }
       },
       "definitionOriginalEnglish": {
@@ -82114,7 +82172,7 @@
           }
         }
       ],
-      "definitionHe": "להיות נמוך וחלש, לרדת מטה ולאבד כוח; גם להיות עני ומושפל.",
+      "definitionHe": "להיחלש ולהידרדר לעוני ולמצוקה; על מים: להתמעט; על עיניים: לכלות מציפייה; באיוב כ״ח, ד׳: להיות תלוי באוויר, על כורים.",
       "definitionEn": "to slacken or be feeble; figuratively, to be oppressed",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -82138,11 +82196,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal BNi",
+          "replaced": "חסרה המשמעות ״להיות תלוי״ (איוב כ״ח, ד׳), וכן השימוש על מים מתמעטים ועל עיניים כלות"
         }
       },
       "definitionOriginalEnglish": {
@@ -84114,7 +84174,7 @@
           }
         }
       ],
-      "definitionHe": "לוח הסוגר פתח של בית, חדר או שער עיר, הנע על ציר.",
+      "definitionHe": "לוח הסוגר פתח של בית, חדר או שער עיר, הנע על ציר; גם מכסה של ארון. בהשאלה: פתחי השמיים, הים והרחם, ובירמיהו ל״ו — טור במגילה.",
       "definitionEn": "something swinging, i.e. the valve of a door",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -84138,11 +84198,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B1 B2 B3 B4",
+          "replaced": "חסרה משמעות הטור במגילה (ירמיהו ל״ו, כ״ג) וכן השימושים המושאלים"
         }
       },
       "definitionOriginalEnglish": {
@@ -90011,7 +90073,7 @@
           }
         }
       ],
-      "definitionHe": "לחדול ולשתוק; גם לכרות ולהשמיד, ובבניין נפעל להיכרת ולהיחרב.",
+      "definitionHe": "להישמד, להיכרת ולהיות אבוד, על עם, עיר או מלך, וגם על ישעיהו שראה את ה׳ (ישעיהו ו׳, ה׳); בקל: להשמיד; ועל עין דומעת: לחדול (איכה ג׳, מ״ט).",
       "definitionEn": "to be dumb or silent; hence, to fail or perish; trans. to destroy",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -90035,11 +90097,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BNi BQal2 BQal1",
+          "replaced": "הפירוש נפתח ב״לחדול ולשתוק״, אף שרוב ההיקרויות (נפעל) עניינן אבדן וכריתה; ל״לשתוק״ אין היקרות ברורה בערך זה"
         }
       },
       "definitionOriginalEnglish": {
@@ -90731,7 +90795,7 @@
           }
         }
       ],
-      "definitionHe": "שקט, מנוחה והפסקה; בתפילת חזקיהו על אמצע ימי החיים.",
+      "definitionHe": "שקט, מנוחה והפסקה; בתפילת חזקיהו (ישעיהו ל״ח, י׳) המשמעות שנויה במחלוקת: אמצע החיים, שלוותם או סופם.",
       "definitionEn": "quiet",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -90755,11 +90819,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B1 B2",
+          "replaced": "״אמצע ימי החיים״ הוצג כוודאי, אך הוא רק אחד משלושה פירושים לישעיהו ל״ח, י׳"
         }
       },
       "definitionOriginalEnglish": {
@@ -90895,7 +90961,7 @@
           }
         }
       ],
-      "definitionHe": "בישעיהו: לשתוק ולשבת בעצב, כמפרשים רש״י, רד״ק ומצודות על יושבי האי המתאבלים על חורבן צור; יש המפרשים לקונן, ופירושו אינו ודאי.",
+      "definitionHe": "כנראה לשתוק ולשבת בעצב, ולפי דעה אחרת לקונן; בישעיהו כ״ג, ב׳, בקריאה ליושבי האי המתאבלים על חורבן צור.",
       "definitionEn": "to be dumb; by implication, to be astonished, to stop; also to perish",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -90921,9 +90987,11 @@
         "aiDecision": {
           "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Sefaria links Isa.23.2: Rashi, Radak, Metzudat David/Zion, Steinsaltz (be silent); Strong"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: Rashi@Isa.23.2 Radak@Isa.23.2 MetzudatZion@Isa.23.2 S BQal",
+          "replaced": "״כמפרשים רש״י, רד״ק ומצודות״ אינו משפט תקין, והפירוש נפתח בשם הספר ולא במשמעות"
         }
       },
       "definitionOriginalEnglish": {
@@ -92363,7 +92431,7 @@
           }
         }
       ],
-      "definitionHe": "מילה קשה בעמוס בצירוף 'פאת מטה': ייתכן אריג משי יקר מבירת ארם, או מילה לקצה המיטה, ויש הקוראים אותה כשם העיר; משמעותה וניקודה אינם ודאיים.",
+      "definitionHe": "קצה המיטה או פינתה, במקביל ל״פאת מטה״ (עמוס ג׳, י״ב); ואולי אריג יקר שנקרא על שם בירת ארם, או שם העיר עצמה. המילה יחידאית ומשמעותה אינה ודאית.",
       "definitionEn": "damask (as a fabric of Damascus)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -92389,9 +92457,11 @@
         "aiDecision": {
           "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong damask; Rashi, Radak, Ibn Ezra, Metzudat Zion Amos.3.12"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: Radak@Amos.3.12 IbnEzra@Amos.3.12 B S Rashi@Amos.3.12",
+          "replaced": "wording"
         }
       },
       "definitionOriginalEnglish": {
@@ -94109,7 +94179,7 @@
           }
         }
       ],
-      "definitionHe": "בן יעקב ובלהה ושבטו, וגם העיר בצפון הארץ ליד מקורות הירדן שנקראה קודם לשם.",
+      "definitionHe": "בן יעקב ובלהה, והשבט הקרוי על שמו; גם העיר בצפון הארץ, ליד מקורות הירדן, שכבשו בני השבט מידי יושביה ולפנים נקראה ליש.",
       "definitionEn": "Dan, one of the sons of Jacob; also the tribe descended from him, and its territory; likewise a place in Palestine colonized by them",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -94133,11 +94203,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) identity/role match; Steinsaltz/commentators on cited verses"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B1 S B2 B3",
+          "replaced": "״שנקראה קודם לשם״ נקרא כמילת שאלה או יחס ולא כשם; השם הקדום המפורסם, ליש, חסר"
         }
       },
       "definitionOriginalEnglish": {
@@ -94205,7 +94277,7 @@
           }
         }
       ],
-      "definitionHe": "מקום בצפון הארץ במסלול המפקד של יואב, כנראה סמוך לעיר השבט ליד מקורות הירדן; זיהויו אינו ודאי.",
+      "definitionHe": "תחנה בצפון הארץ במסע המפקד של יואב, בין הגלעד לצידון (שמואל ב׳ כ״ד, ו׳); כנראה ליש שבצפון או מקום סמוך לה, והנוסח מסופק.",
       "definitionEn": "Dan-Jaan, a place in Palestine",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -94229,11 +94301,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) identity/role match; Steinsaltz/commentators on cited verses"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Radak@2Sam.24.6",
+          "replaced": "״עיר השבט״ אינו מובן בלי שם, והספק בנוסח הפסוק לא צוין"
         }
       },
       "definitionOriginalEnglish": {
@@ -94744,7 +94818,7 @@
           ]
         }
       ],
-      "definitionHe": "שם כמה אישים: בן דוד מאביגיל, כוהן מבני איתמר בימי עזרא, חכם צדיק הנזכר ביחזקאל, והנער מגולי יהודה בבבל שפתר חלומות וזכה בחזונות.",
+      "definitionHe": "מבני יהודה שהוגלו לבבל, שפתר חלומות וראה חזונות, גיבור הספר הקרוי בשמו; גם צדיק וחכם ביחזקאל, בנו של דוד מאביגיל, וכוהן מבני איתמר.",
       "definitionEn": "Daniel or Danijel, the name of two Israelites",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -94768,11 +94842,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) identity/role match; Steinsaltz/commentators on cited verses"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B4 S B3 B1 B2",
+          "replaced": "הנושא העיקרי, גיבור ספר דניאל (רוב ההיקרויות), הובא אחרון אחרי שלושה אישים שוליים"
         }
       },
       "definitionOriginalEnglish": {
@@ -95940,7 +96016,7 @@
           }
         }
       ],
-      "definitionHe": "בני השבט הצאצאים לבנו של יעקב מבלהה, בלשון קיבוצית.",
+      "definitionHe": "בני שבט דן, בלשון יחיד קיבוצית; כגון משפחתו של מנוח אבי שמשון (שופטים י״ג), והמחפשים להם נחלה (שופטים י״ח).",
       "definitionEn": "a Danite (often collectively) or descendants (or inhabitants) of Dan",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -95964,11 +96040,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) identity/role match; Steinsaltz/commentators on cited verses"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S",
+          "replaced": "״בנו של יעקב מבלהה״ אינו אומר מיהו, והשבט אינו נקרא בשמו"
         }
       },
       "definitionOriginalEnglish": {
@@ -96736,7 +96814,7 @@
           }
         }
       ],
-      "definitionHe": "בארמית: הנער היהודי מגולי בבל, פותר חלומות נבוכדנצר והקורא את הכתובת על הקיר.",
+      "definitionHe": "בארמית: היהודי מגולי בבל שפתר את חלומות נבוכדנצר, קרא לבלשאצר את הכתובת על הקיר וניצל מגוב האריות; בחזונו ראה ארבע חיות, משל לארבע מלכויות.",
       "definitionEn": "Danijel, the Hebrew prophet",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -96760,11 +96838,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) identity/role match; Steinsaltz/commentators on cited verses"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BA S",
+          "replaced": "״הנער״ אינו מתאים לפרקים ה׳–ז׳, וגוב האריות וחזון החיות לא נזכרו"
         }
       },
       "definitionOriginalEnglish": {
@@ -97026,7 +97106,7 @@
           }
         }
       ],
-      "definitionHe": "הבנה ותבונה בלשון שירית, הנזכרת לרוב לצד חוכמה.",
+      "definitionHe": "הבנה והכרה, בלשון השירה והנבואה: הכרת ה׳ ודרכיו, ומה שגלוי לפני ה׳ עצמו.",
       "definitionEn": "knowledge",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -97050,11 +97130,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B",
+          "replaced": "״לרוב לצד חוכמה״ אינו נכון: המילה חוכמה אינה נזכרת באף אחת משש ההיקרויות"
         }
       },
       "definitionOriginalEnglish": {
@@ -99348,7 +99430,7 @@
           }
         }
       ],
-      "definitionHe": "יריעה עדינה ושקופה; בישעיהו על השמים הנטויים כפרוכת.",
+      "definitionHe": "יריעה עדינה הנפרשת כמסך; בישעיהו מ׳, כ״ב משל לשמים שה׳ נוטה.",
       "definitionEn": "something crumbling, i.e. fine (as a thin cloth)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -99372,11 +99454,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B Bm S Rashi@Isa.40.22 MetzudatZion@Isa.40.22 Radak@Isa.40.22",
+          "replaced": "״שקופה״ אינו במקורות, שמדברים ביריעה עדינה בלבד"
         }
       },
       "definitionOriginalEnglish": {
@@ -99902,7 +99986,7 @@
           }
         }
       ],
-      "definitionHe": "בארמית: להתנפץ לרסיסים; בבניין הפעיל לנפץ ולשבור, כאבן שריסקה את הצלם.",
+      "definitionHe": "בארמית: לנפץ לרסיסים, כאבן שריסקה את הצלם (דניאל ב׳); בהשאלה: להכריע ולהשמיד מלכויות; ובבניין הפשוט, פעם אחת: להתנפץ.",
       "definitionEn": "to crumble or (trans.) crush",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -99926,11 +100010,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BA S",
+          "replaced": "הפירוש פתח ב״להתנפץ״, המופיע פעם אחת, ולא בלנפץ, המשמעות בתשע מעשר ההיקרויות"
         }
       },
       "definitionOriginalEnglish": {
@@ -100426,7 +100512,7 @@
           }
         }
       ],
-      "definitionHe": "בוז ותיעוב, כלפי פגרי החוטאים בישעיהו ובחזון דניאל.",
+      "definitionHe": "תיעוב ובוז, או מי שהכול מתעבים אותו; על פגרי הפושעים (ישעיהו ס״ו, כ״ד) ועל גורל הרשעים לעתיד לבוא (דניאל י״ב, ב׳).",
       "definitionEn": "an object of aversion",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -100450,11 +100536,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S MetzudatZion@Isa.66.24 MetzudatZion@Dan.12.2 Rashi@Isa.66.24",
+          "replaced": "מן הניסוח משתמע שגם בדניאל מדובר בפגרים, וחסר המובן ״מי שמתעבים אותו״, שהוא המובן בישעיהו לפי BDB ו-Strong"
         }
       },
       "definitionOriginalEnglish": {
@@ -101254,7 +101342,7 @@
           }
         }
       ],
-      "definitionHe": "חירות ושחרור, כגון בשנת היובל; גם נזילה חופשית, כמו מור הזורם מעצמו.",
+      "definitionHe": "חירות ושחרור, כגון בשנת היובל; ועל מור: הזורם מעצמו, או הטהור מכל תערובת.",
       "definitionEn": "freedom; hence, spontaneity of outflow, and so clear",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -101278,11 +101366,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B2 B1 Onkelos@Exod.30.23 Steinsaltz@Exod.30.23",
+          "replaced": "״נזילה חופשית״ הוצגה כמשמעות ודאית, אף שהיא פירוש אחד לפסוק אחד"
         }
       },
       "definitionOriginalEnglish": {
@@ -112878,7 +112968,7 @@
           ]
         }
       ],
-      "definitionHe": "שביל ונתיב שהולכים בו, וגם מסע; בהשאלה אורח חיים, התנהגות ומנהג.",
+      "definitionHe": "שביל שהולכים בו, וגם מסע; כיוון: ״לעבר״. בהשאלה: אורח חיים ומעשים, מנהג העולם וטבעו (גם הווסת והמוות), ומידות ה׳ ומצוותיו.",
       "definitionEn": "a road (as trodden); figuratively, a course of life or mode of action, often adverb",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -112902,11 +112992,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B1 OCC B2 B3 B4a B4b B4c B4d B5 B6a B6c B6d",
+          "replaced": "חסרו הכיוון (״לעבר״, מלכים א׳ ח׳, מ״ד), לשונות הנקייה לווסת, לאישות ולמוות (בראשית ל״א, ל״ה; מלכים א׳ ב׳, ב׳), ומידות ה׳ ומצוותיו"
         }
       },
       "definitionOriginalEnglish": {
@@ -115649,7 +115741,7 @@
           ]
         }
       ],
-      "definitionHe": "לבקש ולחפש, לפנות אל ה׳ או אל נביא בשאלה; גם לחקור ולתבוע.",
+      "definitionHe": "לחפש ולבקש; לפנות אל ה׳ ולעובדו, או לבקש תשובה ממנו או מנביא; לחקור; לתבוע, גם נקמת דם; ולדאוג לדבר ולטפל בו (דברים י״א, י״ב).",
       "definitionEn": "properly, to tread or frequent; usually to follow (for pursuit or search); by implication, to seek or ask; specifically to worship",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -115673,11 +115765,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal3a BQal3b BQal2a BQal2b BQal4a BQal4b BQal5 BQal7 BQal6 BQal1 BNi1 BNi2",
+          "replaced": "חסרה משמעות הדאגה והטיפול (דברים י״א, י״ב; ירמיהו ל׳, י״ז), שבלעדיה ״ארץ אשר ה׳ אלהיך דרש אתה״ אינו מובן"
         }
       },
       "definitionOriginalEnglish": {
@@ -117382,7 +117476,7 @@
           }
         }
       ],
-      "definitionHe": "בארמית: עשב שדה ירוק, שבו רעה נבוכדנצר בחלומו.",
+      "definitionHe": "בארמית: עשב ירוק בשדה; בחלום נבוכדנצר (דניאל ד׳), המקום שבו יישאר גדם העץ הכבול.",
       "definitionEn": "",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -117406,11 +117500,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BAm Rashi@Dan.4.12",
+          "replaced": "נבוכדנצר אינו רועה בעשב זה בחלומו; הפסוק מדבר על גדם העץ המונח בו"
         }
       },
       "definitionOriginalEnglish": {
