@@ -6963,7 +6963,7 @@
       "stems": {
         "qal": 1
       },
-      "concise": "לגמוע ולשתות עד תום (עובדיה א׳, ט״ז).",
+      "concise": "לגמוע ולשתות עד תום; רק בעובדיה א׳, ט״ז, על הגויים השותים מכוס העונש. ויש המפרשים: להתבלבל ולאבד את הדעת.",
       "senses": [
         {
           "id": "H3886-gel.1",
@@ -7018,11 +7018,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
         "secondReview": "fixed",
-        "findings": [],
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "הובא רק פירוש השתייה, בלי פירושם של רש״י, התרגום ומצודות: טירוף הדעת"
+          }
+        ],
         "editoriallyApproved": false
       }
     },

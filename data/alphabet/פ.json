@@ -31232,7 +31232,7 @@
           }
         }
       ],
-      "definitionHe": "כינוי של אחד מגיבורי דוד, חלץ, על שם מקום או משפחה שממנה בא; זיהוי המקור אינו ודאי.",
+      "definitionHe": "כינויו של חלץ, מגיבורי דוד: כנראה בן העיר בית פלט שבדרום יהודה, ואולי שם משפחה; בשמואל ב׳ כ״ג, כ״ו.",
       "definitionEn": "a Paltite or descendant of Palti",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -31256,11 +31256,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong H6407: a Paltite or descendant of Palti; BDB (Sefaria): Paltite = \"escape\"; full dossier read: Steinsaltz 2Sam.23.26"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Steinsaltz@2Sam.23.26",
+          "replaced": "הפירוש אמר ״על שם מקום או משפחה״ ולא אמר איזה מקום, אף ש-BDB מפנה אל בית פלט"
         }
       },
       "definitionOriginalEnglish": {
@@ -120730,7 +120732,7 @@
           }
         }
       ],
-      "definitionHe": "השקע שבו מסתובב ציר הדלת, עשוי זהב במקדש שלמה (מלכים א׳ ז׳, נ׳); ובישעיהו ג׳, י״ז כנראה ערוותן של בנות ציון, ויש מפרשים אחרת.",
+      "definitionHe": "השקע שבו מסתובב ציר הדלת, עשוי זהב במקדש שלמה (מלכים א׳ ז׳, נ׳); ובישעיהו ג׳, י״ז כנראה ערוותן של בנות ציון, ויש המפרשים אחרת.",
       "definitionEn": "a hole, i.e. hinge or the female pudenda",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",

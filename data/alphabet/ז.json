@@ -54102,7 +54102,7 @@
           }
         }
       ],
-      "definitionHe": "להזדעזע ולרעוד; על הרים מפני ה׳ (ישעיהו ס״ג, י״ט). ויש מפרשים: לזרום ולהימס.",
+      "definitionHe": "להזדעזע ולרעוד; על הרים מפני ה׳ (ישעיהו ס״ג, י״ט). ויש המפרשים: לזרום ולהימס.",
       "definitionEn": "to shake (as in the wind), i.e. to quake; figuratively, to be loose morally, worthless or prodigal",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -58411,7 +58411,7 @@
           }
         }
       ],
-      "definitionHe": "נגינה ושירת הלל, בעיקר לה׳ (שמות ט״ו, ב׳).",
+      "definitionHe": "נגינה ושירת הלל לה׳; תמיד לצד ״עזי״, בשירת הים, בישעיהו י״ב ובתהלים קי״ח. ויש המפרשים בשירת הים: נקמה והכרתת האויבים.",
       "definitionEn": "instrumental music; by implication, praise",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -58435,11 +58435,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: instrumental music; by implication, praise; Ibn Ezra, Rashi, Malbim, Steinsaltz Exod.15.2"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B2 S Onkelos@Exod.15.2 MetzudatZion@Isa.12.2 Radak@Isa.12.2 Radak@Ps.118.14 Rashi@Exod.15.2 Steinsaltz@Exod.15.2",
+          "replaced": "״בעיקר לה׳״ אינו מדויק, שכן כל שלוש ההיקרויות על ה׳; ופירוש רש״י בשירת הים לא נזכר"
         }
       },
       "definitionOriginalEnglish": {

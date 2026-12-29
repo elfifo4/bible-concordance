@@ -565,7 +565,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "חזון נבואי; בישעיהו כ״ח על כוהנים ונביאים ששגו בחזונם.",
+      "concise": "חזון נבואי; בישעיהו כ״ח, ז׳, על כוהן ונביא שיכורים השוגים בו. ויש המפרשים: מה שנגלה לעיניים, או הנביא עצמו.",
       "senses": [
         {
           "id": "H7203-lpf.1",
@@ -578,7 +578,8 @@
           ],
           "sources": [
             "B",
-            "S"
+            "S",
+            "Malbim@Isa.28.7"
           ]
         },
         {
@@ -592,7 +593,8 @@
           ],
           "sources": [
             "Radak@Isa.28.7",
-            "MetzudatDavid@Isa.28.7"
+            "MetzudatDavid@Isa.28.7",
+            "Steinsaltz@Isa.28.7"
           ]
         },
         {
@@ -636,11 +638,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
         "secondReview": "fixed",
-        "findings": [],
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נזכרו פירוש ראיית העיניים ופירוש הנביא, שבהם מחזיקים רוב המפרשים"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -25707,14 +25715,14 @@
       "stems": {
         "hophal": 1
       },
-      "concise": "להתנודד ולהתנופף; בנחום ב׳ על הברושים (החניתות) המתנופפים.",
+      "concise": "להתנודד ולרעוד; בנחום ב׳, ד׳, על הברושים, כנראה חניתות עץ. ויש המפרשים: להימשח בסם ממית, או להיות עטוף.",
       "senses": [
         {
           "id": "H7477-maw.1",
           "stem": "hophal",
           "certainty": "probable",
           "figurative": false,
-          "text": "להתנודד ולרעוד ביד הלוחמים, על חניתות העשויות עץ ברוש",
+          "text": "להתנודד ולרעוד, על הברושים: חניתות העץ שביד הלוחמים, או ברושי היער",
           "verses": [
             "Nah.2.4"
           ],
@@ -25735,8 +25743,10 @@
           ],
           "sources": [
             "MetzudatZion@Nah.2.4",
+            "MetzudatDavid@Nah.2.4",
             "Radak@Nah.2.4",
-            "Malbim@Nah.2.4"
+            "Malbim@Nah.2.4",
+            "Steinsaltz@Nah.2.4"
           ]
         },
         {
@@ -25755,7 +25765,9 @@
       ],
       "retiredSenses": [],
       "phrases": [],
-      "notes": [],
+      "notes": [
+        "אבן עזרא: ברושי היער רעדו, ובשם יפת: חניתות. אביו של רד״ק: גדולי נינוה, הנמשלים לברושים, אחזתם רעדה."
+      ],
       "related": [
         {
           "strongNumber": "7478",
@@ -25774,11 +25786,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נזכרו פירוש הסם הממית (רד״ק, מצודות, מלבי״ם, שטיינזלץ) ופירוש העיטוף (רש״י)"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -25795,7 +25813,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "סחרחורת והתנודדות כשל שיכור; בזכריה י״ב ירושלים משולה לכוס המשכרת את העמים.",
+      "concise": "סחרחורת והתנודדות כשל שיכור; בזכריה י״ב, ב׳, ירושלים משולה לכוס המשכרת את העמים. ויש המפרשים: סם ממית.",
       "senses": [
         {
           "id": "H7478-mav.1",
@@ -25856,11 +25874,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
         "secondReview": "fixed",
-        "findings": [],
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נזכר פירוש הסם הממית (רד״ק, מצודות)"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -28902,7 +28926,7 @@
       "stems": {
         "hithpael": 2
       },
-      "concise": "בהתפעל: להשפיל את עצמו ולהתחנן, כמי שנותן לדרוך עליו; כך לפני הרֵע (משלי ו׳, ג׳), וכך האויבים הנכנעים ומביאים כסף (תהלים ס״ח).",
+      "concise": "בהתפעל: להשפיל את עצמו ולהתחנן לפני אדם (משלי ו׳, ג׳); בתהלים ס״ח, ל״א כנראה להיכנע ולהביא כסף, ויש המפרשים: לרמוס מטילי כסף.",
       "senses": [
         {
           "id": "H7511-mcg.1",
@@ -28915,7 +28939,9 @@
           ],
           "sources": [
             "BHith",
-            "S"
+            "S",
+            "Rashi@Prov.6.3",
+            "IbnEzra@Prov.6.3"
           ]
         },
         {
@@ -28951,7 +28977,8 @@
       "retiredSenses": [],
       "phrases": [],
       "notes": [
-        "רש״י במשלי ו׳, ג׳: התר לו את פס ידך, כלומר שלם לו את כספו."
+        "משלי ו׳, ג׳: רש״י מביא שני פירושים: ״הכנע לפניו כאסקופה הנרפסת ונדרסת״, או התר לו את פס ידך, כלומר שלם לו את כספו.",
+        "תהלים ס״ח, ל״א: BDB רואה את הביטוי כסתום, ואולי משובש."
       ],
       "related": [
         {
@@ -28979,7 +29006,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
+        "secondReview": "fixed",
         "findings": [
           {
             "type": "unsupported",
@@ -30393,7 +30420,7 @@
       "stems": {
         "qal": 1
       },
-      "concise": "לשבץ ולקשט; בשיר השירים ג׳ תוכו של האפיריון מעוטר באהבה.",
+      "concise": "לסדר ולצרף חלקים זה לצד זה; בשיר השירים ג׳, י׳, על תוך האפיריון, המקושט באהבה. ויש המפרשים: לבעור כגחלת.",
       "senses": [
         {
           "id": "H7528-mda.1",
@@ -30406,7 +30433,8 @@
           ],
           "sources": [
             "BQal",
-            "S"
+            "S",
+            "Rashi@Song.3.10"
           ]
         },
         {
@@ -30420,7 +30448,8 @@
           ],
           "sources": [
             "IbnEzra@Song.3.10",
-            "MetzudatZion@Song.3.10"
+            "MetzudatZion@Song.3.10",
+            "Malbim@Song.3.10"
           ]
         }
       ],
@@ -30453,11 +30482,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
         "secondReview": "fixed",
-        "findings": [],
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נזכר פירוש הבעירה, מלשון גחלת (אבן עזרא, מצודת ציון, מלבי״ם)"
+          }
+        ],
         "editoriallyApproved": false
       }
     },

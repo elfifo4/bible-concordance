@@ -12572,7 +12572,7 @@
           }
         }
       ],
-      "definitionHe": "מנומר ובעל כתמים, כתיאור עוף דורס בירמיהו.",
+      "definitionHe": "מנומר, בעל גוונים שונים; רק בירמיהו י״ב, ט׳, בתיאור עוף דורס. ויש המפרשים: מוכתם בדם.",
       "definitionEn": "dyed (in stripes), i.e. the hyena",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -12596,11 +12596,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: dyed (in stripes), i.e. the hyena; BDB (Sefaria): coloured, variegated, speckled; Rashi, Metzudat David, Metzudat Zion, Radak, Malbim Jer.12.9"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B MetzudatZion@Jer.12.9 MetzudatDavid@Jer.12.9 Rashi@Jer.12.9 Radak@Jer.12.9 S",
+          "replaced": "לא הובאו הפירוש ״מגואל בדם״ (רש״י, רד״ק) והזיהוי עם חיית טרף (Strong)"
         }
       },
       "definitionOriginalEnglish": {
@@ -39896,7 +39898,7 @@
           }
         }
       ],
-      "definitionHe": "כנראה שרשרת תכשיטים שעונדת הרעיה (שיר השירים ד׳, ט׳); ויש מפרשים: הגרון עצמו, שעליו נענד התכשיט.",
+      "definitionHe": "כנראה שרשרת תכשיטים שעונדת הרעיה (שיר השירים ד׳, ט׳); ויש המפרשים: הגרון עצמו, שעליו נענד התכשיט.",
       "definitionEn": "the back of the neck (as that on which burdens are bound)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -50285,7 +50287,7 @@
           }
         }
       ],
-      "definitionHe": "קערת אוכל: מנגבים אותה והופכים אותה, משל לחורבן ירושלים (מלכים ב׳ כ״א, י״ג); והעצל טומן בה את ידו ואינו משיבה אל פיו (משלי י״ט, כ״ד).",
+      "definitionHe": "קערת אוכל: מנגבים אותה והופכים אותה, משל לחורבן ירושלים (מלכים ב׳ כ״א, י״ג); העצל טומן בה את ידו (משלי י״ט, כ״ד), ויש המפרשים שם: חיק הבגד.",
       "definitionEn": "something advanced or deep, i.e. a bowl; figuratively, the bosom",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -50314,7 +50316,7 @@
           "at": "2026-12-28",
           "requestedBy": "project owner",
           "round": 2,
-          "sources": "BDB 1906 full text, Strong, occurrences: B S Rashi@2Kgs.21.13 MetzudatZion@2Kgs.21.13 MetzudatZion@Prov.19.24 Rashi@Prov.19.24",
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Rashi@2Kgs.21.13 Radak@2Kgs.21.13 MetzudatZion@2Kgs.21.13 MetzudatZion@Prov.19.24 Rashi@Prov.19.24 Steinsaltz@Prov.19.24",
           "replaced": "״שטוחה״ אינו במקורות (המפרשים: כעין קדירה), וחסר משל העצל, שניים משלושת המופעים"
         }
       },
@@ -68860,7 +68862,7 @@
           }
         }
       ],
-      "definitionHe": "המתנה והבטה לעזרה מרחוק, באיכה על הבטחון בעם שלא הושיע.",
+      "definitionHe": "המתנה בעיניים נשואות למרחק; באיכה ד׳, י״ז, לעזרתו של עם שלא הושיע. ויש המפרשים: מקום תצפית.",
       "definitionEn": "watchfulness",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -68886,9 +68888,11 @@
         "aiDecision": {
           "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: watchfulness; Rashi Lam.4.17 (waiting), Steinsaltz Lam.4.17 (old gloss 'high watch post' not supported)"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: S Rashi@Lam.4.17 Steinsaltz@Lam.4.17 B",
+          "replaced": "״הבטה לעזרה״ ו״הבטחון בעם״ אינם ברורים, ולא נזכר הפירוש ״מקום תצפית״ (BDB)"
         }
       },
       "definitionOriginalEnglish": {

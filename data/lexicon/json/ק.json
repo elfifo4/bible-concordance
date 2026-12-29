@@ -329,7 +329,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "בטן האישה; בבמדבר כ״ה על פנחס שדקר את המדיינית בבטנה.",
+      "concise": "בטן האישה; בבמדבר כ״ה, ח׳, על פנחס שדקר את המדיינית. ויש המפרשים: מקום ערוותה, או האוהל שלה.",
       "senses": [
         {
           "id": "H6897-lby.1",
@@ -355,7 +355,8 @@
             "Num.25.8"
           ],
           "sources": [
-            "Steinsaltz@Num.25.8"
+            "Steinsaltz@Num.25.8",
+            "Rashi@Num.25.8"
           ]
         },
         {
@@ -375,7 +376,7 @@
       "retiredSenses": [],
       "phrases": [],
       "notes": [
-        "במדבר כ״ה, ח׳: רש״י משווה לאיבר העיכול שבדברים י״ח, ומוסיף מדרש: מקום נקבותה. ראב״ע מביא גם פירוש זה בשם אחרים."
+        "במדבר כ״ה, ח׳: רש״י משווה לאיבר העיכול שבדברים י״ח, ומוסיף מדרש: מקום נקבותה. אבן עזרא מפרש את האוהל, ומביא בשם אחרים את ההשוואה לאיבר העיכול."
       ],
       "related": [
         {
@@ -401,11 +402,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
         "secondReview": "fixed",
-        "findings": [],
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נזכרו פירוש הערווה (מדרש שברש״י, שטיינזלץ) ופירוש האוהל (אבן עזרא)"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -4018,7 +4025,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "בלבוש אבלים ובפנים עצובות; במלאכי ג׳ על ההולכים כאבלים לפני ה׳.",
+      "concise": "בלבוש אבלים ובפנים עצובות; רק במלאכי ג׳, י״ד, על ההולכים כך לפני ה׳. ויש המפרשים: בהכנעה ובשפלות רוח.",
       "senses": [
         {
           "id": "H6941-ldo.1",
@@ -4044,13 +4051,16 @@
             "Mal.3.14"
           ],
           "sources": [
-            "Rashi@Mal.3.14"
+            "Rashi@Mal.3.14",
+            "MetzudatZion@Mal.3.14"
           ]
         }
       ],
       "retiredSenses": [],
       "phrases": [],
-      "notes": [],
+      "notes": [
+        "מצודת ציון: לשון שחרות, והכוונה ״שחוח ובהכנעה״; גם התרגום הארמי: בשפלות רוח."
+      ],
       "related": [
         {
           "strongNumber": "6937",
@@ -4067,11 +4077,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
         "secondReview": "fixed",
-        "findings": [],
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נזכר פירוש שפלות הרוח (התרגום, רש״י, מצודת ציון)"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -12117,7 +12133,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "פחזות והפקרות; בירמיהו ג׳ על זנותה של יהודה שנעשתה בלי מחשבה.",
+      "concise": "פחזות והפקרות; בירמיהו ג׳, ט׳, על זנותה של יהודה, שהייתה בעיניה דבר של מה בכך. ויש המפרשים: שמועה, פרסום.",
       "senses": [
         {
           "id": "H6963-lhk.1",
@@ -12145,7 +12161,8 @@
             "Jer.3.9"
           ],
           "sources": [
-            "S"
+            "S",
+            "Malbim@Jer.3.9"
           ]
         }
       ],
@@ -12165,11 +12182,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נזכר הפירוש כמו ״קול״ (מלבי״ם, Strong)"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -17011,7 +17034,7 @@
       "stems": {
         "piel": 1
       },
-      "concise": "לגלול ולסגור; בתפילת חזקיהו המשווה את חייו ליריעה שהאורג גולל.",
+      "concise": "לגלול ולסיים; בישעיהו ל״ח, י״ב, חזקיהו מדמה את חייו ליריעה שהאורג גולל. ויש המפרשים: לחתוך, כאורג הגוזר את היריעה.",
       "senses": [
         {
           "id": "H7088-lkb.1",
@@ -17024,7 +17047,8 @@
           ],
           "sources": [
             "BPi",
-            "S"
+            "S",
+            "IbnEzra@Isa.38.12"
           ]
         },
         {
@@ -17038,8 +17062,10 @@
           ],
           "sources": [
             "MetzudatZion@Isa.38.12",
+            "MetzudatDavid@Isa.38.12",
             "Rashi@Isa.38.12",
-            "Radak@Isa.38.12"
+            "Radak@Isa.38.12",
+            "Steinsaltz@Isa.38.12"
           ]
         }
       ],
@@ -17064,11 +17090,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נזכר פירוש הכריתה, שבו מחזיקים רש״י, רד״ק, מצודות ושטיינזלץ"
+          }
+        ],
         "editoriallyApproved": false
       }
     },

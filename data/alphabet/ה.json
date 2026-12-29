@@ -2902,7 +2902,7 @@
           }
         }
       ],
-      "definitionHe": "לסלק ולהרחיק ממקומו; במשלי כ״ה: סיגים מן הכסף, ורשע מלפני המלך.",
+      "definitionHe": "לסלק ולהרחיק ממקומו: סיגים מן הכסף ורשע מלפני המלך (משלי כ״ה); בישעיהו כ״ז, ח׳ כנראה להסיר ברוח עזה, ויש המפרשים: לדבר קשות.",
       "definitionEn": "to remove",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -2911,7 +2911,7 @@
         "strongNumber": "1898"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "source-based",
+      "definitionConfidence": "uncertain",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/1898.htm"
@@ -2931,7 +2931,7 @@
           "at": "2026-12-28",
           "requestedBy": "project owner",
           "round": 2,
-          "sources": "BDB 1906 full text, Strong, occurrences: BQal S MetzudatZion@Prov.25.4 Rashi@Prov.25.4 MetzudatZion@Isa.27.8 Radak@Isa.27.8 IbnEzra@Isa.27.8 Rashi@Isa.27.8 Steinsaltz@Isa.27.8",
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal S MetzudatZion@Prov.25.4 Rashi@Prov.25.4 MetzudatZion@Isa.27.8 Radak@Isa.27.8 IbnEzra@Isa.27.8 Rashi@Isa.27.8 Malbim@Isa.27.8 Steinsaltz@Isa.27.8",
           "replaced": "הדוגמה היחידה, ״רוח המסלקת דבר לפניה״, באה מפסוק מסופק, ושם ה׳ הוא המסלק ברוחו; שני פסוקי משלי הברורים חסרו"
         }
       },
@@ -137709,7 +137709,7 @@
           }
         }
       ],
-      "definitionHe": "עקום ומעוות מאוד בדרכיו; נזכר רק במשלי כ״א, ח׳.",
+      "definitionHe": "עקום ומעוות, היפוכו של הישר; רק במשלי כ״א, ח׳, על דרכו של אדם. ויש המפרשים: משתנה, פעם כך ופעם כך.",
       "definitionEn": "very perverse",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -137733,11 +137733,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): crooked, perverted; Rashi Prov 21:8; Ibn Ezra; Metzudat David"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S IbnEzra@Prov.21.8 Rashi@Prov.21.8 MetzudatDavid@Prov.21.8 Steinsaltz@Prov.21.8",
+          "replaced": "לא צוין פירושם של מצודת דוד ושטיינזלץ, אדם שאינו יציב"
         }
       },
       "definitionOriginalEnglish": {

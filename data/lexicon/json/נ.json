@@ -9837,7 +9837,7 @@
       "stems": {
         "qal": 2
       },
-      "concise": "לקרון ולהאיר משמחה; בישעיהו ס׳ על פני ציון שיזרחו בשמחה.",
+      "concise": "לקרון ולהאיר משמחה: ציון (ישעיהו ס׳, ה׳) והמביטים אל ה׳ (תהלים ל״ד, ו׳); ויש המפרשים: לרוץ ולמהר, כמים שוטפים.",
       "senses": [
         {
           "id": "H5102-ibm.1",
@@ -9852,7 +9852,9 @@
           "sources": [
             "BQal",
             "S",
+            "Radak@Isa.60.5",
             "Rashi@Ps.34.6",
+            "IbnEzra@Ps.34.6",
             "MetzudatZion@Isa.60.5",
             "MetzudatZion@Ps.34.6"
           ]
@@ -9903,11 +9905,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
         "secondReview": "fixed",
-        "findings": [],
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "תהלים ל״ד, ו׳ לא נזכר, ולא צוין הפירוש מלשון ריצה"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -15604,14 +15612,14 @@
       "gender": null,
       "root": null,
       "stems": {},
-      "concise": "כינוי לשמעיה, יריבו של ירמיהו, על שם משפחתו או מקומו שאינו ידוע.",
+      "concise": "כינויו של שמעיה, נביא השקר שיצא נגד ירמיהו; כנראה על שם מקום בשם חלם, שאינו מזוהה. רד״ק מפרש: על שם חלומות השווא שסיפר.",
       "senses": [
         {
           "id": "H5161-ieb.1",
           "stem": null,
           "certainty": "certain",
           "figurative": false,
-          "text": "כינוי ייחוס של שמעיה, נביא השקר בגולת בבל, על שם מקום או משפחה שאינם ידועים",
+          "text": "כינוי ייחוס של שמעיה, נביא השקר בגולת בבל, כנראה על שם מקום, חלם",
           "verses": [
             "Jer.29.24",
             "Jer.29.31",
@@ -15628,7 +15636,7 @@
       "retiredSenses": [],
       "phrases": [],
       "notes": [
-        "לפי רש״י ומצודת ציון זהו שם מקום (חלם). רד״ק מפרש שכונה כך על שם חלומות השקר שסיפר."
+        "לפי התרגום, רש״י ומצודת ציון זהו שם מקום, ובתרגום ובמצודה הוא נקרא חלם; BDB מעיר שהשם שממנו נגזר הכינוי אינו נמצא. רד״ק מפרש שכונה כך על שם חלומות השקר שסיפר, ומביא גם את התרגום."
       ],
       "related": [],
       "homographs": [],
@@ -15640,11 +15648,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "vague",
+            "severity": "minor",
+            "what": "המקום שעל שמו הכינוי לא נקרא בשמו, אף שהתרגום ומצודת ציון קוראים לו חלם"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -18280,7 +18294,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "ענף גדול ומתפשט של גפן; בישעיהו י״ח על הענפים הארוכים שייכרתו, ובירמיהו ה׳ על ענפי העם שיוסרו.",
+      "concise": "ענף ארוך ומתפשט של גפן; משל לעם שנכרת או גולה. בירמיהו ה׳, י׳ יש המפרשים: שיני החומה.",
       "senses": [
         {
           "id": "H5189-ifj.1",
@@ -18295,7 +18309,8 @@
           "sources": [
             "BNi",
             "S",
-            "MetzudatZion@Isa.18.5"
+            "MetzudatZion@Isa.18.5",
+            "MetzudatZion@Jer.48.32"
           ]
         },
         {
@@ -18329,7 +18344,7 @@
       "retiredSenses": [],
       "phrases": [],
       "notes": [
-        "ירמיהו ה׳, י׳: רד״ק מפרש שיני החומה, והתרגום — ארמונות העיר; רש״י מפרש ״שורשי כרם״."
+        "ירמיהו ה׳, י׳: רד״ק מפרש שיני החומה, ומביא גם את הפירוש ״ענפים״; התרגום: ארמונות העיר; רש״י: ״שורשי כרם״."
       ],
       "related": [],
       "homographs": [],
@@ -18341,11 +18356,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
         "secondReview": "fixed",
-        "findings": [],
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "בירמיהו ה׳ הוצג פירוש הענפים כוודאי, ורד״ק והתרגום מפרשים שם חלקי ביצורים"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -20633,7 +20654,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "חומר ריחני יקר, כנראה שרף של שיח; מסחורת הישמעאלים (בראשית ל״ז) ומן המנחה למצרים (מ״ג). זיהויו אינו ודאי, ויש מפרשים שעווה.",
+      "concise": "חומר ריחני יקר, כנראה שרף של שיח; מסחורת הישמעאלים (בראשית ל״ז) ומן המנחה למצרים (מ״ג). זיהויו אינו ודאי, ויש המפרשים שעווה.",
       "senses": [
         {
           "id": "H5219-igo.1",
@@ -29554,12 +29575,12 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "מאבק עז; בבראשית ל׳ בדברי רחל על שמו של בן בלהה.",
+      "concise": "מאבק עז; בבראשית ל׳, ח׳, בדברי רחל על תחרותה באחותה, כשקראה שם לבן בלהה. רש״י מפרש: עקשנות והפצרה.",
       "senses": [
         {
           "id": "H5319-ikw.1",
           "stem": null,
-          "certainty": "certain",
+          "certainty": "probable",
           "figurative": false,
           "text": "מאבק עז: תחרותה של רחל באחותה; ״אלוהים״ כאן כנראה לשון הגדלה",
           "verses": [
@@ -29568,7 +29589,8 @@
           "sources": [
             "Bm",
             "S",
-            "Radak@Gen.30.8"
+            "Radak@Gen.30.8",
+            "IbnEzra@Gen.30.8"
           ]
         },
         {
@@ -29587,7 +29609,9 @@
       ],
       "retiredSenses": [],
       "phrases": [],
-      "notes": [],
+      "notes": [
+        "אונקלוס מתרגם לשון תפילה ובקשה, ורש״י מביא גם אותו."
+      ],
       "related": [
         {
           "strongNumber": "6617",
@@ -29604,11 +29628,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "הובא רק פירוש המאבק, בלי פירושו של רש״י"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -32897,7 +32927,7 @@
       "stems": {
         "niphal": 1
       },
-      "concise": "לחוש גועל ומיאוס; באיוב י׳ על איוב שקץ בחייו.",
+      "concise": "לחוש גועל ומיאוס; רק באיוב י׳, א׳, על איוב שקץ בחייו. ויש המפרשים: להיכרת.",
       "senses": [
         {
           "id": "H5354-iml.1",
@@ -32925,6 +32955,7 @@
           ],
           "sources": [
             "MetzudatZion@Job.10.1",
+            "MetzudatDavid@Job.10.1",
             "Ralbag@Job.10.1"
           ]
         }
@@ -32948,11 +32979,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "הובא רק פירוש המיאוס, בלי פירוש הכריתה (התרגום, רלב״ג, מצודות)"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -36064,12 +36101,12 @@
       "stems": {
         "qal": 1
       },
-      "concise": "מטען הנסחב על בהמות; בישעיהו מ״ו על פסלי האלים העמוסים.",
+      "concise": "מטען שמובילים; בישעיהו מ״ו, א׳, פסלי האלילים המועמסים על בהמות עייפות. ויש המפרשים: הבהמות המובילות אותם.",
       "senses": [
         {
           "id": "H5385-int.1",
           "stem": null,
-          "certainty": "certain",
+          "certainty": "probable",
           "figurative": false,
           "text": "דבר הנישא: פסלי האלים שנישאו בטקס, ועתה הם מטען כבד על הבהמות",
           "verses": [
@@ -36092,7 +36129,9 @@
           ],
           "sources": [
             "IbnEzra@Isa.46.1",
-            "MetzudatDavid@Isa.46.1"
+            "MetzudatDavid@Isa.46.1",
+            "Steinsaltz@Isa.46.1",
+            "Radak@Isa.46.1"
           ]
         }
       ],
@@ -36109,11 +36148,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "הובא רק פירוש המטען, אף שאבן עזרא, מצודת דוד ושטיינזלץ מפרשים את הבהמות עצמן"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -39411,7 +39456,7 @@
       "stems": {
         "niphal": 1
       },
-      "concise": "להישבר ולהיעקר; באיוב ד׳ על שיני הכפירים.",
+      "concise": "להישבר ולהיעקר; רק באיוב ד׳, י׳, על שיני הכפירים. ויש המפרשים: לתעות, על הכפירים עצמם.",
       "senses": [
         {
           "id": "H5421-ipc.1",
@@ -39433,13 +39478,14 @@
           "stem": "niphal",
           "certainty": "disputed",
           "figurative": false,
-          "text": "לתעות בלי טרף, על הכפירים עצמם",
+          "text": "לתעות: הכפירים עצמם נודדים בלי טרף, או אינם יודעים מה לעשות",
           "verses": [
             "Job.4.10"
           ],
           "sources": [
+            "IbnEzra@Job.4.10",
             "MetzudatZion@Job.4.10",
-            "IbnEzra@Job.4.10"
+            "MetzudatDavid@Job.4.10"
           ]
         }
       ],
@@ -39456,11 +39502,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "הובא רק פירוש השבירה, בלי פירושם של אבן עזרא ומצודות: לשון תעייה"
+          }
+        ],
         "editoriallyApproved": false
       }
     },

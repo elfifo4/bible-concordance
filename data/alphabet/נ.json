@@ -55118,7 +55118,7 @@
           }
         }
       ],
-      "definitionHe": "לקרון ולהאיר משמחה; בישעיהו ס׳ על פני ציון שיזרחו בשמחה.",
+      "definitionHe": "לקרון ולהאיר משמחה: ציון (ישעיהו ס׳, ה׳) והמביטים אל ה׳ (תהלים ל״ד, ו׳); ויש המפרשים: לרוץ ולמהר, כמים שוטפים.",
       "definitionEn": "to sparkle, i.e. (figuratively) be cheerful; hence (from the sheen of a running stream) to flow, i.e. (figuratively) assemble",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -55142,11 +55142,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: to sparkle, be cheerful; Rashi (Targum), Radak, Steinsaltz Isa.60.5"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal S Radak@Isa.60.5 Rashi@Ps.34.6 IbnEzra@Ps.34.6 MetzudatZion@Isa.60.5 MetzudatZion@Ps.34.6 Radak@Ps.34.6 IbnEzra@Isa.60.5",
+          "replaced": "תהלים ל״ד, ו׳ לא נזכר, ולא צוין הפירוש מלשון ריצה"
         }
       },
       "definitionOriginalEnglish": {
@@ -77728,7 +77730,7 @@
           }
         }
       ],
-      "definitionHe": "כינוי לשמעיה, יריבו של ירמיהו, על שם משפחתו או מקומו שאינו ידוע.",
+      "definitionHe": "כינויו של שמעיה, נביא השקר שיצא נגד ירמיהו; כנראה על שם מקום בשם חלם, שאינו מזוהה. רד״ק מפרש: על שם חלומות השווא שסיפר.",
       "definitionEn": "a Nechelamite, or descendant of Nechlam",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -77737,7 +77739,7 @@
         "strongNumber": "5161"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "source-based",
+      "definitionConfidence": "uncertain",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/5161.htm"
@@ -77752,11 +77754,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: Nechelamite; Rashi, Radak, Steinsaltz Jer.29.24"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Rashi@Jer.29.24 MetzudatZion@Jer.29.24",
+          "replaced": "המקום שעל שמו הכינוי לא נקרא בשמו, אף שהתרגום ומצודת ציון קוראים לו חלם"
         }
       },
       "definitionOriginalEnglish": {
@@ -88318,7 +88322,7 @@
           }
         }
       ],
-      "definitionHe": "ענף גדול ומתפשט של גפן; בישעיהו י״ח על הענפים הארוכים שייכרתו, ובירמיהו ה׳ על ענפי העם שיוסרו.",
+      "definitionHe": "ענף ארוך ומתפשט של גפן; משל לעם שנכרת או גולה. בירמיהו ה׳, י׳ יש המפרשים: שיני החומה.",
       "definitionEn": "a tendril (as an offshoot)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -88344,9 +88348,11 @@
         "aiDecision": {
           "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: a tendril; Rashi, Metzudat Zion, Radak, Steinsaltz, Ibn Ezra Isa.18.5 (large long branches, not young shoots)"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BNi S MetzudatZion@Isa.18.5 MetzudatZion@Jer.48.32 MetzudatZion@Jer.5.10 Radak@Jer.5.10",
+          "replaced": "בירמיהו ה׳ הוצג פירוש הענפים כוודאי, ורד״ק והתרגום מפרשים שם חלקי ביצורים"
         }
       },
       "definitionOriginalEnglish": {
@@ -93952,7 +93958,7 @@
           }
         }
       ],
-      "definitionHe": "חומר ריחני יקר, כנראה שרף של שיח; מסחורת הישמעאלים (בראשית ל״ז) ומן המנחה למצרים (מ״ג). זיהויו אינו ודאי, ויש מפרשים שעווה.",
+      "definitionHe": "חומר ריחני יקר, כנראה שרף של שיח; מסחורת הישמעאלים (בראשית ל״ז) ומן המנחה למצרים (מ״ג). זיהויו אינו ודאי, ויש המפרשים שעווה.",
       "definitionEn": "properly, a smiting, i.e. (concretely) an aromatic gum (perhaps styrax) (as powdered)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -141377,7 +141383,7 @@
           }
         }
       ],
-      "definitionHe": "מאבק עז; בבראשית ל׳ בדברי רחל על שמו של בן בלהה.",
+      "definitionHe": "מאבק עז; בבראשית ל׳, ח׳, בדברי רחל על תחרותה באחותה, כשקראה שם לבן בלהה. רש״י מפרש: עקשנות והפצרה.",
       "definitionEn": "properly, wrestled; but used (in the plural) transitively, a struggle",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -141401,11 +141407,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: properly, wrestled; but used (in the plural) trans; Radak, Rashi Gen.30.8"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: Bm S Radak@Gen.30.8 IbnEzra@Gen.30.8 Rashi@Gen.30.8",
+          "replaced": "הובא רק פירוש המאבק, בלי פירושו של רש״י"
         }
       },
       "definitionOriginalEnglish": {
@@ -153614,7 +153622,7 @@
           }
         }
       ],
-      "definitionHe": "לחוש גועל ומיאוס; באיוב י׳ על איוב שקץ בחייו.",
+      "definitionHe": "לחוש גועל ומיאוס; רק באיוב י׳, א׳, על איוב שקץ בחייו. ויש המפרשים: להיכרת.",
       "definitionEn": "to loathe",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -153638,11 +153646,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: to loathe; Rashi, Metzudat David, Metzudat Zion, Ralbag, Malbim Job.10.1"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: S Rashi@Job.10.1 Steinsaltz@Job.10.1 MetzudatZion@Job.10.1 MetzudatDavid@Job.10.1 Ralbag@Job.10.1",
+          "replaced": "הובא רק פירוש המיאוס, בלי פירוש הכריתה (התרגום, רלב״ג, מצודות)"
         }
       },
       "definitionOriginalEnglish": {
@@ -170123,7 +170133,7 @@
           }
         }
       ],
-      "definitionHe": "מטען הנסחב על בהמות; בישעיהו מ״ו על פסלי האלים העמוסים.",
+      "definitionHe": "מטען שמובילים; בישעיהו מ״ו, א׳, פסלי האלילים המועמסים על בהמות עייפות. ויש המפרשים: הבהמות המובילות אותם.",
       "definitionEn": "something borne, i.e. a load",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -170147,11 +170157,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: something borne, i.e. a load; Metzudat David, Radak, Ibn Ezra Isa.46.1"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Radak@Isa.46.1 IbnEzra@Isa.46.1 MetzudatDavid@Isa.46.1 Steinsaltz@Isa.46.1",
+          "replaced": "הובא רק פירוש המטען, אף שאבן עזרא, מצודת דוד ושטיינזלץ מפרשים את הבהמות עצמן"
         }
       },
       "definitionOriginalEnglish": {
@@ -207681,7 +207693,7 @@
           }
         }
       ],
-      "definitionHe": "להישבר ולהיעקר; באיוב ד׳ על שיני הכפירים.",
+      "definitionHe": "להישבר ולהיעקר; רק באיוב ד׳, י׳, על שיני הכפירים. ויש המפרשים: לתעות, על הכפירים עצמם.",
       "definitionEn": "to tear out",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -207705,11 +207717,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: to tear out; Rashi, Metzudat David, Metzudat Zion, Malbim, Steinsaltz Job.4.10"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BNi S Malbim@Job.4.10 IbnEzra@Job.4.10 MetzudatZion@Job.4.10 MetzudatDavid@Job.4.10",
+          "replaced": "הובא רק פירוש השבירה, בלי פירושם של אבן עזרא ומצודות: לשון תעייה"
         }
       },
       "definitionOriginalEnglish": {

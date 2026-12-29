@@ -3217,12 +3217,12 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "ארגון וחלוקה תקינה; נזכר רק ברבים באיוב י, כב בתיאור ארץ הצלמוות.",
+      "concise": "מבנה קבוע ותקין; באיוב י׳, כ״ב נאמר שאין כאלה בארץ המתים החשוכה. ויש המפרשים: מערכות הכוכבים.",
       "senses": [
         {
           "id": "H5468-iqy.1",
           "stem": null,
-          "certainty": "certain",
+          "certainty": "probable",
           "figurative": false,
           "text": "ארגון ומבנה תקין; העדרם מציין את התוהו שבעולם המתים",
           "verses": [
@@ -3231,7 +3231,9 @@
           "sources": [
             "Bm",
             "S",
-            "Rashi@Job.10.22"
+            "Rashi@Job.10.22",
+            "Ralbag@Job.10.22",
+            "Steinsaltz@Job.10.22"
           ]
         },
         {
@@ -3244,7 +3246,8 @@
             "Job.10.22"
           ],
           "sources": [
-            "IbnEzra@Job.10.22"
+            "IbnEzra@Job.10.22",
+            "MetzudatDavid@Job.10.22"
           ]
         }
       ],
@@ -3261,11 +3264,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "לא נאמר שהפסוק שולל את הסדר מארץ המתים, ולא נזכר פירוש מערכות הכוכבים"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -3282,7 +3291,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "צורה עגולה; בשיר השירים ז, ג בתיאור הטבור כאגן מעוגל.",
+      "concise": "צורה עגולה; בשיר השירים ז׳, ג׳, הטבור מדומה לקערה עגולה. ויש המפרשים: ירח.",
       "senses": [
         {
           "id": "H5469-ira.1",
@@ -3310,7 +3319,8 @@
           ],
           "sources": [
             "MetzudatZion@Song.7.3",
-            "IbnEzra@Song.7.3"
+            "IbnEzra@Song.7.3",
+            "Steinsaltz@Song.7.3"
           ]
         }
       ],
@@ -3329,11 +3339,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נזכר פירוש הירח (אבן עזרא, מצודת ציון, שטיינזלץ)"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -4055,7 +4071,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "אשפה ופסולת; בישעיהו ה, כה בדימוי לנבלות המוטלות בחוצות.",
+      "concise": "אשפה ופסולת; בישעיהו ה׳, כ״ה, בדימוי לגוויות המוטלות בחוצות. ויש המפרשים: דבר כרות.",
       "senses": [
         {
           "id": "H5478-iro.1",
@@ -4070,7 +4086,8 @@
             "B",
             "S",
             "Rashi@Isa.5.25",
-            "MetzudatZion@Isa.5.25"
+            "MetzudatZion@Isa.5.25",
+            "Steinsaltz@Isa.5.25"
           ]
         },
         {
@@ -4083,13 +4100,16 @@
             "Isa.5.25"
           ],
           "sources": [
-            "Radak@Isa.5.25"
+            "Radak@Isa.5.25",
+            "Malbim@Isa.5.25"
           ]
         }
       ],
       "retiredSenses": [],
       "phrases": [],
-      "notes": [],
+      "notes": [
+        "גם אבן עזרא רואה בכ״ף חלק מן השורש, אך מפרש: מושלכת."
+      ],
       "related": [
         {
           "strongNumber": "5501",
@@ -4106,11 +4126,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נזכר הפירוש ״כרותה״, שלפיו הכ״ף היא חלק מן המילה (רד״ק, מלבי״ם)"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -6074,7 +6100,7 @@
       "gender": "masculine",
       "root": null,
       "stems": {},
-      "concise": "תבואה הצומחת מעצמה בשנה השנייה, בלא זריעה.",
+      "concise": "תבואה הצומחת מעצמה בשנה השנייה, בלא זריעה; ויש המפרשים: צמיחה חדשה של עצים שנגדעו.",
       "senses": [
         {
           "id": "H7823-ism.1",
@@ -6100,17 +6126,19 @@
           "figurative": false,
           "text": "צמיחה חדשה מעצים שנגדעו",
           "verses": [
-            "2Kgs.19.29"
+            "2Kgs.19.29",
+            "Isa.37.30"
           ],
           "sources": [
-            "Rashi@2Kgs.19.29"
+            "Rashi@2Kgs.19.29",
+            "Rashi@Isa.37.30"
           ]
         }
       ],
       "retiredSenses": [],
       "phrases": [],
       "notes": [
-        "בישעיהו ל״ז, ל׳, המילה כתובה ״שחיס״, בחילוף סדר האותיות."
+        "בישעיהו ל״ז, ל׳, המילה כתובה ״שחיס״, בחילוף סדר האותיות. מצודת ציון מביא את שני הפירושים: ״ספיחי ספיחים, או ספיחי האילנות״."
       ],
       "related": [
         {
@@ -6128,11 +6156,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא צוין פירוש רש״י, צמיחת עצים גדועים"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -8898,12 +8932,12 @@
       "stems": {
         "niphal": 1
       },
-      "concise": "להיחשף לפגיעה ולהינזק; בקהלת י, ט על מבקע עצים.",
+      "concise": "להיחשף לפגיעה ולהינזק; רק בקהלת י׳, ט׳, על מי שמבקע עצים. ויש המפרשים: להתחמם במלאכה.",
       "senses": [
         {
           "id": "H5533-ity.1",
           "stem": "niphal",
-          "certainty": "certain",
+          "certainty": "probable",
           "figurative": false,
           "text": "להיחשף לפגיעה, להיפגע במלאכה",
           "verses": [
@@ -8913,6 +8947,7 @@
             "BNi",
             "S",
             "MetzudatZion@Eccl.10.9",
+            "IbnEzra@Eccl.10.9",
             "Steinsaltz@Eccl.10.9"
           ]
         },
@@ -8926,13 +8961,16 @@
             "Eccl.10.9"
           ],
           "sources": [
-            "Rashi@Eccl.10.9"
+            "Rashi@Eccl.10.9",
+            "Steinsaltz@Eccl.10.9"
           ]
         }
       ],
       "retiredSenses": [],
       "phrases": [],
-      "notes": [],
+      "notes": [
+        "אבן עזרא מעיד ש״רובי המפרשים״ פירשו לשון חימום, כמו ״סוכנת״, ומעדיף לשון סכנה. רלב״ג: ייכנסו בידיו שבבים, כקוצים."
+      ],
       "related": [],
       "homographs": [
         "5532|itz",
@@ -8946,11 +8984,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נזכר פירוש ההתחממות (רש״י, ולפי אבן עזרא רוב המפרשים שלפניו)"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -9487,12 +9531,12 @@
       "stems": {
         "pual": 2
       },
-      "concise": "להישקל ולהיערך כנגד דבר יקר; באיוב כ״ח על החכמה, שגם זהב אופיר אינו שווה לה.",
+      "concise": "להישקל ולהיערך כנגד דבר יקר; באיוב כ״ח על החכמה, שגם זהב אופיר אינו שווה לה. ויש המפרשים: להיות משובח.",
       "senses": [
         {
           "id": "H5541-iuj.1",
           "stem": "pual",
-          "certainty": "certain",
+          "certainty": "probable",
           "figurative": true,
           "text": "להישקל כנגד זהב, להיות מוחלף בו: על החכמה, שאין לה מחיר",
           "verses": [
@@ -9501,7 +9545,9 @@
           ],
           "sources": [
             "BPu",
-            "S"
+            "S",
+            "IbnEzra@Job.28.16",
+            "Ralbag@Job.28.16"
           ]
         },
         {
@@ -9511,10 +9557,13 @@
           "figurative": false,
           "text": "להיות משובח ומהולל בהשוואה לדבר אחר",
           "verses": [
-            "Job.28.16"
+            "Job.28.16",
+            "Job.28.19"
           ],
           "sources": [
             "Rashi@Job.28.16",
+            "MetzudatDavid@Job.28.16",
+            "MetzudatDavid@Job.28.19",
             "Steinsaltz@Job.28.16"
           ]
         }
@@ -9544,7 +9593,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
+        "secondReview": "fixed",
         "findings": [
           {
             "type": "unclear",
@@ -15514,7 +15563,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "רשימה כתובה, פנקס; בתהלים נו, ט על רישום דמעות המשורר לפני ה'.",
+      "concise": "רשימה כתובה, פנקס; בתהלים נ״ו, ט׳, על דמעות המשורר הנרשמות לפני ה׳. ויש המפרשים: מניין, חשבון.",
       "senses": [
         {
           "id": "H5612-ixr.1",
@@ -15528,7 +15577,8 @@
           "sources": [
             "B",
             "S",
-            "Radak@Ps.56.9"
+            "Radak@Ps.56.9",
+            "Steinsaltz@Ps.56.9"
           ]
         },
         {
@@ -15567,11 +15617,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נזכר פירוש המניין (רש״י, מלבי״ם)"
+          }
+        ],
         "editoriallyApproved": false
       }
     },

@@ -16928,7 +16928,7 @@
           }
         }
       ],
-      "definitionHe": "מעשה, פעולה; מילה מאוחרת המופיעה בקהלת ט׳.",
+      "definitionHe": "מעשה, פעולה; רק בקהלת ט׳, א׳, על מעשי הצדיקים והחכמים. ויש המפרשים: תלמידיהם ההולכים בדרכם.",
       "definitionEn": "a deed",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -16952,11 +16952,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: a deed; Rashi Eccl.9.1, Metzudat Zion Eccl.9.1, Ibn Ezra Eccl.9.1; gloss checked against these"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S MetzudatZion@Eccl.9.1 IbnEzra@Eccl.9.1 Ralbag@Eccl.9.1 Rashi@Eccl.9.1 Steinsaltz@Eccl.9.1",
+          "replaced": "לא נזכר פירוש התלמידים והמשמשים (התרגום, רש״י, ושטיינזלץ כאפשרות)"
         }
       },
       "definitionOriginalEnglish": {
@@ -76601,7 +76603,7 @@
           }
         }
       ],
-      "definitionHe": "חורבן והפיכה; ביחזקאל כ״א במילה משולשת על הפיכת המלוכה.",
+      "definitionHe": "חורבן והפיכה; ביחזקאל כ״א, ל״ב שלוש פעמים ברצף, על סוף מלכות יהודה. ויש המפרשים: עיקום, דבר שיצא מסדרו.",
       "definitionEn": "overthrow",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -76625,11 +76627,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): distortion, ruin; Strong: overthrow; Malbim Ezek.21.32, Rashi Ezek.21.32, Metzudat David Ezek.21.32; gloss checked against these"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Rashi@Ezek.21.32 MetzudatZion@Ezek.21.32 Radak@Ezek.21.32",
+          "replaced": "לא צוין פירושם של רד״ק ומצודות, עיקום"
         }
       },
       "definitionOriginalEnglish": {
@@ -77207,7 +77211,7 @@
           }
         }
       ],
-      "definitionHe": "אדם רשע ובלתי ישר; באיוב ט״ז על מי שאלוהים הסגירו בידיו.",
+      "definitionHe": "אדם רשע ובלתי ישר; רק באיוב ט״ז, י״א, על מי שה׳ מסר את איוב לידיו. רש״י מפרש: נער לץ.",
       "definitionEn": "perverse (morally)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -77231,11 +77235,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): perverse one, unjust one; Strong: perverse (morally); Rashi Job.16.11, Metzudat Zion Job.16.11, Ralbag Job.16.11; gloss checked against these"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S MetzudatZion@Job.16.11 Steinsaltz@Job.16.11 Rashi@Job.16.11",
+          "replaced": "לא נזכר פירושו של רש״י, ו״הסגירו״ לא אמר מי נמסר לידי מי"
         }
       },
       "definitionOriginalEnglish": {
@@ -94508,7 +94514,7 @@
           }
         }
       ],
-      "definitionHe": "חוסר ראייה, אובדן כושר הראייה; בדברים כ״ח בין הקללות.",
+      "definitionHe": "אובדן הראייה: מכה לסוסי האויב (זכריה י״ב, ד׳), ואחת הקללות (דברים כ״ח, כ״ח); בדברים יש המפרשים: בלבול הדעת וחוסר אונים.",
       "definitionEn": "blindness",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -94532,11 +94538,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: blindness; Ibn Ezra Deut.28.28, Steinsaltz Deut.28.28, Rashi Zech.12.4; gloss checked against these"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Radak@Zech.12.4 IbnEzra@Deut.28.28 Steinsaltz@Deut.28.28",
+          "replaced": "לא צוין שבדברים כ״ח יש המפרשים את המילה בהשאלה, וזכריה י״ב לא נזכר"
         }
       },
       "definitionOriginalEnglish": {
@@ -148399,7 +148407,7 @@
           }
         }
       ],
-      "definitionHe": "בפיעל: לצלצל בתכשיטי הרגליים בהליכה; בישעיהו ג׳ על בנות ציון.",
+      "definitionHe": "לצלצל בתכשיטי הרגליים בהליכה; רק בפיעל, בישעיהו ג׳, ט״ז, על בנות ציון. ויש המפרשים: לדרוס ברגל כדי לרמוז ולפתות.",
       "definitionEn": "to put on anklets",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -148423,11 +148431,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: to put on anklets; Rashi, Metzudat David, Metzudat Zion, Radak, Steinsaltz, Ibn Ezra Isa.3.16"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BPi S Radak@Isa.3.16 Rashi@Isa.3.16 MetzudatZion@Isa.3.16 MetzudatDavid@Isa.3.16",
+          "replaced": "לא נזכר פירושם של רש״י ומצודות: דריסה ורמיזה ברגל"
         }
       },
       "definitionOriginalEnglish": {
@@ -317656,7 +317666,7 @@
           }
         }
       ],
-      "definitionHe": "לנהוג באדם בעריצות כאדון בעבד; אסור לנהוג כך בשבויה (דברים כ״א, י״ד), והחוטף אדם, נוהג בו כך ומוכרו חייב מיתה (דברים כ״ד, ז׳).",
+      "definitionHe": "לנהוג באדם בעריצות, כאדון בעבד: אסור בשבויה (דברים כ״א, י״ד), וכך עושה החוטף אדם ומוכרו (דברים כ״ד, ז׳); ויש המפרשים: לסחור בו.",
       "definitionEn": "properly, apparently to heap; figuratively, to chastise (as if piling blows); to gather grain",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -317685,7 +317695,7 @@
           "at": "2026-12-28",
           "requestedBy": "project owner",
           "round": 2,
-          "sources": "BDB 1906 full text, Strong, occurrences: BHith Rashi@Deut.21.14 Onkelos@Deut.21.14",
+          "sources": "BDB 1906 full text, Strong, occurrences: BHith Rashi@Deut.21.14 Rashi@Deut.24.7 Onkelos@Deut.21.14 Onkelos@Deut.24.7",
           "replaced": "״להשתעבד במישהו״ אינו עברית תקינה ומשמעו הפוך; ולא נזכר המקרה השני, גנב הנפש"
         }
       },
@@ -320628,7 +320638,7 @@
           }
         }
       ],
-      "definitionHe": "יחסי אישות, חובת הבעל לאשתו; בשמות כ״א לצד שארה וכסותה.",
+      "definitionHe": "יחסי אישות, חובת הבעל לאשתו; בשמות כ״א, י׳, לצד שארה וכסותה. ויש המפרשים: מקום מגורים.",
       "definitionEn": "(sexual) cohabitation",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -320652,11 +320662,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: (sexual) cohabitation; Ibn Ezra, Malbim Exod.21.10"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Rashi@Exod.21.10 IbnEzra@Exod.21.10 Onkelos@Exod.21.10",
+          "replaced": "המילה מופיעה פעם אחת ומקורה מסופק; לא נזכר הפירוש החלופי, מדור"
         }
       },
       "definitionOriginalEnglish": {

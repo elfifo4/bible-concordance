@@ -7296,12 +7296,12 @@
       "stems": {
         "qal": 2
       },
-      "concise": "לבדוק ולבחון מקרוב; בנחמיה ב׳, על נחמיה הבוחן בלילה את חומות ירושלים.",
+      "concise": "לבדוק ולבחון מקרוב; בנחמיה ב׳ על נחמיה הבוחן בלילה את חומת ירושלים הפרוצה, ויש המפרשים: לנתץ בה.",
       "senses": [
         {
           "id": "H7663-mix.1",
           "stem": "qal",
-          "certainty": "certain",
+          "certainty": "probable",
           "figurative": false,
           "text": "לבחון מקרוב את מצב החומה ואת פרצותיה",
           "verses": [
@@ -7311,6 +7311,8 @@
           "sources": [
             "BQal",
             "S",
+            "IbnEzra@Neh.2.13",
+            "Ralbag@Neh.2.13",
             "Steinsaltz@Neh.2.13"
           ]
         },
@@ -7319,14 +7321,16 @@
           "stem": "qal",
           "certainty": "disputed",
           "figurative": false,
-          "text": "לנתץ בחומה, כדי לנסות את חוזקה",
+          "text": "לנתץ בחומה, כדי לנסות את חוזקה או כדי לעורר את העם לבנותה",
           "verses": [
             "Neh.2.13",
             "Neh.2.15"
           ],
           "sources": [
             "Malbim@Neh.2.13",
-            "MetzudatDavid@Neh.2.15"
+            "MetzudatDavid@Neh.2.13",
+            "MetzudatDavid@Neh.2.15",
+            "Rashi@Neh.2.15"
           ]
         }
       ],
@@ -7362,11 +7366,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא צוין פירושם של רש״י, מצודת דוד ומלבי״ם, לשון ניתוץ"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -20005,7 +20015,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "מחשבה והרהור; פעם אחת בעמוס ד׳, על ה׳ המגיד לאדם מה מחשבתו.",
+      "concise": "מחשבה והרהור; רק בעמוס ד׳, י״ג, על ה׳ המגיד לאדם מה בליבו. ויש המפרשים: דיבורו של האדם, או מעשיו.",
       "senses": [
         {
           "id": "H7808-mow.1",
@@ -20031,14 +20041,30 @@
             "Amos.4.13"
           ],
           "sources": [
-            "MetzudatZion@Amos.4.13"
+            "MetzudatZion@Amos.4.13",
+            "Malbim@Amos.4.13",
+            "Steinsaltz@Amos.4.13"
+          ]
+        },
+        {
+          "id": "H7808-mow.3",
+          "stem": null,
+          "certainty": "disputed",
+          "figurative": false,
+          "text": "ענייניו ומעשיו של האדם",
+          "verses": [
+            "Amos.4.13"
+          ],
+          "sources": [
+            "Radak@Amos.4.13",
+            "Rashi@Amos.4.13"
           ]
         }
       ],
       "retiredSenses": [],
       "phrases": [],
       "notes": [
-        "לפי רש״י הכוונה למעשי האדם, הנפרטים לפניו בשעת מותו. אפשר להבין את הפסוק גם על מחשבת ה׳ שהוא מגלה לאדם."
+        "לפי רש״י המעשים נפרטים לפני האדם בשעת מותו. אבן עזרא: ה׳ מגיד לאדם מה רצונו שלו לעשות; ומביא בשם יפת: מה שהאדם משיח בליבו."
       ],
       "related": [
         {
@@ -20058,11 +20084,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נזכרו פירוש הדיבור (מצודת ציון, מלבי״ם, שטיינזלץ) ופירוש המעשים (רש״י, רד״ק)"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -20504,12 +20536,12 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "חושך וקדרות, צבע כהה; פעם אחת באיכה ד׳, על פני הנזירים שהחשיכו.",
+      "concise": "צבע כהה מאוד, חשכה וקדרות; רק באיכה ד׳, ח׳, על פני הנזירים שהחשיכו ברעב. ויש המפרשים: פחם או פיח.",
       "senses": [
         {
           "id": "H7815-mpc.1",
           "stem": null,
-          "certainty": "certain",
+          "certainty": "probable",
           "figurative": false,
           "text": "צבע כהה מאוד, חשכה וקדרות",
           "verses": [
@@ -20548,11 +20580,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נזכר פירוש הפחם (רש״י) או הפיח (Strong)"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -28847,7 +28885,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "הנלקח בתשלום; פעם אחת בישעיהו ז׳, בדימוי לתער מעבר לנהר שבו יגלח ה׳, הוא מלך אשור.",
+      "concise": "הנלקחת בתשלום; בישעיהו ז׳, כ׳, תואר לתער שבו יגלח ה׳, משל למלך אשור. ויש המפרשים: גדולה וחשובה.",
       "senses": [
         {
           "id": "H7917-mtl.1",
@@ -28862,7 +28900,8 @@
             "B1",
             "S",
             "Radak@Isa.7.20",
-            "MetzudatDavid@Isa.7.20"
+            "MetzudatDavid@Isa.7.20",
+            "IbnEzra@Isa.7.20"
           ]
         },
         {
@@ -28875,7 +28914,9 @@
             "Isa.7.20"
           ],
           "sources": [
-            "Rashi@Isa.7.20"
+            "Rashi@Isa.7.20",
+            "Steinsaltz@Isa.7.20",
+            "MetzudatZion@Isa.7.20"
           ]
         }
       ],
@@ -28898,11 +28939,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נזכר הפירוש ״גדולה״ (רש״י, שטיינזלץ, ומצודת ציון ורד״ק כאפשרות)"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -28921,7 +28968,7 @@
       "stems": {
         "poel": 1
       },
-      "concise": "לארוג ולקלוע יחד; פעם אחת באיוב י׳, על גופו של איוב שנארג מעצמות וגידים.",
+      "concise": "לארוג ולקלוע יחד; רק באיוב י׳, י״א, על גופו של איוב שנרקם מעצמות וגידים. ויש המפרשים: לכסות.",
       "senses": [
         {
           "id": "H5526-mtn.1",
@@ -28949,7 +28996,8 @@
           "sources": [
             "MetzudatZion@Job.10.11",
             "MetzudatDavid@Job.10.11",
-            "Ralbag@Job.10.11"
+            "Ralbag@Job.10.11",
+            "Steinsaltz@Job.10.11"
           ]
         }
       ],
@@ -28969,11 +29017,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
         "secondReview": "fixed",
-        "findings": [],
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נזכר פירוש הכיסוי, שבו מחזיקים רלב״ג, מצודות ושטיינזלץ"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -35349,12 +35403,12 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "קרום העובר היוצא אחרי הלידה; פעם אחת בקללות דברים כ״ח.",
+      "concise": "קרום העובר היוצא מן הרחם אחרי הלידה; רק בקללות, דברים כ״ח, נ״ז. ויש המפרשים: הוולד הקטן עצמו.",
       "senses": [
         {
           "id": "H7988-mwf.1",
           "stem": null,
-          "certainty": "certain",
+          "certainty": "probable",
           "figurative": false,
           "text": "קרום העובר היוצא מן הרחם אחרי הלידה",
           "verses": [
@@ -35376,7 +35430,9 @@
           ],
           "sources": [
             "S",
-            "Rashi@Deut.28.57"
+            "Rashi@Deut.28.57",
+            "Onkelos@Deut.28.57",
+            "Steinsaltz@Deut.28.57"
           ]
         }
       ],
@@ -35393,11 +35449,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נזכר פירוש הוולד (אונקלוס, רש״י, שטיינזלץ)"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -51845,7 +51907,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "טיפות גשם; פעם אחת בדברים ל״ב, בשירת האזינו.",
+      "concise": "טיפות גשם; רק בשירת האזינו, דברים ל״ב, ב׳, במשל לדברי משה היורדים על הדשא. ויש המפרשים: רוחות סערה.",
       "senses": [
         {
           "id": "H8164-ndp.1",
@@ -51858,7 +51920,9 @@
           ],
           "sources": [
             "B",
-            "S"
+            "S",
+            "IbnEzra@Deut.32.2",
+            "Steinsaltz@Deut.32.2"
           ]
         },
         {
@@ -51871,7 +51935,8 @@
             "Deut.32.2"
           ],
           "sources": [
-            "Rashi@Deut.32.2"
+            "Rashi@Deut.32.2",
+            "Onkelos@Deut.32.2"
           ]
         }
       ],
@@ -51890,11 +51955,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
         "secondReview": "fixed",
-        "findings": [],
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נזכר פירוש רוחות הסערה (אונקלוס, רש״י)"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -56781,7 +56852,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "ירידה והכנעה; פעם אחת בישעיהו ל״ב, על העיר שתונמך.",
+      "concise": "ירידה והכנעה; רק בישעיהו ל״ב, י״ט, על העיר שתונמך. ויש המפרשים: מקום נמוך שבו תיבנה העיר.",
       "senses": [
         {
           "id": "H8218-nge.1",
@@ -56809,7 +56880,8 @@
           ],
           "sources": [
             "MetzudatDavid@Isa.32.19",
-            "Radak@Isa.32.19"
+            "Radak@Isa.32.19",
+            "IbnEzra@Isa.32.19"
           ]
         }
       ],
@@ -56836,11 +56908,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
         "secondReview": "fixed",
-        "findings": [],
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נזכר הפירוש ״מקום נמוך״ (מצודת דוד, אבן עזרא, ורד״ק בשם אחרים), ההופך את הפסוק להבטחת ביטחון"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -57202,14 +57280,14 @@
       "gender": null,
       "root": null,
       "stems": {},
-      "concise": "כינוי לזבדי, הממונה על אוצרות היין של דוד, בדברי הימים א׳ כ״ז; ככל הנראה על שם מקום מוצאו, שזיהויו אינו ודאי.",
+      "concise": "כינויו של זבדי, הממונה על אוצרות היין של דוד; כנראה בן המקום שפם, שבגבול המזרחי של הארץ (דברי הימים א׳ כ״ז, כ״ז).",
       "senses": [
         {
           "id": "H8225-ngk.1",
           "stem": null,
           "certainty": "probable",
           "figurative": false,
-          "text": "כינוי לזבדי, הממונה על אוצרות היין של דוד, בדברי הימים א׳ כ״ז; ככל הנראה על שם מקום מוצאו, שזיהויו אינו ודאי.",
+          "text": "כינויו של זבדי, הממונה על אוצרות היין של דוד; כנראה בן המקום שפם, שבגבול המזרחי של הארץ (דברי הימים א׳ כ״ז, כ״ז).",
           "verses": [
             "1Chr.27.27"
           ],
@@ -57221,12 +57299,14 @@
       ],
       "retiredSenses": [],
       "phrases": [],
-      "notes": [],
+      "notes": [
+        "BDB מקשר לשפם בסימן שאלה."
+      ],
       "related": [
         {
           "strongNumber": "8221",
           "lexiconEntryId": "ngg",
-          "relation": "אולי המקום שממנו בא"
+          "relation": "כנראה המקום שממנו בא"
         }
       ],
       "homographs": [],
@@ -57238,11 +57318,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "vague",
+            "severity": "minor",
+            "what": "הפירוש אמר ״על שם מקום מוצאו״ ולא קרא למקום בשמו, אף ש-Strong ו-BDB מפנים אל שפם"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -58202,7 +58288,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "בהירות ויופי של הרקיע; פעם אחת באיוב כ״ו, על השמים שה׳ הבהיר ברוחו.",
+      "concise": "בהירות ויופי; רק באיוב כ״ו, י״ג, על השמים שהתבהרו ברוח ה׳. ויש המפרשים: אוהל נטוי.",
       "senses": [
         {
           "id": "H8235-nhc.1",
@@ -58215,7 +58301,9 @@
           ],
           "sources": [
             "B",
-            "S"
+            "S",
+            "Ralbag@Job.26.13",
+            "Steinsaltz@Job.26.13"
           ]
         },
         {
@@ -58248,11 +58336,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נזכר פירוש האוהל (רש״י, מצודת ציון)"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -60539,7 +60633,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "מסגרת פתחים מרובעת; פעם אחת במלכים א׳ ז׳ בתיאור ארמון שלמה.",
+      "concise": "מסגרת פתחים מרובעת; רק במלכים א׳ ז׳, ה׳, בתיאור ארמון שלמה. ויש המפרשים: חלון שמעל הפתח.",
       "senses": [
         {
           "id": "H8260-nhz.1",
@@ -60567,7 +60661,9 @@
           "sources": [
             "S",
             "MetzudatZion@1Kgs.7.5",
-            "MetzudatDavid@1Kgs.7.5"
+            "MetzudatDavid@1Kgs.7.5",
+            "Radak@1Kgs.7.5",
+            "Steinsaltz@1Kgs.7.5"
           ]
         }
       ],
@@ -60592,11 +60688,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נזכר פירוש החלון (מצודות, שטיינזלץ, ורד״ק כאפשרות)"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -62145,7 +62247,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "כלי סימון לעץ בידי החרש; פעם אחת בישעיהו מ״ד, בתיאור עשיית פסל.",
+      "concise": "כלי מחודד לסימון על עץ בידי החרש; רק בישעיהו מ״ד, י״ג, בתיאור עשיית פסל. ויש המפרשים: צבע לסימון.",
       "senses": [
         {
           "id": "H8279-niv.1",
@@ -62173,13 +62275,17 @@
           "sources": [
             "Radak@Isa.44.13",
             "IbnEzra@Isa.44.13",
-            "MetzudatZion@Isa.44.13"
+            "MetzudatZion@Isa.44.13",
+            "MetzudatDavid@Isa.44.13",
+            "Steinsaltz@Isa.44.13"
           ]
         }
       ],
       "retiredSenses": [],
       "phrases": [],
-      "notes": [],
+      "notes": [
+        "רש״י מפרש כלי נגרים אחר, ״מסור״, שבו מיישרים את העץ על פי הקו."
+      ],
       "related": [],
       "homographs": [
         "8277|niw",
@@ -62193,11 +62299,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נזכר פירוש הצבע, שבו מחזיקים רוב המפרשים"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -67507,7 +67619,7 @@
       "gender": "masculine",
       "root": null,
       "stems": {},
-      "concise": "צבע אדום עז; בירמיהו כ״ב על בית המלך המשוח בו, וביחזקאל כ״ג על ציורי כשדים.",
+      "concise": "צבע אדום עז; בירמיהו כ״ב על בית המלך המשוח בו, וביחזקאל כ״ג על ציורי כשדים. ויש המפרשים: שם כולל לצבעי הציירים.",
       "senses": [
         {
           "id": "H8350-nmb.1",
@@ -67557,11 +67669,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
         "secondReview": "fixed",
-        "findings": [],
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא צוין הפירוש של רש״י ורד״ק ביחזקאל, שם כולל לצבעי הציור"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -68856,7 +68974,7 @@
       "stems": {
         "niphal": 1
       },
-      "concise": "לפרוץ ולהיבקע בגוף, על טחורים שלקו בהם אנשי גת בשמואל א׳ ה׳; ויש מפרשים: להיות חבוי בתוך הגוף.",
+      "concise": "לפרוץ ולהיבקע בגוף, על טחורים שלקו בהם אנשי גת בשמואל א׳ ה׳; ויש המפרשים: להיות חבוי בתוך הגוף.",
       "senses": [
         {
           "id": "H8368-nmu.1",

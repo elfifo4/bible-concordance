@@ -13807,7 +13807,7 @@
           }
         }
       ],
-      "definitionHe": "מפואר והדור: על מיטה (יחזקאל כ״ג, מ״א), ועל בת המלך בלבוש כלולותיה, ״כל כבודה בת מלך פנימה״ (תהלים מ״ה, י״ד).",
+      "definitionHe": "מפואר והדור: על מיטה (יחזקאל כ״ג, מ״א) ועל בת המלך (תהלים מ״ה, י״ד); ויש המפרשים בתהלים: כל הנשים הנכבדות, או הרכוש היקר.",
       "definitionEn": "weightiness, i.e. magnificence, wealth",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -13836,7 +13836,7 @@
           "at": "2026-12-28",
           "requestedBy": "project owner",
           "round": 2,
-          "sources": "BDB 1906 full text, Strong, occurrences: B S Rashi@Ezek.23.41 Rashi@Ps.45.14",
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Rashi@Ezek.23.41 Rashi@Ps.45.14 MetzudatDavid@Ps.45.14 Steinsaltz@Ps.45.14",
           "replaced": "אחת משתי ההיקרויות, הפסוק המוכר בתהלים מ״ה, י״ד, לא נזכרה"
         }
       },
@@ -229085,7 +229085,7 @@
           }
         }
       ],
-      "definitionHe": "צרור ומטען של חפצים; רק בירמיהו י׳, י״ז.",
+      "definitionHe": "צרור ומטען של חפצים שנושאים לדרך; רק בירמיהו י׳, י״ז, לקראת הגלות. ויש המפרשים: סחורה.",
       "definitionEn": "a package",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -229109,11 +229109,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: a package; Rashi, Metzudat Zion, Radak, Steinsaltz Jer.10.17"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Rashi@Jer.10.17 MetzudatZion@Jer.10.17 MetzudatDavid@Jer.10.17 Steinsaltz@Jer.10.17",
+          "replaced": "הובא כוודאי רק פירוש הצרור, אף שהתרגום, רש״י, מצודות ושטיינזלץ מפרשים סחורה"
         }
       },
       "definitionOriginalEnglish": {
@@ -231835,7 +231837,7 @@
           }
         }
       ],
-      "definitionHe": "סוחר, רוכל (משלי ל״א, כ״ד וזכריה י״ד, כ״א).",
+      "definitionHe": "סוחר, רוכל; במשלי ל״א, כ״ד ובזכריה י״ד, כ״א. בזכריה יש המפרשים: בן עמי הארץ, כלומר הגבעונים ששירתו במקדש.",
       "definitionEn": "a Kenaanite or inhabitant of Kenaan; by implication, a pedlar (the Canaanites standing for their neighbors the Ishmaelites, who conducted mercantile caravans)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -231864,8 +231866,8 @@
           "at": "2026-12-28",
           "requestedBy": "project owner",
           "round": 2,
-          "sources": "BDB 1906 full text, Strong, occurrences: B S Rashi@Prov.31.24 IbnEzra@Zech.14.21 MetzudatZion@Zech.14.21 MetzudatDavid@Zech.14.21",
-          "replaced": "נקודה־פסיק בתוך הסוגריים קטעה את המשפט הראשון"
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Rashi@Prov.31.24 Rashi@Zech.14.21 Radak@Zech.14.21 IbnEzra@Zech.14.21 MetzudatZion@Zech.14.21 MetzudatDavid@Zech.14.21",
+          "replaced": "בזכריה לא צוין הפירוש האחר, הגבעונים"
         }
       },
       "definitionOriginalEnglish": {
@@ -272614,7 +272616,7 @@
           }
         }
       ],
-      "definitionHe": "להיות שבע ומפוטם במזון; רק בדברים ל״ב, ט״ו.",
+      "definitionHe": "להיות שבע ומפוטם במזון; רק בדברים ל״ב, ט״ו, על ישראל שבעט בה׳ מרוב שפע. ויש המפרשים: להתעטף בשכבת שומן.",
       "definitionEn": "to grow fat (i.e. be covered with flesh)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -272638,11 +272640,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: to grow fat (i.e. be covered with flesh); Ibn Ezra, Malbim Deut.32.15"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal Rashi@Deut.32.15 S Steinsaltz@Deut.32.15",
+          "replaced": "הובא רק פירוש השובע, בלי פירושם של רש״י ושטיינזלץ: כיסוי בשומן"
         }
       },
       "definitionOriginalEnglish": {
@@ -274405,7 +274409,7 @@
           }
         }
       ],
-      "definitionHe": "הצלחה, תועלת ומיומנות; בספר קהלת.",
+      "definitionHe": "מיומנות והצלחה במלאכה; בקהלת ה׳, י׳ תועלת ורווח. ויש המפרשים בקהלת ב׳, כ״א וד׳, ד׳: יושר, מעשה הגון.",
       "definitionEn": "success, advantage",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -274429,11 +274433,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: success, advantage; BDB (Sefaria): success, skill, profit / skill / success, profit; Metzudat Zion, Steinsaltz, Rashi, Metzudat David Eccl.2.21"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B1 S B2 Steinsaltz@Eccl.5.10 MetzudatZion@Eccl.2.21 MetzudatZion@Eccl.4.4 MetzudatDavid@Eccl.4.4",
+          "replaced": "לא נאמר איזו משמעות שייכת לאיזה פסוק, ולא צוין פירוש היושר של מצודות"
         }
       },
       "definitionOriginalEnglish": {

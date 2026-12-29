@@ -2679,7 +2679,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "מקום מרעה לצאן, אחו שבו רועים העדרים.",
+      "concise": "מקום המרעה או הדיר שהעדר מונהג אליו (מיכה ב׳, י״ב); בישעיהו ה׳, י״ז יש המפרשים: מנהג, שהכבשים ירעו כהרגלם.",
       "senses": [
         {
           "id": "H1699-cqn.1",
@@ -2712,7 +2712,8 @@
           "sources": [
             "Rashi@Isa.5.17",
             "Radak@Isa.5.17",
-            "MetzudatZion@Isa.5.17"
+            "MetzudatZion@Isa.5.17",
+            "Malbim@Isa.5.17"
           ]
         }
       ],
@@ -2736,11 +2737,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "בישעיהו ה׳ רש״י, רד״ק ומצודות מפרשים ״כמנהגם״, ובמיכה הכוונה גם לדיר; שניהם לא צוינו"
+          }
+        ],
         "editoriallyApproved": false
       }
     },

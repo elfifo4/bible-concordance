@@ -13351,7 +13351,7 @@
           }
         }
       ],
-      "definitionHe": "ארגון וחלוקה תקינה; נזכר רק ברבים באיוב י, כב בתיאור ארץ הצלמוות.",
+      "definitionHe": "מבנה קבוע ותקין; באיוב י׳, כ״ב נאמר שאין כאלה בארץ המתים החשוכה. ויש המפרשים: מערכות הכוכבים.",
       "definitionEn": "order",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -13375,11 +13375,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: order; Rashi, Ralbag, Malbim, Metzudat David Job.10.22 (land of shadow without orderliness)"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: Bm S Rashi@Job.10.22 Ralbag@Job.10.22 Steinsaltz@Job.10.22 IbnEzra@Job.10.22 MetzudatDavid@Job.10.22",
+          "replaced": "לא נאמר שהפסוק שולל את הסדר מארץ המתים, ולא נזכר פירוש מערכות הכוכבים"
         }
       },
       "definitionOriginalEnglish": {
@@ -13433,7 +13435,7 @@
           }
         }
       ],
-      "definitionHe": "צורה עגולה; בשיר השירים ז, ג בתיאור הטבור כאגן מעוגל.",
+      "definitionHe": "צורה עגולה; בשיר השירים ז׳, ג׳, הטבור מדומה לקערה עגולה. ויש המפרשים: ירח.",
       "definitionEn": "roundness",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -13457,11 +13459,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: roundness; Rashi, Steinsaltz, Ralbag Song.7.3 (navel like a rounded basin)"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: Bm S Rashi@Song.7.3 MetzudatZion@Song.7.3 IbnEzra@Song.7.3 Steinsaltz@Song.7.3",
+          "replaced": "לא נזכר פירוש הירח (אבן עזרא, מצודת ציון, שטיינזלץ)"
         }
       },
       "definitionOriginalEnglish": {
@@ -14931,7 +14935,7 @@
           }
         }
       ],
-      "definitionHe": "אשפה ופסולת; בישעיהו ה, כה בדימוי לנבלות המוטלות בחוצות.",
+      "definitionHe": "אשפה ופסולת; בישעיהו ה׳, כ״ה, בדימוי לגוויות המוטלות בחוצות. ויש המפרשים: דבר כרות.",
       "definitionEn": "something swept away, i.e. filth",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -14955,11 +14959,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: something swept away, filth; Rashi, Metzudat David, Radak, Steinsaltz Isa.5.25"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Rashi@Isa.5.25 MetzudatZion@Isa.5.25 Steinsaltz@Isa.5.25 Radak@Isa.5.25 Malbim@Isa.5.25",
+          "replaced": "לא נזכר הפירוש ״כרותה״, שלפיו הכ״ף היא חלק מן המילה (רד״ק, מלבי״ם)"
         }
       },
       "definitionOriginalEnglish": {
@@ -24669,7 +24675,7 @@
           }
         }
       ],
-      "definitionHe": "תבואה הצומחת מעצמה בשנה השנייה, בלא זריעה.",
+      "definitionHe": "תבואה הצומחת מעצמה בשנה השנייה, בלא זריעה; ויש המפרשים: צמיחה חדשה של עצים שנגדעו.",
       "definitionEn": "after-growth",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -24693,11 +24699,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB volunteer grain that shoots up of itself the second year; Rashi, Metzudat David, Ralbag, Radak, Steinsaltz 2Kgs.19.29"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Radak@2Kgs.19.29 MetzudatZion@2Kgs.19.29 Rashi@2Kgs.19.29 Rashi@Isa.37.30",
+          "replaced": "לא צוין פירוש רש״י, צמיחת עצים גדועים"
         }
       },
       "definitionOriginalEnglish": {
@@ -31457,7 +31465,7 @@
           }
         }
       ],
-      "definitionHe": "להיחשף לפגיעה ולהינזק; בקהלת י, ט על מבקע עצים.",
+      "definitionHe": "להיחשף לפגיעה ולהינזק; רק בקהלת י׳, ט׳, על מי שמבקע עצים. ויש המפרשים: להתחמם במלאכה.",
       "definitionEn": "properly, to cut, i.e. damage; also to grow (causatively, make) poor",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -31481,11 +31489,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: to cut, damage; Metzudat Zion, Steinsaltz Eccl.10.9 (endangered by what he splits); Rashi and Ralbag give other readings"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BNi S MetzudatZion@Eccl.10.9 IbnEzra@Eccl.10.9 Steinsaltz@Eccl.10.9 Rashi@Eccl.10.9",
+          "replaced": "לא נזכר פירוש ההתחממות (רש״י, ולפי אבן עזרא רוב המפרשים שלפניו)"
         }
       },
       "definitionOriginalEnglish": {
@@ -32451,7 +32461,7 @@
           }
         }
       ],
-      "definitionHe": "להישקל ולהיערך כנגד דבר יקר; באיוב כ״ח על החכמה, שגם זהב אופיר אינו שווה לה.",
+      "definitionHe": "להישקל ולהיערך כנגד דבר יקר; באיוב כ״ח על החכמה, שגם זהב אופיר אינו שווה לה. ויש המפרשים: להיות משובח.",
       "definitionEn": "to hang up, i.e. weigh, or (figuratively) contemn",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -32480,7 +32490,7 @@
           "at": "2026-12-28",
           "requestedBy": "project owner",
           "round": 2,
-          "sources": "BDB 1906 full text, Strong, occurrences: BPu S Rashi@Job.28.16 Steinsaltz@Job.28.16",
+          "sources": "BDB 1906 full text, Strong, occurrences: BPu S IbnEzra@Job.28.16 Ralbag@Job.28.16 Rashi@Job.28.16 MetzudatDavid@Job.28.16 MetzudatDavid@Job.28.19 Steinsaltz@Job.28.16",
           "replaced": "הפתיחה ״בפועל:״ (שם הבניין) נקראת כ״למעשה״ ומטעה את הקורא"
         }
       },
@@ -51752,7 +51762,7 @@
           }
         }
       ],
-      "definitionHe": "רשימה כתובה, פנקס; בתהלים נו, ט על רישום דמעות המשורר לפני ה'.",
+      "definitionHe": "רשימה כתובה, פנקס; בתהלים נ״ו, ט׳, על דמעות המשורר הנרשמות לפני ה׳. ויש המפרשים: מניין, חשבון.",
       "definitionEn": "properly, writing (the art or a document); by implication, a book",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -51776,11 +51786,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: writing, a document, a book; Rashi, Radak, Steinsaltz, Ibn Ezra Ps.56.9 (your record)"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Radak@Ps.56.9 Steinsaltz@Ps.56.9 Rashi@Ps.56.9 Malbim@Ps.56.9",
+          "replaced": "לא נזכר פירוש המניין (רש״י, מלבי״ם)"
         }
       },
       "definitionOriginalEnglish": {

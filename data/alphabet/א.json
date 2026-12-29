@@ -145506,7 +145506,7 @@
           }
         }
       ],
-      "definitionHe": "כינוי ייחוס של גיבורי דוד: אלעזר בן דודו, עילי ודודי; כנראה על שם משפחה משבט בנימין.",
+      "definitionHe": "כינוי ייחוס של גיבורי דוד: אלעזר בן דודו, עילי ודודי; כנראה על שם אחוח בן בלע, משבט בנימין.",
       "definitionEn": "an Achochite or descendant of Achoach",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -145535,7 +145535,7 @@
           "at": "2026-12-28",
           "requestedBy": "project owner",
           "round": 2,
-          "sources": "BDB 1906 full text, Strong, occurrences: B",
+          "sources": "BDB 1906 full text, Strong, occurrences: B Steinsaltz@2Sam.23.28",
           "replaced": "הייחוס לשבט בנימין הוצג כוודאי, אף שמקור הכינוי אינו ידוע; ונשמטו שאר נושאי הכינוי"
         }
       },
@@ -417625,7 +417625,7 @@
           }
         }
       ],
-      "definitionHe": "כינוי לנחום הנביא בפתיחת ספרו, כנראה על שם עירו.",
+      "definitionHe": "כינוי לנחום הנביא בפתיחת ספרו, כנראה על שם עירו, אלקוש, שמקומה אינו ידוע.",
       "definitionEn": "an Elkoshite or native of Elkosh",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -560762,7 +560762,7 @@
           }
         }
       ],
-      "definitionHe": "כינוס פרי הקיץ; בישעיהו ל״ב, על בציר שלא יבוא, וכן כינוס החגב.",
+      "definitionHe": "כינוס הפירות בסוף הקיץ; בישעיהו ל״ג, ד׳ כינוס של חגבים: כפי שהם מכלים את היבול, או כפי שבני אדם לוכדים אותם בשדה.",
       "definitionEn": "a collection (of fruits)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -560786,11 +560786,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: a collection (of fruits); BDB (Sefaria): gathering, collection, harvest; Malbim, Rashi, Metzudat Zion, Radak, Steinsaltz Isa.32.10"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Rashi@Isa.32.10 Steinsaltz@Isa.33.4 Radak@Isa.33.4 MetzudatDavid@Isa.33.4",
+          "replaced": "״כינוס החגב״ סתום, ובישעיהו ל״ב לא הבציר הוא שלא יבוא אלא כינוס היבול"
         }
       },
       "definitionOriginalEnglish": {
@@ -561174,7 +561176,7 @@
           }
         }
       ],
-      "definitionHe": "בארמית: במהירות ובלי דיחוי, לפי המפרשים; ויש מפרשים: בשלמות ובשקידה. בעזרא, בעניין בניין המקדש ובפקודות מלכי פרס.",
+      "definitionHe": "בארמית: במהירות ובלי דיחוי, לפי המפרשים; ויש המפרשים: בשלמות ובשקידה. בעזרא, בעניין בניין המקדש ובפקודות מלכי פרס.",
       "definitionEn": "diligently",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -583798,7 +583800,7 @@
           }
         }
       ],
-      "definitionHe": "כינוי לפערי, אחד מגיבורי דוד, כנראה על שם עירו בהר יהודה.",
+      "definitionHe": "כינוי לפערי, אחד מגיבורי דוד, כנראה על שם עירו, ארב שבהר יהודה.",
       "definitionEn": "an Arbite or native of Arab",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -583822,11 +583824,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: an Arbite or native of Arab; Radak, Steinsaltz 2Sam.23.35"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Steinsaltz@2Sam.23.35",
+          "replaced": "העיר שעל שמה הכינוי לא נקראה בשמה"
         }
       },
       "definitionOriginalEnglish": {
@@ -668760,7 +668764,7 @@
           }
         }
       ],
-      "definitionHe": "עוגה של צימוקים דחוסים, מאכל חגיגי שחילק דוד בהעלאת הארון; ויש מפרשים: כד יין.",
+      "definitionHe": "עוגה של צימוקים דחוסים, מאכל חגיגי שחילק דוד בהעלאת הארון; ויש המפרשים: כד יין.",
       "definitionEn": "something closely pressed together, i.e. a cake of raisins or other comfits",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -745468,7 +745472,7 @@
           }
         }
       ],
-      "definitionHe": "בהתפעל: להתחזק ולהתנהג בגבורה; פעם יחידה בישעיהו מ״ו.",
+      "definitionHe": "בהתפעל: להתחזק ולעמוד איתן; רק בישעיהו מ״ו, ח׳. ויש המפרשים: לנהוג כבני אדם ולא כבהמות.",
       "definitionEn": "to be a man, i.e. act in a manly way",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -745492,11 +745496,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: to be a man, i.e. act in a manly way; Malbim, Rashi, Steinsaltz Isa.46.8"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B Rashi@Isa.46.8 MetzudatDavid@Isa.46.8 Steinsaltz@Isa.46.8 S Radak@Isa.46.8 Malbim@Isa.46.8",
+          "replaced": "״להתנהג בגבורה״ עירב שני פירושים שונים, חוזק ולשון ״איש״, בלי לומר שיש מחלוקת"
         }
       },
       "definitionOriginalEnglish": {
@@ -931472,7 +931478,7 @@
           }
         }
       ],
-      "definitionHe": "שם מקום או דרך בנגב, שבה באו ישראל ונלחם בהם מלך ערד (במדבר כ״א, א׳); ויש מפרשים: הדרך שהלכו בה המרגלים.",
+      "definitionHe": "שם מקום או דרך בנגב, שבה באו ישראל ונלחם בהם מלך ערד (במדבר כ״א, א׳); ויש המפרשים: הדרך שהלכו בה המרגלים.",
       "definitionEn": "Atharim, a place near Palestine",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",

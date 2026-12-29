@@ -2122,7 +2122,7 @@
           }
         }
       ],
-      "definitionHe": "עת הייחום של חמור הבר; בירמיהו על ישראל הנמשכת אחרי אלילים כבהמה מיוחמת.",
+      "definitionHe": "עת הייחום של חמור הבר; בירמיהו ב׳, כ״ד, משל לישראל הנמשכים אחרי אלילים. ויש המפרשים: צער ויללה.",
       "definitionEn": "an opportunity or (subjectively) purpose",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -2146,11 +2146,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: an opportunity or (subjectively) purpose; BDB (Sefaria): occasion, time of heat or oestrous or copulation, sexual dri; Rashi, Metzudat David, Metzudat Zion, Radak, Malbim Jer.2.24"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B Steinsaltz@Jer.2.24 MetzudatZion@Jer.2.24 MetzudatDavid@Jer.2.24 Rashi@Jer.2.24",
+          "replaced": "לא נזכר פירוש הצער והיללה (מצודות, ורש״י כאפשרות)"
         }
       },
       "definitionOriginalEnglish": {
@@ -41831,7 +41833,7 @@
           }
         }
       ],
-      "definitionHe": "עושק ודיכוי; בתהלים, מעשי הרשעים לצד מרמה, אוון וחמס, שמהם גואל המלך את העניים. ויש מפרשים: מרמה ומחשבת רשע.",
+      "definitionHe": "עושק ודיכוי; בתהלים, מעשי הרשעים לצד מרמה, אוון וחמס, שמהם גואל המלך את העניים. ויש המפרשים: מרמה ומחשבת רשע.",
       "definitionEn": "oppression",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -42359,7 +42361,7 @@
           }
         }
       ],
-      "definitionHe": "שלמות ומיצוי; בתהלים על כל שלמות שראה המשורר את קצה.",
+      "definitionHe": "שלמות, דבר מושלם; בתהלים קי״ט, צ״ו: לכל שלמות ראה המשורר קץ, אך לא למצוות ה׳. ויש המפרשים: סיום וגבול.",
       "definitionEn": "completeness",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -42383,11 +42385,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: completeness; BDB (Sefaria): perfection, completion, completeness; Rashi, Radak, Steinsaltz, Ibn Ezra, Metzudat David Ps.119.96"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Radak@Ps.119.96 Rashi@Ps.119.96 MetzudatDavid@Ps.119.96",
+          "replaced": "לא נזכר פירוש הסיום (רש״י, מצודת דוד)"
         }
       },
       "definitionOriginalEnglish": {
@@ -65241,7 +65245,7 @@
           }
         }
       ],
-      "definitionHe": "אימה, הפחד שהטילה אדום על שכנותיה, או הזעזוע ממנה; פעם אחת בירמיהו מ״ט. ויש מפרשים: פסל האליל שבו בטחה.",
+      "definitionHe": "אימה, הפחד שהטילה אדום על שכנותיה, או הזעזוע ממנה; פעם אחת בירמיהו מ״ט. ויש המפרשים: פסל האליל שבו בטחה.",
       "definitionEn": "fearfulness",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -71389,7 +71393,7 @@
           }
         }
       ],
-      "definitionHe": "להעביר כתב משפה לשפה; בעזרא על מכתב שנכתב ופורש בארמית.",
+      "definitionHe": "להעביר כתב משפה לשפה; בעזרא ד׳, ז׳, על מכתב שנכתב ארמית. ויש המפרשים: לפרש ולנסח, כלומר גם לשונו הייתה ארמית.",
       "definitionEn": "to transfer, i.e. translate",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -71413,11 +71417,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: to transfer, i.e. translate; Rashi, Metzudat Zion, Steinsaltz Ezra.4.7"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Rashi@Ezra.4.7 MetzudatZion@Ezra.4.7 Malbim@Ezra.4.7 Steinsaltz@Ezra.4.7",
+          "replaced": "הובאה רק ההעברה משפה לשפה, אף שהמפרשים מפרשים ניסוח ופירוש בלשון ארמית"
         }
       },
       "definitionOriginalEnglish": {
@@ -72867,7 +72873,7 @@
           }
         }
       ],
-      "definitionHe": "חלק משני של השטח המופרש לקודש; ביחזקאל על אזור הארץ המיוחד לכוהנים.",
+      "definitionHe": "חלק שהופרש מתוך השטח המוקדש לה׳; רק ביחזקאל מ״ח, י״ב, על נחלת הכוהנים, שהיא קודש קודשים.",
       "definitionEn": "a sacrificial offering",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -72891,11 +72897,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: a sacrificial offering; BDB (Sefaria): portion, contribution, what belongs to a contribution or att; Rashi, Metzudat Zion, Radak, Steinsaltz Ezek.48.12"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B Rashi@Ezek.48.12 Radak@Ezek.48.12 MetzudatZion@Ezek.48.12",
+          "replaced": "״חלק משני״ נשמע כחלק פחות חשוב, ואילו בפסוק זהו ״קודש קודשים״"
         }
       },
       "definitionOriginalEnglish": {

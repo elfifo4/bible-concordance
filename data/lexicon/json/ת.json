@@ -875,7 +875,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "עת הייחום של חמור הבר; בירמיהו על ישראל הנמשכת אחרי אלילים כבהמה מיוחמת.",
+      "concise": "עת הייחום של חמור הבר; בירמיהו ב׳, כ״ד, משל לישראל הנמשכים אחרי אלילים. ויש המפרשים: צער ויללה.",
       "senses": [
         {
           "id": "H8385-nnk.1",
@@ -901,13 +901,17 @@
             "Jer.2.24"
           ],
           "sources": [
-            "MetzudatZion@Jer.2.24"
+            "MetzudatZion@Jer.2.24",
+            "MetzudatDavid@Jer.2.24",
+            "Rashi@Jer.2.24"
           ]
         }
       ],
       "retiredSenses": [],
       "phrases": [],
-      "notes": [],
+      "notes": [
+        "רש״י מביא כמה פירושים: טבעם של התנים השואפים רוח, לשון יללה, ולשון ״תאנת שילה״. רד״ק: לשון ״אנה לידו״, הדבר שגרם לה ללכת."
+      ],
       "related": [],
       "homographs": [
         "8384|nnj",
@@ -921,11 +925,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נזכר פירוש הצער והיללה (מצודות, ורש״י כאפשרות)"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -9452,7 +9462,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "עושק ודיכוי; בתהלים, מעשי הרשעים לצד מרמה, אוון וחמס, שמהם גואל המלך את העניים. ויש מפרשים: מרמה ומחשבת רשע.",
+      "concise": "עושק ודיכוי; בתהלים, מעשי הרשעים לצד מרמה, אוון וחמס, שמהם גואל המלך את העניים. ויש המפרשים: מרמה ומחשבת רשע.",
       "senses": [
         {
           "id": "H8496-nrt.1",
@@ -9926,7 +9936,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "שלמות ומיצוי; בתהלים על כל שלמות שראה המשורר את קצה.",
+      "concise": "שלמות, דבר מושלם; בתהלים קי״ט, צ״ו: לכל שלמות ראה המשורר קץ, אך לא למצוות ה׳. ויש המפרשים: סיום וגבול.",
       "senses": [
         {
           "id": "H8502-nsa.1",
@@ -9953,7 +9963,8 @@
             "Ps.119.96"
           ],
           "sources": [
-            "Rashi@Ps.119.96"
+            "Rashi@Ps.119.96",
+            "MetzudatDavid@Ps.119.96"
           ]
         }
       ],
@@ -9981,11 +9992,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נזכר פירוש הסיום (רש״י, מצודת דוד)"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -18573,7 +18590,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "אימה, הפחד שהטילה אדום על שכנותיה, או הזעזוע ממנה; פעם אחת בירמיהו מ״ט. ויש מפרשים: פסל האליל שבו בטחה.",
+      "concise": "אימה, הפחד שהטילה אדום על שכנותיה, או הזעזוע ממנה; פעם אחת בירמיהו מ״ט. ויש המפרשים: פסל האליל שבו בטחה.",
       "senses": [
         {
           "id": "H8606-nwi.1",
@@ -21220,7 +21237,7 @@
       "stems": {
         "pual": 1
       },
-      "concise": "להעביר כתב משפה לשפה; בעזרא על מכתב שנכתב ופורש בארמית.",
+      "concise": "להעביר כתב משפה לשפה; בעזרא ד׳, ז׳, על מכתב שנכתב ארמית. ויש המפרשים: לפרש ולנסח, כלומר גם לשונו הייתה ארמית.",
       "senses": [
         {
           "id": "H8638-nxl.1",
@@ -21266,11 +21283,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
         "secondReview": "fixed",
-        "findings": [],
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "הובאה רק ההעברה משפה לשפה, אף שהמפרשים מפרשים ניסוח ופירוש בלשון ארמית"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -21563,7 +21586,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "חלק משני של השטח המופרש לקודש; ביחזקאל על אזור הארץ המיוחד לכוהנים.",
+      "concise": "חלק שהופרש מתוך השטח המוקדש לה׳; רק ביחזקאל מ״ח, י״ב, על נחלת הכוהנים, שהיא קודש קודשים.",
       "senses": [
         {
           "id": "H8642-nxp.1",
@@ -21613,11 +21636,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "״חלק משני״ נשמע כחלק פחות חשוב, ואילו בפסוק זהו ״קודש קודשים״"
+          }
+        ],
         "editoriallyApproved": false
       }
     },

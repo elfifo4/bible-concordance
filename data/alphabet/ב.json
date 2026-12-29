@@ -18305,7 +18305,7 @@
           }
         }
       ],
-      "definitionHe": "לתקן פרצות במבנה; בדברי הימים ב׳ ל״ד על תיקון בית ה׳ בימי יאשיהו.",
+      "definitionHe": "לתקן פרצות וסדקים במבנה; רק בדברי הימים ב׳ ל״ד, י׳, על תיקון בית ה׳ בימי יאשיהו. ויש המפרשים: לבחון אם יש בו קלקול.",
       "definitionEn": "to mend a breach",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -18329,11 +18329,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: to mend a breach; Rashi, Metzudat Zion, Malbim, Steinsaltz 2Chr.34.10"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal S MetzudatZion@2Chr.34.10 Rashi@2Chr.34.10 Malbim@2Chr.34.10",
+          "replaced": "לא צוין פירושם של רש״י ומלבי״ם, לשון בחינה"
         }
       },
       "definitionOriginalEnglish": {

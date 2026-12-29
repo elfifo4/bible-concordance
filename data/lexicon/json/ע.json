@@ -898,12 +898,12 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "מעשה, פעולה; מילה מאוחרת המופיעה בקהלת ט׳.",
+      "concise": "מעשה, פעולה; רק בקהלת ט׳, א׳, על מעשי הצדיקים והחכמים. ויש המפרשים: תלמידיהם ההולכים בדרכם.",
       "senses": [
         {
           "id": "H5652-iyy.1",
           "stem": null,
-          "certainty": "certain",
+          "certainty": "probable",
           "figurative": false,
           "text": "מעשה האדם",
           "verses": [
@@ -913,7 +913,8 @@
             "B",
             "S",
             "MetzudatZion@Eccl.9.1",
-            "IbnEzra@Eccl.9.1"
+            "IbnEzra@Eccl.9.1",
+            "Ralbag@Eccl.9.1"
           ]
         },
         {
@@ -926,7 +927,8 @@
             "Eccl.9.1"
           ],
           "sources": [
-            "Rashi@Eccl.9.1"
+            "Rashi@Eccl.9.1",
+            "Steinsaltz@Eccl.9.1"
           ]
         }
       ],
@@ -949,11 +951,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נזכר פירוש התלמידים והמשמשים (התרגום, רש״י, ושטיינזלץ כאפשרות)"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -10059,7 +10067,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "חורבן והפיכה; ביחזקאל כ״א במילה משולשת על הפיכת המלוכה.",
+      "concise": "חורבן והפיכה; ביחזקאל כ״א, ל״ב שלוש פעמים ברצף, על סוף מלכות יהודה. ויש המפרשים: עיקום, דבר שיצא מסדרו.",
       "senses": [
         {
           "id": "H5754-jdo.1",
@@ -10109,11 +10117,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא צוין פירושם של רד״ק ומצודות, עיקום"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -10461,7 +10475,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "אדם רשע ובלתי ישר; באיוב ט״ז על מי שאלוהים הסגירו בידיו.",
+      "concise": "אדם רשע ובלתי ישר; רק באיוב ט״ז, י״א, על מי שה׳ מסר את איוב לידיו. רש״י מפרש: נער לץ.",
       "senses": [
         {
           "id": "H5760-jdv.1",
@@ -10475,7 +10489,8 @@
           "sources": [
             "B",
             "S",
-            "MetzudatZion@Job.16.11"
+            "MetzudatZion@Job.16.11",
+            "Steinsaltz@Job.16.11"
           ]
         },
         {
@@ -10494,7 +10509,9 @@
       ],
       "retiredSenses": [],
       "phrases": [],
-      "notes": [],
+      "notes": [
+        "מלבי״ם מצרף את שני הפירושים: נער העושה מעשה רשע. רלב״ג: שקרן."
+      ],
       "related": [
         {
           "strongNumber": "5767",
@@ -10513,11 +10530,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נזכר פירושו של רש״י, ו״הסגירו״ לא אמר מי נמסר לידי מי"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -12698,7 +12721,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "חוסר ראייה, אובדן כושר הראייה; בדברים כ״ח בין הקללות.",
+      "concise": "אובדן הראייה: מכה לסוסי האויב (זכריה י״ב, ד׳), ואחת הקללות (דברים כ״ח, כ״ח); בדברים יש המפרשים: בלבול הדעת וחוסר אונים.",
       "senses": [
         {
           "id": "H5788-jez.1",
@@ -12726,13 +12749,17 @@
             "Deut.28.28"
           ],
           "sources": [
-            "B"
+            "B",
+            "IbnEzra@Deut.28.28",
+            "Steinsaltz@Deut.28.28"
           ]
         }
       ],
       "retiredSenses": [],
       "phrases": [],
-      "notes": [],
+      "notes": [
+        "דברים כ״ח, כ״ח: אבן עזרא אומר שהשיגעון, העיוורון והתימהון ״שלשתן בלב״; כך גם BDB, בהשאלה."
+      ],
       "related": [
         {
           "strongNumber": "5787",
@@ -12749,11 +12776,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא צוין שבדברים כ״ח יש המפרשים את המילה בהשאלה, וזכריה י״ב לא נזכר"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -22684,7 +22717,7 @@
       "stems": {
         "piel": 1
       },
-      "concise": "בפיעל: לצלצל בתכשיטי הרגליים בהליכה; בישעיהו ג׳ על בנות ציון.",
+      "concise": "לצלצל בתכשיטי הרגליים בהליכה; רק בפיעל, בישעיהו ג׳, ט״ז, על בנות ציון. ויש המפרשים: לדרוס ברגל כדי לרמוז ולפתות.",
       "senses": [
         {
           "id": "H5913-jkj.1",
@@ -22719,7 +22752,9 @@
       ],
       "retiredSenses": [],
       "phrases": [],
-      "notes": [],
+      "notes": [
+        "אבן עזרא: לענוד תכשיטים לרגליים, ומביא בשם אחרים שהם משמיעים קול."
+      ],
       "related": [
         {
           "strongNumber": "5914",
@@ -22738,11 +22773,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נזכר פירושם של רש״י ומצודות: דריסה ורמיזה ברגל"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -32013,7 +32054,7 @@
       "stems": {
         "hithpael": 2
       },
-      "concise": "לנהוג באדם בעריצות כאדון בעבד; אסור לנהוג כך בשבויה (דברים כ״א, י״ד), והחוטף אדם, נוהג בו כך ומוכרו חייב מיתה (דברים כ״ד, ז׳).",
+      "concise": "לנהוג באדם בעריצות, כאדון בעבד: אסור בשבויה (דברים כ״א, י״ד), וכך עושה החוטף אדם ומוכרו (דברים כ״ד, ז׳); ויש המפרשים: לסחור בו.",
       "senses": [
         {
           "id": "H6014-joh.1",
@@ -32027,7 +32068,8 @@
           ],
           "sources": [
             "BHith",
-            "Rashi@Deut.21.14"
+            "Rashi@Deut.21.14",
+            "Rashi@Deut.24.7"
           ]
         },
         {
@@ -32041,7 +32083,8 @@
             "Deut.24.7"
           ],
           "sources": [
-            "Onkelos@Deut.21.14"
+            "Onkelos@Deut.21.14",
+            "Onkelos@Deut.24.7"
           ]
         }
       ],
@@ -32068,7 +32111,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
+        "secondReview": "fixed",
         "findings": [
           {
             "type": "grammar",
@@ -33221,7 +33264,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "יחסי אישות, חובת הבעל לאשתו; בשמות כ״א לצד שארה וכסותה.",
+      "concise": "יחסי אישות, חובת הבעל לאשתו; בשמות כ״א, י׳, לצד שארה וכסותה. ויש המפרשים: מקום מגורים.",
       "senses": [
         {
           "id": "H5772-jpf.1",
@@ -33236,7 +33279,8 @@
             "B",
             "S",
             "Rashi@Exod.21.10",
-            "IbnEzra@Exod.21.10"
+            "IbnEzra@Exod.21.10",
+            "Onkelos@Exod.21.10"
           ]
         },
         {
@@ -33256,7 +33300,7 @@
       "retiredSenses": [],
       "phrases": [],
       "notes": [
-        "שמות כ״א, י׳: ראב״ע מפרש ״עת דודים״ ומביא בשם ״יש אומרים״ שהכוונה לדירה; כך פירש רשב״ם, לשון מעון: ״הרי מזון וכסות ומעון״. גם BDB מסופק במקור המילה."
+        "שמות כ״א, י׳: ראב״ע מפרש ״עת דודים״, ומביא בשם ״יש אומרים״ שהכוונה לדירה. BDB מביא כמה הצעות למקור המילה, ובהן לשון זמן ולשון מגורים."
       ],
       "related": [],
       "homographs": [
@@ -33275,7 +33319,7 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
         "secondReview": "fixed",

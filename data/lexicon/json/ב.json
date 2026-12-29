@@ -3435,7 +3435,7 @@
       "stems": {
         "qal": 1
       },
-      "concise": "לתקן פרצות במבנה; בדברי הימים ב׳ ל״ד על תיקון בית ה׳ בימי יאשיהו.",
+      "concise": "לתקן פרצות וסדקים במבנה; רק בדברי הימים ב׳ ל״ד, י׳, על תיקון בית ה׳ בימי יאשיהו. ויש המפרשים: לבחון אם יש בו קלקול.",
       "senses": [
         {
           "id": "H918-bkn.1",
@@ -3488,11 +3488,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא צוין פירושם של רש״י ומלבי״ם, לשון בחינה"
+          }
+        ],
         "editoriallyApproved": false
       }
     },

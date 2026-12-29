@@ -109946,7 +109946,7 @@
           }
         }
       ],
-      "definitionHe": "לגמוע ולשתות עד תום (עובדיה א׳, ט״ז).",
+      "definitionHe": "לגמוע ולשתות עד תום; רק בעובדיה א׳, ט״ז, על הגויים השותים מכוס העונש. ויש המפרשים: להתבלבל ולאבד את הדעת.",
       "definitionEn": "to gulp; figuratively, to be rash",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -109970,11 +109970,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: to gulp; figuratively, to be rash"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal S Radak@Obad.1.16 IbnEzra@Obad.1.16 Rashi@Obad.1.16 MetzudatDavid@Obad.1.16 MetzudatZion@Obad.1.16",
+          "replaced": "הובא רק פירוש השתייה, בלי פירושם של רש״י, התרגום ומצודות: טירוף הדעת"
         }
       },
       "definitionOriginalEnglish": {

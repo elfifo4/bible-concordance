@@ -42016,7 +42016,7 @@
           }
         }
       ],
-      "definitionHe": "מקום מרעה לצאן, אחו שבו רועים העדרים.",
+      "definitionHe": "מקום המרעה או הדיר שהעדר מונהג אליו (מיכה ב׳, י״ב); בישעיהו ה׳, י״ז יש המפרשים: מנהג, שהכבשים ירעו כהרגלם.",
       "definitionEn": "a pasture (from its arrangement of the flock)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -42040,11 +42040,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B Bm S Rashi@Mic.2.12 Radak@Mic.2.12 IbnEzra@Mic.2.12 Rashi@Isa.5.17 Radak@Isa.5.17 MetzudatZion@Isa.5.17 Malbim@Isa.5.17",
+          "replaced": "בישעיהו ה׳ רש״י, רד״ק ומצודות מפרשים ״כמנהגם״, ובמיכה הכוונה גם לדיר; שניהם לא צוינו"
         }
       },
       "definitionOriginalEnglish": {

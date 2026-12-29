@@ -6577,7 +6577,7 @@
       "stems": {
         "hithpael": 1
       },
-      "concise": "להצטרף לעם ישראל ולהתגייר; באסתר ח׳ על רבים מעמי הארץ שעשו זאת מפחד.",
+      "concise": "להצטרף לעם ישראל ולהתגייר; רק באסתר ח׳, י״ז, על רבים מעמי הארץ שעשו זאת מפחד. ויש המפרשים: רק להתחזות לבני העם.",
       "senses": [
         {
           "id": "H3054-evg.1",
@@ -6627,11 +6627,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
         "secondReview": "fixed",
-        "findings": [],
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא צוין הפירוש שרק התחזו, המובא ברלב״ג"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -20295,7 +20301,7 @@
       "stems": {
         "hithpael": 1
       },
-      "concise": "להתגדל ולהתרומם, להתפאר בכבוד שניטל מאחרים; בישעיהו ס״א על ישראל. המילונים מציעים גם משמעות של חילוף והחלפה.",
+      "concise": "להתגדל ולהתפאר; רק בישעיהו ס״א, ו׳, על ישראל שכבודם של העמים יעבור אליו. ויש המפרשים: להחליף אחרים ולבוא במקומם.",
       "senses": [
         {
           "id": "H3235-fcp.1",
@@ -20309,7 +20315,8 @@
           "sources": [
             "BHith",
             "Radak@Isa.61.6",
-            "MetzudatZion@Isa.61.6"
+            "MetzudatZion@Isa.61.6",
+            "IbnEzra@Isa.61.6"
           ]
         },
         {
@@ -20356,8 +20363,14 @@
         "verdict": "uncertain",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "״המילונים מציעים גם משמעות של חילוף״ אינו אומר לקורא מה פירוש הפסוק לפיה, וגם רש״י מפרש כך"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -29421,7 +29434,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "צייד ציפורים הטומן פיתיון ופח; בהושע ט׳ בדימוי למכשולים הטמונים לנביא.",
+      "concise": "צייד ציפורים הטומן פיתיון ופח; רק בהושע ט׳, ח׳, במשל על נביא ומכשולים שבדרך. ויש המפרשים: תיאור הפח עצמו, הטמון ללכידה.",
       "senses": [
         {
           "id": "H3352-fhh.1",
@@ -29448,6 +29461,7 @@
           ],
           "sources": [
             "Radak@Hos.9.8",
+            "MetzudatDavid@Hos.9.8",
             "MetzudatZion@Hos.9.8",
             "Steinsaltz@Hos.9.8"
           ]
@@ -29476,11 +29490,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
         "secondReview": "fixed",
-        "findings": [],
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "״מכשולים הטמונים לנביא״ הוא רק אחד הפירושים, ולא צוין שהמפרשים רואים כאן תיאור של הפח"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -40553,7 +40573,7 @@
       "stems": {
         "qal": 1
       },
-      "concise": "מה שמחפשים ותרים אחריו; באיוב ל״ט על הפרא התר בהרים אחר מרעה; צורתו ומשמעו אינם ודאיים.",
+      "concise": "חיפוש וסיור בשטח; באיוב ל״ט, ח׳: הפרא מסייר בהרים אחר מרעה, או: מה שהוא מוצא בהרים הוא מרעהו.",
       "senses": [
         {
           "id": "H3491-fmr.1",
@@ -40573,7 +40593,7 @@
         {
           "id": "H3491-fmr.2",
           "stem": null,
-          "certainty": "disputed",
+          "certainty": "probable",
           "figurative": false,
           "text": "כפועל: הפרא מחפש ובודק את ההרים כדי למצוא מרעה",
           "verses": [
@@ -40582,7 +40602,8 @@
           "sources": [
             "Rashi@Job.39.8",
             "MetzudatZion@Job.39.8",
-            "MetzudatDavid@Job.39.8"
+            "MetzudatDavid@Job.39.8",
+            "Steinsaltz@Job.39.8"
           ]
         }
       ],
@@ -40605,11 +40626,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "circular",
+            "severity": "minor",
+            "what": "הפירוש הסביר את המילה בנטיות של אותו פועל (״תרים״, ״התר״), ואמר שיש ספק בלי לומר מהו"
+          }
+        ],
         "editoriallyApproved": false
       }
     },

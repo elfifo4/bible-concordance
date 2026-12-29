@@ -18745,7 +18745,7 @@
           }
         }
       ],
-      "definitionHe": "חזון נבואי; בישעיהו כ״ח על כוהנים ונביאים ששגו בחזונם.",
+      "definitionHe": "חזון נבואי; בישעיהו כ״ח, ז׳, על כוהן ונביא שיכורים השוגים בו. ויש המפרשים: מה שנגלה לעיניים, או הנביא עצמו.",
       "definitionEn": "a seer (as often rendered); but also (abstractly) a vision",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -18769,11 +18769,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: a seer (as often rendered); but also (abstractly) a vision; Malbim, Rashi, Metzudat David, Radak, Steinsaltz Isa.28.7"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Malbim@Isa.28.7 Radak@Isa.28.7 MetzudatDavid@Isa.28.7 Steinsaltz@Isa.28.7 Rashi@Isa.28.7 IbnEzra@Isa.28.7",
+          "replaced": "לא נזכרו פירוש ראיית העיניים ופירוש הנביא, שבהם מחזיקים רוב המפרשים"
         }
       },
       "definitionOriginalEnglish": {
@@ -131565,7 +131567,7 @@
           }
         }
       ],
-      "definitionHe": "להתנודד ולהתנופף; בנחום ב׳ על הברושים (החניתות) המתנופפים.",
+      "definitionHe": "להתנודד ולרעוד; בנחום ב׳, ד׳, על הברושים, כנראה חניתות עץ. ויש המפרשים: להימשח בסם ממית, או להיות עטוף.",
       "definitionEn": "to reel, i.e. (figuratively) to brandish",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -131574,7 +131576,7 @@
         "strongNumber": "7477"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "source-based",
+      "definitionConfidence": "uncertain",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/7477.htm"
@@ -131589,11 +131591,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: to reel, i.e. (figuratively) to brandish; Rashi, Radak, Steinsaltz Nah.2.4"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BHo S IbnEzra@Nah.2.4 MetzudatZion@Nah.2.4 MetzudatDavid@Nah.2.4 Radak@Nah.2.4 Malbim@Nah.2.4 Steinsaltz@Nah.2.4 Rashi@Nah.2.4",
+          "replaced": "לא נזכרו פירוש הסם הממית (רד״ק, מצודות, מלבי״ם, שטיינזלץ) ופירוש העיטוף (רש״י)"
         }
       },
       "definitionOriginalEnglish": {
@@ -131647,7 +131651,7 @@
           }
         }
       ],
-      "definitionHe": "סחרחורת והתנודדות כשל שיכור; בזכריה י״ב ירושלים משולה לכוס המשכרת את העמים.",
+      "definitionHe": "סחרחורת והתנודדות כשל שיכור; בזכריה י״ב, ב׳, ירושלים משולה לכוס המשכרת את העמים. ויש המפרשים: סם ממית.",
       "definitionEn": "a reeling (from intoxication)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -131671,11 +131675,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: a reeling (from intoxication); BDB (Sefaria): reeling; Rashi, Metzudat David, Metzudat Zion, Ibn Ezra Zech.12.2"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Malbim@Zech.12.2 MetzudatZion@Zech.12.2 MetzudatDavid@Zech.12.2 Radak@Zech.12.2",
+          "replaced": "לא נזכר פירוש הסם הממית (רד״ק, מצודות)"
         }
       },
       "definitionOriginalEnglish": {
@@ -139591,7 +139597,7 @@
           }
         }
       ],
-      "definitionHe": "בהתפעל: להשפיל את עצמו ולהתחנן, כמי שנותן לדרוך עליו; כך לפני הרֵע (משלי ו׳, ג׳), וכך האויבים הנכנעים ומביאים כסף (תהלים ס״ח).",
+      "definitionHe": "בהתפעל: להשפיל את עצמו ולהתחנן לפני אדם (משלי ו׳, ג׳); בתהלים ס״ח, ל״א כנראה להיכנע ולהביא כסף, ויש המפרשים: לרמוס מטילי כסף.",
       "definitionEn": "to trample, i.e. prostrate",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -139600,7 +139606,7 @@
         "strongNumber": "7511"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "source-based",
+      "definitionConfidence": "uncertain",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/7511.htm"
@@ -139620,7 +139626,7 @@
           "at": "2026-12-28",
           "requestedBy": "project owner",
           "round": 2,
-          "sources": "BDB 1906 full text, Strong, occurrences: BHith S Radak@Ps.68.31 IbnEzra@Ps.68.31 MetzudatDavid@Ps.68.31 MetzudatZion@Ps.68.31",
+          "sources": "BDB 1906 full text, Strong, occurrences: BHith S Rashi@Prov.6.3 IbnEzra@Prov.6.3 Radak@Ps.68.31 IbnEzra@Ps.68.31 MetzudatDavid@Ps.68.31 MetzudatZion@Ps.68.31",
           "replaced": "הפירוש פתח בדריכה ובדילוח מים, משמעות של הקל שאינו מופיע בערך זה; שתי ההיקרויות כאן הן בהתפעל"
         }
       },
@@ -143471,7 +143477,7 @@
           }
         }
       ],
-      "definitionHe": "לשבץ ולקשט; בשיר השירים ג׳ תוכו של האפיריון מעוטר באהבה.",
+      "definitionHe": "לסדר ולצרף חלקים זה לצד זה; בשיר השירים ג׳, י׳, על תוך האפיריון, המקושט באהבה. ויש המפרשים: לבעור כגחלת.",
       "definitionEn": "to tessellate, i.e. embroider (as if with bright stones)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -143495,11 +143501,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: to tessellate, i.e. embroider (as if with bright stones)"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal S Rashi@Song.3.10 IbnEzra@Song.3.10 MetzudatZion@Song.3.10 Malbim@Song.3.10",
+          "replaced": "לא נזכר פירוש הבעירה, מלשון גחלת (אבן עזרא, מצודת ציון, מלבי״ם)"
         }
       },
       "definitionOriginalEnglish": {

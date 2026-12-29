@@ -1334,7 +1334,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "מפואר והדור: על מיטה (יחזקאל כ״ג, מ״א), ועל בת המלך בלבוש כלולותיה, ״כל כבודה בת מלך פנימה״ (תהלים מ״ה, י״ד).",
+      "concise": "מפואר והדור: על מיטה (יחזקאל כ״ג, מ״א) ועל בת המלך (תהלים מ״ה, י״ד); ויש המפרשים בתהלים: כל הנשים הנכבדות, או הרכוש היקר.",
       "senses": [
         {
           "id": "H3520-fod.1",
@@ -1357,12 +1357,26 @@
           "stem": null,
           "certainty": "disputed",
           "figurative": false,
-          "text": "בתהלים מ״ה, כשם עצם: כל הנכבדים והנכבדות",
+          "text": "בתהלים מ״ה, כשם כולל: כל הנכבדים והנכבדות",
           "verses": [
             "Ps.45.14"
           ],
           "sources": [
-            "Rashi@Ps.45.14"
+            "Rashi@Ps.45.14",
+            "MetzudatDavid@Ps.45.14"
+          ]
+        },
+        {
+          "id": "H3520-fod.3",
+          "stem": null,
+          "certainty": "disputed",
+          "figurative": false,
+          "text": "בתהלים מ״ה, כשם עצם: הרכוש הרב והיקר",
+          "verses": [
+            "Ps.45.14"
+          ],
+          "sources": [
+            "Steinsaltz@Ps.45.14"
           ]
         }
       ],
@@ -14086,7 +14100,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "צרור ומטען של חפצים; רק בירמיהו י׳, י״ז.",
+      "concise": "צרור ומטען של חפצים שנושאים לדרך; רק בירמיהו י׳, י״ז, לקראת הגלות. ויש המפרשים: סחורה.",
       "senses": [
         {
           "id": "H3666-fut.1",
@@ -14114,6 +14128,7 @@
           "sources": [
             "Rashi@Jer.10.17",
             "MetzudatZion@Jer.10.17",
+            "MetzudatDavid@Jer.10.17",
             "Steinsaltz@Jer.10.17"
           ]
         }
@@ -14133,11 +14148,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
         "secondReview": "fixed",
-        "findings": [],
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "הובא כוודאי רק פירוש הצרור, אף שהתרגום, רש״י, מצודות ושטיינזלץ מפרשים סחורה"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -14465,7 +14486,7 @@
       "gender": null,
       "root": null,
       "stems": {},
-      "concise": "סוחר, רוכל (משלי ל״א, כ״ד וזכריה י״ד, כ״א).",
+      "concise": "סוחר, רוכל; במשלי ל״א, כ״ד ובזכריה י״ד, כ״א. בזכריה יש המפרשים: בן עמי הארץ, כלומר הגבעונים ששירתו במקדש.",
       "senses": [
         {
           "id": "H3669-fuy.1",
@@ -14481,6 +14502,8 @@
             "B",
             "S",
             "Rashi@Prov.31.24",
+            "Rashi@Zech.14.21",
+            "Radak@Zech.14.21",
             "IbnEzra@Zech.14.21"
           ]
         },
@@ -14501,7 +14524,9 @@
       ],
       "retiredSenses": [],
       "phrases": [],
-      "notes": [],
+      "notes": [
+        "זכריה י״ד, כ״א: רד״ק מפרש סוחר, ומביא בשם אביו את הפירוש ״הגבעונים״; אבן עזרא דוחה אותו."
+      ],
       "related": [
         {
           "strongNumber": "3669",
@@ -14528,12 +14553,12 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
+        "secondReview": "fixed",
         "findings": [
           {
-            "type": "unclear",
+            "type": "missing-doubt",
             "severity": "minor",
-            "what": "נקודה־פסיק בתוך הסוגריים קטעה את המשפט הראשון"
+            "what": "בזכריה לא צוין הפירוש האחר, הגבעונים"
           }
         ],
         "editoriallyApproved": false
@@ -23547,7 +23572,7 @@
       "stems": {
         "qal": 1
       },
-      "concise": "להיות שבע ומפוטם במזון; רק בדברים ל״ב, ט״ו.",
+      "concise": "להיות שבע ומפוטם במזון; רק בדברים ל״ב, ט״ו, על ישראל שבעט בה׳ מרוב שפע. ויש המפרשים: להתעטף בשכבת שומן.",
       "senses": [
         {
           "id": "H3780-fzo.1",
@@ -23593,11 +23618,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
         "secondReview": "fixed",
-        "findings": [],
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "הובא רק פירוש השובע, בלי פירושם של רש״י ושטיינזלץ: כיסוי בשומן"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -24216,12 +24247,12 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "הצלחה, תועלת ומיומנות; בספר קהלת.",
+      "concise": "מיומנות והצלחה במלאכה; בקהלת ה׳, י׳ תועלת ורווח. ויש המפרשים בקהלת ב׳, כ״א וד׳, ד׳: יושר, מעשה הגון.",
       "senses": [
         {
           "id": "H3788-fzy.1",
           "stem": null,
-          "certainty": "certain",
+          "certainty": "probable",
           "figurative": false,
           "text": "מיומנות: עבודה הנעשית היטב ובהצלחה",
           "verses": [
@@ -24244,7 +24275,8 @@
           ],
           "sources": [
             "B2",
-            "S"
+            "S",
+            "Steinsaltz@Eccl.5.10"
           ]
         },
         {
@@ -24266,7 +24298,9 @@
       ],
       "retiredSenses": [],
       "phrases": [],
-      "notes": [],
+      "notes": [
+        "גם התרגום לקהלת ב׳, כ״א מפרש לשון צדק."
+      ],
       "related": [
         {
           "strongNumber": "3787",
@@ -24283,11 +24317,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא נאמר איזו משמעות שייכת לאיזה פסוק, ולא צוין פירוש היושר של מצודות"
+          }
+        ],
         "editoriallyApproved": false
       }
     },

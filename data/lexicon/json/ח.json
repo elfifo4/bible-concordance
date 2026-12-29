@@ -9879,7 +9879,7 @@
       "stems": {
         "qal": 1
       },
-      "concise": "להרגיש וליהנות; רק בקהלת ב׳.",
+      "concise": "להרגיש וליהנות; רק בקהלת ב׳, כ״ה, לצד האכילה. ויש המפרשים: למהר אל ההנאה, או לדאוג.",
       "senses": [
         {
           "id": "H2363-dro.1",
@@ -9906,14 +9906,28 @@
           ],
           "sources": [
             "S",
-            "IbnEzra@Eccl.2.25"
+            "IbnEzra@Eccl.2.25",
+            "Steinsaltz@Eccl.2.25"
+          ]
+        },
+        {
+          "id": "H2363-dro.3",
+          "stem": "qal",
+          "certainty": "disputed",
+          "figurative": false,
+          "text": "לדאוג",
+          "verses": [
+            "Eccl.2.25"
+          ],
+          "sources": [
+            "MetzudatZion@Eccl.2.25"
           ]
         }
       ],
       "retiredSenses": [],
       "phrases": [],
       "notes": [
-        "מצודת ציון גוזרת מלשון חשש, דאגה. BDB מפריד בין פועל זה לבין ״למהר״."
+        "מצודת ציון גוזרת מלשון חשש, וכך גם התרגום. שטיינזלץ מביא תחילה ״ימהר ליהנות״, ואחריו ״ישתמש בחושיו״. BDB מפריד בין פועל זה לבין ״למהר״."
       ],
       "related": [
         {
@@ -9933,11 +9947,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא צוינו הפירושים האחרים: חיפזון (אבן עזרא) וחשש (מצודת ציון)"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -11068,7 +11088,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "בארמית: מראה ונראוּת; בדניאל ד׳, על העץ הנראה עד קצה הארץ.",
+      "concise": "בארמית: מראה הנשקף למרחוק; בדניאל ד׳ על האילן הגדול הנראה עד קצה הארץ. ויש המפרשים: ענפיו ונופו.",
       "senses": [
         {
           "id": "H2379-oip.1",
@@ -11122,11 +11142,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
         "secondReview": "fixed",
-        "findings": [],
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא צוין פירושם של אבן עזרא ושטיינזלץ, ענפי האילן ונופו"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -15307,7 +15333,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "בעל מרץ ועוז, זריז; רק בשמות א׳, על נשות העברים שיולדות לפני בוא המיילדת.",
+      "concise": "נמרץ ומלא כוח; רק בשמות א׳, י״ט, על העבריות היולדות לפני בוא המיילדת. ויש המפרשים: בקי ביילוד, כמיילדת.",
       "senses": [
         {
           "id": "H2422-dtx.1",
@@ -15343,7 +15369,7 @@
       "retiredSenses": [],
       "phrases": [],
       "notes": [
-        "רש״י גוזר מן הארמית, שבה ״חיתא״ היא מיילדת, ומביא גם מדרש: הן משולות לחיות השדה, שאינן צריכות מיילדת. אונקלוס, המובא במלבי״ם, מתרגם ״חכימין״."
+        "רש״י גוזר מן הארמית, שבה ״חיתא״ היא מיילדת, ומביא גם מדרש: הן משולות לחיות השדה, שאינן צריכות מיילדת. אונקלוס מתרגם ״חכימין״."
       ],
       "related": [],
       "homographs": [
@@ -15359,11 +15385,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
         "secondReview": "fixed",
-        "findings": [],
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא צוין פירושם של רש״י ומלבי״ם, בקיאות ביילוד"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -20281,7 +20313,7 @@
       "stems": {
         "hiphil": 1
       },
-      "concise": "לתפוס במהירות את דברי הזולת; רק במלכים א׳ כ׳, על עבדי בן הדד.",
+      "concise": "לתפוס במהירות את דברי הזולת ולהיאחז בהם; רק במלכים א׳ כ׳, ל״ג, על עבדי בן הדד. ויש המפרשים: לקבע את הדבר, שלא יחזור בו.",
       "senses": [
         {
           "id": "H2480-dwl.1",
@@ -20295,7 +20327,9 @@
           "sources": [
             "B",
             "BHi",
-            "S"
+            "S",
+            "Radak@1Kgs.20.33",
+            "Steinsaltz@1Kgs.20.33"
           ]
         },
         {
@@ -20309,7 +20343,8 @@
           ],
           "sources": [
             "Rashi@1Kgs.20.33",
-            "MetzudatZion@1Kgs.20.33"
+            "MetzudatZion@1Kgs.20.33",
+            "Malbim@1Kgs.20.33"
           ]
         }
       ],
@@ -20328,11 +20363,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא צוין פירושם של רש״י ומצודות, קביעת הדבר בלי אפשרות חזרה"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -27966,7 +28007,7 @@
       "stems": {
         "pealal": 1
       },
-      "concise": "להאדים מרוב בכי, ויש מפרשים להתכווץ ולהתקמט; רק באיוב ט״ז, ט״ז, על פניו של איוב.",
+      "concise": "להאדים מרוב בכי, ויש המפרשים להתכווץ ולהתקמט; רק באיוב ט״ז, ט״ז, על פניו של איוב.",
       "senses": [
         {
           "id": "H2560-eaf.1",
@@ -28645,12 +28686,12 @@
       "stems": {
         "piel": 1
       },
-      "concise": "לגבות את החלק ה־5 מן התבואה; רק בבראשית מ״א, בעצת יוסף לפרעה.",
+      "concise": "לגבות את החלק ה־5 מן התבואה; רק בבראשית מ״א, ל״ד, בעצת יוסף לפרעה. ויש המפרשים: לזרז ולצייד את הארץ.",
       "senses": [
         {
           "id": "H2567-ean.1",
           "stem": "piel",
-          "certainty": "certain",
+          "certainty": "probable",
           "figurative": false,
           "text": "לגבות חלק אחד מכל 5 של התבואה",
           "verses": [
@@ -28673,7 +28714,9 @@
             "Gen.41.34"
           ],
           "sources": [
-            "Rashi@Gen.41.34"
+            "Onkelos@Gen.41.34",
+            "Rashi@Gen.41.34",
+            "Steinsaltz@Gen.41.34"
           ]
         }
       ],
@@ -28700,11 +28743,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא צוין פירושם של אונקלוס ורש״י, לשון זירוז"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -32486,7 +32535,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "טומאה מוסרית וכפירה; רק בירמיהו כ״ג, שיצאה מנביאי ירושלים.",
+      "concise": "טומאה מוסרית וכפירה; רק בירמיהו כ״ג, ט״ו, שיצאה מנביאי ירושלים אל כל הארץ. ויש המפרשים: צביעות ומשוא פנים.",
       "senses": [
         {
           "id": "H2613-ecl.1",
@@ -32539,11 +32588,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
         "secondReview": "fixed",
-        "findings": [],
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא צוין פירושם של רד״ק ומלבי״ם, צביעות ומשוא פנים"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -34797,7 +34852,7 @@
       "stems": {
         "piel": 1
       },
-      "concise": "לעשות בסתר; רק במלכים ב׳ י״ז, על מעשי ישראל שלא כראוי.",
+      "concise": "לעשות בסתר, להסתיר; רק במלכים ב׳ י״ז, ט׳, על מעשי ישראל שלא כראוי. ויש המפרשים: לבדות דברי שקר על ה׳.",
       "senses": [
         {
           "id": "H2644-edp.1",
@@ -34812,6 +34867,7 @@
             "BPi",
             "S",
             "MetzudatZion@2Kgs.17.9",
+            "Radak@2Kgs.17.9",
             "Ralbag@2Kgs.17.9"
           ]
         },
@@ -34849,11 +34905,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא צוין פירוש רש״י, לשון בדיה"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -36700,7 +36762,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "תחבולה ומזימה ערמומית; רק בתהלים ס״ד.",
+      "concise": "תחבולה ומזימה ערמומית; רק בתהלים ס״ד, ז׳. ויש המפרשים: חקירה ובדיקה יסודית, כדי למצוא עלילה.",
       "senses": [
         {
           "id": "H2665-eeo.1",
@@ -36756,11 +36818,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
         "secondReview": "fixed",
-        "findings": [],
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא צוין פירושם של אבן עזרא ומצודת דוד, לשון חקירה"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -38389,7 +38457,7 @@
         "haphel": 1,
         "aphel": 1
       },
-      "concise": "בארמית: להיות חמור ונוקשה; בדניאל, על גזרת המלך התקיפה.",
+      "concise": "בארמית: להיות חמור ותקיף; בדניאל ב׳ וג׳ על גזרת המלך נבוכדנצר. ויש המפרשים: להיות דחוף, לצאת בחיפזון.",
       "senses": [
         {
           "id": "H2685-ojp.1",
@@ -38442,11 +38510,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
         "secondReview": "fixed",
-        "findings": [],
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא צוין פירושם של אבן עזרא ומצודות, מהירות וחיפזון"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -54306,7 +54380,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "אימה ובהלה; רק באיוב ו׳, על רעיו שנבהלו.",
+      "concise": "אימה ובהלה; רק באיוב ו׳, כ״א, על מה שראו רעיו ונבהלו ממנו. ויש המפרשים: שבר ואסון.",
       "senses": [
         {
           "id": "H2866-enx.1",
@@ -54362,11 +54436,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
         "secondReview": "fixed",
-        "findings": [],
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא צוין פירושם של מצודות ומלבי״ם, שבר ואסון"
+          }
+        ],
         "editoriallyApproved": false
       }
     },

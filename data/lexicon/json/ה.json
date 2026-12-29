@@ -1047,7 +1047,7 @@
       "stems": {
         "qal": 3
       },
-      "concise": "לסלק ולהרחיק ממקומו; במשלי כ״ה: סיגים מן הכסף, ורשע מלפני המלך.",
+      "concise": "לסלק ולהרחיק ממקומו: סיגים מן הכסף ורשע מלפני המלך (משלי כ״ה); בישעיהו כ״ז, ח׳ כנראה להסיר ברוח עזה, ויש המפרשים: לדבר קשות.",
       "senses": [
         {
           "id": "H1898-cye.1",
@@ -1093,6 +1093,7 @@
           ],
           "sources": [
             "Rashi@Isa.27.8",
+            "Malbim@Isa.27.8",
             "Steinsaltz@Isa.27.8"
           ]
         }
@@ -11595,12 +11596,12 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "עקום ומעוות מאוד בדרכיו; נזכר רק במשלי כ״א, ח׳.",
+      "concise": "עקום ומעוות, היפוכו של הישר; רק במשלי כ״א, ח׳, על דרכו של אדם. ויש המפרשים: משתנה, פעם כך ופעם כך.",
       "senses": [
         {
           "id": "H2019-dcw.1",
           "stem": null,
-          "certainty": "certain",
+          "certainty": "probable",
           "figurative": false,
           "text": "עקום ומעוות, היפוכו של הישר",
           "verses": [
@@ -11623,7 +11624,8 @@
             "Prov.21.8"
           ],
           "sources": [
-            "MetzudatDavid@Prov.21.8"
+            "MetzudatDavid@Prov.21.8",
+            "Steinsaltz@Prov.21.8"
           ]
         }
       ],
@@ -11648,11 +11650,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "missing-doubt",
+            "severity": "minor",
+            "what": "לא צוין פירושם של מצודת דוד ושטיינזלץ, אדם שאינו יציב"
+          }
+        ],
         "editoriallyApproved": false
       }
     },

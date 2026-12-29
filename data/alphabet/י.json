@@ -54355,7 +54355,7 @@
           }
         }
       ],
-      "definitionHe": "להצטרף לעם ישראל ולהתגייר; באסתר ח׳ על רבים מעמי הארץ שעשו זאת מפחד.",
+      "definitionHe": "להצטרף לעם ישראל ולהתגייר; רק באסתר ח׳, י״ז, על רבים מעמי הארץ שעשו זאת מפחד. ויש המפרשים: רק להתחזות לבני העם.",
       "definitionEn": "to Judaize, i.e. become Jewish",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -54379,11 +54379,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: to Judaize, i.e. become Jewish; Rashi Esth.8.17; Ralbag Esth.8.17; Ibn Ezra Esth.8.17; Steinsaltz Esth.8.17"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BHith S Rashi@Esth.8.17 Ralbag@Esth.8.17 Steinsaltz@Esth.8.17",
+          "replaced": "לא צוין הפירוש שרק התחזו, המובא ברלב״ג"
         }
       },
       "definitionOriginalEnglish": {
@@ -273132,7 +273134,7 @@
           }
         }
       ],
-      "definitionHe": "להתגדל ולהתרומם, להתפאר בכבוד שניטל מאחרים; בישעיהו ס״א על ישראל. המילונים מציעים גם משמעות של חילוף והחלפה.",
+      "definitionHe": "להתגדל ולהתפאר; רק בישעיהו ס״א, ו׳, על ישראל שכבודם של העמים יעבור אליו. ויש המפרשים: להחליף אחרים ולבוא במקומם.",
       "definitionEn": "to exchange; by implication, to change places",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -273141,7 +273143,7 @@
         "strongNumber": "3235"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "source-based",
+      "definitionConfidence": "uncertain",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/3235.htm"
@@ -273158,9 +273160,11 @@
         "aiDecision": {
           "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: to exchange; by implication, to change places; Malbim Isa.61.6; Rashi Isa.61.6; Metzudat David Isa.61.6; Metzudat Zion Isa.61.6; Rashi, Metzudat David, Metzudat Zion, Radak Isa.61.6: be exalted; Strong: exchange"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BHith Radak@Isa.61.6 MetzudatZion@Isa.61.6 IbnEzra@Isa.61.6 S Rashi@Isa.61.6",
+          "replaced": "״המילונים מציעים גם משמעות של חילוף״ אינו אומר לקורא מה פירוש הפסוק לפיה, וגם רש״י מפרש כך"
         }
       },
       "definitionOriginalEnglish": {
@@ -322241,7 +322245,7 @@
           }
         }
       ],
-      "definitionHe": "צייד ציפורים הטומן פיתיון ופח; בהושע ט׳ בדימוי למכשולים הטמונים לנביא.",
+      "definitionHe": "צייד ציפורים הטומן פיתיון ופח; רק בהושע ט׳, ח׳, במשל על נביא ומכשולים שבדרך. ויש המפרשים: תיאור הפח עצמו, הטמון ללכידה.",
       "definitionEn": "properly, entangling; hence, a snarer",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -322265,11 +322269,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: properly, entangling; hence, a snarer; BDB (Sefaria): fowler, bait-layer; Rashi Hos.9.8, Metzudat Zion Hos.9.8, Ibn Ezra Hos.9.8, Malbim Hos.9.8"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Radak@Hos.9.8 MetzudatDavid@Hos.9.8 MetzudatZion@Hos.9.8 Steinsaltz@Hos.9.8",
+          "replaced": "״מכשולים הטמונים לנביא״ הוא רק אחד הפירושים, ולא צוין שהמפרשים רואים כאן תיאור של הפח"
         }
       },
       "definitionOriginalEnglish": {
@@ -435020,7 +435026,7 @@
           }
         }
       ],
-      "definitionHe": "מה שמחפשים ותרים אחריו; באיוב ל״ט על הפרא התר בהרים אחר מרעה; צורתו ומשמעו אינם ודאיים.",
+      "definitionHe": "חיפוש וסיור בשטח; באיוב ל״ט, ח׳: הפרא מסייר בהרים אחר מרעה, או: מה שהוא מוצא בהרים הוא מרעהו.",
       "definitionEn": "properly, what is left, i.e. (by implication) a gleaning",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -435044,11 +435050,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: properly, what is left, i.e. (by implication) a gleaning; BDB (Sefaria): to remain over, leave, range over / (BDB) a searching (n m); Rashi Job.39.8, Metzudat David Job.39.8, Metzudat Zion Job.39.8, Ralbag Job.39.8"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B Malbim@Job.39.8 Ralbag@Job.39.8 Rashi@Job.39.8 MetzudatZion@Job.39.8 MetzudatDavid@Job.39.8 Steinsaltz@Job.39.8",
+          "replaced": "הפירוש הסביר את המילה בנטיות של אותו פועל (״תרים״, ״התר״), ואמר שיש ספק בלי לומר מהו"
         }
       },
       "definitionOriginalEnglish": {
