@@ -50,7 +50,7 @@ data/drafts/<אות>.txt      # הפירוש התמציתי בעברית: strong
 data/lexicon/<אות>.txt     # הערך המורחב: משמעויות ממוספרות, בניינים, צירופים, מחלוקות ומקורות (docs/LEXICON_FORMAT.md)
 data/headword-corrections.tsv  # 99 צורות יסוד שנוקדו לפי הטקסט ולא לפי רשימת המקור, עם פסוק לכל אחת
 data/lexicon/json/         # אותו ערך כ-JSON, תוצר של scripts/lexicon.py build
-data/senses/               # פיילוט: איזו משמעות יש לכל היקרות, ב-21 מילים (docs/SENSE_PILOT.md)
+data/senses/               # פיילוט: איזו משמעות יש לכל היקרות, ב-26 מילים (docs/SENSE_PILOT.md)
 reviews/                   # גיליונות וקובצי הכרעה עריכתית (docs/EDITORIAL_REVIEW.md)
 schemas/                   # JSON Schema של הפורמט בפועל: letter, entry, occurrence, manifest
 scripts/concordance.py     # ה-CLI הראשי לכל 22 האותיות
