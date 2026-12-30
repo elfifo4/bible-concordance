@@ -1,0 +1,584 @@
+{
+  "format": "bible-concordance-lexicon/1",
+  "letter": "ו",
+  "editoriallyApproved": false,
+  "authorship": "Written and reviewed by Claude (AI) at the project owner's request; not reviewed by a human editor.",
+  "entryCount": 10,
+  "entries": [
+    {
+      "strongNumber": "2051",
+      "lexiconEntryId": "dej",
+      "headword": "וְדָן",
+      "language": "hebrew",
+      "partOfSpeech": "proper-name",
+      "gender": null,
+      "root": null,
+      "stems": {},
+      "concise": "כנראה שם מקום הנזכר ביחזקאל כ״ז, י״ט בין שותפי המסחר של צור; זיהויו ומיקומו מסופקים.",
+      "senses": [
+        {
+          "id": "H2051-dej.1",
+          "stem": null,
+          "certainty": "disputed",
+          "figurative": false,
+          "text": "שם מקום, כנראה בערב, שסוחריו הביאו לצור ברזל עשות ובשמים",
+          "verses": [
+            "Ezek.27.19"
+          ],
+          "sources": [
+            "B",
+            "S",
+            "Rashi@Ezek.27.19"
+          ]
+        },
+        {
+          "id": "H2051-dej.2",
+          "stem": null,
+          "certainty": "disputed",
+          "figurative": false,
+          "text": "ו׳ החיבור ואחריה השם דן; לפי המלבי״ם אלה בני דדן, הנזכרים בפסוק הבא",
+          "verses": [
+            "Ezek.27.19"
+          ],
+          "sources": [
+            "Malbim@Ezek.27.19"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "תרגום השבעים משמיט את המילה, ו-BDB סבור שהנוסח כנראה משובש."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB02516"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "uncertain",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "fixed",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2052",
+      "lexiconEntryId": "dek",
+      "headword": "וָהֵב",
+      "language": "hebrew",
+      "partOfSpeech": "proper-name",
+      "gender": null,
+      "root": null,
+      "stems": {},
+      "concise": "כנראה שם מקום הנזכר בספר במדבר (כ״א, י״ד), ייתכן במואב ומיקומו אינו ידוע; רש״י מפרש ״את אשר יָהַב״, כלומר נתן.",
+      "senses": [
+        {
+          "id": "H2052-dek.1",
+          "stem": null,
+          "certainty": "disputed",
+          "figurative": false,
+          "text": "שם מקום במואב או בגבולה, ליד נחלי ארנון; כך גם אבן עזרא",
+          "verses": [
+            "Num.21.14"
+          ],
+          "sources": [
+            "B",
+            "S",
+            "IbnEzra@Num.21.14"
+          ]
+        },
+        {
+          "id": "H2052-dek.2",
+          "stem": null,
+          "certainty": "disputed",
+          "figurative": false,
+          "text": "לפי רש״י: פועל, מלשון נתינה, הנסים שנתן ה׳ לישראל בים סוף",
+          "verses": [
+            "Num.21.14"
+          ],
+          "sources": [
+            "Rashi@Num.21.14"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "הפסוק הוא ציטוט קטוע מ״ספר מלחמות ה׳״, והפועל שהמילה היא מושאו חסר. תרגום השבעים קרא כאן שם בז׳: זהב."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB02517"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "uncertain",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2053",
+      "lexiconEntryId": "del",
+      "headword": "וָו",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": null,
+      "stems": {},
+      "concise": "מתלה מזהב או מכסף הקבוע בעמודי המשכן, ועליו תלויים הפרוכת, המסכים וקלעי החצר.",
+      "senses": [
+        {
+          "id": "H2053-del.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מתלה מזהב או מכסף הקבוע בעמודי המשכן, ועליו תלויים הפרוכת, המסכים וקלעי החצר.",
+          "verses": [
+            "Exod.26.32",
+            "Exod.26.37",
+            "Exod.27.10",
+            "Exod.36.36",
+            "Exod.38.28"
+          ],
+          "sources": [
+            "B",
+            "Bm",
+            "S",
+            "Rashi@Exod.26.32"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB:וָו"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "edit",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "wrong",
+            "severity": "major",
+            "what": "״קרס לחיבור יריעות״ הוא כלי אחר, הקרסים שבלולאות (שמות כ״ו, ו׳); המילה הזאת מציינת רק את המתלים שבעמודים"
+          }
+        ],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2054",
+      "lexiconEntryId": "dem",
+      "headword": "וָזָר",
+      "language": "hebrew",
+      "partOfSpeech": "adjective",
+      "gender": null,
+      "root": {
+        "value": "וזר",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "כנראה אדם אשם ועמוס בחטא (משלי כ״א, ח׳); רש״י מפרש ״איש והוא זר״, כלומר סר מן המצווה.",
+      "senses": [
+        {
+          "id": "H2054-dem.1",
+          "stem": null,
+          "certainty": "disputed",
+          "figurative": false,
+          "text": "אדם פושע, שאשמה רובצת עליו",
+          "verses": [
+            "Prov.21.8"
+          ],
+          "sources": [
+            "B",
+            "S"
+          ]
+        },
+        {
+          "id": "H2054-dem.2",
+          "stem": null,
+          "certainty": "disputed",
+          "figurative": false,
+          "text": "מילת החיבור והתואר ״זר״: איש שסר מן הדרך הישרה",
+          "verses": [
+            "Prov.21.8"
+          ],
+          "sources": [
+            "Rashi@Prov.21.8",
+            "Malbim@Prov.21.8"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "מילה יחידאית, ו-BDB מסופק גם בנוסח. ״איש״ שכאן עומד מול ״זך״ שבהמשך הפסוק, ומכאן ההבנה שמדובר ברשע."
+      ],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB02520"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "uncertain",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2055",
+      "lexiconEntryId": "deo",
+      "headword": "וַיְזָתָא",
+      "language": "hebrew",
+      "partOfSpeech": "proper-name",
+      "gender": null,
+      "root": null,
+      "stems": {},
+      "concise": "אחד מעשרת בני המן הנזכרים במגילת אסתר.",
+      "senses": [
+        {
+          "id": "H2055-deo.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "אחד מעשרת בני המן הנזכרים במגילת אסתר.",
+          "verses": [
+            "Esth.9.9"
+          ],
+          "sources": [
+            "B",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB02521"
+        ],
+        "join": "weak"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2056",
+      "lexiconEntryId": "dep",
+      "headword": "וָלָד",
+      "language": "hebrew",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "root": {
+        "value": "ילד",
+        "source": "HebrewLexicon LexicalIndex etym",
+        "status": "source-asserted"
+      },
+      "stems": {},
+      "concise": "ילד או צאצא, זכר או נקבה; נזכר רק בבראשית י״א, ל׳, על שרי שהייתה עקרה.",
+      "senses": [
+        {
+          "id": "H2056-dep.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "ילד או צאצא, זכר או נקבה; נזכר רק בבראשית י״א, ל׳, על שרי שהייתה עקרה.",
+          "verses": [
+            "Gen.11.30"
+          ],
+          "sources": [
+            "B",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "צורה נדירה של ״ילד״, בוי״ו במקום יו״ד. בשמואל ב׳ ו׳, כ״ג יש ספרים שבהם היא כתיב, והקרי ״ילד״."
+      ],
+      "related": [
+        {
+          "strongNumber": "3206",
+          "lexiconEntryId": "fbh",
+          "relation": "הצורה הרגילה של אותה מילה"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB03956"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2057",
+      "lexiconEntryId": "deq",
+      "headword": "וַנְיָה",
+      "language": "hebrew",
+      "partOfSpeech": "proper-name",
+      "gender": null,
+      "root": null,
+      "stems": {},
+      "concise": "אדם מישראל הנזכר ברשימת מי שנשאו נשים נוכריות בספר עזרא (י׳, ל״ו); כנראה נוסח השם מסופק.",
+      "senses": [
+        {
+          "id": "H2057-deq.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "אדם מישראל הנזכר ברשימת מי שנשאו נשים נוכריות בספר עזרא (י׳, ל״ו); כנראה נוסח השם מסופק.",
+          "verses": [
+            "Ezra.10.36"
+          ],
+          "sources": [
+            "B",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB02523"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2058",
+      "lexiconEntryId": "der",
+      "headword": "וׇפְסִי",
+      "language": "hebrew",
+      "partOfSpeech": "proper-name",
+      "gender": null,
+      "root": null,
+      "stems": {},
+      "concise": "אדם משבט נפתלי, אביו של נַחְבִּי שנשלח לתור את ארץ כנען (במדבר י״ג, י״ד); ייתכן שנוסח השם מסופק.",
+      "senses": [
+        {
+          "id": "H2058-der.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "אדם משבט נפתלי, אביו של נַחְבִּי שנשלח לתור את ארץ כנען (במדבר י״ג, י״ד); ייתכן שנוסח השם מסופק.",
+          "verses": [
+            "Num.13.14"
+          ],
+          "sources": [
+            "B",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB02524"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2059",
+      "lexiconEntryId": "det",
+      "headword": "וַשְׁנִי",
+      "language": "hebrew",
+      "partOfSpeech": "proper-name",
+      "gender": null,
+      "root": null,
+      "stems": {},
+      "concise": "לפי נוסח המסורה, כנראה שמו של אחד מבני שמואל; ייתכן שיש לקרוא במקום זאת ״והשני״.",
+      "senses": [
+        {
+          "id": "H2059-det.1",
+          "stem": null,
+          "certainty": "disputed",
+          "figurative": false,
+          "text": "שמו של בכור שמואל, הוא יואל; לפי רד״ק ומצודת דוד נקרא בשני השמות",
+          "verses": [
+            "1Chr.6.13"
+          ],
+          "sources": [
+            "B",
+            "S",
+            "Radak@1Chr.6.13",
+            "MetzudatDavid@1Chr.6.13"
+          ]
+        },
+        {
+          "id": "H2059-det.2",
+          "stem": null,
+          "certainty": "disputed",
+          "figurative": false,
+          "text": "לא שם אלא מספר: ״והשני, אביה״, ושמו של יואל לא נכתב",
+          "verses": [
+            "1Chr.6.13"
+          ],
+          "sources": [
+            "B",
+            "Rashi@1Chr.6.13",
+            "Malbim@1Chr.6.13"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [
+        "בשמואל א׳ ח׳, ב׳ בני שמואל הם יואל הבכור ואביה משנהו. BDB משלים כאן את השם יואל שנשמט. רד״ק מביא את הפירוש ״והשני״ ודוחה אותו מטעמי דקדוק."
+      ],
+      "related": [
+        {
+          "strongNumber": "3100",
+          "lexiconEntryId": "exb",
+          "relation": "בכור שמואל, שלפי המקבילה הכוונה אליו"
+        }
+      ],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB02525"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "uncertain",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "fixed",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    },
+    {
+      "strongNumber": "2060",
+      "lexiconEntryId": "deu",
+      "headword": "וַשְׁתִּי",
+      "language": "hebrew",
+      "partOfSpeech": "proper-name",
+      "gender": null,
+      "root": null,
+      "stems": {},
+      "concise": "מלכת אחשוורוש מלך פרס, שהודחה ממעמדה לאחר שסירבה להופיע לפני אורחי המלך.",
+      "senses": [
+        {
+          "id": "H2060-deu.1",
+          "stem": null,
+          "certainty": "certain",
+          "figurative": false,
+          "text": "מלכת אחשוורוש מלך פרס, שהודחה ממעמדה לאחר שסירבה להופיע לפני אורחי המלך.",
+          "verses": [
+            "Esth.1.9",
+            "Esth.1.11",
+            "Esth.1.12",
+            "Esth.2.1",
+            "Esth.2.17"
+          ],
+          "sources": [
+            "B",
+            "S"
+          ]
+        }
+      ],
+      "retiredSenses": [],
+      "phrases": [],
+      "notes": [],
+      "related": [],
+      "homographs": [],
+      "bdb": {
+        "records": [
+          "BDB02526"
+        ],
+        "join": "unique"
+      },
+      "review": {
+        "round": 2,
+        "verdict": "ok",
+        "by": "Claude (AI)",
+        "at": "2026-12-28",
+        "secondReview": "ok",
+        "findings": [],
+        "editoriallyApproved": false
+      }
+    }
+  ]
+}

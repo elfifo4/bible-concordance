@@ -9,6 +9,8 @@ An open, Hebrew-first concordance of the Hebrew Bible, designed for precise word
 > **Status (2026-11-25):** all 22 letters are generated from the pinned MorphHB and HebrewLexicon revisions (9,241 entries, 299,536 occurrences); every entry has a Hebrew gloss draft with byte-exact Strong and BDB excerpts, and every occurrence is audited against the source. **No entry is editorially approved yet.** Per-letter status: [docs/STATUS.md](docs/STATUS.md). Tooling: `scripts/concordance.py` (see `python3 scripts/concordance.py --help`). Editorial approval goes only through `review-sheet` → `approve`; see [docs/EDITORIAL_REVIEW.md](docs/EDITORIAL_REVIEW.md).
 >
 > **מצב (25.11.2026):** כל 22 האותיות נוצרו מגרסאות המקור המקובעות; לכל ערך טיוטת פירוש עברי וקטעי Strong ו-BDB מאומתים. **אף ערך טרם אושר עריכתית.**
+>
+> **סבב 2 (28–29.12.2026):** כל הערכים נבדקו מחדש מול BDB המלא, Strong, הפסוקים והמפרשים, ונוסף ערך מילוני מורחב עם משמעויות ממוספרות. זו ביקורת של Claude (AI) ולא של עורך אנושי. דוח: [docs/LEXICON_REPORT.md](docs/LEXICON_REPORT.md) · מספרים: [docs/LEXICON_PROGRESS.md](docs/LEXICON_PROGRESS.md).
 
 ## מטרת הפרויקט
 
@@ -44,10 +46,15 @@ An open, Hebrew-first concordance of the Hebrew Bible, designed for precise word
 ```text
 data/alphabet/<אות>.json   # 22 קובצי אות: ערכים, היקרויות כתובות, קרי, פירוש ומקורות (המקור הקנוני)
 data/alphabet/manifest.json, unresolved.json
-data/drafts/<אות>.txt      # טיוטות הפירוש העברי: strong|lexId|פירוש
+data/drafts/<אות>.txt      # הפירוש התמציתי בעברית: strong|lexId|פירוש
+data/lexicon/<אות>.txt     # הערך המורחב: משמעויות ממוספרות, בניינים, צירופים, מחלוקות ומקורות (docs/LEXICON_FORMAT.md)
+data/headword-corrections.tsv  # 99 צורות יסוד שנוקדו לפי הטקסט ולא לפי רשימת המקור, עם פסוק לכל אחת
+data/lexicon/json/         # אותו ערך כ-JSON, תוצר של scripts/lexicon.py build
+data/senses/               # פיילוט: איזו משמעות יש לכל היקרות, ב-21 מילים (docs/SENSE_PILOT.md)
 reviews/                   # גיליונות וקובצי הכרעה עריכתית (docs/EDITORIAL_REVIEW.md)
 schemas/                   # JSON Schema של הפורמט בפועל: letter, entry, occurrence, manifest
-scripts/concordance.py     # ה-CLI היחיד לכל 22 האותיות
+scripts/concordance.py     # ה-CLI הראשי לכל 22 האותיות
+scripts/lexicon.py         # הביקורת המילונית והערך המורחב; bdb_full.py מביא את BDB המלא
 docs/index.html            # האתר; טוען אינדקס אות קטן ורסיס היקרויות לכל ערך (build-site)
 ```
 
@@ -62,7 +69,7 @@ worksheet, enrich, lint       כתיבת פירושים וצירופם לקטע�
 audit --all                   השוואת כל היקרות, קטע מילוני וקרי למקור, ו-validate מול schemas/
 validate                      בדיקת הקבצים מול schemas/*.json והספירות
 review-sheet, decisions-from-sheet, approve   הכרעה עריכתית
-status --write docs/STATUS.md, build-site, export-app, check-app-text
+status --write docs/STATUS.md, build-site, export-app, export-app-lexicon, check-app-text
 ```
 
 הבדיקות רצות מקומית: `python3 -m unittest discover -s tests` ו-`for t in tests/*.test.cjs; do node $t; done`. `.github/workflows/tests.yml` משחזר אותן מהמקורות המקובעים בהפעלה ידנית בלבד; `pages.yml` מפרסם את האתר.

@@ -68,8 +68,13 @@ def senses(content):
     return out
 
 def sefaria_ref(verse_id):
-    b, c, v = verse_id.split(".")
-    return f"{BOOKS[b]} {c}:{v}"
+    """Sefaria divides three places differently: the two Decalogues (four commandments in one verse) and Num 25:19."""
+    b, c, v = verse_id.split("."); n = int(v)
+    if (b, c) == ("Num", "25") and n == 19: c, n = "26", 1
+    if (b, c) in (("Exod", "20"), ("Deut", "5")):
+        first = 13 if b == "Exod" else 17                # "You shall not murder"; the next three share its verse
+        n = n if n < first else first if n < first + 4 else n - 3
+    return f"{BOOKS[b]} {c}:{n}"
 
 def unpointed(w):
     return "".join(ch for ch in unicodedata.normalize("NFD", w) if "א" <= ch <= "ת" or ch == " ")

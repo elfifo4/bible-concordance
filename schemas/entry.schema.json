@@ -199,6 +199,15 @@
             },
             "note": {
               "type": "string"
+            },
+            "round": {
+              "type": "integer",
+              "minimum": 2,
+              "description": "Absent for the first round (2026-12-08). 2: the full-BDB lexicon review (docs/LEXICON_FORMAT.md)."
+            },
+            "replaced": {
+              "type": "string",
+              "description": "What was wrong with the definition that this decision replaced."
             }
           }
         }

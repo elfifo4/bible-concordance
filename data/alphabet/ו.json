@@ -399,7 +399,7 @@
         }
       ],
       "definitionEn": "Hook, pin, or peg used to support tabernacle hangings.",
-      "definitionHe": "קרס או יתד ששימשו לחיבור יריעות או לתלייתן על עמודי המשכן.",
+      "definitionHe": "מתלה מזהב או מכסף הקבוע בעמודי המשכן, ועליו תלויים הפרוכת, המסכים וקלעי החצר.",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
         "url": "https://github.com/openscriptures/HebrewLexicon",
@@ -408,7 +408,7 @@
       },
       "definitionReviewStatus": "ai-decided",
       "definitionNote": "",
-      "definitionConfidence": "high",
+      "definitionConfidence": "source-based",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/2053.htm"
@@ -423,11 +423,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: hook; Rashi Exod 26:32 (אונקליות); Malbim; Steinsaltz on Exod 26:32, 26:37"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B Bm S Rashi@Exod.26.32",
+          "replaced": "״קרס לחיבור יריעות״ הוא כלי אחר, הקרסים שבלולאות (שמות כ״ו, ו׳); המילה הזאת מציינת רק את המתלים שבעמודים"
         }
       },
       "definitionOriginalEnglish": {

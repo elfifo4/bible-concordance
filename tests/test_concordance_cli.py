@@ -380,6 +380,27 @@ class BuildSiteTest(unittest.TestCase):
             self.assertEqual(shard["occurrences"], doc["entries"][0]["occurrences"])
             self.assertEqual(shard["excerpts"]["bdb"]["text"], "וָו hook")
             self.assertFalse((out / "ו" / "9-stale.json").exists())
+            self.assertNotIn("lexicon", shard)
+
+    def test_the_extended_entry_goes_into_the_shard_only(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            alpha, lex, out = Path(tmp) / "alphabet", Path(tmp) / "lexicon", Path(tmp) / "site"
+            alpha.mkdir(); lex.mkdir()
+            doc = letter_doc(); e = doc["entries"][0]
+            (alpha / "ו.json").write_text(json.dumps(doc, ensure_ascii=False), encoding="utf-8")
+            x = {"strongNumber": e["strongNumber"], "lexiconEntryId": e["lexiconEntryId"], "language": "hebrew", "senses": [{"id": "H1-a.1"}],
+                 "related": [{"strongNumber": e["strongNumber"], "lexiconEntryId": e["lexiconEntryId"], "relation": "r"}], "review": {"round": 2}}
+            (lex / "ו.json").write_text(json.dumps({"entries": [x]}, ensure_ascii=False), encoding="utf-8")
+            orig, cli.LETTERS = cli.LETTERS, "ו"
+            try:
+                cli.build_site(alpha, out, lex)
+            finally:
+                cli.LETTERS = orig
+            row = json.loads((out / "ו" / "index.json").read_text(encoding="utf-8"))["entries"][0]
+            self.assertNotIn("lexicon", row)
+            got = json.loads((out / "ו" / row["shard"]).read_text(encoding="utf-8"))["lexicon"]
+            self.assertEqual((got["senses"], got["related"][0]["headword"]), (x["senses"], e["headword"]))
+            self.assertNotIn("review", got)
 
 
 class VavPilotOverCachedStreamTest(unittest.TestCase):

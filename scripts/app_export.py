@@ -446,6 +446,81 @@ def export_app(alphabet_dir, tokens_path, app_dir, out_dir, expected_chapters=CH
     }
 
 
+# ----------------------------------------------------- extended entries (not published)
+#
+# lexicon.json      {"format", "meta", "stems", "certainty", "fields", "senseFields", "phraseFields", "entries"}
+#                   entries[i] = [lexiconId, partOfSpeech, gender, root, senses, phrases, notes, related]
+#                   sense  = [n, stemIndex | null, certaintyIndex, figurative 0/1, text | null, locations]
+#                            text null = the concise definition of entries.json; the stable id is H<strong>-<lexiconId>.<n>
+#                   phrase = [phrase, meaning, locations]
+#                   location = the occurrence itself, packed as in occurrences.bin, so the app can open
+#                   the verse and mark the word. A verse whose word the app does not have is left out.
+#
+# A format of its own next to v1: entries.json and occurrences.bin do not change, and an app that does not
+# know lexicon.json is not affected. Nothing is written under app/.
+
+LEXICON_FORMAT = "bible-concordance-app-lexicon/1"
+CERTAINTIES = ["certain", "probable", "disputed"]
+
+
+def export_lexicon(lexicon_dir, alphabet_dir, tokens_path, app_dir, out_dir, expected_chapters=CHAPTER_COUNT):
+    """data/lexicon/json -> out_dir/lexicon.json, in the order of entries.json. Returns a summary dict."""
+    _, entries = load_entries(alphabet_dir)
+    lexicon = {}
+    for path in sorted(Path(lexicon_dir).glob("*.json")):
+        for x in json.loads(path.read_text(encoding="utf-8"))["entries"]:
+            lexicon[(x["strongNumber"], x["lexiconEntryId"])] = x
+    mapping, _ = align(morphhb_written_tokens(tokens_path), read_app_text(app_dir, expected_chapters))
+    stems, rows, dropped = [], [], 0
+    lex_ids = {(e["strongNumber"], e["lexiconEntryId"]) for _, e in entries}
+
+    for _, e in entries:
+        x = lexicon.get((e["strongNumber"], e["lexiconEntryId"]))
+        if not x:
+            continue
+        placed = {}
+        for o in e["occurrences"]:
+            target = mapping.get((parse_verse_id(o["verseId"]), o["tokenPosition"]))
+            if target:
+                placed.setdefault(o["verseId"], pack_location(*target[0], target[1]))
+
+        def locations(verses):
+            nonlocal dropped
+            dropped += sum(v not in placed for v in verses)
+            return [placed[v] for v in verses if v in placed]
+
+        senses = []
+        for s in x["senses"]:
+            if s["stem"] and s["stem"] not in stems:
+                stems.append(s["stem"])
+            senses.append([int(s["id"].rsplit(".", 1)[1]), stems.index(s["stem"]) if s["stem"] else None,
+                           CERTAINTIES.index(s["certainty"]), int(s["figurative"]),
+                           None if s["text"] == e["definitionHe"] else s["text"], locations(s["verses"])])
+        for r in x["related"]:
+            if (r["strongNumber"], r["lexiconEntryId"]) not in lex_ids:
+                raise ValueError(f"{x['lexiconEntryId']}: related entry {r} does not exist")
+        rows.append([x["lexiconEntryId"], x["partOfSpeech"], x["gender"], (x["root"] or {}).get("value"), senses,
+                     [[p["phrase"], p["meaning"], locations(p["refs"])] for p in x["phrases"]], x["notes"],
+                     [[r["lexiconEntryId"], r["relation"]] for r in x["related"]]])
+    doc = {
+        "format": LEXICON_FORMAT,
+        "meta": {"editoriallyApproved": False, "entryCount": len(rows), "senseCount": sum(len(r[4]) for r in rows),
+                 "authorship": "Claude (AI); not reviewed by a human editor"},
+        "stems": stems,
+        "certainty": CERTAINTIES,
+        "fields": ["lexiconId", "partOfSpeech", "gender", "root", "senses", "phrases", "notes", "related"],
+        "senseFields": ["n", "stem", "certainty", "figurative", "text", "locations"],
+        "phraseFields": ["phrase", "meaning", "locations"],
+        "entries": rows,
+    }
+    data = (json.dumps(doc, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
+    out_dir = Path(out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    (out_dir / "lexicon.json").write_bytes(data)
+    return {"entries": len(rows), "senses": doc["meta"]["senseCount"], "unplacedVerses": dropped,
+            "bytes": len(data), "gzipBytes": len(gzip.compress(data, 9, mtime=0))}
+
+
 # -------------------------------------------------------------- publish
 #
 # The app downloads only entries.json (the definitions). occurrences.bin stays bundled in the

@@ -62,6 +62,27 @@ git add app/v1 && git commit -m "app: publish definitions" && git push   # pages
 - `v1` is the major of `format`. A new format gets `app/v2/`, and older apps keep reading
   `app/v1/`.
 
+## The extended entries (`export-app-lexicon`, not published)
+
+```bash
+python3 scripts/lexicon.py build                      # data/lexicon/<letter>.txt -> data/lexicon/json/
+python3 scripts/concordance.py export-app-lexicon     # -> build/app/lexicon.json
+```
+
+`lexicon.json` (`bible-concordance-app-lexicon/1`) holds every attested sense of an entry for a future
+app version. It is a file of its own: `entries.json`, `occurrences.bin` and `app/v1/` do not change, and
+nothing serves it yet. `fields`, `senseFields` and `phraseFields` name the columns:
+
+- An entry is `[lexiconId, partOfSpeech, gender, root, senses, phrases, notes, related]`, in the order of `entries.json`.
+- A sense is `[n, stem, certainty, figurative, text, locations]`. The stable id is `H<strong>-<lexiconId>.<n>`
+  ([LEXICON_FORMAT.md](LEXICON_FORMAT.md)); `stem` and `certainty` are indexes into the lists at the top of the
+  file; `text` is `null` when it equals the concise definition.
+- `locations` are the word itself in each cited verse, packed as in `occurrences.bin` and in the app's
+  coordinates, so the app can open the verse and mark the word. A verse whose word the app does not have is left out.
+
+Before it ships: decide how the app shows it, publish it under its own folder with its own manifest, and
+check its size against the download the app makes today.
+
 ## Why the app's coordinates, not MorphHB's
 
 The app shows its own Bible text, not MorphHB's. Each of MorphHB's 305,507 written words falls

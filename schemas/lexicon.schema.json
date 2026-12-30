@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "lexicon.schema.json",
+  "title": "Extended lexicon, one letter (data/lexicon/json/<letter>.json); see docs/LEXICON_FORMAT.md",
+  "type": "object",
+  "required": ["format", "letter", "editoriallyApproved", "authorship", "entryCount", "entries"],
+  "additionalProperties": false,
+  "properties": {
+    "format": {"const": "bible-concordance-lexicon/1"},
+    "letter": {"type": "string", "pattern": "^[א-ת]$"},
+    "editoriallyApproved": {"const": false},
+    "authorship": {"type": "string", "minLength": 1},
+    "entryCount": {"type": "integer", "minimum": 0},
+    "entries": {"type": "array", "items": {"$ref": "#/$defs/entry"}}
+  },
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "required": ["strongNumber", "lexiconEntryId", "headword", "language", "partOfSpeech", "gender", "root", "stems", "concise", "senses",
+                   "retiredSenses", "phrases", "notes", "related", "homographs", "bdb", "review"],
+      "additionalProperties": false,
+      "properties": {
+        "strongNumber": {"type": "string", "pattern": "^[0-9]+$"},
+        "lexiconEntryId": {"type": "string", "pattern": "^[a-z]+$"},
+        "headword": {"type": "string", "minLength": 1},
+        "language": {"enum": ["hebrew", "aramaic"]},
+        "partOfSpeech": {"enum": ["noun", "proper-name", "gentilic", "verb", "adjective", "cardinal-number", "ordinal-number", "preposition",
+                                   "adverb", "conjunction", "pronoun", "particle", "suffix", "unknown"]},
+        "gender": {"enum": ["masculine", "feminine", "common", null]},
+        "root": {"type": ["object", "null"], "required": ["value", "source", "status"], "additionalProperties": false,
+                 "properties": {"value": {"type": "string", "minLength": 1}, "source": {"type": "string"}, "status": {"const": "source-asserted"}}},
+        "stems": {"type": "object"},
+        "concise": {"type": "string", "minLength": 1},
+        "senses": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/sense"}},
+        "retiredSenses": {"type": "array", "items": {"type": "object", "required": ["id", "reason"], "additionalProperties": false,
+                          "properties": {"id": {"type": "string"}, "reason": {"type": "string", "minLength": 1}}}},
+        "phrases": {"type": "array", "items": {"type": "object", "required": ["phrase", "meaning", "refs"], "additionalProperties": false,
+                    "properties": {"phrase": {"type": "string", "minLength": 1}, "meaning": {"type": "string", "minLength": 1},
+                                   "refs": {"type": "array", "minItems": 1, "items": {"type": "string"}}}}},
+        "notes": {"type": "array", "items": {"type": "string", "minLength": 1}},
+        "related": {"type": "array", "items": {"type": "object", "required": ["strongNumber", "lexiconEntryId", "relation"],
+                    "additionalProperties": false, "properties": {"strongNumber": {"type": "string"}, "lexiconEntryId": {"type": "string"},
+                                                                  "relation": {"type": "string", "minLength": 1}}}},
+        "homographs": {"type": "array", "items": {"type": "string", "pattern": "^[0-9]+\\|[a-z]+$"}},
+        "bdb": {"type": "object", "required": ["records", "join"], "additionalProperties": false,
+                "properties": {"records": {"type": "array", "items": {"type": "string"}},
+                               "join": {"enum": ["unique", "weak", "ambiguous", "manual", "verses", "none"]}}},
+        "review": {"type": "object", "required": ["round", "verdict", "by", "at", "secondReview", "findings", "editoriallyApproved"],
+                   "additionalProperties": false,
+                   "properties": {"round": {"type": "integer", "minimum": 2}, "verdict": {"enum": ["ok", "edit", "uncertain"]},
+                                  "by": {"const": "Claude (AI)"}, "at": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+                                  "secondReview": {"enum": ["ok", "fixed", null]}, "findings": {"type": "array"},
+                                  "editoriallyApproved": {"const": false}}}
+      }
+    },
+    "sense": {
+      "type": "object",
+      "required": ["id", "stem", "certainty", "figurative", "text", "verses", "sources"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string", "pattern": "^H[0-9]+-[a-z]+\\.[0-9]+$"},
+        "stem": {"type": ["string", "null"]},
+        "certainty": {"enum": ["certain", "probable", "disputed"]},
+        "figurative": {"type": "boolean"},
+        "text": {"type": "string", "minLength": 1},
+        "verses": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^[1-3]?[A-Z][a-z]+\\.\\d+\\.\\d+$"}},
+        "sources": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}}
+      }
+    }
+  }
+}

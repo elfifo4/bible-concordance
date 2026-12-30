@@ -163,6 +163,31 @@ class ExportTest(unittest.TestCase):
             self.assertEqual(ax.publish_app(out, pub), {"dataVersion": 2, "changed": True})
             self.assertEqual(ax.verify_published(pub)["dataVersion"], 2)
 
+    def test_lexicon_export_places_verses_and_leaves_v1_alone(self):
+        sense = {"id": "H1-ccc.2", "stem": "qal", "certainty": "probable", "figurative": True, "text": "x", "verses": ["Gen.1.3", "Gen.1.4"], "sources": ["S"]}
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            app_dir, tokens, alphabet = write_fixture(root)
+            ax.export_app(alphabet, tokens, app_dir, root / "out", 2, min_mapped_pct=0)
+            before = {f.name: f.read_bytes() for f in (root / "out").iterdir()}
+            _, entries = ax.load_entries(alphabet)
+            e = next(e for _, e in entries if e["lexiconEntryId"] == "ccc")
+            verse = e["occurrences"][0]["verseId"]
+            x = {"strongNumber": e["strongNumber"], "lexiconEntryId": "ccc", "partOfSpeech": "verb", "gender": None, "root": None, "phrases": [],
+                 "notes": ["n"], "related": [], "senses": [dict(sense, verses=[verse, "Gen.1.4"]), dict(sense, id="H1-ccc.1", stem=None, text=e["definitionHe"])]}
+            (root / "lex").mkdir()
+            (root / "lex" / "a.json").write_text(json.dumps({"entries": [x]}), encoding="utf-8")
+            summary = ax.export_lexicon(root / "lex", alphabet, tokens, app_dir, root / "out", 2)
+            doc = json.loads((root / "out" / "lexicon.json").read_text(encoding="utf-8"))
+            self.assertEqual({n: (root / "out" / n).read_bytes() for n in before}, before)
+        self.assertEqual((doc["format"], doc["meta"]["editoriallyApproved"], summary["entries"]), (ax.LEXICON_FORMAT, False, 1))
+        row = dict(zip(doc["fields"], doc["entries"][0]))
+        first, second = (dict(zip(doc["senseFields"], s)) for s in row["senses"])
+        self.assertEqual((first["n"], doc["stems"][first["stem"]], doc["certainty"][first["certainty"]], first["figurative"]), (2, "qal", "probable", 1))
+        self.assertEqual([ax.unpack_location(loc) for loc in first["locations"]], [(1, 2, 1, 3)])   # Gen 1:4 is not in the app's text
+        self.assertGreater(summary["unplacedVerses"], 0)
+        self.assertEqual((second["n"], second["stem"], second["text"]), (1, None, None))
+
     def test_verify_published_refuses_a_manifest_that_does_not_match(self):
         with tempfile.TemporaryDirectory() as d:
             root = Path(d)
