@@ -7596,7 +7596,7 @@
       "gender": null,
       "root": null,
       "stems": {},
-      "concise": "בארמית: מילת זיקה שמשמעה אשר, ש־; משמשת גם לציון שייכות ובמשמע כי או מפני ש־.",
+      "concise": "בארמית: אשר, ש־; גם ״של״, לציון שייכות או חומר; וגם כי, מפני ש־, או למען.",
       "senses": [
         {
           "id": "H1768-ofo.1",
@@ -7737,11 +7737,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "״מילת זיקה״ אינו מובן לקורא; וחסר השימוש למטרה"
+          }
+        ],
         "editoriallyApproved": false
       }
     },

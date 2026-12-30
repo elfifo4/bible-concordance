@@ -20,14 +20,14 @@
       "stems": {
         "qal": 19
       },
-      "concise": "לדלות מים מבאר או ממעיין; בבינוני: מי שדולה מים, כגון הנשים היוצאות אל הבאר.",
+      "concise": "לדלות מים מבאר או ממעיין; גם מי שדולה אותם, כגון הנשים היוצאות אל הבאר.",
       "senses": [
         {
           "id": "H7579-mff.1",
           "stem": "qal",
           "certainty": "certain",
           "figurative": false,
-          "text": "לדלות מים מבאר או ממעיין; בבינוני: מי שדולה מים, כגון הנשים היוצאות אל הבאר.",
+          "text": "לדלות מים מבאר או ממעיין; גם מי שדולה אותם, כגון הנשים היוצאות אל הבאר.",
           "verses": [
             "Gen.24.19",
             "Gen.24.20",
@@ -62,11 +62,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "מונח דקדוקי (בינוני, שם עצם) שקורא רגיל אינו מכיר"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -4710,14 +4716,14 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "המספר הסודר הבא אחרי השישי; גם היום, החודש או השנה שבמקום זה, כגון יום המנוחה.",
+      "concise": "הבא אחרי השישי בסדר; גם היום, החודש או השנה שבמקום זה, כגון יום המנוחה.",
       "senses": [
         {
           "id": "H7637-mhk.1",
           "stem": null,
           "certainty": "certain",
           "figurative": false,
-          "text": "המספר הסודר הבא אחרי השישי; גם היום, החודש או השנה שבמקום זה, כגון יום המנוחה.",
+          "text": "הבא אחרי השישי בסדר; גם היום, החודש או השנה שבמקום זה, כגון יום המנוחה.",
           "verses": [
             "Gen.2.2",
             "Exod.12.15",
@@ -4750,11 +4756,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "המונח ״המספר הסודר״ אינו מובן לקורא"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -13340,6 +13352,23 @@
             "BHi5",
             "BHi6a",
             "BHi11"
+          ]
+        },
+        {
+          "id": "H7725-mlk.16",
+          "stem": "hophal",
+          "certainty": "certain",
+          "figurative": false,
+          "text": "להיות מוחזר למקום או לבעלים: כסף, כלים או אדם",
+          "verses": [
+            "Gen.42.28",
+            "Gen.43.12",
+            "Exod.10.8",
+            "Num.5.8",
+            "Jer.27.16"
+          ],
+          "sources": [
+            "BHo"
           ]
         }
       ],
@@ -35924,7 +35953,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "המספר הסודר הבא אחרי השני; גם חלק אחד מתוך שלושה.",
+      "concise": "הבא אחרי השני בסדר; גם חלק אחד מתוך שלושה.",
       "senses": [
         {
           "id": "H7992-mwk.1",
@@ -36004,11 +36033,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
         "secondReview": "fixed",
-        "findings": [],
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "המונח ״המספר הסודר״ אינו מובן לקורא"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -42739,14 +42774,14 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "המספר הסודר הבא אחרי השביעי; כגון היום שבו נימול התינוק.",
+      "concise": "הבא אחרי השביעי בסדר; כגון היום שבו נימול התינוק.",
       "senses": [
         {
           "id": "H8066-mzk.1",
           "stem": null,
           "certainty": "certain",
           "figurative": false,
-          "text": "המספר הסודר הבא אחרי השביעי; כגון היום שבו נימול התינוק.",
+          "text": "הבא אחרי השביעי בסדר; כגון היום שבו נימול התינוק.",
           "verses": [
             "Lev.12.3",
             "Exod.22.29",
@@ -42773,11 +42808,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "המונח ״המספר הסודר״ אינו מובן לקורא"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -50104,7 +50145,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "המספר הסודר הבא אחרי הראשון; גם פעם נוספת.",
+      "concise": "הבא אחרי הראשון בסדר; גם האחר מבין שניים; וגם פעם נוספת.",
       "senses": [
         {
           "id": "H8145-ncq.1",
@@ -50168,11 +50209,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "המונח ״המספר הסודר״ אינו מובן לקורא"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -50247,7 +50294,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "המספר 2; גם זוג; פעמיים; בתאריכים במקום המספר הסודר (״בשנת 2 למלך״); ולעיתים מספר מועט, אחדים (מלכים א׳ י״ז, י״ב).",
+      "concise": "המספר 2; גם זוג; פעמיים; בתאריכים: השנה שאחרי הראשונה (״בשנת 2 למלך״); ולעיתים מספר מועט, אחדים (מלכים א׳ י״ז, י״ב).",
       "senses": [
         {
           "id": "H8147-nct.1",
@@ -50992,7 +51039,7 @@
         "piel": 4,
         "qal": 4
       },
-      "concise": "לבקוע ולקרוע לשניים, כשמשון שקרע את הכפיר; בבינוני: בהמה שפרסתה סדוקה. בשמואל א׳ כ״ד, ח׳: למנוע אנשים ממעשה בכוח הדברים.",
+      "concise": "לבקוע ולקרוע לשניים, כשמשון שקרע את הכפיר; גם על בהמה שפרסתה סדוקה. בשמואל א׳ כ״ד, ח׳: למנוע אנשים ממעשה בכוח הדברים.",
       "senses": [
         {
           "id": "H8156-ndd.1",
@@ -67453,7 +67500,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "המספר הסודר הבא אחרי החמישי; גם חלק אחד מתוך 6.",
+      "concise": "הבא אחרי החמישי בסדר; גם חלק אחד מתוך 6.",
       "senses": [
         {
           "id": "H8345-nlu.1",
@@ -67512,11 +67559,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "המונח ״המספר הסודר״ אינו מובן לקורא"
+          }
+        ],
         "editoriallyApproved": false
       }
     },

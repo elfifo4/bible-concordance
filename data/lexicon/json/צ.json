@@ -21368,14 +21368,14 @@
         "pual": 15,
         "qal": 5
       },
-      "concise": "להילקות בנגע עור טמא, ובבינוני האדם המנוגע.",
+      "concise": "להילקות בנגע עור טמא; וגם האדם המנוגע.",
       "senses": [
         {
           "id": "H6879-laz.1",
           "stem": null,
           "certainty": "certain",
           "figurative": false,
-          "text": "להילקות בנגע עור טמא, ובבינוני האדם המנוגע.",
+          "text": "להילקות בנגע עור טמא; וגם האדם המנוגע.",
           "verses": [
             "Lev.13.44",
             "Num.12.10",
@@ -21408,11 +21408,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "מונח דקדוקי (בינוני, שם עצם) שקורא רגיל אינו מכיר"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -22321,7 +22327,7 @@
       "stems": {
         "qal": 25
       },
-      "concise": "להציק ולהיות שונא לאדם או לעם; בבינוני כינוי לאויבים.",
+      "concise": "להציק ולהיות שונא לאדם או לעם; גם כינוי לאויבים.",
       "senses": [
         {
           "id": "H6887-lbl.1",
@@ -22392,11 +22398,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "מונח דקדוקי (בינוני, שם עצם) שקורא רגיל אינו מכיר"
+          }
+        ],
         "editoriallyApproved": false
       }
     },

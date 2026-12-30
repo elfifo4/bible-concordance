@@ -39212,7 +39212,7 @@
           }
         }
       ],
-      "definitionHe": "נמוך וממוקם למטה; כשם עצם: מעמקי הארץ והשאול, ובהשאלה הרחם.",
+      "definitionHe": "נמוך וממוקם למטה; גם מעמקי הארץ והשאול, ובהשאלה הרחם.",
       "definitionEn": "lowermost; as noun (feminine plural) the depths (figuratively, a pit, the womb)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -39236,11 +39236,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: lowermost; as noun (feminine plural) the depths (figuratively, a pit, ; Ibn Ezra, Malbim, Steinsaltz, Rashi Deut.32.22"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S OCC",
+          "replaced": "מונח דקדוקי (בינוני, שם עצם) שקורא רגיל אינו מכיר"
         }
       },
       "definitionOriginalEnglish": {

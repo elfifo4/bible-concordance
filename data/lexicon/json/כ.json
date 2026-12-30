@@ -7267,7 +7267,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "כנראה סימן כוויה או צריבה במקום היופי של בנות ציון (ישעיהו ג׳, כ״ד); יש המפרשים אותה כמילת קישור ולא כשם עצם.",
+      "concise": "כנראה סימן כוויה או צריבה במקום היופי של בנות ציון (ישעיהו ג׳, כ״ד); ויש המפרשים: משום שכל זה בא להן במקום היופי.",
       "senses": [
         {
           "id": "H3587-fre.1",
@@ -7331,8 +7331,14 @@
         "verdict": "uncertain",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "grammar",
+            "severity": "minor",
+            "what": "״מילת קישור״ ו״שם עצם״ אינם אומרים לקורא מה הפירוש השני"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -21659,14 +21665,14 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "לעבד גפנים ולטפל בהן; רק בבינוני ברבים, של עובדי הגפן.",
+      "concise": "לעבד גפנים ולטפל בהן; במקרא רק על העובדים עצמם, מגדלי הגפן.",
       "senses": [
         {
           "id": "H3755-fyp.1",
           "stem": null,
           "certainty": "certain",
           "figurative": false,
-          "text": "לעבד גפנים ולטפל בהן; רק בבינוני ברבים, של עובדי הגפן.",
+          "text": "לעבד גפנים ולטפל בהן; במקרא רק על העובדים עצמם, מגדלי הגפן.",
           "verses": [
             "2Kgs.25.12",
             "Isa.61.5",
@@ -21700,11 +21706,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "מונח דקדוקי (בינוני, שם עצם) שקורא רגיל אינו מכיר"
+          }
+        ],
         "editoriallyApproved": false
       }
     },

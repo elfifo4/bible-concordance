@@ -50399,7 +50399,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "המספר הסודר ה־10; גם החודש ה־10, והחלק ה־10 של כמות.",
+      "concise": "הבא אחרי התשיעי בסדר; גם החודש ה־10, והחלק ה־10 של כמות.",
       "senses": [
         {
           "id": "H6224-jxv.1",
@@ -50455,11 +50455,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "המונח ״המספר הסודר״ אינו מובן לקורא"
+          }
+        ],
         "editoriallyApproved": false
       }
     },

@@ -413313,7 +413313,7 @@
           }
         }
       ],
-      "definitionHe": "המספר הסודר ה־10; גם החודש ה־10, והחלק ה־10 של כמות.",
+      "definitionHe": "הבא אחרי התשיעי בסדר; גם החודש ה־10, והחלק ה־10 של כמות.",
       "definitionEn": "tenth; by abbreviation, tenth month or (feminine) part",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -413337,11 +413337,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria)/Strong sense in L-all matches gloss; occurrences checked: ordinal number / a tenth"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B1 B2",
+          "replaced": "המונח ״המספר הסודר״ אינו מובן לקורא"
         }
       },
       "definitionOriginalEnglish": {

@@ -35392,7 +35392,7 @@
           }
         }
       ],
-      "definitionHe": "בארמית: להימצא במצב או בתכונה, לקרות, להיעשות לדבר אחר; ולצד בינוני — פועל עזר לפעולה נמשכת, כמו ״רואה הייתי״ בחזיונות דניאל.",
+      "definitionHe": "בארמית: להימצא במצב או בתכונה, לקרות, להיעשות לדבר אחר; ולצד פועל אחר — מראה שהפעולה נמשכה, כמו ״רואה הייתי״ בחזיונות דניאל.",
       "definitionEn": "to exist; used in a great variety of applications (especially in connection with other words)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -101739,7 +101739,7 @@
           }
         }
       ],
-      "definitionHe": "לנהוג ביהירות ובסכלות, ובבינוני: רברבנים ורשעים (תהלים); בפיעל: לעשות חכמים לסכלים; בהתפעל: להשתגע, וגם להעמיד פנים של משוגע, כדוד בגת.",
+      "definitionHe": "לנהוג ביהירות ובסכלות; גם מי שנוהגים כך: רברבנים ורשעים (תהלים); בפיעל: לעשות חכמים לסכלים; בהתפעל: להשתגע, וגם להעמיד פנים של משוגע, כדוד בגת.",
       "definitionEn": "to be clear (orig. of sound, but usually of color); to shine; hence, to make a show, to boast; and thus to be (clamorously) foolish; to rave; causatively, to celebrate; also to stultify",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -113708,7 +113708,7 @@
           }
         }
       ],
-      "definitionHe": "בארמית: כינוי גוף שלישי רבים; משמש גם כמושא ״אותם״.",
+      "definitionHe": "בארמית: אותם, כמו רגלי הצלם שהאבן ניפצה בחלום (דניאל ב׳, ל״ד); וגם ״הם״ (עזרא ה׳, י״א).",
       "definitionEn": "they",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -113732,11 +113732,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): they, them (subject and object); Rashi Dan 2:34, 2:35 (אותם)"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BAb S BAa",
+          "replaced": "״כינוי גוף״ ו״כמושא״ אינם אומרים לקורא מה המילה"
         }
       },
       "definitionOriginalEnglish": {
@@ -122634,7 +122636,7 @@
           }
         }
       ],
-      "definitionHe": "כינוי גוף שלישי רבות נקבה, גם בתפקיד אוגד ובמשפטי זיקה.",
+      "definitionHe": "הן: מילה המציינת נשים, או דברים בלשון נקבה וברבים, שמדברים עליהם.",
       "definitionEn": "themselves (often used emphatic for the copula, also in indirect relation)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -122658,11 +122660,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): they, these (fem.)"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S",
+          "replaced": "״אוגד״ ו״משפטי זיקה״ אינם מובנים; לא נאמרה המשמעות עצמה, ״הן״"
         }
       },
       "definitionOriginalEnglish": {

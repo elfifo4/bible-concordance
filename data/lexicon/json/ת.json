@@ -8531,7 +8531,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "נמוך וממוקם למטה; כשם עצם: מעמקי הארץ והשאול, ובהשאלה הרחם.",
+      "concise": "נמוך וממוקם למטה; גם מעמקי הארץ והשאול, ובהשאלה הרחם.",
       "senses": [
         {
           "id": "H8482-nre.1",
@@ -8598,11 +8598,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "מונח דקדוקי (בינוני, שם עצם) שקורא רגיל אינו מכיר"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
