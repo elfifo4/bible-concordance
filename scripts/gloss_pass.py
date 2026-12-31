@@ -62,8 +62,8 @@ def write_batches(prefix, items, count):
 
 def cmd_make(a):
     index, ledger = L.load_index(), L.load_ledger(); blocks, _ = L.load_lexicon_source()
-    chosen, remarks = select(index, blocks, ledger)
-    for why in ("senses", "crowded", "judged"): print(why, sum(v == why for v in chosen.values()))
+    chosen, remarks = select(index, blocks, ledger) if not a.terms else ({k: "terms" for k, x in index.items() if re.search(a.terms, x["gloss"])}, {})
+    for why in ("senses", "crowded", "judged", "terms"): print(why, sum(v == why for v in chosen.values()))
     write_batches("batch", [(k, sheet(k, index[k], blocks[k], w, remarks)) for k, w in chosen.items()], a.batches)
 
 def read_verdicts(path, index, blocks, want, review=False):
@@ -136,9 +136,11 @@ def cmd_collect(a):
     L.write_text_if_changed(L.SECOND, "\n".join(kept) + "\n"); print(n)
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); sub = ap.add_subparsers(dest="cmd", required=True)
-    c = sub.add_parser("make"); c.add_argument("--batches", type=int, default=16); c.set_defaults(fn=cmd_make)
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--round", default="gloss", help="work folder under build/lexicon"); sub = ap.add_subparsers(dest="cmd", required=True)
+    c = sub.add_parser("make"); c.add_argument("--batches", type=int, default=16)
+    c.add_argument("--terms", help="instead: every gloss that matches this pattern (grammar terms a layman does not know)"); c.set_defaults(fn=cmd_make)
     c = sub.add_parser("check"); c.add_argument("numbers", nargs="+"); c.add_argument("--review", action="store_true"); c.set_defaults(fn=cmd_check)
     c = sub.add_parser("review"); c.add_argument("--batches", type=int, default=6); c.set_defaults(fn=cmd_review)
     sub.add_parser("collect").set_defaults(fn=cmd_collect)
-    a = ap.parse_args(); sys.exit(a.fn(a))
+    a = ap.parse_args(); DIR = L.BUILD / a.round; sys.exit(a.fn(a))

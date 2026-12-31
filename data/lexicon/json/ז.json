@@ -3093,7 +3093,7 @@
       "gender": null,
       "root": null,
       "stems": {},
-      "concise": "מילת זיקה בשירה: אשר, ש־, כמו בשירת הים, בתהלים ובישעיהו; לעתים כינוי רומז: הזה או הזאת, כבתהלים י״ב.",
+      "concise": "אשר, ש־, בלשון שירה: בשירת הים, בתהלים ובישעיהו; לעתים: הזה או הזאת, כבתהלים י״ב.",
       "senses": [
         {
           "id": "H2098-dgl.1",
@@ -3148,7 +3148,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
+        "secondReview": "fixed",
         "findings": [
           {
             "type": "missing-sense",
@@ -7689,7 +7689,7 @@
       "stems": {
         "qal": 6
       },
-      "concise": "לאכול ולבזבז בהפרזה, כבן הסורר; ובירמיהו ט״ו ובאיכה א׳: להיות בזוי וחסר ערך. תמיד בבינוני.",
+      "concise": "לאכול ולבזבז בהפרזה, כבן הסורר; ובירמיהו ט״ו ובאיכה א׳: להיות בזוי וחסר ערך.",
       "senses": [
         {
           "id": "H2151-diq.1",
@@ -7740,7 +7740,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
+        "secondReview": "fixed",
         "findings": [
           {
             "type": "unclear",
@@ -12105,7 +12105,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "תואר: בא בימים, מבוגר; כשם עצם – איש או אישה מבוגרים, וגם מנהיג העם ונכבדיו.",
+      "concise": "בא בימים, מבוגר; גם איש או אישה כאלה; וגם מנהיג העם ונכבדיו.",
       "senses": [
         {
           "id": "H2205-dkt.1",
@@ -12194,11 +12194,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "מונח דקדוקי (בינוני, שם עצם) שקורא רגיל אינו מכיר"
+          }
+        ],
         "editoriallyApproved": false
       }
     },

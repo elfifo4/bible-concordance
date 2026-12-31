@@ -40006,7 +40006,7 @@
           }
         }
       ],
-      "definitionHe": "מילת זיקה בשירה: אשר, ש־, כמו בשירת הים, בתהלים ובישעיהו; לעתים כינוי רומז: הזה או הזאת, כבתהלים י״ב.",
+      "definitionHe": "אשר, ש־, בלשון שירה: בשירת הים, בתהלים ובישעיהו; לעתים: הזה או הזאת, כבתהלים י״ב.",
       "definitionEn": "this or that",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -54260,7 +54260,7 @@
           }
         }
       ],
-      "definitionHe": "לאכול ולבזבז בהפרזה, כבן הסורר; ובירמיהו ט״ו ובאיכה א׳: להיות בזוי וחסר ערך. תמיד בבינוני.",
+      "definitionHe": "לאכול ולבזבז בהפרזה, כבן הסורר; ובירמיהו ט״ו ובאיכה א׳: להיות בזוי וחסר ערך.",
       "definitionEn": "to shake (as in the wind), i.e. to quake; figuratively, to be loose morally, worthless or prodigal",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -68152,7 +68152,7 @@
           ]
         }
       ],
-      "definitionHe": "תואר: בא בימים, מבוגר; כשם עצם – איש או אישה מבוגרים, וגם מנהיג העם ונכבדיו.",
+      "definitionHe": "בא בימים, מבוגר; גם איש או אישה כאלה; וגם מנהיג העם ונכבדיו.",
       "definitionEn": "old",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -68176,11 +68176,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria) senses and Strong meaning match the gloss; no conflict in the sources"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B1 B2a B2b",
+          "replaced": "מונח דקדוקי (בינוני, שם עצם) שקורא רגיל אינו מכיר"
         }
       },
       "definitionOriginalEnglish": {

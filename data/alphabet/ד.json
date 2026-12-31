@@ -75209,7 +75209,7 @@
           ]
         }
       ],
-      "definitionHe": "בארמית: מילת זיקה שמשמעה אשר, ש־; משמשת גם לציון שייכות ובמשמע כי או מפני ש־.",
+      "definitionHe": "בארמית: אשר, ש־; גם ״של״, לציון שייכות או חומר; וגם כי, מפני ש־, או למען.",
       "definitionEn": "that, used as relative conjunction, and especially (with a preposition) in adverbial phrases; also as preposition of",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -75233,11 +75233,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong and BDB (Sefaria) sense match the gloss; commentator snippets and occurrences consistent"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BA1a BA1b S BA2 BA3a BA3d BA3c BA3b",
+          "replaced": "״מילת זיקה״ אינו מובן לקורא; וחסר השימוש למטרה"
         }
       },
       "definitionOriginalEnglish": {

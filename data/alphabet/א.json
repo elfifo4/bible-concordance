@@ -20964,7 +20964,7 @@
           }
         }
       ],
-      "definitionHe": "השמדה וכליה, בצורת סמיכות; במגילת אסתר ח׳, בדברי אסתר על הגזרה להשמיד את בני עמה.",
+      "definitionHe": "השמדה וכליה; במגילת אסתר ח׳, בדברי אסתר על הגזרה להשמיד את בני עמה.",
       "definitionEn": "a perishing",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -20988,11 +20988,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: a perishing; Malbim Esth.8.6; Steinsaltz Esth.8.6"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S",
+          "replaced": "המונח ״בצורת סמיכות״ אינו מועיל לקורא"
         }
       },
       "definitionOriginalEnglish": {
@@ -28886,7 +28888,7 @@
           }
         }
       ],
-      "definitionHe": "חזק ותקיף; כשם עצם: גיבור או ראש, כדואג, ראש רועי שאול; ובשירה פרים וסוסים חזקים, ובתהלים ע״ח מלאכים.",
+      "definitionHe": "חזק ותקיף; גם אדם כזה: גיבור או ראש, כדואג, ראש רועי שאול; ובשירה פרים וסוסים חזקים, ובתהלים ע״ח מלאכים.",
       "definitionEn": "",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -32886,7 +32888,7 @@
           }
         }
       ],
-      "definitionHe": "שרוי ביגון וצער על מת או על אסון; כשם עצם: אדם השרוי ביגון, כהמן החפוי ראש באסתר ו׳.",
+      "definitionHe": "שרוי ביגון וצער על מת או על אסון; גם האדם עצמו, כהמן החפוי ראש באסתר ו׳.",
       "definitionEn": "lamenting",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -32910,11 +32912,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): mourning / for the dead / because of calamity / of rites of mourning /; occurrences checked against gloss"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S",
+          "replaced": "מונח דקדוקי (בינוני, שם עצם) שקורא רגיל אינו מכיר"
         }
       },
       "definitionOriginalEnglish": {
@@ -39026,7 +39030,7 @@
           }
         }
       ],
-      "definitionHe": "לפטם ולהאכיל בעלי חיים; בבינוני פעול: מפוטם, כברבורים המפוטמים על שולחן שלמה ובשור המפוטם שבמשלי ט״ו.",
+      "definitionHe": "לפטם ולהאכיל בעלי חיים; במקרא רק על בהמה ועוף שכבר פוטמו: הברבורים שעל שולחן שלמה והשור שבמשלי ט״ו.",
       "definitionEn": "to fodder",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -39052,9 +39056,11 @@
         "aiDecision": {
           "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Occurrences 1Kgs.5.3 (barburim avusim, fattened fowl) and Prov.15.17 (shor avus); Ibn Ezra Isa.1.3; Strong: to fodder; old gloss said cattle"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal S",
+          "replaced": "מונח דקדוקי (בינוני, שם עצם) שקורא רגיל אינו מכיר"
         }
       },
       "definitionOriginalEnglish": {
@@ -53937,7 +53943,7 @@
           }
         }
       ],
-      "definitionHe": "רב עוצמה ומפואר, על ה׳ ושמו, על מלכים, על ים סוער ועל ארז; וכשם עצם: אחד מנכבדי העם ומנהיגיו.",
+      "definitionHe": "רב עוצמה ומפואר, על ה׳ ושמו, על מלכים, על ים סוער ועל ארז; וגם אחד מנכבדי העם ומנהיגיו.",
       "definitionEn": "wide or (generally) large; figuratively, powerful",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -570696,7 +570702,7 @@
           }
         }
       ],
-      "definitionHe": "להכין לחם או עוגה בתנור; בבינוני: נחתום, כשר הנחתומים של פרעה.",
+      "definitionHe": "להכין לחם או עוגה בתנור; וגם מי שזו מלאכתו: נחתום, כשר הנחתומים של פרעה.",
       "definitionEn": "to cook, especially to bake",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -570720,11 +570726,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria) sense \"to bake / to bake / (subst) baker / to be baked, baked\" and standard usage match the gloss; verified against occurrences"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal BNi",
+          "replaced": "מונח דקדוקי (בינוני, שם עצם) שקורא רגיל אינו מכיר"
         }
       },
       "definitionOriginalEnglish": {
@@ -582712,7 +582720,7 @@
           }
         }
       ],
-      "definitionHe": "להסתתר ולהמתין כדי לתקוף בהפתעה, כאדם או כטורף המחכה לקורבנו; ובבינוני, במלחמה: הכוח החבוי שיוצא ממחבואו, כבכיבוש העי (יהושע ח׳).",
+      "definitionHe": "להסתתר ולהמתין כדי לתקוף בהפתעה, כאדם או כטורף המחכה לקורבנו; ובמלחמה, גם הכוח החבוי עצמו, שיוצא ממחבואו, כבכיבוש העי (יהושע ח׳).",
       "definitionEn": "to lurk",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -590856,7 +590864,7 @@
           }
         }
       ],
-      "definitionHe": "לשלב חוטים זה בזה ולעשות מהם בד בנול; בבינוני: העוסק במלאכה הזאת; ובהשאלה לזום רע, כקורי עכביש בישעיהו נ״ט.",
+      "definitionHe": "לשלב חוטים זה בזה ולעשות מהם בד בנול; גם מי שזו מלאכתו; ובהשאלה לזום רע, כקורי עכביש בישעיהו נ״ט.",
       "definitionEn": "to plait or weave",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -597704,7 +597712,7 @@
           }
         }
       ],
-      "definitionHe": "ללכת בדרך ולנדוד; בבינוני: הלך ונוסע, כבמשל נתן לדוד.",
+      "definitionHe": "ללכת בדרך ולנדוד; וגם מי שעושה כן: הלך ונוסע, כבמשל נתן לדוד.",
       "definitionEn": "to travel",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -597728,11 +597736,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB/Strong sense in research line (to wander, journey, go, keep company with / to journey, go /) and occurrence list match the gloss"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal2 BQal1",
+          "replaced": "מונח דקדוקי (בינוני, שם עצם) שקורא רגיל אינו מכיר"
         }
       },
       "definitionOriginalEnglish": {
@@ -914072,7 +914082,7 @@
           }
         }
       ],
-      "definitionHe": "לבוא ולהגיע, בלשון שירה; בבינוני נקבה רבים: הדברים העתידים לקרות (ישעיהו מ״א, כ״ג; מ״ה, י״א). בהפעיל: להביא.",
+      "definitionHe": "לבוא ולהגיע, בלשון שירה; גם הדברים העתידים לקרות (ישעיהו מ״א, כ״ג; מ״ה, י״א). בהפעיל: להביא.",
       "definitionEn": "to arrive",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",

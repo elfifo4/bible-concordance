@@ -4,7 +4,8 @@
   tasks KEY...     build/lexicon/senses/<strong>-<lexId>.txt: the senses and every occurrence with its verse
   score KEY...     compare two independent annotations with each other and with BDB, write data/senses/*.tsv
                    (only what both annotators agree on; everything else stays unresolved) and print the numbers
-  judge NAME KEY.. a sheet for a third, blind reader: random agreed assignments of each word (NAME.txt)
+  judge NAME KEY.. a sheet for a third, blind reader: random agreed assignments of each word (NAME.txt); with --against-bdb also
+                   every one that contradicts BDB, mixed in without a mark (which is which: NAME.key.json)
   judged NAME      the count of the reader's verdicts (NAME.out.txt: <key>|<line>|Y, P or N|<better senses>|<why>)
 
 An annotation file (build/lexicon/senses/<strong>-<lexId>.<A|B>.txt) has one line per occurrence:
@@ -119,22 +120,34 @@ def cmd_score(args):
     print("| " + " | ".join(head) + " |\n|" + "---|" * len(head)); [print("| " + " | ".join(map(str, r)) + " |") for r in rows]
     return 1 if bad else 0
 
+def against_bdb(key, b, rows, stems):
+    """line numbers of agreed assignments that no BDB list for that verse supports (the same verses `score` counts)"""
+    gold, per_verse, stem_of = benchmark(key, b), Counter(r[1] for r in rows), {s["n"]: s["stem"] for s in b["senses"]}
+    return [i for i, r in enumerate(rows, 1) if r[2] and per_verse[r[1]] == 1 and (g := gold.get(r[1])) and all(stem_of[n] in (None, stems[i - 1]) for n in g)
+            and not g & {int(x.rsplit(".", 1)[1]) for x in r[2].split(",")}]
+
 def cmd_judge(args):
-    index = lexicon.load_index(); blocks, _ = lexicon.load_lexicon_source(); out = ["# For each line: does the sense written after => fit the marked word «» in this verse?"]
+    kinds = {}; index = lexicon.load_index(); blocks, _ = lexicon.load_lexicon_source(); out = ["# For each line: does the sense written after => fit the marked word «» in this verse?"]
     for key in args.keys:
         sheet = (WORK / f"{slug(key)}.txt").read_text(encoding="utf-8").splitlines()
         rows = [l.split("\t") for l in (OUT / f"{slug(key)}.tsv").read_text(encoding="utf-8").splitlines()[1:]]
         lines = {int(l.split("|")[0]): l for l in sheet if l.split("|")[0].isdigit()}
-        ok = [i for i, r in enumerate(rows, 1) if r[2]]; pick = random.Random(f"{args.name} {key}").sample(ok, min(args.n, len(ok)))
+        ok = [i for i, r in enumerate(rows, 1) if r[2]]; pick = random.Random(f"{args.name} {key}").sample(ok, min(args.n, len(ok))); picked = set(pick)
+        contra = set(against_bdb(key, blocks[key], rows, [o[2] for o in occurrences(key, index)])) if args.against_bdb else set()
+        if args.against_bdb: pick = sorted(picked | contra)
+        kinds.update({f"{key}|{i}": ("random " if i in picked else "") + ("bdb" if i in contra else "") for i in pick})
         out += ["", f"## {key} {index[key]['headword']}"] + [l for l in sheet if l.startswith("S")] + [""]
         out += [f"{key}|{lines[i]} => " + ",".join("S" + x.rsplit(".", 1)[1] for x in rows[i - 1][2].split(",")) for i in pick]
+    if args.against_bdb: (WORK / f"{args.name}.key.json").write_text(json.dumps(kinds, indent=0), encoding="utf-8")
     (WORK / f"{args.name}.txt").write_text("\n".join(out) + "\n", encoding="utf-8"); print(sum(" => S" in l for l in out), "assignments")
 
 def cmd_judged(args):
     got = defaultdict(Counter)
+    f = WORK / f"{args.name}.key.json"; kinds = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
     for l in (WORK / f"{args.name}.out.txt").read_text(encoding="utf-8").splitlines():
         p = l.split("|")
-        if len(p) >= 4 and p[3] in ("Y", "P", "N"): got["|".join(p[:2])][p[3]] += 1; got["all"][p[3]] += 1
+        if len(p) >= 4 and p[3] in ("Y", "P", "N"):
+            for k in ("|".join(p[:2]), "all", *(f"all, {x}" for x in kinds.get("|".join(p[:3]), "").split())): got[k][p[3]] += 1
     for k, c in got.items(): print(k, dict(c))
 
 if __name__ == "__main__":
@@ -142,6 +155,6 @@ if __name__ == "__main__":
     sub = ap.add_subparsers(dest="cmd", required=True)
     for name, fn in (("tasks", cmd_tasks), ("score", cmd_score)):
         c = sub.add_parser(name); c.add_argument("keys", nargs="+"); c.set_defaults(fn=fn)
-    c = sub.add_parser("judge"); c.add_argument("name"); c.add_argument("keys", nargs="+"); c.add_argument("-n", type=int, default=30); c.set_defaults(fn=cmd_judge)
+    c = sub.add_parser("judge"); c.add_argument("name"); c.add_argument("keys", nargs="+"); c.add_argument("-n", type=int, default=30); c.add_argument("--against-bdb", action="store_true"); c.set_defaults(fn=cmd_judge)
     c = sub.add_parser("judged"); c.add_argument("name"); c.set_defaults(fn=cmd_judged)
     a = ap.parse_args(); sys.exit(a.fn(a) or 0)

@@ -28,3 +28,6 @@ You did not write NEW and owe it nothing. Try to refute it: is it true; does S b
 OK|strong|lexId                      NEW is better than NOW and has no fault
 G|strong|lexId|<better gloss>|<type>|<severity>|<why, about NOW>      NOW needs a change, but NEW has a fault
 BACK|strong|lexId|<why, Hebrew>      NOW was as good or better
+
+## Round "terms" (31.12.2026)
+Header "terms": NOW is right but holds a grammar term an ordinary reader does not know (בינוני, כשם עצם, מילת זיקה, המספר הסודר, סמיכות, אוגד). NEW says the same in plain words. The reviewer checks above all that the meaning did not move: every sense NOW gave is still there, nothing new is claimed that S does not bear out, and the sentence reads naturally without the term. BACK is wrong only when the term really has to go; then give a better gloss (G). Work files: `gloss_pass.py --round terms`.

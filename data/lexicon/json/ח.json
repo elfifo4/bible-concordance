@@ -9050,14 +9050,14 @@
       "gender": null,
       "root": null,
       "stems": {},
-      "concise": "שם המשפחה של צאצאי ראש בית אב בבנימין, ביידוע; רק בבמדבר כ״ו.",
+      "concise": "שם המשפחה של צאצאי ראש בית אב בבנימין; רק בבמדבר כ״ו.",
       "senses": [
         {
           "id": "H2350-dqz.1",
           "stem": null,
           "certainty": "certain",
           "figurative": false,
-          "text": "שם המשפחה של צאצאי ראש בית אב בבנימין, ביידוע; רק בבמדבר כ״ו.",
+          "text": "שם המשפחה של צאצאי ראש בית אב בבנימין; רק בבמדבר כ״ו.",
           "verses": [
             "Num.26.39"
           ],
@@ -9080,11 +9080,17 @@
       },
       "review": {
         "round": 2,
-        "verdict": "ok",
+        "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
-        "findings": [],
+        "secondReview": "fixed",
+        "findings": [
+          {
+            "type": "unclear",
+            "severity": "minor",
+            "what": "המונח ״ביידוע״ אינו מועיל לקורא"
+          }
+        ],
         "editoriallyApproved": false
       }
     },
@@ -18271,7 +18277,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "ביצור חיצוני, סוללה או חומה נמוכה שלפני חומת העיר; וברוב ההיקרויות כאן, בצורת הסמיכות — צבא וכוח לוחם.",
+      "concise": "ביצור חיצוני, סוללה או חומה נמוכה שלפני חומת העיר; וברוב הפסוקים כאן — צבא וכוח לוחם, כמו צבא ארם.",
       "senses": [
         {
           "id": "H2426-dve.1",
@@ -18351,7 +18357,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
+        "secondReview": "fixed",
         "findings": [
           {
             "type": "wrong",
@@ -40477,7 +40483,7 @@
         "hophal": 1,
         "pual": 1
       },
-      "concise": "לחרוט ולכתוב על לוח, לסמן ולשרטט; גם לקבוע תקנה; ובבינוני: מנהיג ונותן תקנות, או מטה השלטון שבידו (בראשית מ״ט, י׳).",
+      "concise": "לחרוט ולכתוב על לוח, לסמן ולשרטט; גם לקבוע תקנה; וגם המנהיג הקובע אותה, או מטה השלטון שבידו (בראשית מ״ט, י׳).",
       "senses": [
         {
           "id": "H2710-egr.1",
@@ -40630,7 +40636,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
+        "secondReview": "fixed",
         "findings": [
           {
             "type": "missing-sense",
@@ -43422,7 +43428,7 @@
         "status": "source-asserted"
       },
       "stems": {},
-      "concise": "חד ושנון; כשם עצם — לוח דיש בעל שיניים חדות (ישעיהו כ״ח, כ״ז; עמוס א׳, ג׳); ובמשלי: שקדן, היפוכו של העצל.",
+      "concise": "חד ושנון; גם לוח דיש בעל שיניים חדות (ישעיהו כ״ח, כ״ז; עמוס א׳, ג׳); ובמשלי: שקדן, היפוכו של העצל.",
       "senses": [
         {
           "id": "H2742-eic.1",
@@ -43495,7 +43501,7 @@
         "verdict": "edit",
         "by": "Claude (AI)",
         "at": "2026-12-28",
-        "secondReview": "ok",
+        "secondReview": "fixed",
         "findings": [
           {
             "type": "missing-sense",

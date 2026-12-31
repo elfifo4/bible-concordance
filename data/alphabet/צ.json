@@ -78402,7 +78402,7 @@
           }
         }
       ],
-      "definitionHe": "להילקות בנגע עור טמא, ובבינוני האדם המנוגע.",
+      "definitionHe": "להילקות בנגע עור טמא; וגם האדם המנוגע.",
       "definitionEn": "to scourge, i.e. (intransitive and figurative) to be stricken with leprosy",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -78426,11 +78426,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: to scourge, i.e. (intransitive and figurative) to be stricke; Steinsaltz, Metzudat David 2Chr.26.20"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal BPu",
+          "replaced": "מונח דקדוקי (בינוני, שם עצם) שקורא רגיל אינו מכיר"
         }
       },
       "definitionOriginalEnglish": {
@@ -81109,7 +81111,7 @@
           }
         }
       ],
-      "definitionHe": "להציק ולהיות שונא לאדם או לעם; בבינוני כינוי לאויבים.",
+      "definitionHe": "להציק ולהיות שונא לאדם או לעם; גם כינוי לאויבים.",
       "definitionEn": "to cramp, literally or figuratively, transitive or intransitive",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -81133,11 +81135,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): to bind, be narrow, be in distress, make narrow, cause distress, besie; gloss matches this sense and POS (not flagged in dossier)"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal S",
+          "replaced": "מונח דקדוקי (בינוני, שם עצם) שקורא רגיל אינו מכיר"
         }
       },
       "definitionOriginalEnglish": {

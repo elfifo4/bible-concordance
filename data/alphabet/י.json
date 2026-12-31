@@ -37008,7 +37008,7 @@
           }
         }
       ],
-      "definitionHe": "כשם עצם בנקבה: אהבה; בכותרת תהלים מ״ה מציין שיר אהבה לחתונת המלך.",
+      "definitionHe": "כנראה אהבה; בכותרת תהלים מ״ה מציין שיר אהבה לחתונת המלך. ויש המפרשים: שיר של אהובים.",
       "definitionEn": "loved",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -37017,7 +37017,7 @@
         "strongNumber": "3039"
       },
       "definitionReviewStatus": "ai-decided",
-      "definitionConfidence": "source-based",
+      "definitionConfidence": "uncertain",
       "definitionVerification": {
         "sources": [
           "https://biblehub.com/hebrew/3039.htm"
@@ -37032,11 +37032,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: loved; BDB (Sefaria): n m / one beloved, beloved / adj / lovely; Rashi Ps.45.1; Radak Ps.45.1; Steinsaltz Ps.45.1; Metzudat Zion Ps.45.1"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B3 Radak@Ps.45.1",
+          "replaced": "מונח דקדוקי; ולא נאמר שהפירוש אינו ודאי"
         }
       },
       "definitionOriginalEnglish": {
@@ -214239,7 +214241,7 @@
           }
         }
       ],
-      "definitionHe": "בשעות האור, בניגוד ללילה; לעיתים כשם עצם: זמן האור.",
+      "definitionHe": "בשעות האור, בניגוד ללילה; לעיתים שעות האור עצמן.",
       "definitionEn": "daily",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -214263,11 +214265,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: daily"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B2 B1",
+          "replaced": "מונח דקדוקי (בינוני, שם עצם) שקורא רגיל אינו מכיר"
         }
       },
       "definitionOriginalEnglish": {
@@ -224439,7 +224443,7 @@
           }
         }
       ],
-      "definitionHe": "בצוותא, כולם כאחד ובבת אחת; גם זה כמו זה, במידה שווה; ופעם אחת כשם עצם: אחדות לב (דברי הימים א׳ י״ב, י״ח).",
+      "definitionHe": "בצוותא, כולם כאחד ובבת אחת; גם זה כמו זה, במידה שווה; ופעם אחת: אחדות לב (דברי הימים א׳ י״ב, י״ח).",
       "definitionEn": "properly, a unit, i.e. (adverb) unitedly",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -273636,7 +273640,7 @@
           }
         }
       ],
-      "definitionHe": "לדכא ולעשוק את החלש: גר, עני, יתום ועבד שברח; לנצל במכר (ויקרא כ״ה, י״ד); ובקל, בבינוני: אכזרי ומדכא, על חרב ועל עיר (צפניה ג׳, א׳).",
+      "definitionHe": "לדכא ולעשוק את החלש: גר, עני, יתום ועבד שברח; לנצל במכר (ויקרא כ״ה, י״ד); ובקל: אכזרי ומדכא, על חרב ועל עיר (צפניה ג׳, א׳).",
       "definitionEn": "to rage or be violent; by implication, to suppress, to maltreat",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",

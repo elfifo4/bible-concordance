@@ -300,7 +300,7 @@
           }
         }
       ],
-      "definitionHe": "לדלות מים מבאר או ממעיין; בבינוני: מי שדולה מים, כגון הנשים היוצאות אל הבאר.",
+      "definitionHe": "לדלות מים מבאר או ממעיין; גם מי שדולה אותם, כגון הנשים היוצאות אל הבאר.",
       "definitionEn": "to bale up water",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -324,11 +324,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria): to draw (water) / to draw (water) / water-drawing women (participle)"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal",
+          "replaced": "מונח דקדוקי (בינוני, שם עצם) שקורא רגיל אינו מכיר"
         }
       },
       "definitionOriginalEnglish": {
@@ -26001,7 +26003,7 @@
           }
         }
       ],
-      "definitionHe": "המספר הסודר הבא אחרי השישי; גם היום, החודש או השנה שבמקום זה, כגון יום המנוחה.",
+      "definitionHe": "הבא אחרי השישי בסדר; גם היום, החודש או השנה שבמקום זה, כגון יום המנוחה.",
       "definitionEn": "seventh",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -26025,11 +26027,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: seventh; Metzudat David, Radak, Malbim 1Chr.2.15"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B1 B2",
+          "replaced": "המונח ״המספר הסודר״ אינו מובן לקורא"
         }
       },
       "definitionOriginalEnglish": {
@@ -164229,7 +164233,7 @@
           }
         }
       ],
-      "definitionHe": "המספר הסודר הבא אחרי השני; גם חלק אחד מתוך שלושה.",
+      "definitionHe": "הבא אחרי השני בסדר; גם חלק אחד מתוך שלושה.",
       "definitionEn": "third; feminine a third (part); by extension, a third (day, year or time); specifically, a third-story cell)",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -164253,11 +164257,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong/BDB (Sefaria) sense \"third, one third, third part, third time / ordinal\" and occurrences (e.g. 1Chr.2.13) match the gloss; entry not flagged, no conflict"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S OCC Radak@Isa.15.5 Radak@Jer.48.34",
+          "replaced": "המונח ״המספר הסודר״ אינו מובן לקורא"
         }
       },
       "definitionOriginalEnglish": {
@@ -231390,7 +231396,7 @@
           }
         }
       ],
-      "definitionHe": "המספר הסודר הבא אחרי השביעי; כגון היום שבו נימול התינוק.",
+      "definitionHe": "הבא אחרי השביעי בסדר; כגון היום שבו נימול התינוק.",
       "definitionEn": "eight",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -231414,11 +231420,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: eight; Steinsaltz 1Chr.12.13"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S",
+          "replaced": "המונח ״המספר הסודר״ אינו מובן לקורא"
         }
       },
       "definitionOriginalEnglish": {
@@ -294980,7 +294988,7 @@
           }
         }
       ],
-      "definitionHe": "המספר הסודר הבא אחרי הראשון; גם פעם נוספת.",
+      "definitionHe": "הבא אחרי הראשון בסדר; גם האחר מבין שניים; וגם פעם נוספת.",
       "definitionEn": "properly, double, i.e. second; also adverbially, again",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -295004,11 +295012,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong/BDB (Sefaria) sense \"second / second (the ordinal number) / again (a se\" and occurrences (e.g. 1Chr.2.13) match the gloss; entry not flagged, no conflict"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B",
+          "replaced": "המונח ״המספר הסודר״ אינו מובן לקורא"
         }
       },
       "definitionOriginalEnglish": {
@@ -305905,7 +305915,7 @@
           ]
         }
       ],
-      "definitionHe": "המספר 2; גם זוג; פעמיים; בתאריכים במקום המספר הסודר (״בשנת 2 למלך״); ולעיתים מספר מועט, אחדים (מלכים א׳ י״ז, י״ב).",
+      "definitionHe": "המספר 2; גם זוג; פעמיים; בתאריכים: השנה שאחרי הראשונה (״בשנת 2 למלך״); ולעיתים מספר מועט, אחדים (מלכים א׳ י״ז, י״ב).",
       "definitionEn": "two; also (as ordinal) twofold",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -307255,7 +307265,7 @@
           }
         }
       ],
-      "definitionHe": "לבקוע ולקרוע לשניים, כשמשון שקרע את הכפיר; בבינוני: בהמה שפרסתה סדוקה. בשמואל א׳ כ״ד, ח׳: למנוע אנשים ממעשה בכוח הדברים.",
+      "definitionHe": "לבקוע ולקרוע לשניים, כשמשון שקרע את הכפיר; גם על בהמה שפרסתה סדוקה. בשמואל א׳ כ״ד, ח׳: למנוע אנשים ממעשה בכוח הדברים.",
       "definitionEn": "to split or tear; figuratively, to upbraid",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -368931,7 +368941,7 @@
           }
         }
       ],
-      "definitionHe": "המספר הסודר הבא אחרי החמישי; גם חלק אחד מתוך 6.",
+      "definitionHe": "הבא אחרי החמישי בסדר; גם חלק אחד מתוך 6.",
       "definitionEn": "sixth, ordinal or (feminine) fractional",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -368955,11 +368965,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "BDB (Sefaria) senses: sixth / sixth (ordinal number) / sixth (as fraction); Strong and occurrences consistent with gloss; no dossier flag"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S",
+          "replaced": "המונח ״המספר הסודר״ אינו מובן לקורא"
         }
       },
       "definitionOriginalEnglish": {

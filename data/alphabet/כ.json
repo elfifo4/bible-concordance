@@ -51714,7 +51714,7 @@
           }
         }
       ],
-      "definitionHe": "כנראה סימן כוויה או צריבה במקום היופי של בנות ציון (ישעיהו ג׳, כ״ד); יש המפרשים אותה כמילת קישור ולא כשם עצם.",
+      "definitionHe": "כנראה סימן כוויה או צריבה במקום היופי של בנות ציון (ישעיהו ג׳, כ״ד); ויש המפרשים: משום שכל זה בא להן במקום היופי.",
       "definitionEn": "a brand or scar",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -51740,9 +51740,11 @@
         "aiDecision": {
           "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: a brand or scar; BDB (Sefaria): burning, branding; Malbim Isa 3:24 (מכוה); Rashi, Metzudat David read as conjunction; old gloss read the word as the common conjunction"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: B S Malbim@Isa.3.24 Rashi@Isa.3.24 Radak@Isa.3.24 MetzudatDavid@Isa.3.24",
+          "replaced": "״מילת קישור״ ו״שם עצם״ אינם אומרים לקורא מה הפירוש השני"
         }
       },
       "definitionOriginalEnglish": {
@@ -263317,7 +263319,7 @@
           }
         }
       ],
-      "definitionHe": "לעבד גפנים ולטפל בהן; רק בבינוני ברבים, של עובדי הגפן.",
+      "definitionHe": "לעבד גפנים ולטפל בהן; במקרא רק על העובדים עצמם, מגדלי הגפן.",
       "definitionEn": "a vinedresser",
       "definitionSource": {
         "name": "Strong’s Hebrew Dictionary (via Open Scriptures HebrewLexicon)",
@@ -263341,11 +263343,13 @@
         "bdbSourceChecked": true,
         "occurrenceCountChecked": true,
         "aiDecision": {
-          "decision": "approve",
+          "decision": "edit",
           "by": "Claude (AI)",
-          "at": "2026-12-08",
+          "at": "2026-12-28",
           "requestedBy": "project owner",
-          "sources": "Strong: a vinedresser"
+          "round": 2,
+          "sources": "BDB 1906 full text, Strong, occurrences: BQal S",
+          "replaced": "מונח דקדוקי (בינוני, שם עצם) שקורא רגיל אינו מכיר"
         }
       },
       "definitionOriginalEnglish": {
